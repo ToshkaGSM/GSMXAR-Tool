@@ -1,0 +1,14 @@
+testing C:\mtkclient-2.1.4.1\build\gx-recovery\trial-ota2-980x600-1 windows 1.0
+size 980 600 content 980 618
+rec layout 980 600 PyQt6.QtCore.QSize(357, 414) PyQt6.QtCore.QSize(514, 414) PyQt6.QtCore.QSize(333, 129) PyQt6.QtCore.QSize(333, 36) PyQt6.QtCore.QSize(490, 264)
+screens 11 controls 254 checks 0
+('QLabel', 'note') ('Manrope', 13, 500, 2176, 2)
+('FitLabel', 'strong') ('Manrope', 14, 700, 2176, 2)
+('FitLabel', 'note') ('Manrope', 13, 500, 2176, 2)
+('Button', '') ('Manrope', 13, 800, 2176, 2)
+('FitLabel', 'muted') ('Manrope', 13, 500, 2176, 2)
+('QLabel', 'key') ('JetBrains Mono', 11, 600, 2176, 2)
+('QLabel', 'muted') ('Manrope', 13, 500, 2176, 2)
+('QLabel', 'section') ('Manrope', 16, 700, 2176, 2)
+('QLabel', 'strong') ('Manrope', 14, 700, 2176, 2)
+('FitLabel', 'section') ('Manrope', 16, 700, 2176, 2)

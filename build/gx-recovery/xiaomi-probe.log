@@ -1,0 +1,10 @@
+Inspecting 8 official packages
+dandelion_global preloader.img:other preloader_emmc.img:other
+angelica_global preloader.img:other preloader_emmc.img:other
+begonia_global preloader_emmc.img:other preloader_raw.img:gfh preloader_ufs.img:other
+fleur_global preloader_raw.img:gfh
+lancelot_global preloader_emmc.img:other preloader_raw.img:gfh preloader_ufs.img:other
+rosemary_global preloader_raw.img:gfh
+merlin_global preloader_emmc.img:other preloader_raw.img:gfh preloader_ufs.img:other
+ice_global preloader.img:other
+Finished 8 Errors 0

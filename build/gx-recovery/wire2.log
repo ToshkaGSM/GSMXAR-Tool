@@ -1,0 +1,9 @@
+test_real_push_checksum_then_twrp (test_gx_recovery_wire.RealClient.test_real_push_checksum_then_twrp) ... ok
+test_sideload_47_is_transfer_estimate (test_gx_recovery_wire.RealClient.test_sideload_47_is_transfer_estimate) ... ok
+test_sideload_explicit_recovery_failure_also_prints_xfer (test_gx_recovery_wire.RealClient.test_sideload_explicit_recovery_failure_also_prints_xfer) ... ok
+test_sideload_lost_handshake_is_not_a_success (test_gx_recovery_wire.RealClient.test_sideload_lost_handshake_is_not_a_success) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.865s
+
+OK

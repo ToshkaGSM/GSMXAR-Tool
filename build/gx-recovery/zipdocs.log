@@ -1,0 +1,36 @@
+test_failed_or_nonzip_drops_old_list (test_gx_zip.ArchiveDesktop.test_failed_or_nonzip_drops_old_list) ... FAIL
+test_full_export_and_invalidation (test_gx_zip.ArchiveDesktop.test_full_export_and_invalidation) ... ok
+test_index_shown_while_hashing_and_filter_kept_on_success (test_gx_zip.ArchiveDesktop.test_index_shown_while_hashing_and_filter_kept_on_success) ... ok
+test_table_enter_back_sort_text_and_hash_navigation (test_gx_zip.ArchiveDesktop.test_table_enter_back_sort_text_and_hash_navigation) ... FAIL
+test_cancellation_after_indexing (test_gx_zip.ZipDirectory.test_cancellation_after_indexing) ... ok
+test_count_overflow_limit_and_multidisk (test_gx_zip.ZipDirectory.test_count_overflow_limit_and_multidisk) ... ok
+test_duplicate_and_unsafe_names_are_unusable (test_gx_zip.ZipDirectory.test_duplicate_and_unsafe_names_are_unusable) ... ok
+test_empty_zip_and_plain_file (test_gx_zip.ZipDirectory.test_empty_zip_and_plain_file) ... ok
+test_preview_text_only_and_stale_identity (test_gx_zip.ZipDirectory.test_preview_text_only_and_stale_identity) ... ok
+test_read_before_hash_never_expands_content (test_gx_zip.ZipDirectory.test_read_before_hash_never_expands_content) ... ok
+test_zip64_and_recovery_share_bounds (test_gx_zip.ZipDirectory.test_zip64_and_recovery_share_bounds) ... ok
+
+======================================================================
+FAIL: test_failed_or_nonzip_drops_old_list (test_gx_zip.ArchiveDesktop.test_failed_or_nonzip_drops_old_list)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\mtkclient-2.1.4.1\tests\test_gx_zip.py", line 271, in test_failed_or_nonzip_drops_old_list
+    self.assertFalse(self.a.route.isEnabled())
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: True is not false
+
+======================================================================
+FAIL: test_table_enter_back_sort_text_and_hash_navigation (test_gx_zip.ArchiveDesktop.test_table_enter_back_sort_text_and_hash_navigation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\mtkclient-2.1.4.1\tests\test_gx_zip.py", line 222, in test_table_enter_back_sort_text_and_hash_navigation
+    self.assertEqual(b.folder, "")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+AssertionError: 'META-INF/' != ''
+- META-INF/
+
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.753s
+
+FAILED (failures=2)

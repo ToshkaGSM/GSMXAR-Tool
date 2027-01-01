@@ -1,0 +1,18 @@
+test_real_push_checksum_then_twrp (test_gx_recovery_wire.RealClient.test_real_push_checksum_then_twrp) ... ok
+test_sideload_47_is_transfer_estimate (test_gx_recovery_wire.RealClient.test_sideload_47_is_transfer_estimate) ... ok
+test_sideload_explicit_recovery_failure_also_prints_xfer (test_gx_recovery_wire.RealClient.test_sideload_explicit_recovery_failure_also_prints_xfer) ... ok
+test_sideload_lost_handshake_is_not_a_success (test_gx_recovery_wire.RealClient.test_sideload_lost_handshake_is_not_a_success) ... FAIL
+
+======================================================================
+FAIL: test_sideload_lost_handshake_is_not_a_success (test_gx_recovery_wire.RealClient.test_sideload_lost_handshake_is_not_a_success)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\mtkclient-2.1.4.1\tests\test_gx_recovery_wire.py", line 178, in test_sideload_lost_handshake_is_not_a_success
+    self.assertIn(("percent", 47), self.events)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('percent', 47) not found in [(), (), ('phase', 'Повторно сверяем SHA-256 исходного ZIP…'), ('percent', 100), ('phase', 'Сверяем подключение и режим телефона…'), ('phase', 'ADB Sideload · Оценка передачи, не процент установки'), ('percent', 2), ('percent', 10), ('percent', 17), ('percent', 24), ('percent', 32), ('percent', 39), ('line', "serving: 'C:\\Users\\ToshkaGenne\\AppData\\Local\\Temp\\tmplt_yi4ae\\Тест без телефона & 1.zip'  (~47%)    adb: failed to read command: No error")]
+
+----------------------------------------------------------------------
+Ran 4 tests in 1.861s
+
+FAILED (failures=1)

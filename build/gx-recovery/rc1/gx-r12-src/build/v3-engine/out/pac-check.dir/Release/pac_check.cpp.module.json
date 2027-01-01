@@ -1,0 +1,13 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "pac-check.dir\\Release\\pac_check.obj",
+            "outputs": [
+                "pac-check.dir\\Release\\"
+            ],
+            "requires": []
+        }
+    ]
+}
