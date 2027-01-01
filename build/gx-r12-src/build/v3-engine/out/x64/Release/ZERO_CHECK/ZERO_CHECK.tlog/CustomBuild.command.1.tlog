@@ -1,0 +1,10 @@
+^C:\MTKCLIENT-2.1.4.1\BUILD\GX-R12-SRC\BUILD\V3-ENGINE\OUT\CMAKEFILES\D28B047A5FC6A9ECD25BD2A079A4378F\GENERATE.STAMP.RULE
+setlocal
+C:\mtkclient-2.1.4.1\build\gx-r12-src\build\v3-engine\dev\cmake\data\bin\cmake.exe -SC:/mtkclient-2.1.4.1/build/gx-r12-src/native/sprd -BC:/mtkclient-2.1.4.1/build/gx-r12-src/build/v3-engine/out --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/mtkclient-2.1.4.1/build/gx-r12-src/build/v3-engine/out/MTKClientSprd.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,15 @@
+Verified installers 2 + UNISOC VCOM
+@SPRD ENGINE stock-2 UniFlash-Core 1c2f23e
+ADB · /data, command palette, MI Cleaner and empty selection OK (fixtures only)
+Recovery · ZIP, SHA-256, modes and commands OK (fixtures only)
+Traceback (most recent call last):
+  File "C:\mtkclient-2.1.4.1\pro3\validate_install.py", line 171, in run
+    print(check_installation(), flush=True)
+          ~~~~~~~~~~~~~~~~~~^^
+  File "C:\mtkclient-2.1.4.1\pro3\validate_install.py", line 114, in check_installation
+    inspector.success(analyze(fixture))
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\mtkclient-2.1.4.1\pro3\analyzer.py", line 274, in success
+    self.state.setText(f"Файл прочитан за {time.monotonic()-self.start:.1f} с   ·   {result.measured}")
+                                                            ^^^^^^^^^^
+AttributeError: 'Analyzer' object has no attribute 'start'. Did you mean: 'state'?

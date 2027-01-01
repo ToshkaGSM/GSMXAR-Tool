@@ -1,0 +1,15 @@
+Verified installers 2 + UNISOC VCOM
+@SPRD ENGINE stock-2 UniFlash-Core 1c2f23e
+ADB · /data, command palette, MI Cleaner and empty selection OK (fixtures only)
+Recovery · ZIP, SHA-256, modes and commands OK (fixtures only)
+ZIP browser · folders, text and sums OK (fixture only)
+GSMXAR · artwork, fonts, overview, ADB, analyzer, history, settings, search and guide OK
+Qt · SPFT / PAC / Fastboot widgets OK
+DAconfig - Using custom loader: C:\mtkclient-2.1.4.1\mtkclient\Loader\MTK_AllInOne_DA_mt6590.bin
+MTK_AllInOne_DA_mt6590.bin 2
+DAconfig - Using custom loader: C:\mtkclient-2.1.4.1\mtkclient\Loader\MTK_DA_V5.bin
+MTK_DA_V5.bin 66
+DAconfig - Using custom loader: C:\mtkclient-2.1.4.1\mtkclient\Loader\MTK_DA_V6.bin
+MTK_DA_V6.bin 11
+Universal DA index 87
+GSMXAR Tool 1.2 · OK · 79 profiles · USB OFF · NETWORK OFF

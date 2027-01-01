@@ -1,0 +1,120 @@
+2025 d65fe3ab4b46f00694237e5b701700f62dec6cf4
+Index 2025 1154 1078831 [{'branch': 'Stable', 'codename': 'HM2013022', 'date': '2015-03-26', 'link': 'https://bigota.d.miui.com/JHACNBH22.0/miui_HM2_JHACNBH22.0_a4bd134f02_4.2.zip', 'md5': 'a4bd134f029bd7d93d1cf595a4edb60a', 'method':
+2024 HTTPError HTTP Error 500: Internal Server Error
+2023 65d934557a75d1c2a642ebb1824a1a2623a36efd
+Index 2023 821 780917 [{'branch': 'Stable', 'codename': 'HM2013022', 'date': '2015-03-26', 'link': 'https://bigota.d.miui.com/JHACNBH22.0/miui_HM2_JHACNBH22.0_a4bd134f02_4.2.zip', 'md5': 'a4bd134f029bd7d93d1cf595a4edb60a', 'method':
+2022 e4d31609fce8733343bb10b511605e230b4e9638
+Index 2022 663 630428 [{'branch': 'Stable', 'codename': 'nuwa', 'date': '2022-12-17', 'link': 'https://bigota.d.miui.com/V14.0.8.0.TMBCNXM/miui_NUWA_V14.0.8.0.TMBCNXM_08bc7fba33_13.0.zip', 'md5': '08bc7fba331685be712115df70be9b1c', 
+2021 6095b06d6a5a4144b401686699f617fd10bf8e0c
+Index 2021 488 453577 [{'branch': 'Stable', 'codename': 'vili_eea_global', 'date': '2021-12-22', 'link': 'https://bigota.d.miui.com/V12.5.20.0.RKDEUXM/miui_VILIEEAGlobal_V12.5.20.0.RKDEUXM_d80f01c242_11.0.zip', 'md5': 'd80f01c242bbf
+2020 4788d8ab5cb79fc47bcc9d32fba3c6ae1e850d23
+Index 2020 340 325835 [{'branch': 'Stable', 'codename': 'apollo_eea_global', 'date': '2020-12-24', 'link': 'https://bigota.d.miui.com/V12.0.14.0.QJDEUXM/miui_APOLLOEEAGlobal_V12.0.14.0.QJDEUXM_8c5a32a072_10.0.zip', 'md5': '8c5a32a07
+Public, distinct candidate links 142
+ares preloader_raw.img:gfh
+aristotle_global preloader_raw.img:gfh
+air_global preloader_raw.img:gfh
+begonia_global preloader_emmc.img:other preloader_raw.img:gfh preloader_ufs.img:other
+biloba_global preloader.img:other
+camellian_global preloader_raw.img:gfh
+beryl_global preloader_raw.img:gfh
+corot_global preloader_raw.img:gfh
+begoniain_in_global preloader_emmc.img:other preloader_raw.img:gfh preloader_ufs.img:other
+dali preloader_raw.img:no-emi
+degas_global preloader_raw.img:no-emi
+duchamp_global preloader_raw.img:no-emi
+earth_global preloader.img:other
+emerald_global preloader_raw.img:gfh
+dew_global preloader.img:other
+fire_global preloader.img:other
+flare_global preloader.img:other
+gold_global preloader_raw.img:gfh
+gale_global preloader.img:other
+goya_global preloader_raw.img:no-emi
+koto_global preloader_raw.img:gfh
+lake_global preloader.img:other
+lapis preloader_raw.img:no-emi
+klimt_global preloader_raw.img:no-emi
+moon_global preloader_raw.img:gfh
+matisse preloader_raw.img:gfh
+malachite_global preloader_raw.img:no-emi
+obsidian_global preloader_raw.img:gfh
+plato_global preloader_raw.img:gfh
+pearl preloader_raw.img:gfh
+pissarro_global preloader_raw.img:gfh
+rodin_global preloader_raw.img:no-emi
+rembrandt preloader_raw.img:gfh
+rubens preloader_raw.img:gfh
+rothko_global preloader_raw.img:no-emi
+spark_global preloader.img:other
+taiko_global preloader_raw.img:gfh
+sea_global preloader_raw.img:gfh
+ruby_global preloader_raw.img:gfh
+tornado_global preloader_raw.img:gfh
+tanzanite_global preloader_raw.img:gfh
+water_global preloader.img:other
+zircon_global preloader_raw.img:gfh
+agate_global preloader_raw.img:gfh
+turner_global preloader_raw.img:no-emi
+yuechu preloader_raw.img:gfh
+chopin_global preloader_raw.img:gfh
+air preloader_raw.img:gfh
+aristotle_global preloader_raw.img:gfh
+ares preloader_raw.img:gfh
+corot_global preloader_raw.img:gfh
+daumier preloader_raw.img:gfh
+evergo preloader_raw.img:gfh
+duchamp preloader_raw.img:no-emi
+fire_global preloader.img:other
+evergreen_global preloader_raw.img:gfh
+earth_global preloader.img:other
+fleur_global preloader_raw.img:gfh
+gale_global preloader.img:other
+ice_global preloader.img:other
+gold preloader_raw.img:gfh
+light_global preloader_raw.img:gfh
+matisse preloader_raw.img:gfh
+opal_global preloader_raw.img:gfh
+pearl preloader_raw.img:gfh
+lightcm preloader_raw.img:gfh
+pissarro_global preloader_raw.img:gfh
+plato_global preloader_raw.img:gfh
+rock_global preloader_raw.img:gfh
+rembrandt preloader_raw.img:gfh
+rosemary_global preloader_raw.img:gfh
+rubens preloader_raw.img:gfh
+ruby_global preloader_raw.img:gfh
+sea_global preloader_raw.img:gfh
+viva_global preloader_raw.img:gfh
+selene_global preloader.img:other
+water_global preloader.img:other
+xaga_global preloader_raw.img:gfh
+yunluo_global preloader_raw.img:gfh
+vida_in_global preloader_raw.img:gfh
+yuechu preloader_raw.img:gfh
+selene_global preloader.img:other
+evergreen_global preloader_raw.img:gfh
+chopin_global preloader_raw.img:gfh
+zircon preloader_raw.img:gfh
+rosemary_global preloader_raw.img:gfh
+evergo preloader_raw.img:gfh
+pissarro preloader_raw.img:gfh
+agate_global preloader_raw.img:gfh
+ares preloader_raw.img:gfh
+lancelot_global preloader_emmc.img:other preloader_raw.img:gfh preloader_ufs.img:other
+camellian_global preloader_raw.img:gfh
+selenes preloader_raw.img:gfh
+shiva_in_global preloader_emmc.img:other preloader_raw.img:gfh preloader_ufs.img:other
+camellia preloader_raw.img:gfh
+merlin_global preloader_emmc.img:other preloader_raw.img:gfh preloader_ufs.img:other
+cannong_global preloader_emmc.img:other preloader_raw.img:gfh preloader_ufs.img:other
+angelican_global preloader.img:other preloader_emmc.img:other
+dandelion_global preloader.img:other preloader_emmc.img:other
+angelica_global preloader.img:other preloader_emmc.img:other
+angelicain_in_global preloader.img:other preloader_emmc.img:other
+biloba_global preloader.img:other
+atom preloader_emmc.img:other preloader_raw.img:gfh preloader_ufs.img:other
+bomb preloader_emmc.img:other preloader_raw.img:gfh preloader_ufs.img:other
+cannon preloader_emmc.img:other preloader_raw.img:gfh preloader_ufs.img:other
+cezanne preloader_emmc.img:other preloader_raw.img:gfh preloader_ufs.img:other
+cattail_in_global preloader.img:other preloader_emmc.img:other
+Done 142 failed 0

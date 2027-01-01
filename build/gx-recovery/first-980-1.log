@@ -1,0 +1,18 @@
+testing C:\mtkclient-2.1.4.1\build\gx-recovery\first-980x600-1 windows 1.0
+size 980 600 content 980 618
+rec layout 980 600 PyQt6.QtCore.QSize(357, 477) PyQt6.QtCore.QSize(514, 477) PyQt6.QtCore.QSize(323, 154) PyQt6.QtCore.QSize(323, 36) PyQt6.QtCore.QSize(480, 264)
+screens 66 controls 1882 checks 11
+('FitLabel', 'muted') ('Manrope', 13, 500, 2176, 2)
+('QLabel', 'key') ('JetBrains Mono', 11, 600, 2176, 2)
+('QLabel', 'muted') ('Manrope', 13, 500, 2176, 2)
+('QLabel', 'section') ('Manrope', 16, 700, 2176, 2)
+('Button', '') ('Manrope', 13, 800, 2176, 2)
+('QLabel', 'strong') ('Manrope', 14, 700, 2176, 2)
+('QLabel', 'overline') ('JetBrains Mono', 11, 600, 2176, 2)
+('QLabel', 'note') ('Manrope', 13, 500, 2176, 2)
+('FitLabel', 'strong') ('Manrope', 14, 700, 2176, 2)
+('QLabel', 'micro') ('JetBrains Mono', 11, 500, 2176, 2)
+('FitLabel', 'note') ('Manrope', 13, 500, 2176, 2)
+('FitLabel', 'section') ('Manrope', 16, 700, 2176, 2)
+('QLabel', 'brand') ('Manrope', 17, 800, 2176, 2)
+('file', 'shell scroll', '', '', '', 980, 743, 980, 600)

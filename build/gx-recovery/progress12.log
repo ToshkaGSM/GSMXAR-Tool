@@ -1,0 +1,8 @@
+Verified SSH host and session
+.	./tmpwiqxzdyc	./tmpwiqxzdyc/channel	./tmpwiqxzdyc/channel/history	./tmpwiqxzdyc/channel/files	./tmpwiqxzdyc/fail	./tmpwiqxzdyc/before	./tmpwiqxzdyc/fixture	./tmpwiqxzdyc/fixture/uploads	./files	
+COMMAND         STAT     ELAPSED     TIME %CPU WCHAN
+python3         Rs         01:28 00:00:15 17.1 -
+COMMAND         STAT     ELAPSED     TIME %CPU WCHAN
+bash            Ss         00:01 00:00:00  1.8 do_wait
+9ccfb87f468958166973e338fcb133c3b8d01f444e36ffd6d2a4623cb576bab4  /srv/mtkclient-v3/release.json
+6e952dbea5e74d0012c869be9d62aa640578fda18ffc4775a16f6d12ed77a6a8  /root/gsmxar_backend/uploads/GSMXARTool.exe

@@ -1,0 +1,18 @@
+testing C:\mtkclient-2.1.4.1\build\gx-recovery\qa2-1440x900-1.75 windows 1.75
+size 1440 900 content 1440 900
+rec layout 1440 900 PyQt6.QtCore.QSize(477, 672) PyQt6.QtCore.QSize(687, 672) PyQt6.QtCore.QSize(443, 349) PyQt6.QtCore.QSize(443, 36) PyQt6.QtCore.QSize(653, 459)
+screens 79 controls 3036 checks 0
+('QLabel', 'brand') ('Manrope', 17, 800, 2176, 2)
+('QLabel', 'navVersion') ('JetBrains Mono', 11, 500, 2176, 2)
+('QLabel', 'strong') ('Manrope', 14, 700, 2176, 2)
+('QLabel', 'micro') ('JetBrains Mono', 11, 500, 2176, 2)
+('QLabel', 'muted') ('Manrope', 13, 500, 2176, 2)
+('FitLabel', 'muted') ('Manrope', 13, 500, 2176, 2)
+('QLabel', 'key') ('JetBrains Mono', 11, 600, 2176, 2)
+('QLabel', 'section') ('Manrope', 16, 700, 2176, 2)
+('Button', '') ('Manrope', 13, 800, 2176, 2)
+('QLabel', 'overline') ('JetBrains Mono', 11, 600, 2176, 2)
+('QLabel', 'note') ('Manrope', 13, 500, 2176, 2)
+('FitLabel', 'strong') ('Manrope', 14, 700, 2176, 2)
+('FitLabel', 'note') ('Manrope', 13, 500, 2176, 2)
+('FitLabel', 'section') ('Manrope', 16, 700, 2176, 2)

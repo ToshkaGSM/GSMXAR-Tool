@@ -1,0 +1,14 @@
+test_manual_choice_and_reselect (test_gx_preloader.Picker.test_manual_choice_and_reselect) ... ok
+test_search_filter_enter_and_cancel (test_gx_preloader.Picker.test_search_filter_enter_and_cancel) ... ok
+test_altered_pack_unknown_entry_and_forged_hash (test_gx_preloader.Tables.test_altered_pack_unknown_entry_and_forged_hash) ... ok
+test_mock_transport_uses_selected_memory_no_boot_path_and_oem_gates (test_gx_preloader.Tables.test_mock_transport_uses_selected_memory_no_boot_path_and_oem_gates) ... ok
+test_not_a_boot_replacement (test_gx_preloader.Tables.test_not_a_boot_replacement) ... ok
+test_pinned_pack_and_crosscheck_all_tables (test_gx_preloader.Tables.test_pinned_pack_and_crosscheck_all_tables) ... ok
+test_platform_mismatch (test_gx_preloader.Tables.test_platform_mismatch) ... ok
+test_standalone_table_and_wrappers_immutable (test_gx_preloader.Tables.test_standalone_table_and_wrappers_immutable) ... ok
+test_user_image_and_tamper (test_gx_preloader.Tables.test_user_image_and_tamper) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 1.697s
+
+OK

@@ -1,0 +1,10 @@
+Index 2020 340 325835 [{'branch': 'Stable', 'codename': 'apollo_eea_global', 'date': '2020-12-24', 'link': 'https://bigota.d.miui.com/V12.0.14.0.QJDEUXM/miui_APOLLOEEAGlobal_V12.0.14.0.QJDEUXM_8c5a32a072_10.0.zip', 'md5': '8c5a32a07
+Index 2021 488 453577 [{'branch': 'Stable', 'codename': 'vili_eea_global', 'date': '2021-12-22', 'link': 'https://bigota.d.miui.com/V12.5.20.0.RKDEUXM/miui_VILIEEAGlobal_V12.5.20.0.RKDEUXM_d80f01c242_11.0.zip', 'md5': 'd80f01c242bbf
+Index 2022 663 630428 [{'branch': 'Stable', 'codename': 'nuwa', 'date': '2022-12-17', 'link': 'https://bigota.d.miui.com/V14.0.8.0.TMBCNXM/miui_NUWA_V14.0.8.0.TMBCNXM_08bc7fba33_13.0.zip', 'md5': '08bc7fba331685be712115df70be9b1c', 
+Index 2023 821 780917 [{'branch': 'Stable', 'codename': 'HM2013022', 'date': '2015-03-26', 'link': 'https://bigota.d.miui.com/JHACNBH22.0/miui_HM2_JHACNBH22.0_a4bd134f02_4.2.zip', 'md5': 'a4bd134f029bd7d93d1cf595a4edb60a', 'method':
+Index 2024 972 944281 [{'branch': 'Stable', 'codename': 'HM2013022', 'date': '2015-03-26', 'link': 'https://bigota.d.miui.com/JHACNBH22.0/miui_HM2_JHACNBH22.0_a4bd134f02_4.2.zip', 'md5': 'a4bd134f029bd7d93d1cf595a4edb60a', 'method':
+Index 2025 1154 1078831 [{'branch': 'Stable', 'codename': 'HM2013022', 'date': '2015-03-26', 'link': 'https://bigota.d.miui.com/JHACNBH22.0/miui_HM2_JHACNBH22.0_a4bd134f02_4.2.zip', 'md5': 'a4bd134f029bd7d93d1cf595a4edb60a', 'method':
+Archive checks 2
+agate_tw_global preloader_raw.img:gfh
+corot preloader_raw.img:gfh
+Result 2 0

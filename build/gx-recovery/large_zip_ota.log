@@ -1,0 +1,13 @@
+boot offset 4080004996
+Size 4080009742 bytes, payload 3891 MiB
+Index ZIP64 0.3311 seconds Файлов — 3   ·   Папок — 3   ·   Без сжатия — 3.8 ГБ
+Verified boot from last 4096 bytes of payload in ZIP64
+File digests in 5.89 seconds
+Verified ZIP64 3891 MiB with both readers + SHA256 + all member CRCs in 11.381
+boot offset 4395626372
+Size 4395631118 bytes, payload 4192 MiB
+Index ZIP64 0.0069 seconds Файлов — 3   ·   Папок — 3   ·   Без сжатия — 4.1 ГБ
+Verified boot from last 4096 bytes of payload in ZIP64
+File digests in 5.833 seconds
+Verified ZIP64 4192 MiB with both readers + SHA256 + all member CRCs in 11.566
+Index + hash with 66000 files in 0.405 seconds

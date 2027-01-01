@@ -1,0 +1,25 @@
+test_failed_or_nonzip_drops_old_list (test_gx_zip.ArchiveDesktop.test_failed_or_nonzip_drops_old_list) ... ok
+test_full_export_and_invalidation (test_gx_zip.ArchiveDesktop.test_full_export_and_invalidation) ... FAIL
+test_index_shown_while_hashing_and_filter_kept_on_success (test_gx_zip.ArchiveDesktop.test_index_shown_while_hashing_and_filter_kept_on_success) ... ok
+test_table_enter_back_sort_text_and_hash_navigation (test_gx_zip.ArchiveDesktop.test_table_enter_back_sort_text_and_hash_navigation) ... ok
+test_cancellation_after_indexing (test_gx_zip.ZipDirectory.test_cancellation_after_indexing) ... ok
+test_count_overflow_limit_and_multidisk (test_gx_zip.ZipDirectory.test_count_overflow_limit_and_multidisk) ... ok
+test_duplicate_and_unsafe_names_are_unusable (test_gx_zip.ZipDirectory.test_duplicate_and_unsafe_names_are_unusable) ... ok
+test_empty_zip_and_plain_file (test_gx_zip.ZipDirectory.test_empty_zip_and_plain_file) ... ok
+test_preview_text_only_and_stale_identity (test_gx_zip.ZipDirectory.test_preview_text_only_and_stale_identity) ... ok
+test_read_before_hash_never_expands_content (test_gx_zip.ZipDirectory.test_read_before_hash_never_expands_content) ... ok
+test_zip64_and_recovery_share_bounds (test_gx_zip.ZipDirectory.test_zip64_and_recovery_share_bounds) ... ok
+
+======================================================================
+FAIL: test_full_export_and_invalidation (test_gx_zip.ArchiveDesktop.test_full_export_and_invalidation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\mtkclient-2.1.4.1\tests\test_gx_zip.py", line 255, in test_full_export_and_invalidation
+    self.assertIn("payload.bin", text)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'payload.bin' not found in 'GSMXAR Tool  /  01.01.2027  23:24:35\nТест ПО.zip\nZIP\nФайлов — 4   ·   Папок — 5   ·   Без сжатия — 516 Б\n692 Б\nSHA-256    c0d2db1f8cefc98567d584dedc97ed670ad4488a20324b88c58fbebd9ec4c0ac\nCRC32      CF20182E\n\nПуть\tРазмер (Б)\tВ архиве (Б)\tCRC32 из ZIP\tМетод\tЗамечание\nMETA-INF/com/android/metadata\t16\t18\t7D903643\tDeflate\t\npackage.bin\t484\t11\tF03CD4D2\tDeflate\t\nдополнения/образ.img\t4\t6\tD87F7E0C\tDeflate\t\nдополнения/Текст.txt\t12\t15\tF9D46ED4\tDeflate\t\n'
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.751s
+
+FAILED (failures=1)

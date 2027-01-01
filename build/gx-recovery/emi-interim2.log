@@ -1,0 +1,8 @@
+Inspected 2041 OEM packages. 1477 images, 98 codes.
+Source checks Counter({'payload-sha256': 955, 'zip-crc': 522}) unique stock 1349
+Profiles 1703 tables 828 sources Counter({'Xiaomi OTA': 965, 'mtkclient': 738})
+Distinct stock supported 78
+Available / reference Counter({'available': 1581, 'reference': 122})
+Excluded 240 Counter({False: 192, True: 48})
+Brands [('Redmi', 780), ('Платы', 464), ('Xiaomi', 103), ('POCO', 89), ('OPPO', 54), ('TECNO', 43), ('Lava', 23), ('Infinix', 16), ('ZTE', 14), ('Acer', 13), ('vivo', 10), ('Wiko', 10), ('itel', 7), ('Hisense', 6), ('Meizu', 6)]
+Bytes 216184 25fd74239bddc3fe701b5137c20efb61eba2495451769d886c47b63a8853afc0

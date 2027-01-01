@@ -1,0 +1,12 @@
+# Desktop Pro. The upstream mtk_gui.py uses a separate PySide6 stack.
+PyQt6>=6.5,<7
+cryptography>=41
+segno>=1.6,<2
+defusedxml>=0.7.1,<1
+pycryptodomex
+pycryptodome
+pyusb
+colorama
+capstone
+pyserial
+pyinstaller>=6.11,<7

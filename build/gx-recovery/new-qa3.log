@@ -1,0 +1,48 @@
+test_64_bit_operation_offset_without_large_allocations (tests.test_gx_payload.Payload.test_64_bit_operation_offset_without_large_allocations) ... ok
+test_checksum_failures_leave_nothing (tests.test_gx_payload.Payload.test_checksum_failures_leave_nothing) ... ok
+test_discard_no_source_unknown_methods_and_gaps (tests.test_gx_payload.Payload.test_discard_no_source_unknown_methods_and_gaps) ... ok
+test_file_swap_same_header_different_manifest (tests.test_gx_payload.Payload.test_file_swap_same_header_different_manifest) ... ok
+test_header_list_and_report (tests.test_gx_payload.Payload.test_header_list_and_report) ... ok
+test_identity_change_low_space_and_existing_images (tests.test_gx_payload.Payload.test_identity_change_low_space_and_existing_images) ... ok
+test_invalid_compressed_size_and_trailing_data (tests.test_gx_payload.Payload.test_invalid_compressed_size_and_trailing_data) ... ok
+test_invalid_name_or_map_protobuf_and_bounds (tests.test_gx_payload.Payload.test_invalid_name_or_map_protobuf_and_bounds) ... ok
+test_invalid_payload_zip_has_list_and_hash (tests.test_gx_payload.Payload.test_invalid_payload_zip_has_list_and_hash) ... ok
+test_multiple_extents_multichunk_decompression_and_footer (tests.test_gx_payload.Payload.test_multiple_extents_multichunk_decompression_and_footer) ... ok
+test_stop_after_first_image_discards_whole_set (tests.test_gx_payload.Payload.test_stop_after_first_image_discards_whole_set) ... ok
+test_zip_and_deflate_zip64 (tests.test_gx_payload.Payload.test_zip_and_deflate_zip64) ... ok
+test_zip_member_crc_and_ambiguous_names (tests.test_gx_payload.Payload.test_zip_member_crc_and_ambiguous_names) ... ok
+test_bad_zip_ota_disables_export_and_route (tests.test_gx_payload.PayloadScreen.test_bad_zip_ota_disables_export_and_route) ... ok
+test_early_list_then_cancel_and_retry (tests.test_gx_payload.PayloadScreen.test_early_list_then_cancel_and_retry) ... ok
+test_standalone_filter_select_export_reopen (tests.test_gx_payload.PayloadScreen.test_standalone_filter_select_export_reopen) ... FAIL
+test_zip_double_click_hash_mismatch_and_stale_file (tests.test_gx_payload.PayloadScreen.test_zip_double_click_hash_mismatch_and_stale_file) ... ok
+test_manual_choice_and_reselect (tests.test_gx_preloader.Picker.test_manual_choice_and_reselect) ... ok
+test_reference_only_entry_cannot_be_activated (tests.test_gx_preloader.Picker.test_reference_only_entry_cannot_be_activated) ... ok
+test_search_filter_enter_and_cancel (tests.test_gx_preloader.Picker.test_search_filter_enter_and_cancel) ... ok
+test_altered_pack_unknown_entry_and_forged_hash (tests.test_gx_preloader.Tables.test_altered_pack_unknown_entry_and_forged_hash) ... ok
+test_mock_transport_uses_selected_memory_no_boot_path_and_oem_gates (tests.test_gx_preloader.Tables.test_mock_transport_uses_selected_memory_no_boot_path_and_oem_gates) ... ok
+test_not_a_boot_replacement (tests.test_gx_preloader.Tables.test_not_a_boot_replacement) ... ok
+test_pinned_pack_and_crosscheck_all_tables (tests.test_gx_preloader.Tables.test_pinned_pack_and_crosscheck_all_tables) ... ok
+test_platform_mismatch (tests.test_gx_preloader.Tables.test_platform_mismatch) ... ok
+test_standalone_table_and_wrappers_immutable (tests.test_gx_preloader.Tables.test_standalone_table_and_wrappers_immutable) ... ok
+test_user_image_and_tamper (tests.test_gx_preloader.Tables.test_user_image_and_tamper) ... ok
+
+======================================================================
+FAIL: test_standalone_filter_select_export_reopen (tests.test_gx_payload.PayloadScreen.test_standalone_filter_select_export_reopen)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\mtkclient-2.1.4.1\tests\test_gx_payload.py", line 341, in test_standalone_filter_select_export_reopen
+    self.assertEqual([x.name for x in p.selected()], ["boot"])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: [] != ['boot']
+
+Second list contains 1 additional elements.
+First extra element 0:
+'boot'
+
+- []
++ ['boot']
+
+----------------------------------------------------------------------
+Ran 27 tests in 1.469s
+
+FAILED (failures=1)

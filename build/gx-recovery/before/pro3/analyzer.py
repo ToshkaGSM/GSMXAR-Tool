@@ -1,0 +1,331 @@
+"""Checksum and format panel, isolated from phone I/O."""
+from pathlib import Path
+import time
+from PyQt6.QtCore import QTimer, pyqtSignal
+from PyQt6.QtWidgets import (QApplication, QFileDialog, QHBoxLayout, QLineEdit,
+                             QSizePolicy, QVBoxLayout, QWidget)
+
+from pro_ui import ACCENT, Button, FitLabel, glyph, label, pane, rule
+from .firmware import pretty
+from .graphics import TransferBar
+from .inspect_file import analyze, FORMATS
+from .panels import notice, small
+from .records import MODULES
+from .trust import write_atomic
+from .work import Task, Interrupted
+
+
+def export_text(parent, name, text, avoid=()):
+    path, _ = QFileDialog.getSaveFileName(parent, "Сохранить отчёт", name, "Текст (*.txt)")
+    if path:
+        try:
+            target = Path(path)
+            if target.suffix.lower() != ".txt":
+                target = target.with_name(target.name + ".txt")
+                if target.exists() and not notice(parent, "Заменить файл?", target.name, True, action="Заменить"):
+                    return
+            if target.is_symlink() or any(target.resolve() == Path(p).resolve() for p in avoid):
+                raise ValueError("Для отчёта нужен отдельный файл.")
+            write_atomic(target, text.encode("utf-8-sig"))
+            return True
+        except (OSError, ValueError) as exc:
+            notice(parent, "Не удалось записать отчёт", str(exc))
+    return False
+
+
+class Analyzer(QWidget):
+    busyChanged = pyqtSignal(bool)
+
+    def __init__(self, owner):
+        super().__init__()
+        self.owner = owner
+        self.busy = False
+        self.result = None
+        self.path = None
+        self.setAcceptDrops(True)
+        self.col = col = QVBoxLayout(self)
+        col.setContentsMargins(0,0,0,0)
+        col.setSpacing(14)
+        self.source, top = pane("source", 20, 12)
+        row = QHBoxLayout()
+        row.setSpacing(15)
+        row.addWidget(glyph("inspect", ACCENT, 27, "#3b2822", 54))
+        file = QVBoxLayout()
+        file.setSpacing(3)
+        self.title = FitLabel("Перетащите файл в это окно", "section", middle=True)
+        self.subtitle = FitLabel("Образ раздела, PAC, Scatter, ZIP или другой локальный файл", "note", middle=True)
+        for obj in (self.title, self.subtitle):
+            obj.setSizePolicy(QSizePolicy.Policy.Ignored, QSizePolicy.Policy.Preferred)
+            file.addWidget(obj)
+        row.addLayout(file, 1)
+        self.cancel = Button(" Остановить", "danger", symbol="stop")
+        self.cancel.clicked.connect(self.cancel_task)
+        self.cancel.hide()
+        self.repeat = Button(" Повторить", symbol="refresh")
+        self.repeat.clicked.connect(lambda: self.open(self.path))
+        self.repeat.hide()
+        self.browse = Button(" Выбрать файл", "primary", symbol="open")
+        self.browse.clicked.connect(self.pick)
+        for button in (self.cancel, self.repeat, self.browse):
+            button.setFixedHeight(38)
+            row.addWidget(button)
+        top.addLayout(row)
+        self.bar = TransferBar()
+        self.bar.setRange(0, 1000)
+        self.bar.setFixedHeight(6)
+        top.addWidget(self.bar)
+        line = QHBoxLayout()
+        self.state = FitLabel("Анализ выполняется на компьютере. Подключать телефон не нужно.")
+        self.state.setSizePolicy(QSizePolicy.Policy.Ignored, QSizePolicy.Policy.Preferred)
+        line.addWidget(self.state, 1)
+        self.count = label("0 %", "mono")
+        line.addWidget(self.count)
+        top.addLayout(line)
+        col.addWidget(self.source)
+        self.body, body = pane(margin=22, spacing=13)
+        details = QHBoxLayout()
+        details.setSpacing(12)
+        details.addWidget(glyph("package", "#b2a1ff", 22, "#302b43", 42))
+        info = QVBoxLayout()
+        info.setSpacing(4)
+        self.form = FitLabel("Сведения о файле", "section")
+        self.more = FitLabel("После чтения здесь появятся формат и размер.")
+        for w in (self.form, self.more):
+            w.setSizePolicy(QSizePolicy.Policy.Ignored, QSizePolicy.Policy.Preferred)
+            info.addWidget(w)
+        details.addLayout(info, 1)
+        self.route = Button("", "secondary", symbol="launch")
+        self.route.clicked.connect(self.go)
+        self.route.hide()
+        details.addWidget(self.route)
+        body.addLayout(details)
+        body.addWidget(rule())
+        self.hashes, self.buttons = [], []
+        for i, key in enumerate(("SHA-256", "CRC32")):
+            r = QHBoxLayout()
+            title = label(key, "mono")
+            title.setFixedWidth(72)
+            r.addWidget(title)
+            edit = QLineEdit()
+            edit.setObjectName("hash")
+            edit.setReadOnly(True)
+            edit.setAccessibleName(key)
+            edit.setPlaceholderText("Ожидание файла")
+            edit.setMinimumHeight(35)
+            edit.setMinimumWidth(140)
+            self.hashes.append(edit)
+            r.addWidget(edit, 1)
+            btn = small("copy", "Скопировать " + key, lambda checked, idx=i: self.copy(idx))
+            self.buttons.append(btn)
+            r.addWidget(btn)
+            body.addLayout(r)
+        body.addStretch(1)
+        body.addWidget(label("Сверка с оригиналом", "strong"))
+        self.expected = QLineEdit()
+        self.expected.setObjectName("hash")
+        self.expected.setAccessibleName("Контрольная сумма из источника")
+        self.expected.setMinimumHeight(38)
+        self.expected.setPlaceholderText("Вставьте SHA-256 или CRC32 от поставщика прошивки")
+        self.expected.setMaxLength(1024)
+        self.expected.setClearButtonEnabled(True)
+        self.expected.textChanged.connect(self.compare)
+        body.addWidget(self.expected)
+        self.match = label("", "note", True)
+        self.match.setMinimumHeight(23)
+        body.addWidget(self.match)
+        body.addStretch(1)
+        actions = QHBoxLayout()
+        self.feedback = label("", "ready")
+        self.clear = QTimer(self)
+        self.clear.setSingleShot(True)
+        self.clear.timeout.connect(self.feedback.clear)
+        actions.addWidget(self.feedback)
+        actions.addStretch()
+        self.save = Button(" Сохранить отчёт", symbol="report")
+        self.save.clicked.connect(self.export)
+        actions.addWidget(self.save)
+        body.addLayout(actions)
+        col.addWidget(self.body, 1)
+        self.reset()
+        self.watch = QTimer(self)
+        self.watch.setInterval(1750)
+        self.watch.timeout.connect(self.verify_current)
+
+    def reset(self):
+        self.result = None
+        self.route.hide()
+        self.save.setEnabled(False)
+        self.feedback.clear()
+        for edit, btn in zip(self.hashes, self.buttons):
+            edit.clear()
+            edit.setToolTip("")
+            btn.setEnabled(False)
+        self.compare()
+
+    def pick(self):
+        path, _ = QFileDialog.getOpenFileName(self, "Выберите файл для анализа", "", FORMATS)
+        if path:
+            self.open(path)
+
+    def open(self, path):
+        if not path or self.busy or not self.owner.available():
+            return
+        if self.path:
+            self.expected.clear()
+        self.path = Path(path)
+        self.reset()
+        self.title.setText(self.path.name)
+        self.subtitle.setText(str(self.path.parent))
+        self.form.setText("Определяем формат…")
+        self.more.setText("Чтение файла и проверка структуры")
+        self.state.setStyleSheet("")
+        self.state.setText("Анализ файла…")
+        self.count.setText("0 %")
+        self.last = self.start = time.monotonic()
+        self.busy = True
+        self.bar.setValue(0)
+        self.bar.set_active(True)
+        self.repeat.hide()
+        self.browse.hide()
+        self.cancel.setEnabled(True)
+        self.cancel.show()
+        self.busyChanged.emit(True)
+        self.task = Task(self, lambda tick: analyze(path, tick), self.success, self.failure, self.progress, self.finish)
+
+    def cancel_task(self):
+        if self.busy:
+            self.cancel.setEnabled(False)
+            self.state.setText("Останавливаем чтение…")
+            self.task.cancel()
+
+    def progress(self, n, total):
+        now = time.monotonic()
+        if total and (now - self.last >= .09 or n == total):
+            self.last = now
+            self.bar.setValue(round(n/total*1000))
+            self.count.setText(f"{100*n/total:.0f} %")
+            self.state.setText(f"Прочитано {pretty(n)} из {pretty(total)}   ·   {pretty(n/max(.01, now-self.start))}/с")
+
+    def success(self, result):
+        self.result = result
+        self.bar.setValue(1000)
+        self.count.setText("100 %")
+        self.state.setStyleSheet("color:#62dcb0")
+        self.state.setText(f"Файл прочитан за {time.monotonic()-self.start:.1f} с   ·   {result.measured}")
+        self.form.setText(f"{result.kind}   ·   {pretty(result.identity[2])}")
+        self.more.setText(result.note)
+        if result.route is not None:
+            self.route.setText(" Открыть в " + MODULES[result.route])
+            self.route.show()
+        for value, edit, btn in zip((result.sha, result.crc), self.hashes, self.buttons):
+            edit.setText(value)
+            edit.setCursorPosition(0)
+            edit.setToolTip(value)
+            btn.setEnabled(True)
+        self.save.setEnabled(True)
+        self.owner.journal.recent(result.path, 6)
+        self.owner.journal.event(6, "hash", "ok")
+        self.compare()
+        if self.isVisible():
+            self.watch.start()
+
+    def failure(self, exc):
+        cancel = isinstance(exc, Interrupted)
+        self.form.setText("Анализ остановлен" if cancel else "Не удалось проверить файл")
+        self.more.setText("Можно выбрать другой файл или повторить проверку.")
+        self.state.setText(str(exc) or "Ошибка чтения файла")
+        self.state.setStyleSheet("color:#ffbf78" if cancel else "color:#ff9999")
+        self.owner.journal.event(6, "hash", "cancel" if cancel else "failed")
+
+    def finish(self):
+        self.busy = False
+        self.bar.set_active(False)
+        self.repeat.show()
+        self.browse.show()
+        self.cancel.hide()
+        self.busyChanged.emit(False)
+
+    def compare(self, *_):
+        self.route.setEnabled(False)
+        color = "#a8acb7"
+        if not self.result:
+            message = "Для сравнения нужна исходная сумма и выбранный файл."
+        else:
+            try:
+                status = self.result.matches(self.expected.text())
+                self.route.setEnabled(status is not False)
+                if status is None:
+                    message = "Для проверки подлинности сравните сумму с опубликованной производителем."
+                elif status:
+                    message = "Контрольные суммы совпадают."
+                    color = "#62dcb0"
+                else:
+                    message = "Суммы различаются. Проверьте источник и загрузите файл заново."
+                    color = "#ff9292"
+            except ValueError as exc:
+                message, color = str(exc), "#ffba76"
+        self.match.setText(message)
+        self.match.setStyleSheet("color:" + color)
+
+    def verify_current(self):
+        if self.result and not self.result.unchanged():
+            self.watch.stop()
+            self.reset()
+            self.form.setText("Данные устарели")
+            self.more.setText("Файл изменён или перемещён.")
+            self.state.setText("Повторите анализ, чтобы получить новые контрольные суммы.")
+            self.state.setStyleSheet("color:#ffba76")
+            self.bar.setValue(0)
+            self.count.setText("—")
+        return self.result is not None
+
+    def go(self):
+        if self.verify_current() and self.route.isEnabled() and self.result.route is not None:
+            self.owner.dispatch_file(self.result.path, self.result.route)
+
+    def copy(self, i):
+        if self.verify_current():
+            QApplication.clipboard().setText(self.hashes[i].text())
+            self.feedback.setText(("SHA-256" if not i else "CRC32") + " скопирован")
+            self.clear.start(2800)
+
+    def export(self):
+        if self.verify_current() and export_text(self, "GSMXAR-file.txt", self.result.text(), [self.result.path]):
+            self.feedback.setText("Отчёт сохранён")
+            self.clear.start(2800)
+
+    def showEvent(self, e):
+        super().showEvent(e)
+        if self.verify_current():
+            self.watch.start()
+
+    def hideEvent(self, e):
+        self.watch.stop()
+        super().hideEvent(e)
+
+    def dragEnterEvent(self, e):
+        if self.owner.can_drop(e):
+            e.acceptProposedAction()
+            self._drop_style(True)
+
+    def _drop_style(self, on):
+        self.source.setProperty("drop", on)
+        self.source.style().unpolish(self.source)
+        self.source.style().polish(self.source)
+
+    def dragLeaveEvent(self, e):
+        self._drop_style(False)
+
+    def dropEvent(self, e):
+        self._drop_style(False)
+        if self.owner.can_drop(e):
+            e.acceptProposedAction()
+            self.open(e.mimeData().urls()[0].toLocalFile())
+
+    def resizeEvent(self, e):
+        super().resizeEvent(e)
+        tight = self.height() < 610
+        for layout in (self.source.layout(), self.body.layout()):
+            m = 14 if tight else 21
+            layout.setContentsMargins(m, m, m, m)
+            layout.setSpacing(8 if tight else 14)

@@ -1,0 +1,22 @@
+test_64_bit_operation_offset_without_large_allocations (test_gx_payload.Payload.test_64_bit_operation_offset_without_large_allocations) ... ok
+test_checksum_failures_leave_nothing (test_gx_payload.Payload.test_checksum_failures_leave_nothing) ... ok
+test_discard_no_source_unknown_methods_and_gaps (test_gx_payload.Payload.test_discard_no_source_unknown_methods_and_gaps) ... ok
+test_file_swap_same_header_different_manifest (test_gx_payload.Payload.test_file_swap_same_header_different_manifest) ... ok
+test_header_list_and_report (test_gx_payload.Payload.test_header_list_and_report) ... ok
+test_identity_change_low_space_and_existing_images (test_gx_payload.Payload.test_identity_change_low_space_and_existing_images) ... ok
+test_invalid_compressed_size_and_trailing_data (test_gx_payload.Payload.test_invalid_compressed_size_and_trailing_data) ... ok
+test_invalid_name_or_map_protobuf_and_bounds (test_gx_payload.Payload.test_invalid_name_or_map_protobuf_and_bounds) ... ok
+test_invalid_payload_zip_has_list_and_hash (test_gx_payload.Payload.test_invalid_payload_zip_has_list_and_hash) ... ok
+test_multiple_extents_multichunk_decompression_and_footer (test_gx_payload.Payload.test_multiple_extents_multichunk_decompression_and_footer) ... ok
+test_stop_after_first_image_discards_whole_set (test_gx_payload.Payload.test_stop_after_first_image_discards_whole_set) ... ok
+test_zip_and_deflate_zip64 (test_gx_payload.Payload.test_zip_and_deflate_zip64) ... ok
+test_zip_member_crc_and_ambiguous_names (test_gx_payload.Payload.test_zip_member_crc_and_ambiguous_names) ... ok
+test_bad_zip_ota_disables_export_and_route (test_gx_payload.PayloadScreen.test_bad_zip_ota_disables_export_and_route) ... ok
+test_early_list_then_cancel_and_retry (test_gx_payload.PayloadScreen.test_early_list_then_cancel_and_retry) ... ok
+test_standalone_filter_select_export_reopen (test_gx_payload.PayloadScreen.test_standalone_filter_select_export_reopen) ... ok
+test_zip_double_click_hash_mismatch_and_stale_file (test_gx_payload.PayloadScreen.test_zip_double_click_hash_mismatch_and_stale_file) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 1.466s
+
+OK
