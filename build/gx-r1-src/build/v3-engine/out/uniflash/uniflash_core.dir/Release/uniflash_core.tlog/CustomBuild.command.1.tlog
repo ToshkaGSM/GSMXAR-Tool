@@ -1,0 +1,10 @@
+^C:\MTKCLIENT-2.1.4.1\BUILD\GX-R1-SRC\BUILD\V3-ENGINE\SRC\CMAKELISTS.TXT
+setlocal
+C:\mtkclient-2.1.4.1\build\gx-r1-src\build\v3-engine\dev\cmake\data\bin\cmake.exe -SC:/mtkclient-2.1.4.1/build/gx-r1-src/native/sprd -BC:/mtkclient-2.1.4.1/build/gx-r1-src/build/v3-engine/out --check-stamp-file C:/mtkclient-2.1.4.1/build/gx-r1-src/build/v3-engine/out/uniflash/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

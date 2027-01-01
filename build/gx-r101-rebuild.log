@@ -1,0 +1,101 @@
+137 INFO: PyInstaller: 6.22.3, contrib hooks: 2026.8
+137 INFO: Python: 3.13.0
+158 INFO: Platform: Windows-11-10.0.26100-SP0
+158 INFO: Python environment: C:\mtkclient-2.1.4.1\build\gx-r1-env
+189 INFO: Module search paths (PYTHONPATH):
+['C:\\mtkclient-2.1.4.1\\build\\gx-r101-src',
+ 'C:\\mtkclient-2.1.4.1\\build\\gx-r101-src',
+ 'C:\\Program Files\\Python313\\python313.zip',
+ 'C:\\Program Files\\Python313\\DLLs',
+ 'C:\\Program Files\\Python313\\Lib',
+ 'C:\\Program Files\\Python313',
+ 'C:\\mtkclient-2.1.4.1\\build\\gx-r1-env',
+ 'C:\\mtkclient-2.1.4.1\\build\\gx-r1-env\\Lib\\site-packages',
+ 'C:\\mtkclient-2.1.4.1\\build\\gx-r101-src']
+450 INFO: Appending 'binaries' from .spec
+450 INFO: Appending 'datas' from .spec
+452 INFO: checking Analysis
+452 INFO: Building Analysis because Analysis-00.toc is non existent
+452 INFO: Looking for Python shared library...
+452 INFO: Using Python shared library: C:\Program Files\Python313\python313.dll
+452 INFO: Running Analysis Analysis-00.toc
+452 INFO: Target bytecode optimization level: 0
+452 INFO: Initializing module dependency graph...
+453 INFO: Initializing module graph hook caches...
+463 INFO: Analyzing modules for base_library.zip ...
+1520 INFO: Processing standard module hook 'hook-encodings.py' from 'C:\\mtkclient-2.1.4.1\\build\\gx-r1-env\\Lib\\site-packages\\PyInstaller\\hooks'
+1882 INFO: Processing standard module hook 'hook-math.py' from 'C:\\mtkclient-2.1.4.1\\build\\gx-r1-env\\Lib\\site-packages\\PyInstaller\\hooks'
+2071 INFO: Processing standard module hook 'hook-heapq.py' from 'C:\\mtkclient-2.1.4.1\\build\\gx-r1-env\\Lib\\site-packages\\PyInstaller\\hooks'
+2863 INFO: Processing standard module hook 'hook-pickle.py' from 'C:\\mtkclient-2.1.4.1\\build\\gx-r1-env\\Lib\\site-packages\\PyInstaller\\hooks'
+4038 INFO: Caching module dependency graph...
+4065 INFO: Analyzing C:\mtkclient-2.1.4.1\build\gx-r101-src\mtk_pro_tool.py
+4148 INFO: Processing standard module hook 'hook-multiprocessing.util.py' from 'C:\\mtkclient-2.1.4.1\\build\\gx-r1-env\\Lib\\site-packages\\PyInstaller\\hooks'
+4319 INFO: Processing standard module hook 'hook-xml.py' from 'C:\\mtkclient-2.1.4.1\\build\\gx-r1-env\\Lib\\site-packages\\PyInstaller\\hooks'
+4537 INFO: Processing standard module hook 'hook-_ctypes.py' from 'C:\\mtkclient-2.1.4.1\\build\\gx-r1-env\\Lib\\site-packages\\PyInstaller\\hooks'
+4785 INFO: Processing standard module hook 'hook-platform.py' from 'C:\\mtkclient-2.1.4.1\\build\\gx-r1-env\\Lib\\site-packages\\PyInstaller\\hooks'
+4788 INFO: Processing standard module hook 'hook-cryptography.py' from 'C:\\mtkclient-2.1.4.1\\build\\gx-r1-env\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+5662 INFO: hook-cryptography: cryptography does not seem to be using dynamically linked OpenSSL.
+5763 INFO: Processing standard module hook 'hook-xml.etree.cElementTree.py' from 'C:\\mtkclient-2.1.4.1\\build\\gx-r1-env\\Lib\\site-packages\\PyInstaller\\hooks'
+5837 INFO: Processing standard module hook 'hook-xml.dom.domreg.py' from 'C:\\mtkclient-2.1.4.1\\build\\gx-r1-env\\Lib\\site-packages\\PyInstaller\\hooks'
+6272 INFO: Processing standard module hook 'hook-sysconfig.py' from 'C:\\mtkclient-2.1.4.1\\build\\gx-r1-env\\Lib\\site-packages\\PyInstaller\\hooks'
+6324 INFO: Processing standard module hook 'hook-webbrowser.py' from 'C:\\mtkclient-2.1.4.1\\build\\gx-r1-env\\Lib\\site-packages\\PyInstaller\\hooks'
+6643 INFO: Processing standard module hook 'hook-Cryptodome.py' from 'C:\\mtkclient-2.1.4.1\\build\\gx-r1-env\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+7077 INFO: Processing standard module hook 'hook-pycparser.py' from 'C:\\mtkclient-2.1.4.1\\build\\gx-r1-env\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+7226 INFO: Processing pre-safe-import-module hook 'hook-distutils.py' from 'C:\\mtkclient-2.1.4.1\\build\\gx-r1-env\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+7227 INFO: SetuptoolsInfo: initializing cached setuptools info...
+8265 INFO: Processing standard module hook 'hook-usb.py' from 'C:\\mtkclient-2.1.4.1\\build\\gx-r1-env\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+8477 INFO: Processing standard module hook 'hook-capstone.py' from 'C:\\mtkclient-2.1.4.1\\build\\gx-r1-env\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+8481 INFO: Processing pre-safe-import-module hook 'hook-importlib_resources.py' from 'C:\\mtkclient-2.1.4.1\\build\\gx-r1-env\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+9067 INFO: Processing standard module hook 'hook-PyQt6.py' from 'C:\\mtkclient-2.1.4.1\\build\\gx-r1-env\\Lib\\site-packages\\PyInstaller\\hooks'
+9257 INFO: Processing standard module hook 'hook-PyQt6.QtNetwork.py' from 'C:\\mtkclient-2.1.4.1\\build\\gx-r1-env\\Lib\\site-packages\\PyInstaller\\hooks'
+10688 INFO: Processing standard module hook 'hook-PyQt6.QtCore.py' from 'C:\\mtkclient-2.1.4.1\\build\\gx-r1-env\\Lib\\site-packages\\PyInstaller\\hooks'
+12646 INFO: Processing standard module hook 'hook-PyQt6.QtWidgets.py' from 'C:\\mtkclient-2.1.4.1\\build\\gx-r1-env\\Lib\\site-packages\\PyInstaller\\hooks'
+14521 INFO: Processing standard module hook 'hook-PyQt6.QtGui.py' from 'C:\\mtkclient-2.1.4.1\\build\\gx-r1-env\\Lib\\site-packages\\PyInstaller\\hooks'
+26840 INFO: Processing standard module hook 'hook-PyQt6.QtSvg.py' from 'C:\\mtkclient-2.1.4.1\\build\\gx-r1-env\\Lib\\site-packages\\PyInstaller\\hooks'
+27641 INFO: Processing pre-safe-import-module hook 'hook-importlib_metadata.py' from 'C:\\mtkclient-2.1.4.1\\build\\gx-r1-env\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+27642 INFO: Setuptools: 'importlib_metadata' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.importlib_metadata'!
+27774 INFO: Processing module hooks (post-graph stage)...
+27775 WARNING: Hidden import "pycparser.lextab" not found!
+27775 WARNING: Hidden import "pycparser.yacctab" not found!
+27781 INFO: Performing binary vs. data reclassification (226 entries)
+27880 INFO: Looking for ctypes DLLs
+27939 WARNING: Ignoring /System/Library/Frameworks/IOKit.framework/IOKit imported from C:\mtkclient-2.1.4.1\build\gx-r1-env\Lib\site-packages\serial\tools\list_ports_osx.py - only basenames are supported with ctypes imports!
+27939 WARNING: Ignoring /System/Library/Frameworks/CoreFoundation.framework/CoreFoundation imported from C:\mtkclient-2.1.4.1\build\gx-r1-env\Lib\site-packages\serial\tools\list_ports_osx.py - only basenames are supported with ctypes imports!
+27971 INFO: Analyzing run-time hooks ...
+27973 INFO: Including run-time hook 'pyi_rth_inspect.py' from 'C:\\mtkclient-2.1.4.1\\build\\gx-r1-env\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+27975 INFO: Including run-time hook 'pyi_rth_pyqt6.py' from 'C:\\mtkclient-2.1.4.1\\build\\gx-r1-env\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+27976 INFO: Processing pre-find-module-path hook 'hook-_pyi_rth_utils.py' from 'C:\\mtkclient-2.1.4.1\\build\\gx-r1-env\\Lib\\site-packages\\PyInstaller\\hooks\\pre_find_module_path'
+27978 INFO: Processing standard module hook 'hook-_pyi_rth_utils.py' from 'C:\\mtkclient-2.1.4.1\\build\\gx-r1-env\\Lib\\site-packages\\PyInstaller\\hooks'
+27980 INFO: Including run-time hook 'pyi_rth_pkgutil.py' from 'C:\\mtkclient-2.1.4.1\\build\\gx-r1-env\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+27982 INFO: Including run-time hook 'pyi_rth_cryptography_openssl.py' from 'C:\\mtkclient-2.1.4.1\\build\\gx-r1-env\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\rthooks'
+27983 INFO: Including run-time hook 'pyi_rth_usb.py' from 'C:\\mtkclient-2.1.4.1\\build\\gx-r1-env\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\rthooks'
+27985 INFO: Including run-time hook 'pyi_rth_multiprocessing.py' from 'C:\\mtkclient-2.1.4.1\\build\\gx-r1-env\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+27993 INFO: Creating base_library.zip...
+28010 INFO: Looking for dynamic libraries
+28319 INFO: Extra DLL search directories (AddDllDirectory): ['C:\\mtkclient-2.1.4.1\\build\\gx-r1-env\\Lib\\site-packages\\PyQt6\\Qt6\\bin']
+28319 INFO: Extra DLL search directories (PATH): ['C:\\mtkclient-2.1.4.1\\build\\gx-r1-env\\Lib\\site-packages\\PyQt6\\Qt6\\bin']
+29236 WARNING: Library not found: could not resolve 'WDFLDR.SYS', dependency of 'C:\\mtkclient-2.1.4.1\\build\\gx-r101-src\\build\\v3-drivers\\umidigi\\Driver_R4.20.1601\\DriversForWin10\\Drivers\\amd64\\sprdvcom.sys'.
+29237 WARNING: Library not found: could not resolve 'WDFLDR.SYS', dependency of 'C:\\mtkclient-2.1.4.1\\build\\gx-r101-src\\build\\v3-drivers\\umidigi\\Driver_R4.20.1601\\DriversForWin10\\Drivers\\i386\\sprdvcom.sys'.
+29248 INFO: Warnings written to C:\mtkclient-2.1.4.1\build\gx-r101-src\build\GSMXARTool\warn-GSMXARTool.txt
+29280 INFO: Graph cross-reference written to C:\mtkclient-2.1.4.1\build\gx-r101-src\build\GSMXARTool\xref-GSMXARTool.html
+29315 INFO: checking PYZ
+29315 INFO: Building PYZ because PYZ-00.toc is non existent
+29315 INFO: Building PYZ (ZlibArchive) C:\mtkclient-2.1.4.1\build\gx-r101-src\build\GSMXARTool\PYZ-00.pyz
+29661 INFO: Building PYZ (ZlibArchive) C:\mtkclient-2.1.4.1\build\gx-r101-src\build\GSMXARTool\PYZ-00.pyz completed successfully.
+29674 INFO: checking PKG
+29674 INFO: Building PKG because PKG-00.toc is non existent
+29674 INFO: Building PKG (CArchive) GSMXARTool.pkg
+42624 INFO: Building PKG (CArchive) GSMXARTool.pkg completed successfully.
+42628 INFO: Bootloader C:\mtkclient-2.1.4.1\build\gx-r1-env\Lib\site-packages\PyInstaller\bootloader\Windows-64bit-intel\runw.exe
+42628 INFO: checking EXE
+42629 INFO: Building EXE because EXE-00.toc is non existent
+42629 INFO: Building EXE from EXE-00.toc
+42629 INFO: Copying bootloader EXE to C:\mtkclient-2.1.4.1\build\gx-r101-src\dist\GSMXAR-1.0.1\GSMXARTool.exe
+42661 INFO: Copying icon to EXE
+42689 INFO: Copying version information to EXE
+42719 INFO: Copying 0 resources to EXE
+42719 INFO: Embedding manifest in EXE
+42749 INFO: Appending PKG archive to EXE
+42796 INFO: Fixing EXE headers
+43168 INFO: Building EXE from EXE-00.toc completed successfully.
+43173 INFO: Build complete! The results are available in: C:\mtkclient-2.1.4.1\build\gx-r101-src\dist\GSMXAR-1.0.1

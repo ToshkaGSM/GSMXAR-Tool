@@ -1,0 +1,1328 @@
+-- The CXX compiler identification is MSVC 19.44.35230.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+-- Looking for pthread_create in pthreads
+-- Looking for pthread_create in pthreads - not found
+-- Looking for pthread_create in pthread
+-- Looking for pthread_create in pthread - not found
+-- Found Threads: TRUE
+-- Configuring done (4.7s)
+-- Generating done (0.1s)
+-- Build files have been written to: C:/mtkclient-2.1.4.1/build/gx-r101-src/build/v3-engine/out
+Версия MSBuild 17.14.60+43b635718 для .NET Framework
+
+  Checking File Globs
+  1>Checking Build System
+  Building Custom Rule C:/mtkclient-2.1.4.1/build/gx-r101-src/native/sprd/CMakeLists.txt
+  Проверка источников на наличие зависимостей модуля…
+  pac_check.cpp
+  Компиляция…
+  pac_check.cpp
+     Создается библиотека C:/mtkclient-2.1.4.1/build/gx-r101-src/build/v3-engine/out/Release/pac-check.lib и объект C:/mtkclient-2.1.4.1/build/gx-r101-src/build/v3-engine/out/Release/pac-check.exp
+  pac-check.vcxproj -> C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\Release\pac-check.dll
+Версия MSBuild 17.14.60+43b635718 для .NET Framework
+
+  Checking File Globs
+  Building Custom Rule C:/mtkclient-2.1.4.1/build/gx-r101-src/build/v3-engine/src/CMakeLists.txt
+  Проверка источников на наличие зависимостей модуля…
+  sprd_device.cc
+  log.cc
+  pctool.cc
+  raw_recovery.cc
+  partition_table.cc
+  pac_archive.cc
+  sha256.cc
+  bsl.cc
+  pac_parser.cc
+  session.cc
+  ram_frame.cc
+  platform.cc
+  package_commands.cc
+  pac_table.cc
+  checksum.cc
+  pac_layout.cc
+  signed_image.cc
+  raw_image_contract.cc
+  boot_image.cc
+  boot_message.cc
+  packed_image.cc
+  readback.cc
+  image.cc
+  sparse.cc
+  pac_image_contract.cc
+  output.cc
+  pac_config.cc
+  authentication.cc
+  operations.cc
+  decrypt.cc
+  pac_execution.cc
+  connection.cc
+  disk_layout.cc
+  nv_restore.cc
+  miscdata.cc
+  nv_image.cc
+  physical_access.cc
+  rename_write.cc
+  backup_bundle.cc
+  raw_backup.cc
+  restore_manifest.cc
+  raw_directory_restore.cc
+  transport_msvc.cc
+  Компиляция…
+  sha256.cc
+  pctool.cc
+  bsl.cc
+  session.cc
+  log.cc
+  checksum.cc
+  package_commands.cc
+  platform.cc
+  partition_table.cc
+  ram_frame.cc
+  sprd_device.cc
+  pac_archive.cc
+  pac_table.cc
+  pac_layout.cc
+  pac_parser.cc
+  raw_recovery.cc
+  boot_message.cc
+C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\src\src\platform.cc(51,29): warning C4996: 'std::filesystem::u8path': warning STL4021: The std::filesystem::u8path() overloads are deprecated in C++20. The constructors of std::filesystem::path provide equivalent functionality via construction from u8string, u8string_view, or iterators with value_type char8_t. You can define _SILENCE_CXX20_U8PATH_DEPRECATION_WARNING or _SILENCE_ALL_CXX20_DEPRECATION_WARNINGS to suppress this warning. [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\src\src\platform.cc(94,29): warning C4996: '_wgetenv': This function or variable may be unsafe. Consider using _wdupenv_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details. [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\src\src\session\pac_archive.cc(210,22): warning C4456: объявление "size" скрывает предыдущее локальное объявление [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+      C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\src\src\session\pac_archive.cc(82,16):
+       см. объявление "size"
+  
+C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\src\src\session\pac_archive.cc(217,14): warning C4456: объявление "table" скрывает предыдущее локальное объявление [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+      C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\src\src\session\pac_archive.cc(87,39):
+       см. объявление "table"
+  
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244: инициализация: преобразование "_Ty" в "_Ty", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         and [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:             _Ty=unsigned char [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/device/raw_recovery.cc")
+      C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\src\include\uniflash\device\sprd_device.h(383,57):
+          выполняется компиляция ссылки на экземпляр шаблон функции "std::shared_ptr<const uint8_t> std::make_shared<const uint8_t,int>(int &&)"
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\memory(2913,46):
+          выполняется компиляция ссылки на экземпляр шаблон функции "std::_Ref_count_obj2<const uint8_t>::_Ref_count_obj2<_Ty>(_Ty &&)"
+          with
+          [
+              _Ty=int
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\memory(2100,18):
+          выполняется компиляция ссылки на экземпляр шаблон функции "void std::_Construct_in_place<_Ty,int>(_Ty &,int &&) noexcept"
+          with
+          [
+              _Ty=unsigned char
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(472,14):
+          выполняется компиляция ссылки на экземпляр шаблон функции "_Ty *std::construct_at<_Ty,int>(_Ty *const ,int &&) noexcept(<expr>)"
+          with
+          [
+              _Ty=unsigned char
+          ]
+  
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244: инициализация: преобразование "_Ty" в "_Ty", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         and [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:             _Ty=unsigned char [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/device/raw_recovery.cc")
+  
+C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\src\src\log.cc(314,40): warning C4996: 'getenv': This function or variable may be unsafe. Consider using _dupenv_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details. [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\src\src\log.cc(322,30): warning C4996: 'getenv': This function or variable may be unsafe. Consider using _dupenv_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details. [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\src\src\session\pac_archive.cc(334,24): warning C4456: объявление "table" скрывает предыдущее локальное объявление [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+      C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\src\src\session\pac_archive.cc(87,39):
+       см. объявление "table"
+  
+C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\src\src\session\pac_archive.cc(338,58): warning C4456: объявление "size" скрывает предыдущее локальное объявление [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+      C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\src\src\session\pac_archive.cc(82,16):
+       см. объявление "size"
+  
+C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\src\src\session\pac_archive.cc(347,54): warning C4456: объявление "size" скрывает предыдущее локальное объявление [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+      C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\src\src\session\pac_archive.cc(82,16):
+       см. объявление "size"
+  
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244: инициализация: преобразование "_Ty" в "_Ty", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         and [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:             _Ty=unsigned char [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/device/package_commands.cc")
+      C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\src\include\uniflash\device\sprd_device.h(383,57):
+          выполняется компиляция ссылки на экземпляр шаблон функции "std::shared_ptr<const uint8_t> std::make_shared<const uint8_t,int>(int &&)"
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\memory(2913,46):
+          выполняется компиляция ссылки на экземпляр шаблон функции "std::_Ref_count_obj2<const uint8_t>::_Ref_count_obj2<_Ty>(_Ty &&)"
+          with
+          [
+              _Ty=int
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\memory(2100,18):
+          выполняется компиляция ссылки на экземпляр шаблон функции "void std::_Construct_in_place<_Ty,int>(_Ty &,int &&) noexcept"
+          with
+          [
+              _Ty=unsigned char
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(472,14):
+          выполняется компиляция ссылки на экземпляр шаблон функции "_Ty *std::construct_at<_Ty,int>(_Ty *const ,int &&) noexcept(<expr>)"
+          with
+          [
+              _Ty=unsigned char
+          ]
+  
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244: инициализация: преобразование "_Ty" в "_Ty", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         and [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:             _Ty=unsigned char [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/device/package_commands.cc")
+  
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244: инициализация: преобразование "_Ty" в "_Ty", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         and [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:             _Ty=unsigned char [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/device/raw_recovery.cc")
+      C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\memory(2100,18):
+          выполняется компиляция ссылки на экземпляр шаблон функции "void std::_Construct_in_place<_Ty,int>(_Ty &,int &&) noexcept"
+          with
+          [
+              _Ty=unsigned char
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(472,14):
+          выполняется компиляция ссылки на экземпляр шаблон функции "_Ty *std::construct_at<_Ty,int>(_Ty *const ,int &&) noexcept"
+          with
+          [
+              _Ty=unsigned char
+          ]
+  
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244: инициализация: преобразование "_Ty" в "_Ty", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         and [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:             _Ty=unsigned char [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/device/package_commands.cc")
+      C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\memory(2100,18):
+          выполняется компиляция ссылки на экземпляр шаблон функции "void std::_Construct_in_place<_Ty,int>(_Ty &,int &&) noexcept"
+          with
+          [
+              _Ty=unsigned char
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(472,14):
+          выполняется компиляция ссылки на экземпляр шаблон функции "_Ty *std::construct_at<_Ty,int>(_Ty *const ,int &&) noexcept"
+          with
+          [
+              _Ty=unsigned char
+          ]
+  
+C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\src\src\device\sprd_device.cc(1232,28): warning C4996: 'strerror': This function or variable may be unsafe. Consider using strerror_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details. [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\src\src\device\sprd_device.cc(1256,28): warning C4996: 'strerror': This function or variable may be unsafe. Consider using strerror_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details. [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\src\src\device\sprd_device.cc(1522,24): warning C4996: 'strerror': This function or variable may be unsafe. Consider using strerror_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details. [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\src\src\device\sprd_device.cc(1593,28): warning C4996: 'strerror': This function or variable may be unsafe. Consider using strerror_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details. [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\src\src\device\sprd_device.cc(1609,28): warning C4996: 'strerror': This function or variable may be unsafe. Consider using strerror_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details. [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  boot_image.cc
+  signed_image.cc
+  packed_image.cc
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244: инициализация: преобразование "_Ty" в "_Ty", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         and [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:             _Ty=unsigned char [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/device/sprd_device.cc")
+      C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\src\include\uniflash\device\sprd_device.h(383,57):
+          выполняется компиляция ссылки на экземпляр шаблон функции "std::shared_ptr<const uint8_t> std::make_shared<const uint8_t,int>(int &&)"
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\memory(2913,46):
+          выполняется компиляция ссылки на экземпляр шаблон функции "std::_Ref_count_obj2<const uint8_t>::_Ref_count_obj2<_Ty>(_Ty &&)"
+          with
+          [
+              _Ty=int
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\memory(2100,18):
+          выполняется компиляция ссылки на экземпляр шаблон функции "void std::_Construct_in_place<_Ty,int>(_Ty &,int &&) noexcept"
+          with
+          [
+              _Ty=unsigned char
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(472,14):
+          выполняется компиляция ссылки на экземпляр шаблон функции "_Ty *std::construct_at<_Ty,int>(_Ty *const ,int &&) noexcept(<expr>)"
+          with
+          [
+              _Ty=unsigned char
+          ]
+  
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244: инициализация: преобразование "_Ty" в "_Ty", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         and [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:             _Ty=unsigned char [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/device/sprd_device.cc")
+  
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244: инициализация: преобразование "_Ty" в "_Ty", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         and [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:             _Ty=unsigned char [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/device/sprd_device.cc")
+      C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\memory(2100,18):
+          выполняется компиляция ссылки на экземпляр шаблон функции "void std::_Construct_in_place<_Ty,int>(_Ty &,int &&) noexcept"
+          with
+          [
+              _Ty=unsigned char
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(472,14):
+          выполняется компиляция ссылки на экземпляр шаблон функции "_Ty *std::construct_at<_Ty,int>(_Ty *const ,int &&) noexcept"
+          with
+          [
+              _Ty=unsigned char
+          ]
+  
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(5310,24): warning C4244: =: преобразование "const _Ty" в "unsigned char", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(5310,24): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(5310,24): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(5310,24): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(5310,24): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/session/boot_message.cc")
+      C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(5310,24):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\src\src\session\boot_message.cc(29,10):
+          выполняется компиляция ссылки на экземпляр шаблон функции "void std::fill<std::_Vector_iterator<std::_Vector_val<std::_Simple_types<_Ty>>>,int>(const _FwdIt,const _FwdIt,const int &)"
+          with
+          [
+              _Ty=uint8_t,
+              _FwdIt=std::_Vector_iterator<std::_Vector_val<std::_Simple_types<uint8_t>>>
+          ]
+  
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(5264,37): warning C4244: инициализация: преобразование "const _Ty" в "unsigned char", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(5264,37): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(5264,37): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(5264,37): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(5264,37): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/session/boot_message.cc")
+      C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(5264,37):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\src\src\session\boot_message.cc(29,10):
+          выполняется компиляция ссылки на экземпляр шаблон функции "void std::fill<std::_Vector_iterator<std::_Vector_val<std::_Simple_types<_Ty>>>,int>(const _FwdIt,const _FwdIt,const int &)"
+          with
+          [
+              _Ty=uint8_t,
+              _FwdIt=std::_Vector_iterator<std::_Vector_val<std::_Simple_types<uint8_t>>>
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(5299,22):
+          выполняется компиляция ссылки на экземпляр шаблон функции "void std::_Fill_memset<unsigned char*,_Ty>(_CtgIt,const _Ty,const size_t)"
+          with
+          [
+              _Ty=int,
+              _CtgIt=unsigned char *
+          ]
+  
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244: инициализация: преобразование "_Ty" в "_Ty", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         and [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:             _Ty=unsigned char [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/session/boot_message.cc")
+      C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\src\include\uniflash\device\sprd_device.h(383,57):
+          выполняется компиляция ссылки на экземпляр шаблон функции "std::shared_ptr<const uint8_t> std::make_shared<const uint8_t,int>(int &&)"
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\memory(2913,46):
+          выполняется компиляция ссылки на экземпляр шаблон функции "std::_Ref_count_obj2<const uint8_t>::_Ref_count_obj2<_Ty>(_Ty &&)"
+          with
+          [
+              _Ty=int
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\memory(2100,18):
+          выполняется компиляция ссылки на экземпляр шаблон функции "void std::_Construct_in_place<_Ty,int>(_Ty &,int &&) noexcept"
+          with
+          [
+              _Ty=unsigned char
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(472,14):
+          выполняется компиляция ссылки на экземпляр шаблон функции "_Ty *std::construct_at<_Ty,int>(_Ty *const ,int &&) noexcept(<expr>)"
+          with
+          [
+              _Ty=unsigned char
+          ]
+  
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244: инициализация: преобразование "_Ty" в "_Ty", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         and [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:             _Ty=unsigned char [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/session/boot_message.cc")
+  
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244: инициализация: преобразование "_Ty" в "_Ty", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         and [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:             _Ty=unsigned char [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/session/boot_message.cc")
+      C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\memory(2100,18):
+          выполняется компиляция ссылки на экземпляр шаблон функции "void std::_Construct_in_place<_Ty,int>(_Ty &,int &&) noexcept"
+          with
+          [
+              _Ty=unsigned char
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(472,14):
+          выполняется компиляция ссылки на экземпляр шаблон функции "_Ty *std::construct_at<_Ty,int>(_Ty *const ,int &&) noexcept"
+          with
+          [
+              _Ty=unsigned char
+          ]
+  
+  image.cc
+  raw_image_contract.cc
+  pac_image_contract.cc
+  readback.cc
+  sparse.cc
+  decrypt.cc
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244: инициализация: преобразование "_Ty" в "_Ty", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         and [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:             _Ty=unsigned char [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/session/readback.cc")
+      C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\src\include\uniflash\device\sprd_device.h(383,57):
+          выполняется компиляция ссылки на экземпляр шаблон функции "std::shared_ptr<const uint8_t> std::make_shared<const uint8_t,int>(int &&)"
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\memory(2913,46):
+          выполняется компиляция ссылки на экземпляр шаблон функции "std::_Ref_count_obj2<const uint8_t>::_Ref_count_obj2<_Ty>(_Ty &&)"
+          with
+          [
+              _Ty=int
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\memory(2100,18):
+          выполняется компиляция ссылки на экземпляр шаблон функции "void std::_Construct_in_place<_Ty,int>(_Ty &,int &&) noexcept"
+          with
+          [
+              _Ty=unsigned char
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(472,14):
+          выполняется компиляция ссылки на экземпляр шаблон функции "_Ty *std::construct_at<_Ty,int>(_Ty *const ,int &&) noexcept(<expr>)"
+          with
+          [
+              _Ty=unsigned char
+          ]
+  
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244: инициализация: преобразование "_Ty" в "_Ty", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         and [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:             _Ty=unsigned char [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/session/readback.cc")
+  
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244: инициализация: преобразование "_Ty" в "_Ty", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         and [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:             _Ty=unsigned char [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/session/readback.cc")
+      C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\memory(2100,18):
+          выполняется компиляция ссылки на экземпляр шаблон функции "void std::_Construct_in_place<_Ty,int>(_Ty &,int &&) noexcept"
+          with
+          [
+              _Ty=unsigned char
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(472,14):
+          выполняется компиляция ссылки на экземпляр шаблон функции "_Ty *std::construct_at<_Ty,int>(_Ty *const ,int &&) noexcept"
+          with
+          [
+              _Ty=unsigned char
+          ]
+  
+  operations.cc
+  output.cc
+  pac_execution.cc
+  connection.cc
+  disk_layout.cc
+  pac_config.cc
+  physical_access.cc
+  nv_restore.cc
+  authentication.cc
+  nv_image.cc
+  miscdata.cc
+  backup_bundle.cc
+  rename_write.cc
+  restore_manifest.cc
+  raw_backup.cc
+  raw_directory_restore.cc
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(5310,24): warning C4244: =: преобразование "const _Ty" в "unsigned char", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(5310,24): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(5310,24): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(5310,24): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(5310,24): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/layout/disk_layout.cc")
+      C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(5310,24):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\src\src\layout\disk_layout.cc(84,10):
+          выполняется компиляция ссылки на экземпляр шаблон функции "void std::fill<std::_Vector_iterator<std::_Vector_val<std::_Simple_types<_Ty>>>,int>(const _FwdIt,const _FwdIt,const int &)"
+          with
+          [
+              _Ty=uint8_t,
+              _FwdIt=std::_Vector_iterator<std::_Vector_val<std::_Simple_types<uint8_t>>>
+          ]
+  
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(5264,37): warning C4244: инициализация: преобразование "const _Ty" в "unsigned char", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(5264,37): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(5264,37): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(5264,37): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(5264,37): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/layout/disk_layout.cc")
+      C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(5264,37):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\src\src\layout\disk_layout.cc(84,10):
+          выполняется компиляция ссылки на экземпляр шаблон функции "void std::fill<std::_Vector_iterator<std::_Vector_val<std::_Simple_types<_Ty>>>,int>(const _FwdIt,const _FwdIt,const int &)"
+          with
+          [
+              _Ty=uint8_t,
+              _FwdIt=std::_Vector_iterator<std::_Vector_val<std::_Simple_types<uint8_t>>>
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(5299,22):
+          выполняется компиляция ссылки на экземпляр шаблон функции "void std::_Fill_memset<unsigned char*,_Ty>(_CtgIt,const _Ty,const size_t)"
+          with
+          [
+              _Ty=int,
+              _CtgIt=unsigned char *
+          ]
+  
+C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\src\src\session\pac_execution.cc(96,14): warning C4456: объявление "valid" скрывает предыдущее локальное объявление [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+      C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\src\src\session\pac_execution.cc(84,16):
+       см. объявление "valid"
+  
+C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\src\src\session\pac_execution.cc(317,33): warning C4456: объявление "target" скрывает предыдущее локальное объявление [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+      C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\src\src\session\pac_execution.cc(240,40):
+       см. объявление "target"
+  
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244: инициализация: преобразование "_Ty" в "_Ty", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         and [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:             _Ty=unsigned char [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/session/pac_execution.cc")
+      C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\src\include\uniflash\device\sprd_device.h(383,57):
+          выполняется компиляция ссылки на экземпляр шаблон функции "std::shared_ptr<const uint8_t> std::make_shared<const uint8_t,int>(int &&)"
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\memory(2913,46):
+          выполняется компиляция ссылки на экземпляр шаблон функции "std::_Ref_count_obj2<const uint8_t>::_Ref_count_obj2<_Ty>(_Ty &&)"
+          with
+          [
+              _Ty=int
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\memory(2100,18):
+          выполняется компиляция ссылки на экземпляр шаблон функции "void std::_Construct_in_place<_Ty,int>(_Ty &,int &&) noexcept"
+          with
+          [
+              _Ty=unsigned char
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(472,14):
+          выполняется компиляция ссылки на экземпляр шаблон функции "_Ty *std::construct_at<_Ty,int>(_Ty *const ,int &&) noexcept(<expr>)"
+          with
+          [
+              _Ty=unsigned char
+          ]
+  
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244: инициализация: преобразование "_Ty" в "_Ty", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         and [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:             _Ty=unsigned char [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/session/pac_execution.cc")
+  
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244: инициализация: преобразование "_Ty" в "_Ty", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         and [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:             _Ty=unsigned char [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/session/physical_access.cc")
+      C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\src\include\uniflash\device\sprd_device.h(383,57):
+          выполняется компиляция ссылки на экземпляр шаблон функции "std::shared_ptr<const uint8_t> std::make_shared<const uint8_t,int>(int &&)"
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\memory(2913,46):
+          выполняется компиляция ссылки на экземпляр шаблон функции "std::_Ref_count_obj2<const uint8_t>::_Ref_count_obj2<_Ty>(_Ty &&)"
+          with
+          [
+              _Ty=int
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\memory(2100,18):
+          выполняется компиляция ссылки на экземпляр шаблон функции "void std::_Construct_in_place<_Ty,int>(_Ty &,int &&) noexcept"
+          with
+          [
+              _Ty=unsigned char
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(472,14):
+          выполняется компиляция ссылки на экземпляр шаблон функции "_Ty *std::construct_at<_Ty,int>(_Ty *const ,int &&) noexcept(<expr>)"
+          with
+          [
+              _Ty=unsigned char
+          ]
+  
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244: инициализация: преобразование "_Ty" в "_Ty", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         and [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:             _Ty=unsigned char [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/session/physical_access.cc")
+  
+C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\src\src\session\nv_restore.cc(143,29): warning C4456: объявление "before" скрывает предыдущее локальное объявление [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+      C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\src\src\session\nv_restore.cc(135,17):
+       см. объявление "before"
+  
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244: инициализация: преобразование "_Ty" в "_Ty", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         and [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:             _Ty=unsigned char [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/session/physical_access.cc")
+      C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\memory(2100,18):
+          выполняется компиляция ссылки на экземпляр шаблон функции "void std::_Construct_in_place<_Ty,int>(_Ty &,int &&) noexcept"
+          with
+          [
+              _Ty=unsigned char
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(472,14):
+          выполняется компиляция ссылки на экземпляр шаблон функции "_Ty *std::construct_at<_Ty,int>(_Ty *const ,int &&) noexcept"
+          with
+          [
+              _Ty=unsigned char
+          ]
+  
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244: инициализация: преобразование "_Ty" в "_Ty", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         and [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:             _Ty=unsigned char [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/session/connection.cc")
+      C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\src\include\uniflash\device\sprd_device.h(383,57):
+          выполняется компиляция ссылки на экземпляр шаблон функции "std::shared_ptr<const uint8_t> std::make_shared<const uint8_t,int>(int &&)"
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\memory(2913,46):
+          выполняется компиляция ссылки на экземпляр шаблон функции "std::_Ref_count_obj2<const uint8_t>::_Ref_count_obj2<_Ty>(_Ty &&)"
+          with
+          [
+              _Ty=int
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\memory(2100,18):
+          выполняется компиляция ссылки на экземпляр шаблон функции "void std::_Construct_in_place<_Ty,int>(_Ty &,int &&) noexcept"
+          with
+          [
+              _Ty=unsigned char
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(472,14):
+          выполняется компиляция ссылки на экземпляр шаблон функции "_Ty *std::construct_at<_Ty,int>(_Ty *const ,int &&) noexcept(<expr>)"
+          with
+          [
+              _Ty=unsigned char
+          ]
+  
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244: инициализация: преобразование "_Ty" в "_Ty", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         and [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:             _Ty=unsigned char [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/session/connection.cc")
+  
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244: инициализация: преобразование "_Ty" в "_Ty", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         and [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:             _Ty=unsigned char [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/session/pac_execution.cc")
+      C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\memory(2100,18):
+          выполняется компиляция ссылки на экземпляр шаблон функции "void std::_Construct_in_place<_Ty,int>(_Ty &,int &&) noexcept"
+          with
+          [
+              _Ty=unsigned char
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(472,14):
+          выполняется компиляция ссылки на экземпляр шаблон функции "_Ty *std::construct_at<_Ty,int>(_Ty *const ,int &&) noexcept"
+          with
+          [
+              _Ty=unsigned char
+          ]
+  
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244: инициализация: преобразование "_Ty" в "_Ty", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         and [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:             _Ty=unsigned char [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/session/connection.cc")
+      C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\memory(2100,18):
+          выполняется компиляция ссылки на экземпляр шаблон функции "void std::_Construct_in_place<_Ty,int>(_Ty &,int &&) noexcept"
+          with
+          [
+              _Ty=unsigned char
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(472,14):
+          выполняется компиляция ссылки на экземпляр шаблон функции "_Ty *std::construct_at<_Ty,int>(_Ty *const ,int &&) noexcept"
+          with
+          [
+              _Ty=unsigned char
+          ]
+  
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(5310,24): warning C4244: =: преобразование "const _Ty" в "_Ty", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(5310,24): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(5310,24): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(5310,24): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(5310,24): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(5310,24): warning C4244:         and [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(5310,24): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(5310,24): warning C4244:             _Ty=uint8_t [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(5310,24): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/session/raw_directory_restore.cc")
+      C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(5310,24):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\src\src\session\raw_directory_restore.cc(100,14):
+          выполняется компиляция ссылки на экземпляр шаблон функции "void std::fill<std::_Span_iterator<_Ty>,int>(const _FwdIt,const _FwdIt,const int &)"
+          with
+          [
+              _Ty=uint8_t,
+              _FwdIt=std::_Span_iterator<uint8_t>
+          ]
+  
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244: инициализация: преобразование "_Ty" в "_Ty", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         and [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:             _Ty=unsigned char [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/session/backup_bundle.cc")
+      C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\src\include\uniflash\device\sprd_device.h(383,57):
+          выполняется компиляция ссылки на экземпляр шаблон функции "std::shared_ptr<const uint8_t> std::make_shared<const uint8_t,int>(int &&)"
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\memory(2913,46):
+          выполняется компиляция ссылки на экземпляр шаблон функции "std::_Ref_count_obj2<const uint8_t>::_Ref_count_obj2<_Ty>(_Ty &&)"
+          with
+          [
+              _Ty=int
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\memory(2100,18):
+          выполняется компиляция ссылки на экземпляр шаблон функции "void std::_Construct_in_place<_Ty,int>(_Ty &,int &&) noexcept"
+          with
+          [
+              _Ty=unsigned char
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(472,14):
+          выполняется компиляция ссылки на экземпляр шаблон функции "_Ty *std::construct_at<_Ty,int>(_Ty *const ,int &&) noexcept(<expr>)"
+          with
+          [
+              _Ty=unsigned char
+          ]
+  
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244: инициализация: преобразование "_Ty" в "_Ty", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         and [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:             _Ty=unsigned char [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/session/backup_bundle.cc")
+  
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244: инициализация: преобразование "_Ty" в "_Ty", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         and [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:             _Ty=unsigned char [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/session/backup_bundle.cc")
+      C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\memory(2100,18):
+          выполняется компиляция ссылки на экземпляр шаблон функции "void std::_Construct_in_place<_Ty,int>(_Ty &,int &&) noexcept"
+          with
+          [
+              _Ty=unsigned char
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(472,14):
+          выполняется компиляция ссылки на экземпляр шаблон функции "_Ty *std::construct_at<_Ty,int>(_Ty *const ,int &&) noexcept"
+          with
+          [
+              _Ty=unsigned char
+          ]
+  
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(5264,37): warning C4244: инициализация: преобразование "const _Ty" в "unsigned char", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(5264,37): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(5264,37): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(5264,37): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(5264,37): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/session/raw_directory_restore.cc")
+      C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(5264,37):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\src\src\session\raw_directory_restore.cc(100,14):
+          выполняется компиляция ссылки на экземпляр шаблон функции "void std::fill<std::_Span_iterator<_Ty>,int>(const _FwdIt,const _FwdIt,const int &)"
+          with
+          [
+              _Ty=uint8_t,
+              _FwdIt=std::_Span_iterator<uint8_t>
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(5299,22):
+          выполняется компиляция ссылки на экземпляр шаблон функции "void std::_Fill_memset<unsigned char*,_Ty>(_CtgIt,const _Ty,const size_t)"
+          with
+          [
+              _Ty=int,
+              _CtgIt=unsigned char *
+          ]
+  
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244: инициализация: преобразование "_Ty" в "_Ty", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         and [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:             _Ty=unsigned char [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/session/nv_restore.cc")
+      C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\src\include\uniflash\device\sprd_device.h(383,57):
+          выполняется компиляция ссылки на экземпляр шаблон функции "std::shared_ptr<const uint8_t> std::make_shared<const uint8_t,int>(int &&)"
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\memory(2913,46):
+          выполняется компиляция ссылки на экземпляр шаблон функции "std::_Ref_count_obj2<const uint8_t>::_Ref_count_obj2<_Ty>(_Ty &&)"
+          with
+          [
+              _Ty=int
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\memory(2100,18):
+          выполняется компиляция ссылки на экземпляр шаблон функции "void std::_Construct_in_place<_Ty,int>(_Ty &,int &&) noexcept"
+          with
+          [
+              _Ty=unsigned char
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(472,14):
+          выполняется компиляция ссылки на экземпляр шаблон функции "_Ty *std::construct_at<_Ty,int>(_Ty *const ,int &&) noexcept(<expr>)"
+          with
+          [
+              _Ty=unsigned char
+          ]
+  
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244: инициализация: преобразование "_Ty" в "_Ty", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         and [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:             _Ty=unsigned char [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/session/nv_restore.cc")
+  
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244: инициализация: преобразование "_Ty" в "_Ty", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         and [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:             _Ty=unsigned char [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/session/pac_config.cc")
+      C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\src\include\uniflash\device\sprd_device.h(383,57):
+          выполняется компиляция ссылки на экземпляр шаблон функции "std::shared_ptr<const uint8_t> std::make_shared<const uint8_t,int>(int &&)"
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\memory(2913,46):
+          выполняется компиляция ссылки на экземпляр шаблон функции "std::_Ref_count_obj2<const uint8_t>::_Ref_count_obj2<_Ty>(_Ty &&)"
+          with
+          [
+              _Ty=int
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\memory(2100,18):
+          выполняется компиляция ссылки на экземпляр шаблон функции "void std::_Construct_in_place<_Ty,int>(_Ty &,int &&) noexcept"
+          with
+          [
+              _Ty=unsigned char
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(472,14):
+          выполняется компиляция ссылки на экземпляр шаблон функции "_Ty *std::construct_at<_Ty,int>(_Ty *const ,int &&) noexcept(<expr>)"
+          with
+          [
+              _Ty=unsigned char
+          ]
+  
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244: инициализация: преобразование "_Ty" в "_Ty", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         and [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:             _Ty=unsigned char [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/session/pac_config.cc")
+  
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244: инициализация: преобразование "_Ty" в "_Ty", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         and [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:             _Ty=unsigned char [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/session/rename_write.cc")
+      C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\src\include\uniflash\device\sprd_device.h(383,57):
+          выполняется компиляция ссылки на экземпляр шаблон функции "std::shared_ptr<const uint8_t> std::make_shared<const uint8_t,int>(int &&)"
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\memory(2913,46):
+          выполняется компиляция ссылки на экземпляр шаблон функции "std::_Ref_count_obj2<const uint8_t>::_Ref_count_obj2<_Ty>(_Ty &&)"
+          with
+          [
+              _Ty=int
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\memory(2100,18):
+          выполняется компиляция ссылки на экземпляр шаблон функции "void std::_Construct_in_place<_Ty,int>(_Ty &,int &&) noexcept"
+          with
+          [
+              _Ty=unsigned char
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(472,14):
+          выполняется компиляция ссылки на экземпляр шаблон функции "_Ty *std::construct_at<_Ty,int>(_Ty *const ,int &&) noexcept(<expr>)"
+          with
+          [
+              _Ty=unsigned char
+          ]
+  
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244: инициализация: преобразование "_Ty" в "_Ty", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         and [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:             _Ty=unsigned char [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/session/rename_write.cc")
+  
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244: инициализация: преобразование "_Ty" в "_Ty", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         and [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:             _Ty=unsigned char [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/session/raw_backup.cc")
+      C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\src\include\uniflash\device\sprd_device.h(383,57):
+          выполняется компиляция ссылки на экземпляр шаблон функции "std::shared_ptr<const uint8_t> std::make_shared<const uint8_t,int>(int &&)"
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\memory(2913,46):
+          выполняется компиляция ссылки на экземпляр шаблон функции "std::_Ref_count_obj2<const uint8_t>::_Ref_count_obj2<_Ty>(_Ty &&)"
+          with
+          [
+              _Ty=int
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\memory(2100,18):
+          выполняется компиляция ссылки на экземпляр шаблон функции "void std::_Construct_in_place<_Ty,int>(_Ty &,int &&) noexcept"
+          with
+          [
+              _Ty=unsigned char
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(472,14):
+          выполняется компиляция ссылки на экземпляр шаблон функции "_Ty *std::construct_at<_Ty,int>(_Ty *const ,int &&) noexcept(<expr>)"
+          with
+          [
+              _Ty=unsigned char
+          ]
+  
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244: инициализация: преобразование "_Ty" в "_Ty", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         and [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:             _Ty=unsigned char [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/session/raw_backup.cc")
+  
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244: инициализация: преобразование "_Ty" в "_Ty", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         and [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:             _Ty=unsigned char [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/session/nv_restore.cc")
+      C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\memory(2100,18):
+          выполняется компиляция ссылки на экземпляр шаблон функции "void std::_Construct_in_place<_Ty,int>(_Ty &,int &&) noexcept"
+          with
+          [
+              _Ty=unsigned char
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(472,14):
+          выполняется компиляция ссылки на экземпляр шаблон функции "_Ty *std::construct_at<_Ty,int>(_Ty *const ,int &&) noexcept"
+          with
+          [
+              _Ty=unsigned char
+          ]
+  
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244: инициализация: преобразование "_Ty" в "_Ty", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         and [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:             _Ty=unsigned char [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/session/pac_config.cc")
+      C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\memory(2100,18):
+          выполняется компиляция ссылки на экземпляр шаблон функции "void std::_Construct_in_place<_Ty,int>(_Ty &,int &&) noexcept"
+          with
+          [
+              _Ty=unsigned char
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(472,14):
+          выполняется компиляция ссылки на экземпляр шаблон функции "_Ty *std::construct_at<_Ty,int>(_Ty *const ,int &&) noexcept"
+          with
+          [
+              _Ty=unsigned char
+          ]
+  
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244: инициализация: преобразование "_Ty" в "_Ty", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         and [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:             _Ty=unsigned char [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/session/raw_directory_restore.cc")
+      C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\src\include\uniflash\device\sprd_device.h(383,57):
+          выполняется компиляция ссылки на экземпляр шаблон функции "std::shared_ptr<const uint8_t> std::make_shared<const uint8_t,int>(int &&)"
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\memory(2913,46):
+          выполняется компиляция ссылки на экземпляр шаблон функции "std::_Ref_count_obj2<const uint8_t>::_Ref_count_obj2<_Ty>(_Ty &&)"
+          with
+          [
+              _Ty=int
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\memory(2100,18):
+          выполняется компиляция ссылки на экземпляр шаблон функции "void std::_Construct_in_place<_Ty,int>(_Ty &,int &&) noexcept"
+          with
+          [
+              _Ty=unsigned char
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(472,14):
+          выполняется компиляция ссылки на экземпляр шаблон функции "_Ty *std::construct_at<_Ty,int>(_Ty *const ,int &&) noexcept(<expr>)"
+          with
+          [
+              _Ty=unsigned char
+          ]
+  
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244: инициализация: преобразование "_Ty" в "_Ty", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         and [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:             _Ty=unsigned char [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/session/raw_directory_restore.cc")
+  
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244: инициализация: преобразование "_Ty" в "_Ty", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         and [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:             _Ty=unsigned char [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/session/operations.cc")
+      C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(462,64):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\src\include\uniflash\device\sprd_device.h(383,57):
+          выполняется компиляция ссылки на экземпляр шаблон функции "std::shared_ptr<const uint8_t> std::make_shared<const uint8_t,int>(int &&)"
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\memory(2913,46):
+          выполняется компиляция ссылки на экземпляр шаблон функции "std::_Ref_count_obj2<const uint8_t>::_Ref_count_obj2<_Ty>(_Ty &&)"
+          with
+          [
+              _Ty=int
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\memory(2100,18):
+          выполняется компиляция ссылки на экземпляр шаблон функции "void std::_Construct_in_place<_Ty,int>(_Ty &,int &&) noexcept"
+          with
+          [
+              _Ty=unsigned char
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(472,14):
+          выполняется компиляция ссылки на экземпляр шаблон функции "_Ty *std::construct_at<_Ty,int>(_Ty *const ,int &&) noexcept(<expr>)"
+          with
+          [
+              _Ty=unsigned char
+          ]
+  
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244: инициализация: преобразование "_Ty" в "_Ty", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         and [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:             _Ty=unsigned char [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(476,61): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/session/operations.cc")
+  
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244: инициализация: преобразование "_Ty" в "_Ty", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         and [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:             _Ty=unsigned char [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/session/raw_backup.cc")
+      C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\memory(2100,18):
+          выполняется компиляция ссылки на экземпляр шаблон функции "void std::_Construct_in_place<_Ty,int>(_Ty &,int &&) noexcept"
+          with
+          [
+              _Ty=unsigned char
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(472,14):
+          выполняется компиляция ссылки на экземпляр шаблон функции "_Ty *std::construct_at<_Ty,int>(_Ty *const ,int &&) noexcept"
+          with
+          [
+              _Ty=unsigned char
+          ]
+  
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244: инициализация: преобразование "_Ty" в "_Ty", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         and [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:             _Ty=unsigned char [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/session/rename_write.cc")
+      C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\memory(2100,18):
+          выполняется компиляция ссылки на экземпляр шаблон функции "void std::_Construct_in_place<_Ty,int>(_Ty &,int &&) noexcept"
+          with
+          [
+              _Ty=unsigned char
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(472,14):
+          выполняется компиляция ссылки на экземпляр шаблон функции "_Ty *std::construct_at<_Ty,int>(_Ty *const ,int &&) noexcept"
+          with
+          [
+              _Ty=unsigned char
+          ]
+  
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244: инициализация: преобразование "_Ty" в "_Ty", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         and [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:             _Ty=unsigned char [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/session/raw_directory_restore.cc")
+      C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\memory(2100,18):
+          выполняется компиляция ссылки на экземпляр шаблон функции "void std::_Construct_in_place<_Ty,int>(_Ty &,int &&) noexcept"
+          with
+          [
+              _Ty=unsigned char
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(472,14):
+          выполняется компиляция ссылки на экземпляр шаблон функции "_Ty *std::construct_at<_Ty,int>(_Ty *const ,int &&) noexcept"
+          with
+          [
+              _Ty=unsigned char
+          ]
+  
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244: инициализация: преобразование "_Ty" в "_Ty", возможна потеря данных [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         with [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:             _Ty=int [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         and [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         [ [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:             _Ty=unsigned char [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69): warning C4244:         ] [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  (компиляция исходного файла "../../src/src/session/operations.cc")
+      C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(463,69):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\memory(2100,18):
+          выполняется компиляция ссылки на экземпляр шаблон функции "void std::_Construct_in_place<_Ty,int>(_Ty &,int &&) noexcept"
+          with
+          [
+              _Ty=unsigned char
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Professional\VC\Tools\MSVC\14.44.35207\include\xutility(472,14):
+          выполняется компиляция ссылки на экземпляр шаблон функции "_Ty *std::construct_at<_Ty,int>(_Ty *const ,int &&) noexcept"
+          with
+          [
+              _Ty=unsigned char
+          ]
+  
+  transport_msvc.cc
+C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\transport_msvc.cc(165,48): warning C4815: connection: массив нулевого размера в объекте стека не сможет иметь элементы (если объект не является инициализированным агрегатом) [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\transport_msvc.cc(333,12): warning C4996: 'swscanf': This function or variable may be unsafe. Consider using swscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details. [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\transport_msvc.cc(334,12): warning C4996: 'swscanf': This function or variable may be unsafe. Consider using swscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details. [C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  uniflash_core.vcxproj -> C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\uniflash\Release\uniflash_core.lib
+  Building Custom Rule C:/mtkclient-2.1.4.1/build/gx-r101-src/native/sprd/CMakeLists.txt
+  Проверка источников на наличие зависимостей модуля…
+  sprd_stock.cpp
+  Компиляция…
+  sprd_stock.cpp
+  sprd-stock.vcxproj -> C:\mtkclient-2.1.4.1\build\gx-r101-src\build\v3-engine\out\Release\sprd-stock.exe
+
+@SPRD ENGINE stock-2 UniFlash-Core 1c2f23e

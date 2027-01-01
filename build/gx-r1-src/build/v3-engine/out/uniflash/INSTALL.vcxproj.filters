@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\mtkclient-2.1.4.1\build\gx-r1-src\build\v3-engine\out\CMakeFiles\00471affe9a62368f0820e2155d91b82\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{328FF9AF-44F1-331B-B21F-9DEE8FF6423A}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

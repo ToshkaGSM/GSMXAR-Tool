@@ -1,0 +1,13 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "sprd-stock.dir\\Release\\sprd_stock.obj",
+            "outputs": [
+                "sprd-stock.dir\\Release\\"
+            ],
+            "requires": []
+        }
+    ]
+}

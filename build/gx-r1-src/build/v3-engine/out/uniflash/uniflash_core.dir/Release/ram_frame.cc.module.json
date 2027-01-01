@@ -1,0 +1,13 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "uniflash_core.dir\\Release\\ram_frame.obj",
+            "outputs": [
+                "uniflash_core.dir\\Release\\"
+            ],
+            "requires": []
+        }
+    ]
+}

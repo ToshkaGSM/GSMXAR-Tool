@@ -1,0 +1,9 @@
+C:/mtkclient-2.1.4.1/build/gx-r1-src/build/v3-engine/out/CMakeFiles/sprd-stock.dir
+C:/mtkclient-2.1.4.1/build/gx-r1-src/build/v3-engine/out/CMakeFiles/pac-check.dir
+C:/mtkclient-2.1.4.1/build/gx-r1-src/build/v3-engine/out/CMakeFiles/INSTALL.dir
+C:/mtkclient-2.1.4.1/build/gx-r1-src/build/v3-engine/out/CMakeFiles/ALL_BUILD.dir
+C:/mtkclient-2.1.4.1/build/gx-r1-src/build/v3-engine/out/CMakeFiles/ZERO_CHECK.dir
+C:/mtkclient-2.1.4.1/build/gx-r1-src/build/v3-engine/out/uniflash/CMakeFiles/uniflash_core.dir
+C:/mtkclient-2.1.4.1/build/gx-r1-src/build/v3-engine/out/uniflash/CMakeFiles/uniflash-core.dir
+C:/mtkclient-2.1.4.1/build/gx-r1-src/build/v3-engine/out/uniflash/CMakeFiles/INSTALL.dir
+C:/mtkclient-2.1.4.1/build/gx-r1-src/build/v3-engine/out/uniflash/CMakeFiles/ALL_BUILD.dir
