@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\mtkclient-2.1.4.1\build\v3-engine\src\src\cli.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\mtkclient-2.1.4.1\build\v3-engine\src\src\cli\signal.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\mtkclient-2.1.4.1\build\v3-engine\src\src\cli\line_editor.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\mtkclient-2.1.4.1\build\v3-engine\src\src\protocol\test_bsl.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\mtkclient-2.1.4.1\build\v3-engine\src\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{916FB405-9B45-3BC3-B889-45962162DBE3}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

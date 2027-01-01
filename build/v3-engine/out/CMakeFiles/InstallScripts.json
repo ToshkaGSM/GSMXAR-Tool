@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/mtkclient-2.1.4.1/build/v3-engine/out/cmake_install.cmake",
+		"C:/mtkclient-2.1.4.1/build/v3-engine/out/uniflash/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

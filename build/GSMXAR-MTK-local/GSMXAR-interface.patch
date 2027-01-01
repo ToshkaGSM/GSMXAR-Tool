@@ -1,0 +1,548 @@
+--- a/GSMXAR-Tool-1.3.md
++++ b/GSMXAR-Tool-1.3.md
+@@ -27,7 +27,7 @@
+ | --- | --- | --- |
+ | Подготовить ПК к работе с портом MediaTek | MediaTek → Драйвер BROM | Скачайте или выберите проверенный CAB. Для установки потребуется подтверждение Windows. |
+ | Подобрать агент загрузки | MediaTek или SP Flash Tool | Оставьте первую строку списка DA. Для отдельной проверки чипа нажмите «Определить». |
+-| Посмотреть разделы и разрешение OEM | MediaTek → Состояние загрузчика и слоты | Переведите телефон в Bootloader. Параметры DA и BROM для этого экрана не нужны. |
++| Посмотреть разделы и разрешение OEM | Fastboot → Загрузчик | Переведите телефон в Bootloader и подключите его по USB. |
+ | Прочитать GPT, сохранить разделы, дамп или резервную копию NV | MediaTek | Выберите операцию чтения, проверьте драйверы и папку для результата. |
+ | Проверить слот и загрузчик или подготовить образ | Fastboot | Сверьте модель, режим и активный слот. У поддерживаемых сценариев Xiaomi есть кнопка «План». |
+ | Прошить MediaTek по Scatter | SP Flash Tool | Откройте Scatter из распакованного комплекта и проверьте подбор DA. |
+@@ -71,9 +71,9 @@
+ ## Загрузчик и слоты
+ 
+ 1. Сохраните все данные и зарядите телефон. Оставьте только одно устройство. Переведите его в режим Bootloader. В [fastbootd](https://source.android.com/docs/core/architecture/bootloader/fastbootd) доступна диагностика. Если Android работает и отладка разрешена, можно подготовить команду перезагрузки через ADB.
+-2. Откройте **Fastboot → Загрузчик** или **MediaTek → Операция → Состояние загрузчика и слоты**. Для этих действий используется Fastboot по USB. В сводке видны product, текущий режим, блокировка, разрешение OEM и доступные параметры питания и обновлений.
++2. Откройте **Fastboot → Загрузчик**. В сводке видны product, текущий режим, блокировка, разрешение OEM и доступные параметры питания и обновлений.
+ 3. Во вкладке **Слоты и разделы** проверьте, какой [слот A/B](https://source.android.com/docs/core/architecture/bootloader/updating) активен и какие сведения о нём отдал телефон. Можно найти раздел, сравнить его размер с обычным или Android Sparse образом и сохранить отчёт без серийного номера. Сравнение размеров не проверяет совместимость прошивки.
+-4. Для смены состояния выберите **Разблокировка загрузчика** или **Блокировка загрузчика**. Проверьте устройство, прочитайте предупреждение, отметьте подтверждения и введите фразу с экрана. Перед отправкой команды программа повторно опросит устройство. Следите за запросом подтверждения на самом телефоне.
++4. Для смены состояния нажмите **Разблокировать…** или **Заблокировать…**. Можно сразу открыть проверку нужной операции через **Ctrl+K** по запросу **Fastboot Unlock** или **Fastboot Lock**. Проверьте устройство, прочитайте предупреждение, отметьте подтверждения и введите фразу с экрана. Перед отправкой команды программа повторно опросит устройство. Следите за запросом подтверждения на самом телефоне.
+ 
+ **Unlock и Lock могут удалить все пользовательские данные.** Для Unlock загрузчик должен подтвердить разрешение OEM. Для Lock нужна проверенная заводская прошивка именно для этой модели. Блокировка с изменённой системой может сделать телефон незагружаемым. Если механизм не поддерживается, используйте официальную процедуру производителя. При потере связи после команды заново проверьте состояние, прежде чем что-либо повторять. См. [правила Android для загрузчика](https://source.android.com/docs/core/architecture/bootloader/locking_unlocking) и [смены состояния устройства](https://source.android.com/docs/security/features/verifiedboot/device-state).
+ 
+--- a/mtk_pro_tool.py
++++ b/mtk_pro_tool.py
+@@ -38,7 +38,7 @@
+ from PyQt6.QtWidgets import (
+     QApplication, QMainWindow, QWidget, QVBoxLayout, QHBoxLayout,
+     QLabel, QLineEdit, QFileDialog,
+-    QGroupBox, QCheckBox, QMessageBox, QSplitter, QStackedWidget,
++    QGroupBox, QCheckBox, QMessageBox, QSplitter,
+     QFrame, QScrollArea, QSizePolicy
+ )
+ from PyQt6.QtCore import (
+@@ -49,6 +49,7 @@
+ from pro3 import drivers
+ from pro_ui import (Button, FitLabel, StatusCard, LogView, VERSION, label, MINT,
+                     ACCENT, icon, create_application, setup_theme)
++from pro3 import device_ui
+ 
+ from fastboot_tools import (
+     FastbootCenterWidget, CyberScannerBar,
+@@ -152,8 +153,7 @@
+         self.process.readyReadStandardError.connect(self.handle_stderr)
+         self.process.finished.connect(self.process_finished)
+         self.process.errorOccurred.connect(self.driver_error)
+-        from pro3.device_ui import Controller
+-        self.service = Controller(self, APP_DIR)
++        self.service = device_ui.Controller(self, APP_DIR)
+ 
+         self.queue = []
+         self.current_queue_type = None
+@@ -290,6 +290,8 @@
+         if not self.available():
+             return
+         from pro3.bootloader_ui import BootloaderDialog
++        # The dialog runs its own scan, including when opened via Ctrl+K.
++        self.switch_mode(1, probe_fastboot=False)
+         dialog = BootloaderDialog(self, mode)
+         self.show_device_dialog(dialog)
+         dialog.finished.connect(lambda *_: self.fb_page.show_snapshot(dialog.snapshot))
+@@ -307,8 +309,6 @@
+             target = self.spft_page.agent
+         else:
+             self.switch_mode(0)
+-            if self.combo_op.currentData() in ("unlock", "lock", "info"):
+-                self.combo_op.setCurrentIndex(0)
+             target = self.mtk_agents.agent
+             self.left_scroll.ensureWidgetVisible(target, 8, 24)
+         target.setFocus()
+@@ -427,7 +427,7 @@
+             connected = bool(ports)
+             status = ("UNISOC  ·  " + (ports[0][0] if len(ports)==1 else str(len(ports)) + " USB")
+                       if connected else "UNISOC не подключён")
+-        elif which == 1 or (which == 0 and self.combo_op.currentData() in ("unlock", "lock", "info")):
++        elif which == 1:
+             serial_id = self.fb_page.current_serial
+             connected = bool(serial_id)
+             status = "Fastboot  ·  " + str(serial_id)[:20] if connected else "Fastboot не подключён"
+@@ -448,7 +448,7 @@
+             self.lbl_port_text.setStyleSheet("color:#62dcb0" if connected else "color:#bec2cb")
+             self.port_badge.setToolTip("Порты COM обновляются автоматически. Для поиска ADB и Fastboot нажмите Ctrl+R.")
+ 
+-    def switch_mode(self, index):
++    def switch_mode(self, index, *, probe_fastboot=True):
+         if (self.stacked_widget.currentIndex() == index or not self.available()
+                 or not 0 <= index < len(self.tabs)):
+             return
+@@ -457,7 +457,7 @@
+         self.stacked_widget.setCurrentIndex(index)
+         self.shell.switch(index)
+         self._port_status()
+-        if index == 1:
++        if index == 1 and probe_fastboot:
+             self.fb_page.check_device(manual=False)
+         elif index in (0, 2) and self.session and not self.spft_page.catalog_checked:
+             self.spft_page.fetch_profiles(auto=True)
+@@ -566,18 +566,8 @@
+ 
+         op_row = QHBoxLayout()
+         self.combo_op = NoWheelComboBox()
+-        for title, symbol, tint in (
+-                ("Прочитать таблицу разделов GPT", "grid", MINT),
+-                ("Сохранить разделы", "save", "#8fb9ff"),
+-                ("Записать образ", "restore", ACCENT),
+-                ("Очистить разделы данных", "trash", "#ff8e86"),
+-                ("Сохранить полный дамп", "drive", "#afa1ff"),
+-                ("Перезагрузить устройство", "refresh", "#c5c7d0")):
+-            self.combo_op.addItem(icon(symbol, tint), " " + title)
+-        for title, symbol, mode in (("Разблокировка загрузчика", "unlock", "unlock"),
+-                                    ("Блокировка загрузчика", "lock", "lock"),
+-                                    ("Состояние загрузчика и слоты", "shield", "info")):
+-            self.combo_op.addItem(icon(symbol, "#82b6ff" if mode == "info" else "#ffb376"), " " + title, mode)
++        for op, item in device_ui.PICKER.items():
++            self.combo_op.addItem(icon(item.symbol, item.color), " " + item.label, op)
+         self.combo_op.setMaxVisibleItems(12)
+         self.combo_op.setFixedHeight(39)
+         self.combo_op.currentIndexChanged.connect(self.on_operation_changed)
+@@ -758,17 +748,6 @@
+         flags_layout.addWidget(self.preloader_note)
+         left_layout.addWidget(self.flags_box)
+         left_layout.addWidget(nv_box)
+-        self.boot_box = QGroupBox("Подключение по Fastboot")
+-        boot_lay = QVBoxLayout(self.boot_box)
+-        boot_lay.setSpacing(9)
+-        boot_lay.addWidget(label("Используйте режим Bootloader. Параметры DA, Preloader и драйвер BROM здесь не нужны.",
+-                                 "note", True))
+-        self.boot_adb = Button(" Подготовить переход из ADB", symbol="android")
+-        self.boot_adb.clicked.connect(lambda: self.open_adb(1, "reboot bootloader"))
+-        boot_lay.addWidget(self.boot_adb)
+-        boot_lay.addWidget(label("Команда появится в ADB. Для перезагрузки потребуется ваше подтверждение.",
+-                                 "muted", True))
+-        left_layout.addWidget(self.boot_box)
+ 
+         # 4. ИТОГОВАЯ КОМАНДА
+         self.preview_box = QGroupBox("План операции")
+@@ -851,20 +830,7 @@
+         right_layout.addWidget(self.txt_log)
+ 
+         splitter.addWidget(left_panel)
+-        self.mtk_right = QStackedWidget()
+-        self.mtk_right.addWidget(right_panel)
+-        from pro_ui import pane as make_pane, glyph
+-        boot_panel, right = make_pane(margin=19, spacing=12)
+-        right.addStretch()
+-        right.addWidget(glyph("shield", ACCENT, 27, "#39271e", 50))
+-        right.addWidget(label("Сначала проверка", "headline"))
+-        right.addWidget(label("Оставьте подключённым один телефон. Программа проверит режим, активный слот "
+-                              "и разрешение производителя на разблокировку.", "note", True))
+-        right.addWidget(label("Unlock и Lock могут удалить все данные. Для блокировки нужна неизменённая "
+-                              "заводская прошивка именно вашей модели.", "warning", True))
+-        right.addStretch()
+-        self.mtk_right.addWidget(boot_panel)
+-        splitter.addWidget(self.mtk_right)
++        splitter.addWidget(right_panel)
+         splitter.setStretchFactor(0, 4)
+         splitter.setStretchFactor(1, 6)
+         splitter.setChildrenCollapsible(False)
+@@ -963,31 +929,20 @@
+             return False
+ 
+     def refresh_launch_caption(self):
+-        if not self.btn_run.isEnabled() or self.service.busy:
+-            return
+-        i = self.combo_op.currentIndex()
+-        if self.combo_op.currentData() in ("unlock", "lock", "info"):
+-            self.btn_run.setText(" Проверить устройство")
+-            self.btn_run.symbol = "shield"
+-            self.btn_run.set_role("primary")
+-            return
+-        self.btn_run.setText((" Прочитать GPT", " Сохранить разделы", " Проверить и записать",
+-                             " Проверить и очистить", " Сохранить дамп", " Перезагрузить")[i])
+-        self.btn_run.symbol = ("grid", "save", "restore", "trash", "drive", "refresh")[i]
+-        self.btn_run.set_role("danger" if i == 3 else "primary")
++        if self.service.busy or not all(self.status_flags.values()):
++            return
++        op = self.combo_op.currentData()
++        item = device_ui.PICKER.get(op)
++        self.btn_run.setEnabled(item is not None)
++        if item is None:
++            self.btn_run.setText("Выберите операцию")
++            self.btn_run.set_role("locked")
++            return
++        self.btn_run.setText(" " + item.launch)
++        self.btn_run.symbol = item.symbol
++        self.btn_run.set_role("danger" if op == "erase" else "primary")
+ 
+     def update_start_button_state(self):
+-        if self.combo_op.currentData() in ("unlock", "lock", "info"):
+-            ready = os.path.isfile(os.path.join(RES_DIR, "fastboot.exe"))
+-            self.readiness.setText("Fastboot USB" if ready else "Нужен fastboot.exe")
+-            self.readiness.setStyleSheet("color: #62dcb0" if ready else "color: #ffc27d")
+-            self.btn_run.setEnabled(ready and not self.service.busy)
+-            if ready:
+-                self.refresh_launch_caption()
+-            else:
+-                self.btn_run.setText("Нет Fastboot")
+-                self.btn_run.set_role("locked")
+-            return
+         all_ready = (
+             self.status_flags["core"] and
+             self.status_flags["python"] and
+@@ -998,7 +953,6 @@
+         if all_ready:
+             self.readiness.setText("Для UsbDk перезагрузите ПК" if self.usbdk_stopped else "Система готова")
+             self.readiness.setStyleSheet("color: #ffc27d" if self.usbdk_stopped else "color: #62dcb0")
+-            self.btn_run.setEnabled(True)
+             self.btn_nv_backup.setEnabled(True)
+             self.btn_nv_restore.setEnabled(True)
+             self.refresh_launch_caption()
+@@ -1137,8 +1091,7 @@
+         self.setup_driver(drivers.FILTER)
+ 
+     def prompt_dump_destination_dialog(self):
+-        op = self.combo_op.currentIndex()
+-        is_single_dump = op == 1
++        is_single_dump = self.combo_op.currentData() == "read"
+         is_chain = self.chk_chain.isChecked()
+ 
+         if is_single_dump and is_chain:
+@@ -1193,50 +1146,30 @@
+     def toggle_chain_mode(self, checked):
+         self.chain_selectors_widget.setVisible(checked)
+         self.part_row_widget.setVisible(not checked)
+-        if self.combo_op.currentIndex() == 1:
++        if self.combo_op.currentData() == "read":
+             self.custom_dump_path = APP_DIR if checked else os.path.join(APP_DIR, (self._eff_part() or "boot")+".bin")
+             self.lbl_dump_dest.setText("В папку программы")
+         self.update_command_preview()
+ 
+     def on_partition_changed(self):
+         part = self._eff_part() or "boot"
+-        if self.combo_op.currentIndex() == 1 and not self.chk_chain.isChecked():
++        if self.combo_op.currentData() == "read" and not self.chk_chain.isChecked():
+             self.custom_dump_path = os.path.join(APP_DIR, f"{part}.bin")
+             self.lbl_dump_dest.setText(f"В папку программы   ·   {part}.bin")
+         self.update_command_preview()
+ 
+     def on_operation_changed(self):
+-        op = self.combo_op.currentIndex()
+-        boot = self.combo_op.currentData() in ("unlock", "lock", "info")
+-        for item in (self.nv_box, self.flags_box, self.btn_stop, self.btn_brom, self.drivers, self.dashboard_box):
+-            item.setVisible(not boot)
+-        self.mtk_right.setCurrentIndex(1 if boot else 0)
+-        self.boot_box.setVisible(boot)
+-        if hasattr(self, "home"):
+-            self._port_status()
++        op = self.combo_op.currentData()
+         self.left_scroll.verticalScrollBar().setValue(0)
+-        if hasattr(self, "usbdk_stopped"):
+-            self.update_start_button_state()
+-        is_single_dump = op == 1
+-        is_full_dump = op == 4
+-        is_write = op == 2
+-        is_erase = op == 3
++        is_single_dump = op == "read"
++        is_full_dump = op == "dump"
++        is_write = op == "write"
++        is_erase = op == "erase"
+         self.refresh_launch_caption()
+         is_chain_op = (is_single_dump or is_erase)
+ 
+-        hints = (
+-            "Покажет список разделов, их адреса и размеры. Данные не изменятся.",
+-            "Сохранит копию выбранного раздела на компьютере. Существующие файлы сохранятся.",
+-            "Запись заменит содержимое выбранного раздела. Проверьте образ и слот.",
+-            "Доступна очистка userdata, metadata, data и cache. Данные будут удалены.",
+-            "Проверьте свободное место на диске для полной копии памяти.",
+-            "Устройство перезагрузится. Дождитесь окончания других операций.",
+-            "Unlock через Fastboot. Потребуется разрешение OEM и подтверждение операции.",
+-            "Lock через Fastboot. Изменённая прошивка может помешать загрузке телефона.",
+-            "Статус, разрешение OEM, слоты A/B и размеры разделов. Без записи.",
+-        )
+-        self.operation_hint.setText(hints[self.combo_op.currentIndex()])
+-        self.operation_hint.setStyleSheet("color: #ffc27d" if op in (2, 3, 6, 7) else "")
++        self.operation_hint.setText(device_ui.PICKER[op].hint if op in device_ui.PICKER else "")
++        self.operation_hint.setStyleSheet("color: #ffc27d" if is_write or is_erase else "")
+         self.dump_dest_widget.setVisible(is_single_dump or is_full_dump)
+         if is_single_dump or is_full_dump:
+             part = self._eff_part() or "boot"
+@@ -1272,19 +1205,12 @@
+     def update_command_preview(self):
+         if not hasattr(self, "edit_preview"):
+             return
+-        boot = self.combo_op.currentData()
+-        if boot in ("unlock", "lock", "info"):
+-            preview = "Fastboot   ·   " + {"unlock": "Проверка перед Unlock", "lock": "Проверка перед Lock",
+-                                         "info": "Чтение параметров загрузчика"}[boot]
+-            self.edit_preview.setText(preview)
+-            self.edit_preview.setToolTip(preview)
+-            self.edit_preview.setCursorPosition(0)
+-            return
+-        from pro3.device_ui import options
+-        from pro3.operations import ACTIONS
+-        from pro3.device_ui import TITLES
+-        op, keys = options(self)
+-        parts = [TITLES[ACTIONS.index(op)]]
++        if self.combo_op.currentData() not in device_ui.PICKER:
++            self.edit_preview.clear()
++            self.edit_preview.setToolTip("")
++            return
++        op, keys = device_ui.options(self)
++        parts = [device_ui.TITLES[op]]
+         if op in ("read", "erase", "write"):
+             parts.append(", ".join(keys))
+         if op=="write":
+--- a/pro3/device_ui.py
++++ b/pro3/device_ui.py
+@@ -7,26 +7,54 @@
+ import sys
+ import tempfile
+ import time
++from typing import NamedTuple
+ 
+ from PyQt6.QtCore import QObject, QProcess, QTimer
+ from PyQt6.QtWidgets import QFileDialog
+ 
++from pro_ui import ACCENT, MINT
+ from . import agents
+ from .firmware import check, pretty
+-from .operations import ACTIONS, CALIBRATION, DATA_AREAS
++from .operations import CALIBRATION, DATA_AREAS
+ from .panels import notice
+ from .receipts import Receipt
+ from .stock import identity
+ from .work import Task
+ 
+-TITLES = ("Чтение разметки GPT", "Копирование разделов", "Запись и сверка", "Очистка данных",
+-          "Дамп пользовательской области", "Перезагрузка", "Копирование NV", "Восстановление NV")
++
++class ServiceOption(NamedTuple):
++    label: str
++    title: str
++    launch: str
++    symbol: str
++    color: str
++    hint: str
++
++
++# The selection, preview and USB request share one ID. NV has its own buttons.
++PICKER = {
++    "layout": ServiceOption("Прочитать таблицу разделов GPT", "Чтение разметки GPT", "Прочитать GPT", "grid", MINT,
++                            "Покажет список разделов, их адреса и размеры. Данные не изменятся."),
++    "read": ServiceOption("Сохранить разделы", "Копирование разделов", "Сохранить разделы", "save", "#8fb9ff",
++                          "Сохранит копию выбранного раздела на компьютере. Существующие файлы сохранятся."),
++    "write": ServiceOption("Записать образ", "Запись и сверка", "Проверить и записать", "restore", ACCENT,
++                           "Запись заменит содержимое выбранного раздела. Проверьте образ и слот."),
++    "erase": ServiceOption("Очистить разделы данных", "Очистка данных", "Проверить и очистить", "trash", "#ff8e86",
++                           "Доступна очистка userdata, metadata, data и cache. Данные будут удалены."),
++    "dump": ServiceOption("Сохранить полный дамп", "Дамп пользовательской области", "Сохранить дамп", "drive", "#afa1ff",
++                          "Проверьте свободное место на диске для полной копии памяти."),
++    "reboot": ServiceOption("Перезагрузить устройство", "Перезагрузка", "Перезагрузить", "refresh", "#c5c7d0",
++                            "Устройство перезагрузится. Дождитесь окончания других операций."),
++}
++TITLES = {key: item.title for key, item in PICKER.items()}
++TITLES.update(nv_backup="Копирование NV", nv_restore="Восстановление NV")
+ 
+ 
+ def options(ui):
+-    index = ui.combo_op.currentIndex()
+-    check(0 <= index < 6, "Для загрузчика используется отдельная проверка Fastboot.")
+-    op = ACTIONS[index]
++    op = ui.combo_op.currentData()
++    check(op in PICKER, "Выберите операцию MediaTek.")
++    if op not in ("read", "write", "erase"):
++        return op, []
+     keys = [ui._eff_part().lower()]
+     if ui.chk_chain.isChecked() and op in ("read","erase"):
+         keys = []
+@@ -53,9 +81,7 @@
+         w = self.ui
+         if w.devices_busy() or w.updating:
+             return
+-        boot = w.combo_op.currentData()
+-        if mode is None and boot in ("unlock", "lock", "info"):
+-            w.open_bootloader(boot)
++        if mode is None and w.combo_op.currentData() not in PICKER:
+             return
+         if mode is not None and mode not in ("nv_backup", "nv_restore", "layout", "reboot", "detect"):
+             return
+@@ -144,7 +170,7 @@
+             self.task = None
+             self._launch(spec)
+             return
+-        w.log("\n" + TITLES[ACTIONS.index(op)])
++        w.log("\n" + TITLES[op])
+         w.log(ui.agent.currentText())
+         folder, session = self.temp.name, w.session
+         if profile:
+@@ -192,7 +218,7 @@
+             return
+         text = f"{self.device}\n{', '.join(names)}\n" + self.spec.get("source",self.spec.get("folder",""))
+         text += "\nТекущие данные на указанных разделах будут потеряны. Проверьте копию и модель устройства."
+-        ok = notice(self.ui,TITLES[ACTIONS.index(self.mode)]+"?",text,True,action="Подтвердить")
++        ok = notice(self.ui,TITLES[self.mode]+"?",text,True,action="Подтвердить")
+         if not self.busy or self.cancelled:
+             return
+         if ok and not self.issue:
+--- a/pro3/help_ui.py
++++ b/pro3/help_ui.py
+@@ -14,13 +14,12 @@
+     0: (("Подготовьте рабочее место", "Проверьте состояние драйверов и оставьте подключённым только нужный телефон. Для операций записи сначала сделайте резервную копию."),
+         ("Агент DA", "Автоподбор сверяет чип при подключении. «Определить» отдельно читает код чипа без записи. Затем подключите телефон заново. Для ручного выбора ищите модель, чип или код проекта."),
+         ("Драйвер BROM", "Для портов MediaTek можно добавить пакет Microsoft в Windows. Получите CAB через программу или откройте его с диска. Для установки подтвердите запрос Windows."),
+-        ("Загрузчик", "Для Unlock, Lock и просмотра слотов нужен режим Bootloader. Сначала нажмите «Проверить устройство». Обе операции могут удалить все данные."),
+         ("Прелоудеры", "Отметьте Preloader и найдите точную модель, код платы и сборку. «Файл» открывает свой .bin или .img. XFlash получит только таблицу DRAM для инициализации памяти. Снятие флажка сбросит выбор."),
+         ("Выберите задачу", "Для первого подключения начните с чтения сведений или таблицы разделов. Выберите папку с достаточным запасом свободного места."),
+         ("Проверьте результат", "Дождитесь итогового сообщения. При ошибке сохраните журнал и проверьте кабель, режим телефона и совместимость штатного DA."),
+         "Для набора образов со Scatter перейдите в SP Flash Tool через Ctrl+3."),
+     1: (("Проверьте режим", "Сопоставьте модель, режим Fastboot или fastbootd и активный слот. При нескольких подключениях отключите лишние устройства."),
+-        ("Загрузчик", "Откройте «Загрузчик». Во вкладке «Слоты и разделы» можно сравнить размер образа с разделом. Состояние OEM считывается с телефона, у некоторых моделей оно недоступно."),
++        ("Загрузчик", "Откройте «Загрузчик» для проверки состояния и разрешения OEM. Во вкладке «Слоты и разделы» можно сравнить размер образа с разделом. Для быстрого перехода нажмите Ctrl+K и введите «Fastboot Unlock» или «Fastboot Lock»."),
+         ("Unlock и Lock", "Сохраните данные. Обе операции могут стереть телефон. Блокируйте только с оригинальной неизменённой прошивкой для своей модели. Следуйте указаниям производителя и сообщениям на экране телефона."),
+         ("Выберите образ или сценарий", "Проверьте имя целевого раздела и совместимость образа. Для поддерживаемых сценариев Xiaomi программа сначала составляет план."),
+         ("Сверьте план", "Перед подтверждением проверьте список операций, особенно очистку данных. Если есть неизвестная команда, остановитесь и проверьте источник прошивки."),
+--- a/pro3/shell.py
++++ b/pro3/shell.py
+@@ -41,7 +41,9 @@
+             for i in (4, 0, 1, 2, 3, 5, 6, 7, 8)
+         ]
+         self.actions += [
+-            ("Загрузчик · Unlock и Lock", "lock", "", "разблокировка анлок блокировка bootloader fastboot слоты разделы oem", lambda: owner.open_bootloader()),
++            ("Fastboot · Загрузчик и слоты", "shield", "", "bootloader разделы oem статус", lambda: owner.open_bootloader()),
++            ("Fastboot · Блокировка загрузчика", "lock", "", "bootloader lock relock заблокировать", lambda: owner.open_bootloader("lock")),
++            ("Fastboot · Разблокировка загрузчика", "unlock", "", "bootloader unlock анлок разблокировать", lambda: owner.open_bootloader("unlock")),
+             ("Драйвер BROM", "usb", "", "MediaTek PreLoader DA VCOM Windows USB порт установка драйверы", lambda: owner.open_brom()),
+             ("Агенты DA · Выбрать модель", "chip", "", "MediaTek SPFT DA Auth каталог чип процессор автоопределение автоподбор", lambda: owner.open_agents()),
+             ("Команды ADB", "console", "", "терминал adb консоль ввод быстрые перезагрузка shell", lambda: owner.open_adb(1)),
+@@ -78,9 +80,11 @@
+ 
+     def search(self, text):
+         self.list.clear()
++        query = text.casefold().replace("ё", "е").split()
+         for i, (name, symbol, key, words, _) in enumerate(self.actions):
+             lower = (name + " " + key + " " + words).casefold().replace("ё", "е")
+-            if all(word in lower for word in text.casefold().replace("ё", "е").split()):
++            # "lock" and "блокировка" are also substrings of the opposite actions.
++            if all(word in lower.split() if word in ("lock", "блокировка") else word in lower for word in query):
+                 item = QListWidgetItem(icon(symbol, ACCENT), "  " + name + ("      ·      " + key if key else ""))
+                 item.setData(Qt.ItemDataRole.UserRole, i)
+                 item.setSizeHint(QSize(0, 38))
+--- a/tests/test_gx_13_ui.py
++++ b/tests/test_gx_13_ui.py
+@@ -11,8 +11,10 @@
+ 
+ import mtk_pro_tool as ui
+ from pro_ui import setup_theme
+-from pro3 import bootloader, brom, graphics
++from pro3 import brom, graphics
++from pro3.device_ui import options
+ from pro3.records import Journal
++from pro3.shell import Palette
+ from test_gx_bootloader import Phone
+ 
+ 
+@@ -210,30 +212,73 @@
+             self.assertIn("более подходящий драйвер", dlg.status.text())
+             self.assertIn("warn", str(self.journal.items))
+ 
+-    def test_all_three_mtk_entries_go_to_fastboot_not_nv(self):
++    def test_mtk_operations_keep_the_mtk_transport_and_driver_checks(self):
++        w = self.w
++        modes = ["layout", "read", "write", "erase", "dump", "reboot"]
++        self.assertEqual([w.combo_op.itemData(i) for i in range(w.combo_op.count())], modes)
++        for ready in (False, True):
++            w.status_flags["usbdk"] = ready
++            w.update_start_button_state()
++            for index, mode in enumerate(modes):
++                with self.subTest(mode=mode, usbdk=ready):
++                    w.combo_op.setCurrentIndex(index)
++                    self.assertEqual(options(w)[0], mode)
++                    self.assertEqual(w.btn_run.isEnabled(), ready)
++                    for element in (w.mtk_agents, w.nv_box, w.txt_log, w.btn_brom):
++                        self.assertTrue(element.isVisible())
++                    for element in (w.lbl_port_text, w.edit_preview, w.operation_hint, w.readiness):
++                        self.assertNotIn("Fastboot", element.text())
++        w.fb_page.check_device.assert_not_called()
++
++    def test_mtk_selection_uses_action_id_after_reordering(self):
++        w = self.w
++        w.combo_op.setCurrentIndex(-1)
++        self.assertFalse(w.btn_run.isEnabled())
++        self.assertFalse(w.edit_preview.text())
++        w.combo_op.insertItem(0, "Перезагрузить устройство", "reboot")
++        w.combo_op.setCurrentIndex(0)
++        self.assertIn("Перезагрузить", w.btn_run.text())
++        self.assertIn("Перезагрузка", w.edit_preview.text())
++        with patch.object(w.service, "_launch", side_effect=lambda spec: w.service.end(True, "test")) as launch:
++            w.btn_run.click()
++            self.idle(w.service)
++            spec = launch.call_args.args[0]
++            self.assertEqual((spec["action"], spec["op"], spec["keys"]), ("service", "reboot", []))
++        w.fb_page.check_device.assert_not_called()
++
++    def open_from_palette(self, query):
++        menu = Palette(self.w)
++        self.addCleanup(menu.deleteLater)
++        menu.edit.setText(query)
++        self.assertEqual(menu.list.count(), 1)
++        self.assertIn("Fastboot", menu.list.currentItem().text())
++        menu.choose()
++        menu.action()
++        self.assertEqual(self.w.stacked_widget.currentIndex(), 1)
++        dlg = self.w.device_dialog
++        self.idle(dlg)
++        return dlg
++
++    def test_fastboot_shortcuts_only_probe_in_the_fastboot_tab(self):
+         w = self.w
+         w.status_flags["usbdk"] = False
+-        for index, mode in ((6, "unlock"), (7, "lock"), (8, "info")):
+-            w.combo_op.setCurrentIndex(index)
+-            self.assertEqual(w.combo_op.currentData(), mode)
+-            self.assertIn("Fastboot", w.lbl_port_text.text())
+-            self.assertFalse(w.flags_box.isVisible() or w.nv_box.isVisible())
+-            self.assertIn("Fastboot", w.edit_preview.text())
+-            self.assertTrue(w.btn_run.isEnabled())
+-            with patch.object(w.service, "_launch") as usb, patch.object(w, "open_bootloader") as opener:
+-                w.btn_run.click()
+-                opener.assert_called_once_with(mode)
+-                usb.assert_not_called()
+-        w.combo_op.setCurrentIndex(0)
+-        self.assertFalse(w.btn_run.isEnabled())
+-        self.assertTrue(w.flags_box.isVisible() and w.nv_box.isVisible())
++        w.update_start_button_state()
++        with patch.object(w.service, "_launch") as usb:
++            for query, mode in (("fastboot unlock", "unlock"), ("fastboot lock", "lock"), ("fastboot слоты", "info"),
++                                ("блокировка", "lock"), ("разблокировка", "unlock")):
++                with self.subTest(query=query):
++                    w.switch_mode(0)
++                    dlg = self.open_from_palette(query)
++                    self.assertEqual(dlg.mode, mode)
++                    self.assertIsNotNone(dlg.snapshot)
++                    self.assertFalse(dlg.operation or self.phone.sends)
++                    dlg.reject()
++            usb.assert_not_called()
++        w.fb_page.check_device.assert_not_called()
+ 
+     def test_explicit_unlock_ui_double_click_has_one_confirmation_and_result(self):
+         w = self.w
+-        w.combo_op.setCurrentIndex(6)
+-        w.btn_run.click()
+-        dlg = w.device_dialog
+-        self.idle(dlg)
++        dlg = self.open_from_palette("fastboot unlock")
+         self.assertFalse(w.available())
+         self.assertTrue(dlg.unlock_btn.isEnabled())
+         self.assertFalse(dlg.lock_btn.isEnabled())

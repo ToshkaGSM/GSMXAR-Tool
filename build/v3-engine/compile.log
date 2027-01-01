@@ -1,0 +1,26 @@
+-- Configuring done (0.0s)
+-- Generating done (0.2s)
+-- Build files have been written to: C:/mtkclient-2.1.4.1/build/v3-engine/out
+Версия MSBuild 17.14.60+43b635718 для .NET Framework
+
+  Checking File Globs
+  Проверка источников на наличие зависимостей модуля…
+  pac-check.vcxproj -> C:\mtkclient-2.1.4.1\build\v3-engine\out\Release\pac-check.dll
+Версия MSBuild 17.14.60+43b635718 для .NET Framework
+
+  Checking File Globs
+  Проверка источников на наличие зависимостей модуля…
+  transport_msvc.cc
+  Компиляция…
+  transport_msvc.cc
+C:\mtkclient-2.1.4.1\build\v3-engine\out\transport_msvc.cc(165,48): warning C4815: connection: массив нулевого размера в объекте стека не сможет иметь элементы (если объект не является инициализированным агрегатом) [C:\mtkclient-2.1.4.1\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\mtkclient-2.1.4.1\build\v3-engine\out\transport_msvc.cc(333,12): warning C4996: 'swscanf': This function or variable may be unsafe. Consider using swscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details. [C:\mtkclient-2.1.4.1\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+C:\mtkclient-2.1.4.1\build\v3-engine\out\transport_msvc.cc(334,12): warning C4996: 'swscanf': This function or variable may be unsafe. Consider using swscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details. [C:\mtkclient-2.1.4.1\build\v3-engine\out\uniflash\uniflash_core.vcxproj]
+  uniflash_core.vcxproj -> C:\mtkclient-2.1.4.1\build\v3-engine\out\uniflash\Release\uniflash_core.lib
+  Проверка источников на наличие зависимостей модуля…
+  sprd_stock.cpp
+  Компиляция…
+  sprd_stock.cpp
+  sprd-stock.vcxproj -> C:\mtkclient-2.1.4.1\build\v3-engine\out\Release\sprd-stock.exe
+
+@SPRD ENGINE stock-2 UniFlash-Core 1c2f23e
