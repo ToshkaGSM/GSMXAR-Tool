@@ -1,0 +1,147 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\mtkclient-2.1.4.1\build\gx-r111-src\build\v3-engine\src\src\platform.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\mtkclient-2.1.4.1\build\gx-r111-src\build\v3-engine\src\src\checksum.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\mtkclient-2.1.4.1\build\gx-r111-src\build\v3-engine\src\src\sha256.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\mtkclient-2.1.4.1\build\gx-r111-src\build\v3-engine\src\src\log.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\mtkclient-2.1.4.1\build\gx-r111-src\build\v3-engine\src\src\protocol\bsl.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\mtkclient-2.1.4.1\build\gx-r111-src\build\v3-engine\src\src\protocol\session.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\mtkclient-2.1.4.1\build\gx-r111-src\build\v3-engine\src\src\protocol\pctool.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\mtkclient-2.1.4.1\build\gx-r111-src\build\v3-engine\src\src\protocol\ram_frame.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\mtkclient-2.1.4.1\build\gx-r111-src\build\v3-engine\src\src\device\sprd_device.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\mtkclient-2.1.4.1\build\gx-r111-src\build\v3-engine\src\src\device\package_commands.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\mtkclient-2.1.4.1\build\gx-r111-src\build\v3-engine\src\src\device\raw_recovery.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\mtkclient-2.1.4.1\build\gx-r111-src\build\v3-engine\src\src\session\pac_parser.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\mtkclient-2.1.4.1\build\gx-r111-src\build\v3-engine\src\src\session\pac_archive.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\mtkclient-2.1.4.1\build\gx-r111-src\build\v3-engine\src\src\session\pac_table.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\mtkclient-2.1.4.1\build\gx-r111-src\build\v3-engine\src\src\session\pac_layout.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\mtkclient-2.1.4.1\build\gx-r111-src\build\v3-engine\src\src\layout\partition_table.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\mtkclient-2.1.4.1\build\gx-r111-src\build\v3-engine\src\src\session\boot_message.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\mtkclient-2.1.4.1\build\gx-r111-src\build\v3-engine\src\src\session\boot_image.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\mtkclient-2.1.4.1\build\gx-r111-src\build\v3-engine\src\src\session\signed_image.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\mtkclient-2.1.4.1\build\gx-r111-src\build\v3-engine\src\src\session\packed_image.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\mtkclient-2.1.4.1\build\gx-r111-src\build\v3-engine\src\src\session\raw_image_contract.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\mtkclient-2.1.4.1\build\gx-r111-src\build\v3-engine\src\src\session\readback.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\mtkclient-2.1.4.1\build\gx-r111-src\build\v3-engine\src\src\session\pac_image_contract.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\mtkclient-2.1.4.1\build\gx-r111-src\build\v3-engine\src\src\session\sparse.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\mtkclient-2.1.4.1\build\gx-r111-src\build\v3-engine\src\src\session\image.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\mtkclient-2.1.4.1\build\gx-r111-src\build\v3-engine\src\src\session\decrypt.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\mtkclient-2.1.4.1\build\gx-r111-src\build\v3-engine\src\src\session\output.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\mtkclient-2.1.4.1\build\gx-r111-src\build\v3-engine\src\src\session\operations.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\mtkclient-2.1.4.1\build\gx-r111-src\build\v3-engine\src\src\session\pac_execution.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\mtkclient-2.1.4.1\build\gx-r111-src\build\v3-engine\src\src\session\pac_config.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\mtkclient-2.1.4.1\build\gx-r111-src\build\v3-engine\src\src\session\authentication.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\mtkclient-2.1.4.1\build\gx-r111-src\build\v3-engine\src\src\session\connection.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\mtkclient-2.1.4.1\build\gx-r111-src\build\v3-engine\src\src\layout\disk_layout.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\mtkclient-2.1.4.1\build\gx-r111-src\build\v3-engine\src\src\session\miscdata.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\mtkclient-2.1.4.1\build\gx-r111-src\build\v3-engine\src\src\session\nv_image.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\mtkclient-2.1.4.1\build\gx-r111-src\build\v3-engine\src\src\session\nv_restore.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\mtkclient-2.1.4.1\build\gx-r111-src\build\v3-engine\src\src\session\physical_access.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\mtkclient-2.1.4.1\build\gx-r111-src\build\v3-engine\src\src\session\rename_write.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\mtkclient-2.1.4.1\build\gx-r111-src\build\v3-engine\src\src\session\raw_backup.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\mtkclient-2.1.4.1\build\gx-r111-src\build\v3-engine\src\src\session\backup_bundle.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\mtkclient-2.1.4.1\build\gx-r111-src\build\v3-engine\src\src\session\restore_manifest.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\mtkclient-2.1.4.1\build\gx-r111-src\build\v3-engine\src\src\session\raw_directory_restore.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\mtkclient-2.1.4.1\build\gx-r111-src\build\v3-engine\out\transport_msvc.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\mtkclient-2.1.4.1\build\gx-r111-src\build\v3-engine\src\src\transport\windows_transport.cc">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\mtkclient-2.1.4.1\build\gx-r111-src\build\v3-engine\src\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{06820D9D-8CCE-35EA-9874-CD3DA4A82A85}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

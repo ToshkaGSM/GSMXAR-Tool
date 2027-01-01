@@ -1,0 +1,1280 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/share/cmake-4.2/Modules/CMakeDetermineSystem.cmake:212 (message)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      The system is: Windows - 10.0.26100 - AMD64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:462 (find_file)"
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/share/cmake-4.2/Modules/"
+    found: "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/share/cmake-4.2/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell"
+        - "C:\\Users\\ToshkaGenne\\.codex\\tmp\\arg0-windows\\codex-arg0UlWRS6"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\libheif\\libheif\\bin"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\jxrlib\\jxrlib\\bin"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\poppler\\Library\\bin"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\tectonic"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\bin\\override"
+        - "C:\\Program Files\\Python313\\Scripts\\"
+        - "C:\\Program Files\\Python313\\"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Intel\\WiFi\\bin\\"
+        - "C:\\Program Files\\Common Files\\Intel\\WirelessCommon\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\RuDesktop\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell"
+        - "C:\\Users\\ToshkaGenne\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\ToshkaGenne\\.dotnet\\tools"
+        - "C:\\Users\\ToshkaGenne\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\bin\\fallback"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\node\\bin"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\git\\cmd"
+        - "C:\\Program Files\\WindowsApps\\OpenAI.Codex_26.1218.14179.0_x64__2p2nqsd0c76g0\\app\\resources"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/share/cmake-4.2/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      ╨Т╨╡╤А╤Б╨╕╤П MSBuild 17.14.60+43b635718 ╨┤╨╗╤П .NET Framework
+      ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 01.01.2027 18:53:50.
+      
+      ╨Я╤А╨╛╨╡╨║╤В "C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\4.2.3\\CompilerIdCXX\\CompilerIdCXX.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+      PrepareForBuild:
+        ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "Debug\\".
+        ╨б╤В╤А╤Г╨║╤В╤Г╤А╨╕╤А╨╛╨▓╨░╨╜╨╜╤Л╨╣ ╨▓╤Л╨▓╨╛╨┤ ╨▓╨║╨╗╤О╤З╨╡╨╜. ╨д╨╛╤А╨╝╨░╤В╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╨┤╨╕╨░╨│╨╜╨╛╤Б╤В╨╕╨║╨╕ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А╨░ ╨▒╤Г╨┤╨╡╤В ╨╛╤В╤А╨░╨╢╨░╤В╤М ╨╕╨╡╤А╨░╤А╤Е╨╕╤О ╨╛╤И╨╕╨▒╨╛╨║. ╨Я╨╛╨┤╤А╨╛╨▒╨╜╨╡╨╡ ╤Б╨╝. https://aka.ms/cpp/structured-output.
+        ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "Debug\\CompilerIdCXX.tlog\\".
+      InitializeBuildStatus:
+        ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
+        ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild".
+      ClCompile:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Professional\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc143.pdb" /external:W0 /Gd /TP /FC /errorReport:queue CMakeCXXCompilerId.cpp
+        CMakeCXXCompilerId.cpp
+      Link:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Professional\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdCXX.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdCXX.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdCXX.lib" /MACHINE:X64 Debug\\CMakeCXXCompilerId.obj
+        CompilerIdCXX.vcxproj -> C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\4.2.3\\CompilerIdCXX\\CompilerIdCXX.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_CXX_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_CXX_COMPILER=C:\\Program Files\\Microsoft Visual Studio\\2022\\Professional\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        ╨д╨░╨╣╨╗ "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+        ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "Debug\\CompilerIdCXX.tlog\\CompilerIdCXX.lastbuildstate".
+      ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\4.2.3\\CompilerIdCXX\\CompilerIdCXX.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+      
+      ╨б╨▒╨╛╤А╨║╨░ ╤Г╤Б╨┐╨╡╤И╨╜╨╛ ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░.
+          ╨Я╤А╨╡╨┤╤Г╨┐╤А╨╡╨╢╨┤╨╡╨╜╨╕╨╣: 0
+          ╨Ю╤И╨╕╨▒╨╛╨║: 0
+      
+      ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:00.64
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.exe"
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.vcxproj"
+      
+      The CXX compiler identification is MSVC, found in:
+        C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/out/CMakeFiles/4.2.3/CompilerIdCXX/CompilerIdCXX.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:103 (__resolve_linker_path)"
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell/"
+      - "C:/Users/ToshkaGenne/.codex/tmp/arg0-windows/codex-arg0UlWRS6/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/libheif/libheif/bin/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/jxrlib/jxrlib/bin/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/poppler/Library/bin/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/tectonic/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/"
+      - "C:/Program Files/Python313/Scripts/"
+      - "C:/Program Files/Python313/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/Intel/WiFi/bin/"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/RuDesktop/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Users/ToshkaGenne/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/ToshkaGenne/.dotnet/tools/"
+      - "C:/Users/ToshkaGenne/AppData/Local/Programs/Ollama/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/fallback/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/git/cmd/"
+      - "C:/Program Files/WindowsApps/OpenAI.Codex_26.1218.14179.0_x64__2p2nqsd0c76g0/app/resources/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/link.com"
+    found: "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/link.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell"
+        - "C:\\Users\\ToshkaGenne\\.codex\\tmp\\arg0-windows\\codex-arg0UlWRS6"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\libheif\\libheif\\bin"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\jxrlib\\jxrlib\\bin"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\poppler\\Library\\bin"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\tectonic"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\bin\\override"
+        - "C:\\Program Files\\Python313\\Scripts\\"
+        - "C:\\Program Files\\Python313\\"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Intel\\WiFi\\bin\\"
+        - "C:\\Program Files\\Common Files\\Intel\\WirelessCommon\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\RuDesktop\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell"
+        - "C:\\Users\\ToshkaGenne\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\ToshkaGenne\\.dotnet\\tools"
+        - "C:\\Users\\ToshkaGenne\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\bin\\fallback"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\node\\bin"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\git\\cmd"
+        - "C:\\Program Files\\WindowsApps\\OpenAI.Codex_26.1218.14179.0_x64__2p2nqsd0c76g0\\app\\resources"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:104 (__resolve_linker_path)"
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell/"
+      - "C:/Users/ToshkaGenne/.codex/tmp/arg0-windows/codex-arg0UlWRS6/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/libheif/libheif/bin/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/jxrlib/jxrlib/bin/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/poppler/Library/bin/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/tectonic/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/"
+      - "C:/Program Files/Python313/Scripts/"
+      - "C:/Program Files/Python313/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/Intel/WiFi/bin/"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/RuDesktop/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Users/ToshkaGenne/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/ToshkaGenne/.dotnet/tools/"
+      - "C:/Users/ToshkaGenne/AppData/Local/Programs/Ollama/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/fallback/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/git/cmd/"
+      - "C:/Program Files/WindowsApps/OpenAI.Codex_26.1218.14179.0_x64__2p2nqsd0c76g0/app/resources/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lld-link.com"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lld-link.exe"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lld-link"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell/lld-link.com"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell/lld-link.exe"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell/lld-link"
+      - "C:/Users/ToshkaGenne/.codex/tmp/arg0-windows/codex-arg0UlWRS6/lld-link.com"
+      - "C:/Users/ToshkaGenne/.codex/tmp/arg0-windows/codex-arg0UlWRS6/lld-link.exe"
+      - "C:/Users/ToshkaGenne/.codex/tmp/arg0-windows/codex-arg0UlWRS6/lld-link"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/libheif/libheif/bin/lld-link.com"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/libheif/libheif/bin/lld-link.exe"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/libheif/libheif/bin/lld-link"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/jxrlib/jxrlib/bin/lld-link.com"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/jxrlib/jxrlib/bin/lld-link.exe"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/jxrlib/jxrlib/bin/lld-link"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/poppler/Library/bin/lld-link.com"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/poppler/Library/bin/lld-link.exe"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/poppler/Library/bin/lld-link"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/tectonic/lld-link.com"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/tectonic/lld-link.exe"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/tectonic/lld-link"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/lld-link.com"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/lld-link.exe"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/lld-link"
+      - "C:/Program Files/Python313/Scripts/lld-link.com"
+      - "C:/Program Files/Python313/Scripts/lld-link.exe"
+      - "C:/Program Files/Python313/Scripts/lld-link"
+      - "C:/Program Files/Python313/lld-link.com"
+      - "C:/Program Files/Python313/lld-link.exe"
+      - "C:/Program Files/Python313/lld-link"
+      - "C:/Windows/System32/lld-link.com"
+      - "C:/Windows/System32/lld-link.exe"
+      - "C:/Windows/System32/lld-link"
+      - "C:/Windows/lld-link.com"
+      - "C:/Windows/lld-link.exe"
+      - "C:/Windows/lld-link"
+      - "C:/Windows/System32/wbem/lld-link.com"
+      - "C:/Windows/System32/wbem/lld-link.exe"
+      - "C:/Windows/System32/wbem/lld-link"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link"
+      - "C:/Windows/System32/OpenSSH/lld-link.com"
+      - "C:/Windows/System32/OpenSSH/lld-link.exe"
+      - "C:/Windows/System32/OpenSSH/lld-link"
+      - "C:/Program Files/Intel/WiFi/bin/lld-link.com"
+      - "C:/Program Files/Intel/WiFi/bin/lld-link.exe"
+      - "C:/Program Files/Intel/WiFi/bin/lld-link"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/lld-link.com"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/lld-link.exe"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/lld-link"
+      - "C:/Program Files/dotnet/lld-link.com"
+      - "C:/Program Files/dotnet/lld-link.exe"
+      - "C:/Program Files/dotnet/lld-link"
+      - "C:/Program Files/RuDesktop/lld-link.com"
+      - "C:/Program Files/RuDesktop/lld-link.exe"
+      - "C:/Program Files/RuDesktop/lld-link"
+      - "C:/Program Files/Git/cmd/lld-link.com"
+      - "C:/Program Files/Git/cmd/lld-link.exe"
+      - "C:/Program Files/Git/cmd/lld-link"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link"
+      - "C:/Users/ToshkaGenne/AppData/Local/Microsoft/WindowsApps/lld-link.com"
+      - "C:/Users/ToshkaGenne/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
+      - "C:/Users/ToshkaGenne/AppData/Local/Microsoft/WindowsApps/lld-link"
+      - "C:/Users/ToshkaGenne/.dotnet/tools/lld-link.com"
+      - "C:/Users/ToshkaGenne/.dotnet/tools/lld-link.exe"
+      - "C:/Users/ToshkaGenne/.dotnet/tools/lld-link"
+      - "C:/Users/ToshkaGenne/AppData/Local/Programs/Ollama/lld-link.com"
+      - "C:/Users/ToshkaGenne/AppData/Local/Programs/Ollama/lld-link.exe"
+      - "C:/Users/ToshkaGenne/AppData/Local/Programs/Ollama/lld-link"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/fallback/lld-link.com"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/fallback/lld-link.exe"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/fallback/lld-link"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/lld-link.com"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/lld-link.exe"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/lld-link"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/git/cmd/lld-link.com"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/git/cmd/lld-link.exe"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/git/cmd/lld-link"
+      - "C:/Program Files/WindowsApps/OpenAI.Codex_26.1218.14179.0_x64__2p2nqsd0c76g0/app/resources/lld-link.com"
+      - "C:/Program Files/WindowsApps/OpenAI.Codex_26.1218.14179.0_x64__2p2nqsd0c76g0/app/resources/lld-link.exe"
+      - "C:/Program Files/WindowsApps/OpenAI.Codex_26.1218.14179.0_x64__2p2nqsd0c76g0/app/resources/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell"
+        - "C:\\Users\\ToshkaGenne\\.codex\\tmp\\arg0-windows\\codex-arg0UlWRS6"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\libheif\\libheif\\bin"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\jxrlib\\jxrlib\\bin"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\poppler\\Library\\bin"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\tectonic"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\bin\\override"
+        - "C:\\Program Files\\Python313\\Scripts\\"
+        - "C:\\Program Files\\Python313\\"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Intel\\WiFi\\bin\\"
+        - "C:\\Program Files\\Common Files\\Intel\\WirelessCommon\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\RuDesktop\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell"
+        - "C:\\Users\\ToshkaGenne\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\ToshkaGenne\\.dotnet\\tools"
+        - "C:\\Users\\ToshkaGenne\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\bin\\fallback"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\node\\bin"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\git\\cmd"
+        - "C:\\Program Files\\WindowsApps\\OpenAI.Codex_26.1218.14179.0_x64__2p2nqsd0c76g0\\app\\resources"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell/"
+      - "C:/Users/ToshkaGenne/.codex/tmp/arg0-windows/codex-arg0UlWRS6/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/libheif/libheif/bin/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/jxrlib/jxrlib/bin/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/poppler/Library/bin/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/tectonic/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/"
+      - "C:/Program Files/Python313/Scripts/"
+      - "C:/Program Files/Python313/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/Intel/WiFi/bin/"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/RuDesktop/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Users/ToshkaGenne/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/ToshkaGenne/.dotnet/tools/"
+      - "C:/Users/ToshkaGenne/AppData/Local/Programs/Ollama/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/fallback/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/git/cmd/"
+      - "C:/Program Files/WindowsApps/OpenAI.Codex_26.1218.14179.0_x64__2p2nqsd0c76g0/app/resources/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/link.com"
+    found: "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/link.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell"
+        - "C:\\Users\\ToshkaGenne\\.codex\\tmp\\arg0-windows\\codex-arg0UlWRS6"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\libheif\\libheif\\bin"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\jxrlib\\jxrlib\\bin"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\poppler\\Library\\bin"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\tectonic"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\bin\\override"
+        - "C:\\Program Files\\Python313\\Scripts\\"
+        - "C:\\Program Files\\Python313\\"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Intel\\WiFi\\bin\\"
+        - "C:\\Program Files\\Common Files\\Intel\\WirelessCommon\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\RuDesktop\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell"
+        - "C:\\Users\\ToshkaGenne\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\ToshkaGenne\\.dotnet\\tools"
+        - "C:\\Users\\ToshkaGenne\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\bin\\fallback"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\node\\bin"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\git\\cmd"
+        - "C:\\Program Files\\WindowsApps\\OpenAI.Codex_26.1218.14179.0_x64__2p2nqsd0c76g0\\app\\resources"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_MT"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "mt"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell/"
+      - "C:/Users/ToshkaGenne/.codex/tmp/arg0-windows/codex-arg0UlWRS6/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/libheif/libheif/bin/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/jxrlib/jxrlib/bin/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/poppler/Library/bin/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/tectonic/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/"
+      - "C:/Program Files/Python313/Scripts/"
+      - "C:/Program Files/Python313/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/Intel/WiFi/bin/"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/RuDesktop/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Users/ToshkaGenne/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/ToshkaGenne/.dotnet/tools/"
+      - "C:/Users/ToshkaGenne/AppData/Local/Programs/Ollama/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/fallback/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/git/cmd/"
+      - "C:/Program Files/WindowsApps/OpenAI.Codex_26.1218.14179.0_x64__2p2nqsd0c76g0/app/resources/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/mt.com"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/mt.exe"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/mt"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell/mt.com"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell/mt.exe"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell/mt"
+      - "C:/Users/ToshkaGenne/.codex/tmp/arg0-windows/codex-arg0UlWRS6/mt.com"
+      - "C:/Users/ToshkaGenne/.codex/tmp/arg0-windows/codex-arg0UlWRS6/mt.exe"
+      - "C:/Users/ToshkaGenne/.codex/tmp/arg0-windows/codex-arg0UlWRS6/mt"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/libheif/libheif/bin/mt.com"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/libheif/libheif/bin/mt.exe"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/libheif/libheif/bin/mt"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/jxrlib/jxrlib/bin/mt.com"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/jxrlib/jxrlib/bin/mt.exe"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/jxrlib/jxrlib/bin/mt"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/poppler/Library/bin/mt.com"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/poppler/Library/bin/mt.exe"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/poppler/Library/bin/mt"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/tectonic/mt.com"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/tectonic/mt.exe"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/tectonic/mt"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/mt.com"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/mt.exe"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/mt"
+      - "C:/Program Files/Python313/Scripts/mt.com"
+      - "C:/Program Files/Python313/Scripts/mt.exe"
+      - "C:/Program Files/Python313/Scripts/mt"
+      - "C:/Program Files/Python313/mt.com"
+      - "C:/Program Files/Python313/mt.exe"
+      - "C:/Program Files/Python313/mt"
+      - "C:/Windows/System32/mt.com"
+      - "C:/Windows/System32/mt.exe"
+      - "C:/Windows/System32/mt"
+      - "C:/Windows/mt.com"
+      - "C:/Windows/mt.exe"
+      - "C:/Windows/mt"
+      - "C:/Windows/System32/wbem/mt.com"
+      - "C:/Windows/System32/wbem/mt.exe"
+      - "C:/Windows/System32/wbem/mt"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt"
+      - "C:/Windows/System32/OpenSSH/mt.com"
+      - "C:/Windows/System32/OpenSSH/mt.exe"
+      - "C:/Windows/System32/OpenSSH/mt"
+      - "C:/Program Files/Intel/WiFi/bin/mt.com"
+      - "C:/Program Files/Intel/WiFi/bin/mt.exe"
+      - "C:/Program Files/Intel/WiFi/bin/mt"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/mt.com"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/mt.exe"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/mt"
+      - "C:/Program Files/dotnet/mt.com"
+      - "C:/Program Files/dotnet/mt.exe"
+      - "C:/Program Files/dotnet/mt"
+      - "C:/Program Files/RuDesktop/mt.com"
+      - "C:/Program Files/RuDesktop/mt.exe"
+      - "C:/Program Files/RuDesktop/mt"
+      - "C:/Program Files/Git/cmd/mt.com"
+      - "C:/Program Files/Git/cmd/mt.exe"
+      - "C:/Program Files/Git/cmd/mt"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/mt.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/mt.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/mt"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/mt.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/mt.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/mt"
+      - "C:/Users/ToshkaGenne/AppData/Local/Microsoft/WindowsApps/mt.com"
+      - "C:/Users/ToshkaGenne/AppData/Local/Microsoft/WindowsApps/mt.exe"
+      - "C:/Users/ToshkaGenne/AppData/Local/Microsoft/WindowsApps/mt"
+      - "C:/Users/ToshkaGenne/.dotnet/tools/mt.com"
+      - "C:/Users/ToshkaGenne/.dotnet/tools/mt.exe"
+      - "C:/Users/ToshkaGenne/.dotnet/tools/mt"
+      - "C:/Users/ToshkaGenne/AppData/Local/Programs/Ollama/mt.com"
+      - "C:/Users/ToshkaGenne/AppData/Local/Programs/Ollama/mt.exe"
+      - "C:/Users/ToshkaGenne/AppData/Local/Programs/Ollama/mt"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/fallback/mt.com"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/fallback/mt.exe"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/fallback/mt"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/mt.com"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/mt.exe"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/mt"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/git/cmd/mt.com"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/git/cmd/mt.exe"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/git/cmd/mt"
+      - "C:/Program Files/WindowsApps/OpenAI.Codex_26.1218.14179.0_x64__2p2nqsd0c76g0/app/resources/mt.com"
+      - "C:/Program Files/WindowsApps/OpenAI.Codex_26.1218.14179.0_x64__2p2nqsd0c76g0/app/resources/mt.exe"
+      - "C:/Program Files/WindowsApps/OpenAI.Codex_26.1218.14179.0_x64__2p2nqsd0c76g0/app/resources/mt"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell"
+        - "C:\\Users\\ToshkaGenne\\.codex\\tmp\\arg0-windows\\codex-arg0UlWRS6"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\libheif\\libheif\\bin"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\jxrlib\\jxrlib\\bin"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\poppler\\Library\\bin"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\tectonic"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\bin\\override"
+        - "C:\\Program Files\\Python313\\Scripts\\"
+        - "C:\\Program Files\\Python313\\"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Intel\\WiFi\\bin\\"
+        - "C:\\Program Files\\Common Files\\Intel\\WirelessCommon\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\RuDesktop\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell"
+        - "C:\\Users\\ToshkaGenne\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\ToshkaGenne\\.dotnet\\tools"
+        - "C:\\Users\\ToshkaGenne\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\bin\\fallback"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\node\\bin"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\git\\cmd"
+        - "C:\\Program Files\\WindowsApps\\OpenAI.Codex_26.1218.14179.0_x64__2p2nqsd0c76g0\\app\\resources"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/share/cmake-4.2/Modules/CMakeFindBinUtils.cmake:243 (find_program)"
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/share/cmake-4.2/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lib"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell/"
+      - "C:/Users/ToshkaGenne/.codex/tmp/arg0-windows/codex-arg0UlWRS6/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/libheif/libheif/bin/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/jxrlib/jxrlib/bin/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/poppler/Library/bin/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/tectonic/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/"
+      - "C:/Program Files/Python313/Scripts/"
+      - "C:/Program Files/Python313/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/Intel/WiFi/bin/"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/RuDesktop/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Users/ToshkaGenne/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/ToshkaGenne/.dotnet/tools/"
+      - "C:/Users/ToshkaGenne/AppData/Local/Programs/Ollama/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/fallback/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/git/cmd/"
+      - "C:/Program Files/WindowsApps/OpenAI.Codex_26.1218.14179.0_x64__2p2nqsd0c76g0/app/resources/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lib.com"
+    found: "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lib.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell"
+        - "C:\\Users\\ToshkaGenne\\.codex\\tmp\\arg0-windows\\codex-arg0UlWRS6"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\libheif\\libheif\\bin"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\jxrlib\\jxrlib\\bin"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\poppler\\Library\\bin"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\tectonic"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\bin\\override"
+        - "C:\\Program Files\\Python313\\Scripts\\"
+        - "C:\\Program Files\\Python313\\"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Intel\\WiFi\\bin\\"
+        - "C:\\Program Files\\Common Files\\Intel\\WirelessCommon\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\RuDesktop\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell"
+        - "C:\\Users\\ToshkaGenne\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\ToshkaGenne\\.dotnet\\tools"
+        - "C:\\Users\\ToshkaGenne\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\bin\\fallback"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\node\\bin"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\git\\cmd"
+        - "C:\\Program Files\\WindowsApps\\OpenAI.Codex_26.1218.14179.0_x64__2p2nqsd0c76g0\\app\\resources"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/share/cmake-4.2/Modules/CMakeDetermineRCCompiler.cmake:40 (find_program)"
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/share/cmake-4.2/Modules/Platform/Windows-MSVC.cmake:580 (enable_language)"
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/share/cmake-4.2/Modules/Platform/Windows-MSVC.cmake:553 (__windows_compiler_msvc_enable_rc)"
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/share/cmake-4.2/Modules/Platform/Windows-MSVC-CXX.cmake:6 (__windows_compiler_msvc)"
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/share/cmake-4.2/Modules/CMakeCXXInformation.cmake:48 (include)"
+      - "CMakeLists.txt:2 (project)"
+    mode: "program"
+    variable: "CMAKE_RC_COMPILER"
+    description: "RC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "rc"
+    candidate_directories:
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell/"
+      - "C:/Users/ToshkaGenne/.codex/tmp/arg0-windows/codex-arg0UlWRS6/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/libheif/libheif/bin/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/jxrlib/jxrlib/bin/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/poppler/Library/bin/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/tectonic/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/"
+      - "C:/Program Files/Python313/Scripts/"
+      - "C:/Program Files/Python313/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/Intel/WiFi/bin/"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/RuDesktop/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "C:/Users/ToshkaGenne/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/ToshkaGenne/.dotnet/tools/"
+      - "C:/Users/ToshkaGenne/AppData/Local/Programs/Ollama/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/fallback/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/git/cmd/"
+      - "C:/Program Files/WindowsApps/OpenAI.Codex_26.1218.14179.0_x64__2p2nqsd0c76g0/app/resources/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/bin/"
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/sbin/"
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/"
+      - "C:/Program Files/MTKClientSprd/bin/"
+      - "C:/Program Files/MTKClientSprd/sbin/"
+      - "C:/Program Files/MTKClientSprd/"
+    searched_directories:
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell/rc.com"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell/rc.exe"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/powershell/rc"
+      - "C:/Users/ToshkaGenne/.codex/tmp/arg0-windows/codex-arg0UlWRS6/rc.com"
+      - "C:/Users/ToshkaGenne/.codex/tmp/arg0-windows/codex-arg0UlWRS6/rc.exe"
+      - "C:/Users/ToshkaGenne/.codex/tmp/arg0-windows/codex-arg0UlWRS6/rc"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/libheif/libheif/bin/rc.com"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/libheif/libheif/bin/rc.exe"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/libheif/libheif/bin/rc"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/jxrlib/jxrlib/bin/rc.com"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/jxrlib/jxrlib/bin/rc.exe"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/jxrlib/jxrlib/bin/rc"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/poppler/Library/bin/rc.com"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/poppler/Library/bin/rc.exe"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/poppler/Library/bin/rc"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/tectonic/rc.com"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/tectonic/rc.exe"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/tectonic/rc"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/rc.com"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/rc.exe"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/rc"
+      - "C:/Program Files/Python313/Scripts/rc.com"
+      - "C:/Program Files/Python313/Scripts/rc.exe"
+      - "C:/Program Files/Python313/Scripts/rc"
+      - "C:/Program Files/Python313/rc.com"
+      - "C:/Program Files/Python313/rc.exe"
+      - "C:/Program Files/Python313/rc"
+      - "C:/Windows/System32/rc.com"
+      - "C:/Windows/System32/rc.exe"
+      - "C:/Windows/System32/rc"
+      - "C:/Windows/rc.com"
+      - "C:/Windows/rc.exe"
+      - "C:/Windows/rc"
+      - "C:/Windows/System32/wbem/rc.com"
+      - "C:/Windows/System32/wbem/rc.exe"
+      - "C:/Windows/System32/wbem/rc"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc"
+      - "C:/Windows/System32/OpenSSH/rc.com"
+      - "C:/Windows/System32/OpenSSH/rc.exe"
+      - "C:/Windows/System32/OpenSSH/rc"
+      - "C:/Program Files/Intel/WiFi/bin/rc.com"
+      - "C:/Program Files/Intel/WiFi/bin/rc.exe"
+      - "C:/Program Files/Intel/WiFi/bin/rc"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/rc.com"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/rc.exe"
+      - "C:/Program Files/Common Files/Intel/WirelessCommon/rc"
+      - "C:/Program Files/dotnet/rc.com"
+      - "C:/Program Files/dotnet/rc.exe"
+      - "C:/Program Files/dotnet/rc"
+      - "C:/Program Files/RuDesktop/rc.com"
+      - "C:/Program Files/RuDesktop/rc.exe"
+      - "C:/Program Files/RuDesktop/rc"
+      - "C:/Program Files/Git/cmd/rc.com"
+      - "C:/Program Files/Git/cmd/rc.exe"
+      - "C:/Program Files/Git/cmd/rc"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/rc.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/rc.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/rc"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/rc.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/rc.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/rc"
+      - "C:/Users/ToshkaGenne/AppData/Local/Microsoft/WindowsApps/rc.com"
+      - "C:/Users/ToshkaGenne/AppData/Local/Microsoft/WindowsApps/rc.exe"
+      - "C:/Users/ToshkaGenne/AppData/Local/Microsoft/WindowsApps/rc"
+      - "C:/Users/ToshkaGenne/.dotnet/tools/rc.com"
+      - "C:/Users/ToshkaGenne/.dotnet/tools/rc.exe"
+      - "C:/Users/ToshkaGenne/.dotnet/tools/rc"
+      - "C:/Users/ToshkaGenne/AppData/Local/Programs/Ollama/rc.com"
+      - "C:/Users/ToshkaGenne/AppData/Local/Programs/Ollama/rc.exe"
+      - "C:/Users/ToshkaGenne/AppData/Local/Programs/Ollama/rc"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/fallback/rc.com"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/fallback/rc.exe"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/fallback/rc"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/rc.com"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/rc.exe"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin/rc"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/git/cmd/rc.com"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/git/cmd/rc.exe"
+      - "C:/Users/ToshkaGenne/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/git/cmd/rc"
+      - "C:/Program Files/WindowsApps/OpenAI.Codex_26.1218.14179.0_x64__2p2nqsd0c76g0/app/resources/rc.com"
+      - "C:/Program Files/WindowsApps/OpenAI.Codex_26.1218.14179.0_x64__2p2nqsd0c76g0/app/resources/rc.exe"
+      - "C:/Program Files/WindowsApps/OpenAI.Codex_26.1218.14179.0_x64__2p2nqsd0c76g0/app/resources/rc"
+      - "C:/Program Files/bin/rc.com"
+      - "C:/Program Files/bin/rc.exe"
+      - "C:/Program Files/bin/rc"
+      - "C:/Program Files/sbin/rc.com"
+      - "C:/Program Files/sbin/rc.exe"
+      - "C:/Program Files/sbin/rc"
+      - "C:/Program Files/rc.com"
+      - "C:/Program Files/rc.exe"
+      - "C:/Program Files/rc"
+      - "C:/Program Files (x86)/bin/rc.com"
+      - "C:/Program Files (x86)/bin/rc.exe"
+      - "C:/Program Files (x86)/bin/rc"
+      - "C:/Program Files (x86)/sbin/rc.com"
+      - "C:/Program Files (x86)/sbin/rc.exe"
+      - "C:/Program Files (x86)/sbin/rc"
+      - "C:/Program Files (x86)/rc.com"
+      - "C:/Program Files (x86)/rc.exe"
+      - "C:/Program Files (x86)/rc"
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/bin/rc.com"
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/bin/rc.exe"
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/bin/rc"
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/sbin/rc.com"
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/sbin/rc.exe"
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/sbin/rc"
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/rc.com"
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/rc.exe"
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/rc"
+      - "C:/Program Files/MTKClientSprd/bin/rc.com"
+      - "C:/Program Files/MTKClientSprd/bin/rc.exe"
+      - "C:/Program Files/MTKClientSprd/bin/rc"
+      - "C:/Program Files/MTKClientSprd/sbin/rc.com"
+      - "C:/Program Files/MTKClientSprd/sbin/rc.exe"
+      - "C:/Program Files/MTKClientSprd/sbin/rc"
+      - "C:/Program Files/MTKClientSprd/rc.com"
+      - "C:/Program Files/MTKClientSprd/rc.exe"
+      - "C:/Program Files/MTKClientSprd/rc"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell"
+        - "C:\\Users\\ToshkaGenne\\.codex\\tmp\\arg0-windows\\codex-arg0UlWRS6"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\libheif\\libheif\\bin"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\jxrlib\\jxrlib\\bin"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\poppler\\Library\\bin"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\tectonic"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\bin\\override"
+        - "C:\\Program Files\\Python313\\Scripts\\"
+        - "C:\\Program Files\\Python313\\"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\Intel\\WiFi\\bin\\"
+        - "C:\\Program Files\\Common Files\\Intel\\WirelessCommon\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\RuDesktop\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\powershell"
+        - "C:\\Users\\ToshkaGenne\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\ToshkaGenne\\.dotnet\\tools"
+        - "C:\\Users\\ToshkaGenne\\AppData\\Local\\Programs\\Ollama"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\bin\\fallback"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\node\\bin"
+        - "C:\\Users\\ToshkaGenne\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\native\\git\\cmd"
+        - "C:\\Program Files\\WindowsApps\\OpenAI.Codex_26.1218.14179.0_x64__2p2nqsd0c76g0\\app\\resources"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files/MTKClientSprd"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data"
+        - "C:/Program Files/MTKClientSprd"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/share/cmake-4.2/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/out/CMakeFiles/CMakeScratch/TryCompile-6xz6at"
+      binary: "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/out/CMakeFiles/CMakeScratch/TryCompile-6xz6at"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/Ob0 /Od /RTC1"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/out/CMakeFiles/CMakeScratch/TryCompile-6xz6at'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Professional/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_770b0.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        ╨Т╨╡╤А╤Б╨╕╤П MSBuild 17.14.60+43b635718 ╨┤╨╗╤П .NET Framework
+        ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 01.01.2027 18:53:51.
+        
+        ╨Я╤А╨╛╨╡╨║╤В "C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-6xz6at\\cmTC_770b0.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+        PrepareForBuild:
+          ╨б╤В╤А╤Г╨║╤В╤Г╤А╨╕╤А╨╛╨▓╨░╨╜╨╜╤Л╨╣ ╨▓╤Л╨▓╨╛╨┤ ╨▓╨║╨╗╤О╤З╨╡╨╜. ╨д╨╛╤А╨╝╨░╤В╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╨┤╨╕╨░╨│╨╜╨╛╤Б╤В╨╕╨║╨╕ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А╨░ ╨▒╤Г╨┤╨╡╤В ╨╛╤В╤А╨░╨╢╨░╤В╤М ╨╕╨╡╤А╨░╤А╤Е╨╕╤О ╨╛╤И╨╕╨▒╨╛╨║. ╨Я╨╛╨┤╤А╨╛╨▒╨╜╨╡╨╡ ╤Б╨╝. https://aka.ms/cpp/structured-output.
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-6xz6at\\Debug\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_770b0.dir\\Debug\\cmTC_770b0.tlog\\".
+        InitializeBuildStatus:
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "cmTC_770b0.dir\\Debug\\cmTC_770b0.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
+          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_770b0.dir\\Debug\\cmTC_770b0.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Professional\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /Fo"cmTC_770b0.dir\\Debug\\\\" /Fd"cmTC_770b0.dir\\Debug\\vc143.pdb" /external:W1 /TP /errorReport:queue "C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\dev\\cmake\\data\\share\\cmake-4.2\\Modules\\CMakeCXXCompilerABI.cpp"
+          ╨Ю╨┐╤В╨╕╨╝╨╕╨╖╨╕╤А╤Г╤О╤Й╨╕╨╣ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А Microsoft (R) C/C++ ╨▓╨╡╤А╤Б╨╕╨╕ 19.44.35230 ╨┤╨╗╤П x64
+          (C) ╨Ъ╨╛╤А╨┐╨╛╤А╨░╤Ж╨╕╤П ╨Ь╨░╨╣╨║╤А╨╛╤Б╨╛╤Д╤В (Microsoft Corporation).  ╨Т╤Б╨╡ ╨┐╤А╨░╨▓╨░ ╨╖╨░╤Й╨╕╤Й╨╡╨╜╤Л.
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /Fo"cmTC_770b0.dir\\Debug\\\\" /Fd"cmTC_770b0.dir\\Debug\\vc143.pdb" /external:W1 /TP /errorReport:queue "C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\dev\\cmake\\data\\share\\cmake-4.2\\Modules\\CMakeCXXCompilerABI.cpp"
+          CMakeCXXCompilerABI.cpp
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Professional\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-6xz6at\\Debug\\cmTC_770b0.exe" /INCREMENTAL /ILK:"cmTC_770b0.dir\\Debug\\cmTC_770b0.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/out/CMakeFiles/CMakeScratch/TryCompile-6xz6at/Debug/cmTC_770b0.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/out/CMakeFiles/CMakeScratch/TryCompile-6xz6at/Debug/cmTC_770b0.lib" /MACHINE:X64  /machine:x64 cmTC_770b0.dir\\Debug\\CMakeCXXCompilerABI.obj
+          cmTC_770b0.vcxproj -> C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-6xz6at\\Debug\\cmTC_770b0.exe
+        FinalizeBuildStatus:
+          ╨д╨░╨╣╨╗ "cmTC_770b0.dir\\Debug\\cmTC_770b0.tlog\\unsuccessfulbuild" ╤Г╨┤╨░╨╗╤П╨╡╤В╤Б╤П.
+          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_770b0.dir\\Debug\\cmTC_770b0.tlog\\cmTC_770b0.lastbuildstate".
+        ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-6xz6at\\cmTC_770b0.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+        
+        ╨б╨▒╨╛╤А╨║╨░ ╤Г╤Б╨┐╨╡╤И╨╜╨╛ ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░.
+            ╨Я╤А╨╡╨┤╤Г╨┐╤А╨╡╨╢╨┤╨╡╨╜╨╕╨╣: 0
+            ╨Ю╤И╨╕╨▒╨╛╨║: 0
+        
+        ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:00.47
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/share/cmake-4.2/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'CXX': C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/share/cmake-4.2/Modules/Internal/CMakeDetermineLinkerId.cmake:38 (message)"
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/share/cmake-4.2/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/share/cmake-4.2/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      Running the CXX compiler's linker: "C:/Program Files/Microsoft Visual Studio/2022/Professional/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.44.35230.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/share/cmake-4.2/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/share/cmake-4.2/Modules/CheckCXXSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/share/cmake-4.2/Modules/FindThreads.cmake:162 (check_cxx_source_compiles)"
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/share/cmake-4.2/Modules/FindThreads.cmake:226 (_threads_check_libc)"
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/src/CMakeLists.txt:18 (find_package)"
+    checks:
+      - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
+    directories:
+      source: "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/out/CMakeFiles/CMakeScratch/TryCompile-er89gb"
+      binary: "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/out/CMakeFiles/CMakeScratch/TryCompile-er89gb"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MSVC_RUNTIME_LIBRARY: "MultiThreaded$<$<CONFIG:Debug>:Debug>"
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/out/CMakeFiles/CMakeScratch/TryCompile-er89gb'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Professional/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_f3da2.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        ╨Т╨╡╤А╤Б╨╕╤П MSBuild 17.14.60+43b635718 ╨┤╨╗╤П .NET Framework
+        ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 01.01.2027 18:53:52.
+        
+        ╨Я╤А╨╛╨╡╨║╤В "C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-er89gb\\cmTC_f3da2.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+        PrepareForBuild:
+          ╨б╤В╤А╤Г╨║╤В╤Г╤А╨╕╤А╨╛╨▓╨░╨╜╨╜╤Л╨╣ ╨▓╤Л╨▓╨╛╨┤ ╨▓╨║╨╗╤О╤З╨╡╨╜. ╨д╨╛╤А╨╝╨░╤В╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╨┤╨╕╨░╨│╨╜╨╛╤Б╤В╨╕╨║╨╕ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А╨░ ╨▒╤Г╨┤╨╡╤В ╨╛╤В╤А╨░╨╢╨░╤В╤М ╨╕╨╡╤А╨░╤А╤Е╨╕╤О ╨╛╤И╨╕╨▒╨╛╨║. ╨Я╨╛╨┤╤А╨╛╨▒╨╜╨╡╨╡ ╤Б╨╝. https://aka.ms/cpp/structured-output.
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-er89gb\\Debug\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_f3da2.dir\\Debug\\cmTC_f3da2.tlog\\".
+        InitializeBuildStatus:
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "cmTC_f3da2.dir\\Debug\\cmTC_f3da2.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
+          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_f3da2.dir\\Debug\\cmTC_f3da2.tlog\\unsuccessfulbuild".
+        ComputeStdModulesCompileInputs:
+          ╨з╤В╨╡╨╜╨╕╨╡ ╤Д╨░╨╣╨╗╨░ ╨╝╨░╨╜╨╕╤Д╨╡╤Б╤В╨░ ╨▒╨╕╨▒╨╗╨╕╨╛╤В╨╡╨║╨╕ "C:\\Program Files\\Microsoft Visual Studio\\2022\\Professional\\VC\\Tools\\MSVC\\14.44.35207\\modules\\modules.json", ╨║╨╛╤В╨╛╤А╤Л╨╣ ╨┐╤А╨╡╨┤╨╛╤Б╤В╨░╨▓╨╗╤П╨╡╤В ╨┤╨░╨╜╨╜╤Л╨╡ ╨┤╨╗╤П ╨▒╨╕╨▒╨╗╨╕╨╛╤В╨╡╨║╨╕ "microsoft/STL".
+          ╨Ф╨╛╨▒╨░╨▓╨╗╨╡╨╜╨╕╨╡ ╨╕╤Б╤В╨╛╤З╨╜╨╕╨║╨░ ╨╝╨╛╨┤╤Г╨╗╤П "C:\\Program Files\\Microsoft Visual Studio\\2022\\Professional\\VC\\Tools\\MSVC\\14.44.35207\\modules\\std.ixx" ╨╕╨╖ ╨▒╨╕╨▒╨╗╨╕╨╛╤В╨╡╨║╨╕ "microsoft/STL" ╨┤╨╗╤П ╤Б╨▒╨╛╤А╨║╨╕ ╤Б ╤Н╤В╨╕╨╝ ╨┐╤А╨╛╨╡╨║╤В╨╛╨╝.
+          ╨Ф╨╛╨▒╨░╨▓╨╗╨╡╨╜╨╕╨╡ ╨╕╤Б╤В╨╛╤З╨╜╨╕╨║╨░ ╨╝╨╛╨┤╤Г╨╗╤П "C:\\Program Files\\Microsoft Visual Studio\\2022\\Professional\\VC\\Tools\\MSVC\\14.44.35207\\modules\\std.compat.ixx" ╨╕╨╖ ╨▒╨╕╨▒╨╗╨╕╨╛╤В╨╡╨║╨╕ "microsoft/STL" ╨┤╨╗╤П ╤Б╨▒╨╛╤А╨║╨╕ ╤Б ╤Н╤В╨╕╨╝ ╨┐╤А╨╛╨╡╨║╤В╨╛╨╝.
+        MakeDirsForCl:
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-er89gb\\cmTC_f3da2.dir\\Debug\\microsoft\\STL".
+        SetModuleDependencies:
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_f3da2.dir\\Debug\\cmTC_f3da2_MD.tlog\\".
+          ╨Я╤А╨╛╨▓╨╡╤А╨║╨░ ╨╕╤Б╤В╨╛╤З╨╜╨╕╨║╨╛╨▓ ╨╜╨░ ╨╜╨░╨╗╨╕╤З╨╕╨╡ ╨╖╨░╨▓╨╕╤Б╨╕╨╝╨╛╤Б╤В╨╡╨╣ ╨╝╨╛╨┤╤Г╨╗╤ПтАж
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Professional\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /FS /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MTd /std:c++latest /ifcOutput "cmTC_f3da2.dir\\Debug\\\\" /scanDependencies "cmTC_f3da2.dir\\Debug\\\\" /Fo"cmTC_f3da2.dir\\Debug\\\\" /Fd"cmTC_f3da2.dir\\Debug\\vc143.pdb" /external:W1 /TP /errorReport:queue "C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-er89gb\\src.cxx"
+          ╨Ю╨┐╤В╨╕╨╝╨╕╨╖╨╕╤А╤Г╤О╤Й╨╕╨╣ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А Microsoft (R) C/C++ ╨▓╨╡╤А╤Б╨╕╨╕ 19.44.35230 ╨┤╨╗╤П x64
+          (C) ╨Ъ╨╛╤А╨┐╨╛╤А╨░╤Ж╨╕╤П ╨Ь╨░╨╣╨║╤А╨╛╤Б╨╛╤Д╤В (Microsoft Corporation).  ╨Т╤Б╨╡ ╨┐╤А╨░╨▓╨░ ╨╖╨░╤Й╨╕╤Й╨╡╨╜╤Л.
+          /std:c++latest ╨┐╤А╨╡╨┤╨╛╤Б╤В╨░╨▓╨╗╤П╨╡╤В╤Б╤П ╨║╨░╨║ ╨┐╤А╨╡╨┤╨▓╨░╤А╨╕╤В╨╡╨╗╤М╨╜╨░╤П ╨▓╨╡╤А╤Б╨╕╤П ╤П╨╖╤Л╨║╨╛╨▓╤Л╤Е ╤Д╤Г╨╜╨║╤Ж╨╕╨╣ ╨╕╨╖ ╨┐╨╛╤Б╨╗╨╡╨┤╨╜╨╡╨│╨╛
+          ╤А╨░╨▒╨╛╤З╨╡╨│╨╛ ╤З╨╡╤А╨╜╨╛╨▓╨╕╨║╨░ C++. ╨Ь╤Л ╨┐╤А╨╕╨▓╨╡╤В╤Б╤В╨▓╤Г╨╡╨╝ ╤Б╨╛╨╛╨▒╤Й╨╡╨╜╨╕╤П ╨╛╨▒ ╨╛╤И╨╕╨▒╨║╨░╤Е ╨╕ ╨┐╤А╨╡╨┤╨╗╨╛╨╢╨╡╨╜╨╕╤П ╨║ ╤Г╨╗╤Г╤З╤И╨╡╨╜╨╕╤О.
+          ╨Ю╨┤╨╜╨░╨║╨╛ ╨╛╨▒╤А╨░╤В╨╕╤В╨╡ ╨▓╨╜╨╕╨╝╨░╨╜╨╕╨╡, ╤З╤В╨╛ ╤Н╤В╨╕ ╤Д╤Г╨╜╨║╤Ж╨╕╨╕ ╨┐╤А╨╡╨┤╨╛╤Б╤В╨░╨▓╨╗╤П╤О╤В╤Б╤П ╨║╨░╨║ ╨╡╤Б╤В╤М, ╨▒╨╡╨╖ ╨┐╨╛╨┤╨┤╨╡╤А╨╢╨║╨╕ ╨╕ ╨╝╨╛╨│╤Г╤В
+          ╨╕╨╖╨╝╨╡╨╜╨╕╤В╤М╤Б╤П ╨╕╨╗╨╕ ╨▒╤Л╤В╤М ╤Г╨┤╨░╨╗╨╡╨╜╤Л ╨┐╨╛ ╨╝╨╡╤А╨╡ ╤А╨░╨╖╨▓╨╕╤В╨╕╤П ╤А╨░╨▒╨╛╤З╨╡╨│╨╛ ╤З╨╡╤А╨╜╨╛╨▓╨╕╨║╨░. ╨Ф╨╛╨┐╨╛╨╗╨╜╨╕╤В╨╡╨╗╤М╨╜╤Л╨╡ ╤Б╨▓╨╡╨┤╨╡╨╜╨╕╤П:
+          https://go.microsoft.com/fwlink/?linkid=2045807.
+          cl /c /Zi /W1 /WX- /diagnostics:column /FS /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MTd /std:c++latest /ifcOutput "cmTC_f3da2.dir\\Debug\\\\" /scanDependencies "cmTC_f3da2.dir\\Debug\\\\" /Fo"cmTC_f3da2.dir\\Debug\\\\" /Fd"cmTC_f3da2.dir\\Debug\\vc143.pdb" /external:W1 /TP /errorReport:queue "C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-er89gb\\src.cxx"
+          src.cxx
+        C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-er89gb\\src.cxx(1,10): fatal  error C1083: тХР╤Е ╤Ф╤Д╤А╤Е╨Д╤С┬а ╤О╨Д╤К╨БтИЪ╨ДтДЦ ╨З╤А╤Й╤Л ╤В╤К╤ЛтЦа╤Ю╤Е╤Н╤И╤Е: pthread.h: No such file or directory, [C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-er89gb\\cmTC_f3da2.vcxproj]
+        C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-er89gb\\src.cxx(1,10): error C1083: ╨Э╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨╛╤В╨║╤А╤Л╤В╤М ╤Д╨░╨╣╨╗ ╨▓╨║╨╗╤О╤З╨╡╨╜╨╕╨╡: pthread.h: No such file or directory, [C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-er89gb\\cmTC_f3da2.vcxproj]
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Professional\\MSBuild\\Microsoft\\VC\\v170\\Microsoft.CppCommon.targets(532,5): warning MSB8074: ╨╜╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨┐╤А╨╛╤З╨╕╤В╨░╤В╤М ╤Д╨░╨╣╨╗ ╨╖╨░╨▓╨╕╤Б╨╕╨╝╨╛╤Б╤В╨╡╨╣ ╨╝╨╛╨┤╤Г╨╗╤П cmTC_f3da2.dir\\Debug\\src.cxx.module.json: ╨Ю╨╢╨╕╨┤╨░╨╡╤В╤Б╤П ╤Н╨╗╨╡╨╝╨╡╨╜╤В "root" ╨╕╨╖ ╨┐╤А╨╛╤Б╤В╤А╨░╨╜╤Б╤В╨▓╨░ ╨╕╨╝╨╡╨╜ "".. ╨Ю╨▒╨╜╨░╤А╤Г╨╢╨╡╨╜ "None" ╤Б ╨╕╨╝╨╡╨╜╨╡╨╝ "", ╨┐╤А╨╛╤Б╤В╤А╨░╨╜╤Б╤В╨▓╨╛ ╨╕╨╝╨╡╨╜ "". . ╨Я╨╛╤А╤П╨┤╨╛╨║ ╤Б╨▒╨╛╤А╨║╨╕ ╨╝╨╛╨╢╨╡╤В ╨▒╤Л╤В╤М ╨╜╨╡╨▓╨╡╤А╨╜╤Л╨╝. [C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-er89gb\\cmTC_f3da2.vcxproj]
+        ClCompile:
+          ╨Ъ╨╛╨╝╨┐╨╕╨╗╤П╤Ж╨╕╤ПтАж
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Professional\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /FS /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MTd /std:c++latest /ifcOutput "cmTC_f3da2.dir\\Debug\\\\" /Fo"cmTC_f3da2.dir\\Debug\\\\" /Fd"cmTC_f3da2.dir\\Debug\\vc143.pdb" /sourceDependencies "cmTC_f3da2.dir\\Debug\\.d.json" /external:W1 /TP /errorReport:queue "C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-er89gb\\src.cxx"
+          ╨Ю╨┐╤В╨╕╨╝╨╕╨╖╨╕╤А╤Г╤О╤Й╨╕╨╣ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А Microsoft (R) C/C++ ╨▓╨╡╤А╤Б╨╕╨╕ 19.44.35230 ╨┤╨╗╤П x64
+          (C) ╨Ъ╨╛╤А╨┐╨╛╤А╨░╤Ж╨╕╤П ╨Ь╨░╨╣╨║╤А╨╛╤Б╨╛╤Д╤В (Microsoft Corporation).  ╨Т╤Б╨╡ ╨┐╤А╨░╨▓╨░ ╨╖╨░╤Й╨╕╤Й╨╡╨╜╤Л.
+          /std:c++latest ╨┐╤А╨╡╨┤╨╛╤Б╤В╨░╨▓╨╗╤П╨╡╤В╤Б╤П ╨║╨░╨║ ╨┐╤А╨╡╨┤╨▓╨░╤А╨╕╤В╨╡╨╗╤М╨╜╨░╤П ╨▓╨╡╤А╤Б╨╕╤П ╤П╨╖╤Л╨║╨╛╨▓╤Л╤Е ╤Д╤Г╨╜╨║╤Ж╨╕╨╣ ╨╕╨╖ ╨┐╨╛╤Б╨╗╨╡╨┤╨╜╨╡╨│╨╛
+          ╤А╨░╨▒╨╛╤З╨╡╨│╨╛ ╤З╨╡╤А╨╜╨╛╨▓╨╕╨║╨░ C++. ╨Ь╤Л ╨┐╤А╨╕╨▓╨╡╤В╤Б╤В╨▓╤Г╨╡╨╝ ╤Б╨╛╨╛╨▒╤Й╨╡╨╜╨╕╤П ╨╛╨▒ ╨╛╤И╨╕╨▒╨║╨░╤Е ╨╕ ╨┐╤А╨╡╨┤╨╗╨╛╨╢╨╡╨╜╨╕╤П ╨║ ╤Г╨╗╤Г╤З╤И╨╡╨╜╨╕╤О.
+          ╨Ю╨┤╨╜╨░╨║╨╛ ╨╛╨▒╤А╨░╤В╨╕╤В╨╡ ╨▓╨╜╨╕╨╝╨░╨╜╨╕╨╡, ╤З╤В╨╛ ╤Н╤В╨╕ ╤Д╤Г╨╜╨║╤Ж╨╕╨╕ ╨┐╤А╨╡╨┤╨╛╤Б╤В╨░╨▓╨╗╤П╤О╤В╤Б╤П ╨║╨░╨║ ╨╡╤Б╤В╤М, ╨▒╨╡╨╖ ╨┐╨╛╨┤╨┤╨╡╤А╨╢╨║╨╕ ╨╕ ╨╝╨╛╨│╤Г╤В
+          ╨╕╨╖╨╝╨╡╨╜╨╕╤В╤М╤Б╤П ╨╕╨╗╨╕ ╨▒╤Л╤В╤М ╤Г╨┤╨░╨╗╨╡╨╜╤Л ╨┐╨╛ ╨╝╨╡╤А╨╡ ╤А╨░╨╖╨▓╨╕╤В╨╕╤П ╤А╨░╨▒╨╛╤З╨╡╨│╨╛ ╤З╨╡╤А╨╜╨╛╨▓╨╕╨║╨░. ╨Ф╨╛╨┐╨╛╨╗╨╜╨╕╤В╨╡╨╗╤М╨╜╤Л╨╡ ╤Б╨▓╨╡╨┤╨╡╨╜╨╕╤П:
+          https://go.microsoft.com/fwlink/?linkid=2045807.
+          cl /c /Zi /W1 /WX- /diagnostics:column /FS /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MTd /std:c++latest /ifcOutput "cmTC_f3da2.dir\\Debug\\\\" /Fo"cmTC_f3da2.dir\\Debug\\\\" /Fd"cmTC_f3da2.dir\\Debug\\vc143.pdb" /sourceDependencies "cmTC_f3da2.dir\\Debug\\.d.json" /external:W1 /TP /errorReport:queue "C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-er89gb\\src.cxx"
+          src.cxx
+        C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-er89gb\\src.cxx(1,10): error C1083: ╨Э╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨╛╤В╨║╤А╤Л╤В╤М ╤Д╨░╨╣╨╗ ╨▓╨║╨╗╤О╤З╨╡╨╜╨╕╨╡: pthread.h: No such file or directory, [C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-er89gb\\cmTC_f3da2.vcxproj]
+        ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-er89gb\\cmTC_f3da2.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) ╤Б ╨╛╤И╨╕╨▒╨║╨╛╨╣.
+        
+        ╨Ю╤И╨╕╨▒╨║╨░ ╤Б╨▒╨╛╤А╨║╨╕.
+        
+        "C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-er89gb\\cmTC_f3da2.vcxproj" (╤Ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) (1) ->
+        (╨ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В SetModuleDependencies) -> 
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Professional\\MSBuild\\Microsoft\\VC\\v170\\Microsoft.CppCommon.targets(532,5): warning MSB8074: ╨╜╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨┐╤А╨╛╤З╨╕╤В╨░╤В╤М ╤Д╨░╨╣╨╗ ╨╖╨░╨▓╨╕╤Б╨╕╨╝╨╛╤Б╤В╨╡╨╣ ╨╝╨╛╨┤╤Г╨╗╤П cmTC_f3da2.dir\\Debug\\src.cxx.module.json: ╨Ю╨╢╨╕╨┤╨░╨╡╤В╤Б╤П ╤Н╨╗╨╡╨╝╨╡╨╜╤В "root" ╨╕╨╖ ╨┐╤А╨╛╤Б╤В╤А╨░╨╜╤Б╤В╨▓╨░ ╨╕╨╝╨╡╨╜ "".. ╨Ю╨▒╨╜╨░╤А╤Г╨╢╨╡╨╜ "None" ╤Б ╨╕╨╝╨╡╨╜╨╡╨╝ "", ╨┐╤А╨╛╤Б╤В╤А╨░╨╜╤Б╤В╨▓╨╛ ╨╕╨╝╨╡╨╜ "". . ╨Я╨╛╤А╤П╨┤╨╛╨║ ╤Б╨▒╨╛╤А╨║╨╕ ╨╝╨╛╨╢╨╡╤В ╨▒╤Л╤В╤М ╨╜╨╡╨▓╨╡╤А╨╜╤Л╨╝. [C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-er89gb\\cmTC_f3da2.vcxproj]
+        
+        
+        "C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-er89gb\\cmTC_f3da2.vcxproj" (╤Ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) (1) ->
+        (╨ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В SetModuleDependencies) -> 
+          C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-er89gb\\src.cxx(1,10): fatal  error C1083: тХР╤Е ╤Ф╤Д╤А╤Е╨Д╤С┬а ╤О╨Д╤К╨БтИЪ╨ДтДЦ ╨З╤А╤Й╤Л ╤В╤К╤ЛтЦа╤Ю╤Е╤Н╤И╤Е: pthread.h: No such file or directory, [C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-er89gb\\cmTC_f3da2.vcxproj]
+          C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-er89gb\\src.cxx(1,10): error C1083: ╨Э╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨╛╤В╨║╤А╤Л╤В╤М ╤Д╨░╨╣╨╗ ╨▓╨║╨╗╤О╤З╨╡╨╜╨╕╨╡: pthread.h: No such file or directory, [C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-er89gb\\cmTC_f3da2.vcxproj]
+        
+        
+        "C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-er89gb\\cmTC_f3da2.vcxproj" (╤Ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) (1) ->
+        (╨ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В ClCompile) -> 
+          C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-er89gb\\src.cxx(1,10): error C1083: ╨Э╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨╛╤В╨║╤А╤Л╤В╤М ╤Д╨░╨╣╨╗ ╨▓╨║╨╗╤О╤З╨╡╨╜╨╕╨╡: pthread.h: No such file or directory, [C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-er89gb\\cmTC_f3da2.vcxproj]
+        
+            ╨Я╤А╨╡╨┤╤Г╨┐╤А╨╡╨╢╨┤╨╡╨╜╨╕╨╣: 1
+            ╨Ю╤И╨╕╨▒╨╛╨║: 3
+        
+        ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:00.65
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/share/cmake-4.2/Modules/CheckLibraryExists.cmake:154 (try_compile)"
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/share/cmake-4.2/Modules/FindThreads.cmake:175 (check_library_exists)"
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/share/cmake-4.2/Modules/FindThreads.cmake:238 (_threads_check_lib)"
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/src/CMakeLists.txt:18 (find_package)"
+    checks:
+      - "Looking for pthread_create in pthreads"
+    directories:
+      source: "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/out/CMakeFiles/CMakeScratch/TryCompile-w1vrva"
+      binary: "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/out/CMakeFiles/CMakeScratch/TryCompile-w1vrva"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MSVC_RUNTIME_LIBRARY: "MultiThreaded$<$<CONFIG:Debug>:Debug>"
+    buildResult:
+      variable: "CMAKE_HAVE_PTHREADS_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/out/CMakeFiles/CMakeScratch/TryCompile-w1vrva'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Professional/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_314ba.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        ╨Т╨╡╤А╤Б╨╕╤П MSBuild 17.14.60+43b635718 ╨┤╨╗╤П .NET Framework
+        ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 01.01.2027 18:53:53.
+        
+        ╨Я╤А╨╛╨╡╨║╤В "C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-w1vrva\\cmTC_314ba.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+        PrepareForBuild:
+          ╨б╤В╤А╤Г╨║╤В╤Г╤А╨╕╤А╨╛╨▓╨░╨╜╨╜╤Л╨╣ ╨▓╤Л╨▓╨╛╨┤ ╨▓╨║╨╗╤О╤З╨╡╨╜. ╨д╨╛╤А╨╝╨░╤В╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╨┤╨╕╨░╨│╨╜╨╛╤Б╤В╨╕╨║╨╕ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А╨░ ╨▒╤Г╨┤╨╡╤В ╨╛╤В╤А╨░╨╢╨░╤В╤М ╨╕╨╡╤А╨░╤А╤Е╨╕╤О ╨╛╤И╨╕╨▒╨╛╨║. ╨Я╨╛╨┤╤А╨╛╨▒╨╜╨╡╨╡ ╤Б╨╝. https://aka.ms/cpp/structured-output.
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-w1vrva\\Debug\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_314ba.dir\\Debug\\cmTC_314ba.tlog\\".
+        InitializeBuildStatus:
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "cmTC_314ba.dir\\Debug\\cmTC_314ba.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
+          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_314ba.dir\\Debug\\cmTC_314ba.tlog\\unsuccessfulbuild".
+        ComputeStdModulesCompileInputs:
+          ╨з╤В╨╡╨╜╨╕╨╡ ╤Д╨░╨╣╨╗╨░ ╨╝╨░╨╜╨╕╤Д╨╡╤Б╤В╨░ ╨▒╨╕╨▒╨╗╨╕╨╛╤В╨╡╨║╨╕ "C:\\Program Files\\Microsoft Visual Studio\\2022\\Professional\\VC\\Tools\\MSVC\\14.44.35207\\modules\\modules.json", ╨║╨╛╤В╨╛╤А╤Л╨╣ ╨┐╤А╨╡╨┤╨╛╤Б╤В╨░╨▓╨╗╤П╨╡╤В ╨┤╨░╨╜╨╜╤Л╨╡ ╨┤╨╗╤П ╨▒╨╕╨▒╨╗╨╕╨╛╤В╨╡╨║╨╕ "microsoft/STL".
+          ╨Ф╨╛╨▒╨░╨▓╨╗╨╡╨╜╨╕╨╡ ╨╕╤Б╤В╨╛╤З╨╜╨╕╨║╨░ ╨╝╨╛╨┤╤Г╨╗╤П "C:\\Program Files\\Microsoft Visual Studio\\2022\\Professional\\VC\\Tools\\MSVC\\14.44.35207\\modules\\std.ixx" ╨╕╨╖ ╨▒╨╕╨▒╨╗╨╕╨╛╤В╨╡╨║╨╕ "microsoft/STL" ╨┤╨╗╤П ╤Б╨▒╨╛╤А╨║╨╕ ╤Б ╤Н╤В╨╕╨╝ ╨┐╤А╨╛╨╡╨║╤В╨╛╨╝.
+          ╨Ф╨╛╨▒╨░╨▓╨╗╨╡╨╜╨╕╨╡ ╨╕╤Б╤В╨╛╤З╨╜╨╕╨║╨░ ╨╝╨╛╨┤╤Г╨╗╤П "C:\\Program Files\\Microsoft Visual Studio\\2022\\Professional\\VC\\Tools\\MSVC\\14.44.35207\\modules\\std.compat.ixx" ╨╕╨╖ ╨▒╨╕╨▒╨╗╨╕╨╛╤В╨╡╨║╨╕ "microsoft/STL" ╨┤╨╗╤П ╤Б╨▒╨╛╤А╨║╨╕ ╤Б ╤Н╤В╨╕╨╝ ╨┐╤А╨╛╨╡╨║╤В╨╛╨╝.
+        MakeDirsForCl:
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-w1vrva\\cmTC_314ba.dir\\Debug\\microsoft\\STL".
+        SetModuleDependencies:
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_314ba.dir\\Debug\\cmTC_314ba_MD.tlog\\".
+          ╨Я╤А╨╛╨▓╨╡╤А╨║╨░ ╨╕╤Б╤В╨╛╤З╨╜╨╕╨║╨╛╨▓ ╨╜╨░ ╨╜╨░╨╗╨╕╤З╨╕╨╡ ╨╖╨░╨▓╨╕╤Б╨╕╨╝╨╛╤Б╤В╨╡╨╣ ╨╝╨╛╨┤╤Г╨╗╤ПтАж
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Professional\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /FS /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MTd /std:c++latest /ifcOutput "cmTC_314ba.dir\\Debug\\\\" /scanDependencies "cmTC_314ba.dir\\Debug\\\\" /Fo"cmTC_314ba.dir\\Debug\\\\" /Fd"cmTC_314ba.dir\\Debug\\vc143.pdb" /external:W1 /TP /errorReport:queue "C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-w1vrva\\CheckFunctionExists.cxx"
+          ╨Ю╨┐╤В╨╕╨╝╨╕╨╖╨╕╤А╤Г╤О╤Й╨╕╨╣ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А Microsoft (R) C/C++ ╨▓╨╡╤А╤Б╨╕╨╕ 19.44.35230 ╨┤╨╗╤П x64
+          (C) ╨Ъ╨╛╤А╨┐╨╛╤А╨░╤Ж╨╕╤П ╨Ь╨░╨╣╨║╤А╨╛╤Б╨╛╤Д╤В (Microsoft Corporation).  ╨Т╤Б╨╡ ╨┐╤А╨░╨▓╨░ ╨╖╨░╤Й╨╕╤Й╨╡╨╜╤Л.
+          /std:c++latest ╨┐╤А╨╡╨┤╨╛╤Б╤В╨░╨▓╨╗╤П╨╡╤В╤Б╤П ╨║╨░╨║ ╨┐╤А╨╡╨┤╨▓╨░╤А╨╕╤В╨╡╨╗╤М╨╜╨░╤П ╨▓╨╡╤А╤Б╨╕╤П ╤П╨╖╤Л╨║╨╛╨▓╤Л╤Е ╤Д╤Г╨╜╨║╤Ж╨╕╨╣ ╨╕╨╖ ╨┐╨╛╤Б╨╗╨╡╨┤╨╜╨╡╨│╨╛
+          ╤А╨░╨▒╨╛╤З╨╡╨│╨╛ ╤З╨╡╤А╨╜╨╛╨▓╨╕╨║╨░ C++. ╨Ь╤Л ╨┐╤А╨╕╨▓╨╡╤В╤Б╤В╨▓╤Г╨╡╨╝ ╤Б╨╛╨╛╨▒╤Й╨╡╨╜╨╕╤П ╨╛╨▒ ╨╛╤И╨╕╨▒╨║╨░╤Е ╨╕ ╨┐╤А╨╡╨┤╨╗╨╛╨╢╨╡╨╜╨╕╤П ╨║ ╤Г╨╗╤Г╤З╤И╨╡╨╜╨╕╤О.
+          ╨Ю╨┤╨╜╨░╨║╨╛ ╨╛╨▒╤А╨░╤В╨╕╤В╨╡ ╨▓╨╜╨╕╨╝╨░╨╜╨╕╨╡, ╤З╤В╨╛ ╤Н╤В╨╕ ╤Д╤Г╨╜╨║╤Ж╨╕╨╕ ╨┐╤А╨╡╨┤╨╛╤Б╤В╨░╨▓╨╗╤П╤О╤В╤Б╤П ╨║╨░╨║ ╨╡╤Б╤В╤М, ╨▒╨╡╨╖ ╨┐╨╛╨┤╨┤╨╡╤А╨╢╨║╨╕ ╨╕ ╨╝╨╛╨│╤Г╤В
+          ╨╕╨╖╨╝╨╡╨╜╨╕╤В╤М╤Б╤П ╨╕╨╗╨╕ ╨▒╤Л╤В╤М ╤Г╨┤╨░╨╗╨╡╨╜╤Л ╨┐╨╛ ╨╝╨╡╤А╨╡ ╤А╨░╨╖╨▓╨╕╤В╨╕╤П ╤А╨░╨▒╨╛╤З╨╡╨│╨╛ ╤З╨╡╤А╨╜╨╛╨▓╨╕╨║╨░. ╨Ф╨╛╨┐╨╛╨╗╨╜╨╕╤В╨╡╨╗╤М╨╜╤Л╨╡ ╤Б╨▓╨╡╨┤╨╡╨╜╨╕╤П:
+          https://go.microsoft.com/fwlink/?linkid=2045807.
+          cl /c /Zi /W1 /WX- /diagnostics:column /FS /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MTd /std:c++latest /ifcOutput "cmTC_314ba.dir\\Debug\\\\" /scanDependencies "cmTC_314ba.dir\\Debug\\\\" /Fo"cmTC_314ba.dir\\Debug\\\\" /Fd"cmTC_314ba.dir\\Debug\\vc143.pdb" /external:W1 /TP /errorReport:queue "C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-w1vrva\\CheckFunctionExists.cxx"
+          CheckFunctionExists.cxx
+        ClCompile:
+          ╨Ъ╨╛╨╝╨┐╨╕╨╗╤П╤Ж╨╕╤ПтАж
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Professional\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /FS /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MTd /std:c++latest /ifcOutput "cmTC_314ba.dir\\Debug\\\\" /Fo"cmTC_314ba.dir\\Debug\\\\" /Fd"cmTC_314ba.dir\\Debug\\vc143.pdb" /sourceDependencies "cmTC_314ba.dir\\Debug\\.d.json" /external:W1 /TP /errorReport:queue "C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-w1vrva\\CheckFunctionExists.cxx"
+          ╨Ю╨┐╤В╨╕╨╝╨╕╨╖╨╕╤А╤Г╤О╤Й╨╕╨╣ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А Microsoft (R) C/C++ ╨▓╨╡╤А╤Б╨╕╨╕ 19.44.35230 ╨┤╨╗╤П x64
+          (C) ╨Ъ╨╛╤А╨┐╨╛╤А╨░╤Ж╨╕╤П ╨Ь╨░╨╣╨║╤А╨╛╤Б╨╛╤Д╤В (Microsoft Corporation).  ╨Т╤Б╨╡ ╨┐╤А╨░╨▓╨░ ╨╖╨░╤Й╨╕╤Й╨╡╨╜╤Л.
+          /std:c++latest ╨┐╤А╨╡╨┤╨╛╤Б╤В╨░╨▓╨╗╤П╨╡╤В╤Б╤П ╨║╨░╨║ ╨┐╤А╨╡╨┤╨▓╨░╤А╨╕╤В╨╡╨╗╤М╨╜╨░╤П ╨▓╨╡╤А╤Б╨╕╤П ╤П╨╖╤Л╨║╨╛╨▓╤Л╤Е ╤Д╤Г╨╜╨║╤Ж╨╕╨╣ ╨╕╨╖ ╨┐╨╛╤Б╨╗╨╡╨┤╨╜╨╡╨│╨╛
+          ╤А╨░╨▒╨╛╤З╨╡╨│╨╛ ╤З╨╡╤А╨╜╨╛╨▓╨╕╨║╨░ C++. ╨Ь╤Л ╨┐╤А╨╕╨▓╨╡╤В╤Б╤В╨▓╤Г╨╡╨╝ ╤Б╨╛╨╛╨▒╤Й╨╡╨╜╨╕╤П ╨╛╨▒ ╨╛╤И╨╕╨▒╨║╨░╤Е ╨╕ ╨┐╤А╨╡╨┤╨╗╨╛╨╢╨╡╨╜╨╕╤П ╨║ ╤Г╨╗╤Г╤З╤И╨╡╨╜╨╕╤О.
+          ╨Ю╨┤╨╜╨░╨║╨╛ ╨╛╨▒╤А╨░╤В╨╕╤В╨╡ ╨▓╨╜╨╕╨╝╨░╨╜╨╕╨╡, ╤З╤В╨╛ ╤Н╤В╨╕ ╤Д╤Г╨╜╨║╤Ж╨╕╨╕ ╨┐╤А╨╡╨┤╨╛╤Б╤В╨░╨▓╨╗╤П╤О╤В╤Б╤П ╨║╨░╨║ ╨╡╤Б╤В╤М, ╨▒╨╡╨╖ ╨┐╨╛╨┤╨┤╨╡╤А╨╢╨║╨╕ ╨╕ ╨╝╨╛╨│╤Г╤В
+          ╨╕╨╖╨╝╨╡╨╜╨╕╤В╤М╤Б╤П ╨╕╨╗╨╕ ╨▒╤Л╤В╤М ╤Г╨┤╨░╨╗╨╡╨╜╤Л ╨┐╨╛ ╨╝╨╡╤А╨╡ ╤А╨░╨╖╨▓╨╕╤В╨╕╤П ╤А╨░╨▒╨╛╤З╨╡╨│╨╛ ╤З╨╡╤А╨╜╨╛╨▓╨╕╨║╨░. ╨Ф╨╛╨┐╨╛╨╗╨╜╨╕╤В╨╡╨╗╤М╨╜╤Л╨╡ ╤Б╨▓╨╡╨┤╨╡╨╜╨╕╤П:
+          https://go.microsoft.com/fwlink/?linkid=2045807.
+          cl /c /Zi /W1 /WX- /diagnostics:column /FS /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MTd /std:c++latest /ifcOutput "cmTC_314ba.dir\\Debug\\\\" /Fo"cmTC_314ba.dir\\Debug\\\\" /Fd"cmTC_314ba.dir\\Debug\\vc143.pdb" /sourceDependencies "cmTC_314ba.dir\\Debug\\.d.json" /external:W1 /TP /errorReport:queue "C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-w1vrva\\CheckFunctionExists.cxx"
+          CheckFunctionExists.cxx
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Professional\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-w1vrva\\Debug\\cmTC_314ba.exe" /INCREMENTAL /ILK:"cmTC_314ba.dir\\Debug\\cmTC_314ba.ilk" /NOLOGO pthreads.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/out/CMakeFiles/CMakeScratch/TryCompile-w1vrva/Debug/cmTC_314ba.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/out/CMakeFiles/CMakeScratch/TryCompile-w1vrva/Debug/cmTC_314ba.lib" /MACHINE:X64  /machine:x64 cmTC_314ba.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: ╨╜╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨╛╤В╨║╤А╤Л╤В╤М ╤Д╨░╨╣╨╗ "pthreads.lib" [C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-w1vrva\\cmTC_314ba.vcxproj]
+        ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-w1vrva\\cmTC_314ba.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) ╤Б ╨╛╤И╨╕╨▒╨║╨╛╨╣.
+        
+        ╨Ю╤И╨╕╨▒╨║╨░ ╤Б╨▒╨╛╤А╨║╨╕.
+        
+        "C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-w1vrva\\cmTC_314ba.vcxproj" (╤Ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) (1) ->
+        (╨ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В Link) -> 
+          LINK : fatal error LNK1104: ╨╜╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨╛╤В╨║╤А╤Л╤В╤М ╤Д╨░╨╣╨╗ "pthreads.lib" [C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-w1vrva\\cmTC_314ba.vcxproj]
+        
+            ╨Я╤А╨╡╨┤╤Г╨┐╤А╨╡╨╢╨┤╨╡╨╜╨╕╨╣: 0
+            ╨Ю╤И╨╕╨▒╨╛╨║: 1
+        
+        ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:00.48
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/share/cmake-4.2/Modules/CheckLibraryExists.cmake:154 (try_compile)"
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/share/cmake-4.2/Modules/FindThreads.cmake:175 (check_library_exists)"
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/dev/cmake/data/share/cmake-4.2/Modules/FindThreads.cmake:239 (_threads_check_lib)"
+      - "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/src/CMakeLists.txt:18 (find_package)"
+    checks:
+      - "Looking for pthread_create in pthread"
+    directories:
+      source: "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/out/CMakeFiles/CMakeScratch/TryCompile-c5xmim"
+      binary: "C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/out/CMakeFiles/CMakeScratch/TryCompile-c5xmim"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+      CMAKE_MSVC_RUNTIME_LIBRARY: "MultiThreaded$<$<CONFIG:Debug>:Debug>"
+    buildResult:
+      variable: "CMAKE_HAVE_PTHREAD_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/out/CMakeFiles/CMakeScratch/TryCompile-c5xmim'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Professional/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_cc2df.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        ╨Т╨╡╤А╤Б╨╕╤П MSBuild 17.14.60+43b635718 ╨┤╨╗╤П .NET Framework
+        ╨б╨▒╨╛╤А╨║╨░ ╨╜╨░╤З╨░╤В╨░ 01.01.2027 18:53:54.
+        
+        ╨Я╤А╨╛╨╡╨║╤В "C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-c5xmim\\cmTC_cc2df.vcxproj" ╨▓ ╤Г╨╖╨╗╨╡ 1 (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О).
+        PrepareForBuild:
+          ╨б╤В╤А╤Г╨║╤В╤Г╤А╨╕╤А╨╛╨▓╨░╨╜╨╜╤Л╨╣ ╨▓╤Л╨▓╨╛╨┤ ╨▓╨║╨╗╤О╤З╨╡╨╜. ╨д╨╛╤А╨╝╨░╤В╨╕╤А╨╛╨▓╨░╨╜╨╕╨╡ ╨┤╨╕╨░╨│╨╜╨╛╤Б╤В╨╕╨║╨╕ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А╨░ ╨▒╤Г╨┤╨╡╤В ╨╛╤В╤А╨░╨╢╨░╤В╤М ╨╕╨╡╤А╨░╤А╤Е╨╕╤О ╨╛╤И╨╕╨▒╨╛╨║. ╨Я╨╛╨┤╤А╨╛╨▒╨╜╨╡╨╡ ╤Б╨╝. https://aka.ms/cpp/structured-output.
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-c5xmim\\Debug\\".
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_cc2df.dir\\Debug\\cmTC_cc2df.tlog\\".
+        InitializeBuildStatus:
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ "cmTC_cc2df.dir\\Debug\\cmTC_cc2df.tlog\\unsuccessfulbuild", ╤В╨░╨║ ╨║╨░╨║ ╨▒╤Л╨╗╨╛ ╨╖╨░╨┤╨░╨╜╨╛ "AlwaysCreate".
+          ╨Ю╨▒╤А╨░╤Й╨╡╨╜╨╕╨╡ ╨║ "cmTC_cc2df.dir\\Debug\\cmTC_cc2df.tlog\\unsuccessfulbuild".
+        ComputeStdModulesCompileInputs:
+          ╨з╤В╨╡╨╜╨╕╨╡ ╤Д╨░╨╣╨╗╨░ ╨╝╨░╨╜╨╕╤Д╨╡╤Б╤В╨░ ╨▒╨╕╨▒╨╗╨╕╨╛╤В╨╡╨║╨╕ "C:\\Program Files\\Microsoft Visual Studio\\2022\\Professional\\VC\\Tools\\MSVC\\14.44.35207\\modules\\modules.json", ╨║╨╛╤В╨╛╤А╤Л╨╣ ╨┐╤А╨╡╨┤╨╛╤Б╤В╨░╨▓╨╗╤П╨╡╤В ╨┤╨░╨╜╨╜╤Л╨╡ ╨┤╨╗╤П ╨▒╨╕╨▒╨╗╨╕╨╛╤В╨╡╨║╨╕ "microsoft/STL".
+          ╨Ф╨╛╨▒╨░╨▓╨╗╨╡╨╜╨╕╨╡ ╨╕╤Б╤В╨╛╤З╨╜╨╕╨║╨░ ╨╝╨╛╨┤╤Г╨╗╤П "C:\\Program Files\\Microsoft Visual Studio\\2022\\Professional\\VC\\Tools\\MSVC\\14.44.35207\\modules\\std.ixx" ╨╕╨╖ ╨▒╨╕╨▒╨╗╨╕╨╛╤В╨╡╨║╨╕ "microsoft/STL" ╨┤╨╗╤П ╤Б╨▒╨╛╤А╨║╨╕ ╤Б ╤Н╤В╨╕╨╝ ╨┐╤А╨╛╨╡╨║╤В╨╛╨╝.
+          ╨Ф╨╛╨▒╨░╨▓╨╗╨╡╨╜╨╕╨╡ ╨╕╤Б╤В╨╛╤З╨╜╨╕╨║╨░ ╨╝╨╛╨┤╤Г╨╗╤П "C:\\Program Files\\Microsoft Visual Studio\\2022\\Professional\\VC\\Tools\\MSVC\\14.44.35207\\modules\\std.compat.ixx" ╨╕╨╖ ╨▒╨╕╨▒╨╗╨╕╨╛╤В╨╡╨║╨╕ "microsoft/STL" ╨┤╨╗╤П ╤Б╨▒╨╛╤А╨║╨╕ ╤Б ╤Н╤В╨╕╨╝ ╨┐╤А╨╛╨╡╨║╤В╨╛╨╝.
+        MakeDirsForCl:
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-c5xmim\\cmTC_cc2df.dir\\Debug\\microsoft\\STL".
+        SetModuleDependencies:
+          ╨б╨╛╨╖╨┤╨░╨╜╨╕╨╡ ╨║╨░╤В╨░╨╗╨╛╨│╨░ "cmTC_cc2df.dir\\Debug\\cmTC_cc2df_MD.tlog\\".
+          ╨Я╤А╨╛╨▓╨╡╤А╨║╨░ ╨╕╤Б╤В╨╛╤З╨╜╨╕╨║╨╛╨▓ ╨╜╨░ ╨╜╨░╨╗╨╕╤З╨╕╨╡ ╨╖╨░╨▓╨╕╤Б╨╕╨╝╨╛╤Б╤В╨╡╨╣ ╨╝╨╛╨┤╤Г╨╗╤ПтАж
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Professional\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /FS /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MTd /std:c++latest /ifcOutput "cmTC_cc2df.dir\\Debug\\\\" /scanDependencies "cmTC_cc2df.dir\\Debug\\\\" /Fo"cmTC_cc2df.dir\\Debug\\\\" /Fd"cmTC_cc2df.dir\\Debug\\vc143.pdb" /external:W1 /TP /errorReport:queue "C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-c5xmim\\CheckFunctionExists.cxx"
+          ╨Ю╨┐╤В╨╕╨╝╨╕╨╖╨╕╤А╤Г╤О╤Й╨╕╨╣ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А Microsoft (R) C/C++ ╨▓╨╡╤А╤Б╨╕╨╕ 19.44.35230 ╨┤╨╗╤П x64
+          (C) ╨Ъ╨╛╤А╨┐╨╛╤А╨░╤Ж╨╕╤П ╨Ь╨░╨╣╨║╤А╨╛╤Б╨╛╤Д╤В (Microsoft Corporation).  ╨Т╤Б╨╡ ╨┐╤А╨░╨▓╨░ ╨╖╨░╤Й╨╕╤Й╨╡╨╜╤Л.
+          /std:c++latest ╨┐╤А╨╡╨┤╨╛╤Б╤В╨░╨▓╨╗╤П╨╡╤В╤Б╤П ╨║╨░╨║ ╨┐╤А╨╡╨┤╨▓╨░╤А╨╕╤В╨╡╨╗╤М╨╜╨░╤П ╨▓╨╡╤А╤Б╨╕╤П ╤П╨╖╤Л╨║╨╛╨▓╤Л╤Е ╤Д╤Г╨╜╨║╤Ж╨╕╨╣ ╨╕╨╖ ╨┐╨╛╤Б╨╗╨╡╨┤╨╜╨╡╨│╨╛
+          ╤А╨░╨▒╨╛╤З╨╡╨│╨╛ ╤З╨╡╤А╨╜╨╛╨▓╨╕╨║╨░ C++. ╨Ь╤Л ╨┐╤А╨╕╨▓╨╡╤В╤Б╤В╨▓╤Г╨╡╨╝ ╤Б╨╛╨╛╨▒╤Й╨╡╨╜╨╕╤П ╨╛╨▒ ╨╛╤И╨╕╨▒╨║╨░╤Е ╨╕ ╨┐╤А╨╡╨┤╨╗╨╛╨╢╨╡╨╜╨╕╤П ╨║ ╤Г╨╗╤Г╤З╤И╨╡╨╜╨╕╤О.
+          ╨Ю╨┤╨╜╨░╨║╨╛ ╨╛╨▒╤А╨░╤В╨╕╤В╨╡ ╨▓╨╜╨╕╨╝╨░╨╜╨╕╨╡, ╤З╤В╨╛ ╤Н╤В╨╕ ╤Д╤Г╨╜╨║╤Ж╨╕╨╕ ╨┐╤А╨╡╨┤╨╛╤Б╤В╨░╨▓╨╗╤П╤О╤В╤Б╤П ╨║╨░╨║ ╨╡╤Б╤В╤М, ╨▒╨╡╨╖ ╨┐╨╛╨┤╨┤╨╡╤А╨╢╨║╨╕ ╨╕ ╨╝╨╛╨│╤Г╤В
+          ╨╕╨╖╨╝╨╡╨╜╨╕╤В╤М╤Б╤П ╨╕╨╗╨╕ ╨▒╤Л╤В╤М ╤Г╨┤╨░╨╗╨╡╨╜╤Л ╨┐╨╛ ╨╝╨╡╤А╨╡ ╤А╨░╨╖╨▓╨╕╤В╨╕╤П ╤А╨░╨▒╨╛╤З╨╡╨│╨╛ ╤З╨╡╤А╨╜╨╛╨▓╨╕╨║╨░. ╨Ф╨╛╨┐╨╛╨╗╨╜╨╕╤В╨╡╨╗╤М╨╜╤Л╨╡ ╤Б╨▓╨╡╨┤╨╡╨╜╨╕╤П:
+          https://go.microsoft.com/fwlink/?linkid=2045807.
+          cl /c /Zi /W1 /WX- /diagnostics:column /FS /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MTd /std:c++latest /ifcOutput "cmTC_cc2df.dir\\Debug\\\\" /scanDependencies "cmTC_cc2df.dir\\Debug\\\\" /Fo"cmTC_cc2df.dir\\Debug\\\\" /Fd"cmTC_cc2df.dir\\Debug\\vc143.pdb" /external:W1 /TP /errorReport:queue "C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-c5xmim\\CheckFunctionExists.cxx"
+          CheckFunctionExists.cxx
+        ClCompile:
+          ╨Ъ╨╛╨╝╨┐╨╕╨╗╤П╤Ж╨╕╤ПтАж
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Professional\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /FS /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MTd /std:c++latest /ifcOutput "cmTC_cc2df.dir\\Debug\\\\" /Fo"cmTC_cc2df.dir\\Debug\\\\" /Fd"cmTC_cc2df.dir\\Debug\\vc143.pdb" /sourceDependencies "cmTC_cc2df.dir\\Debug\\.d.json" /external:W1 /TP /errorReport:queue "C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-c5xmim\\CheckFunctionExists.cxx"
+          ╨Ю╨┐╤В╨╕╨╝╨╕╨╖╨╕╤А╤Г╤О╤Й╨╕╨╣ ╨║╨╛╨╝╨┐╨╕╨╗╤П╤В╨╛╤А Microsoft (R) C/C++ ╨▓╨╡╤А╤Б╨╕╨╕ 19.44.35230 ╨┤╨╗╤П x64
+          (C) ╨Ъ╨╛╤А╨┐╨╛╤А╨░╤Ж╨╕╤П ╨Ь╨░╨╣╨║╤А╨╛╤Б╨╛╤Д╤В (Microsoft Corporation).  ╨Т╤Б╨╡ ╨┐╤А╨░╨▓╨░ ╨╖╨░╤Й╨╕╤Й╨╡╨╜╤Л.
+          /std:c++latest ╨┐╤А╨╡╨┤╨╛╤Б╤В╨░╨▓╨╗╤П╨╡╤В╤Б╤П ╨║╨░╨║ ╨┐╤А╨╡╨┤╨▓╨░╤А╨╕╤В╨╡╨╗╤М╨╜╨░╤П ╨▓╨╡╤А╤Б╨╕╤П ╤П╨╖╤Л╨║╨╛╨▓╤Л╤Е ╤Д╤Г╨╜╨║╤Ж╨╕╨╣ ╨╕╨╖ ╨┐╨╛╤Б╨╗╨╡╨┤╨╜╨╡╨│╨╛
+          ╤А╨░╨▒╨╛╤З╨╡╨│╨╛ ╤З╨╡╤А╨╜╨╛╨▓╨╕╨║╨░ C++. ╨Ь╤Л ╨┐╤А╨╕╨▓╨╡╤В╤Б╤В╨▓╤Г╨╡╨╝ ╤Б╨╛╨╛╨▒╤Й╨╡╨╜╨╕╤П ╨╛╨▒ ╨╛╤И╨╕╨▒╨║╨░╤Е ╨╕ ╨┐╤А╨╡╨┤╨╗╨╛╨╢╨╡╨╜╨╕╤П ╨║ ╤Г╨╗╤Г╤З╤И╨╡╨╜╨╕╤О.
+          ╨Ю╨┤╨╜╨░╨║╨╛ ╨╛╨▒╤А╨░╤В╨╕╤В╨╡ ╨▓╨╜╨╕╨╝╨░╨╜╨╕╨╡, ╤З╤В╨╛ ╤Н╤В╨╕ ╤Д╤Г╨╜╨║╤Ж╨╕╨╕ ╨┐╤А╨╡╨┤╨╛╤Б╤В╨░╨▓╨╗╤П╤О╤В╤Б╤П ╨║╨░╨║ ╨╡╤Б╤В╤М, ╨▒╨╡╨╖ ╨┐╨╛╨┤╨┤╨╡╤А╨╢╨║╨╕ ╨╕ ╨╝╨╛╨│╤Г╤В
+          ╨╕╨╖╨╝╨╡╨╜╨╕╤В╤М╤Б╤П ╨╕╨╗╨╕ ╨▒╤Л╤В╤М ╤Г╨┤╨░╨╗╨╡╨╜╤Л ╨┐╨╛ ╨╝╨╡╤А╨╡ ╤А╨░╨╖╨▓╨╕╤В╨╕╤П ╤А╨░╨▒╨╛╤З╨╡╨│╨╛ ╤З╨╡╤А╨╜╨╛╨▓╨╕╨║╨░. ╨Ф╨╛╨┐╨╛╨╗╨╜╨╕╤В╨╡╨╗╤М╨╜╤Л╨╡ ╤Б╨▓╨╡╨┤╨╡╨╜╨╕╤П:
+          https://go.microsoft.com/fwlink/?linkid=2045807.
+          cl /c /Zi /W1 /WX- /diagnostics:column /FS /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MTd /std:c++latest /ifcOutput "cmTC_cc2df.dir\\Debug\\\\" /Fo"cmTC_cc2df.dir\\Debug\\\\" /Fd"cmTC_cc2df.dir\\Debug\\vc143.pdb" /sourceDependencies "cmTC_cc2df.dir\\Debug\\.d.json" /external:W1 /TP /errorReport:queue "C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-c5xmim\\CheckFunctionExists.cxx"
+          CheckFunctionExists.cxx
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Professional\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-c5xmim\\Debug\\cmTC_cc2df.exe" /INCREMENTAL /ILK:"cmTC_cc2df.dir\\Debug\\cmTC_cc2df.ilk" /NOLOGO pthread.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/out/CMakeFiles/CMakeScratch/TryCompile-c5xmim/Debug/cmTC_cc2df.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/mtkclient-2.1.4.1/build/gx-r11-src/build/v3-engine/out/CMakeFiles/CMakeScratch/TryCompile-c5xmim/Debug/cmTC_cc2df.lib" /MACHINE:X64  /machine:x64 cmTC_cc2df.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: ╨╜╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨╛╤В╨║╤А╤Л╤В╤М ╤Д╨░╨╣╨╗ "pthread.lib" [C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-c5xmim\\cmTC_cc2df.vcxproj]
+        ╨б╨▒╨╛╤А╨║╨░ ╨┐╤А╨╛╨╡╨║╤В╨░ "C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-c5xmim\\cmTC_cc2df.vcxproj" ╨╖╨░╨▓╨╡╤А╤И╨╡╨╜╨░ (╤Ж╨╡╨╗╨╡╨▓╤Л╨╡ ╨╛╨▒╤К╨╡╨║╤В╤Л ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) ╤Б ╨╛╤И╨╕╨▒╨║╨╛╨╣.
+        
+        ╨Ю╤И╨╕╨▒╨║╨░ ╤Б╨▒╨╛╤А╨║╨╕.
+        
+        "C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-c5xmim\\cmTC_cc2df.vcxproj" (╤Ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В ╨┐╨╛ ╤Г╨╝╨╛╨╗╤З╨░╨╜╨╕╤О) (1) ->
+        (╨ж╨╡╨╗╨╡╨▓╨╛╨╣ ╨╛╨▒╤К╨╡╨║╤В Link) -> 
+          LINK : fatal error LNK1104: ╨╜╨╡ ╤Г╨┤╨░╨╡╤В╤Б╤П ╨╛╤В╨║╤А╤Л╤В╤М ╤Д╨░╨╣╨╗ "pthread.lib" [C:\\mtkclient-2.1.4.1\\build\\gx-r11-src\\build\\v3-engine\\out\\CMakeFiles\\CMakeScratch\\TryCompile-c5xmim\\cmTC_cc2df.vcxproj]
+        
+            ╨Я╤А╨╡╨┤╤Г╨┐╤А╨╡╨╢╨┤╨╡╨╜╨╕╨╣: 0
+            ╨Ю╤И╨╕╨▒╨╛╨║: 1
+        
+        ╨Я╤А╨╛╤И╨╗╨╛ ╨▓╤А╨╡╨╝╨╡╨╜╨╕ 00:00:00.48
+        
+      exitCode: 1
+...

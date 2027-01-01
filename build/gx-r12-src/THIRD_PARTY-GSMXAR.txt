@@ -1,0 +1,61 @@
+GSMXAR Tool 1.2 • Windows x64 • January 2027
+
+Desktop GUI, stock transport, PAC loader, firmware planner and update client
+This distribution contains modified components of MTK Flash Client by B. Kerler.
+The license text is included under licenses/mtkclient/LICENSE (GNU GPL v3).
+https://github.com/bkerler/mtkclient
+The build uses a selected stock subset of the Python client. It adds device and
+partition checks, strict USB transfers and a graphical workflow. Server and
+publisher credentials are not part of this software.
+
+Unisoc transport
+UniFlash-Core, Evarentha and contributors, Apache License 2.0
+https://github.com/Evarentha/UniFlash-Core/tree/1c2f23ef263eaeba1aefd7cced2fc767defb9985
+License included under licenses/UniFlash-Core/LICENSE. The Windows USB
+connection descriptor uses a documented SDK-compatible zero initialization.
+The stock frontend and CRC component are built from native/sprd.
+
+Device components
+Android Debug Bridge and Fastboot, Android Open Source Project and contributors
+https://android.googlesource.com/platform/packages/modules/adb/
+https://android.googlesource.com/platform/system/core/+/refs/heads/main/fastboot/
+libusb Windows runtime • https://github.com/libusb/libusb
+UsbDk 1.0.22, Red Hat and contributors, Apache License 2.0
+https://github.com/daynix/UsbDk/releases/tag/v1.00-22
+License included under licenses/UsbDk/UsbDk-LICENSE.
+libusb-win32 1.5.0.0 • https://github.com/mcuee/libusb-win32/releases/tag/release_1.5.0.0
+UNISOC VCOM 4.19.38.134, Windows 10 driver subset of SPD_Driver_R4.20.0201
+https://community.umidigi.com/forum.php?extra=&mod=viewthread&tid=20874
+The installation of drivers is optional. Vendor terms and hardware requirements
+apply. Use firmware and authorization data intended for the specific device.
+The DRAM catalog contains memory initialization tables only. It does not
+include executable phone preloaders or private manufacturer authorization files.
+
+Android OTA and MediaTek reference data
+The local Python reader follows the Android update_engine format.
+https://android.googlesource.com/platform/system/update_engine/+/refs/heads/main/update_metadata.proto
+MediaTek DRAM tables were extracted from stock Xiaomi OTA packages and
+the mtkclient Preloader collection at the revision below. Product names and
+build identifiers are descriptive. No endorsement or device test is implied.
+https://github.com/bkerler/mtkclient/tree/f591dcffa90684ea6e6973c373dd06a8a0a5c640/mtkclient/Loader/Preloader
+https://github.com/XiaomiFirmwareUpdater/miui-updates-tracker
+https://support.google.com/googleplay/answer/1727131
+
+Desktop runtime
+Python • https://www.python.org/psf/license/
+PyQt6, Riverbank Computing Ltd • https://www.riverbankcomputing.com/software/pyqt/
+Qt • https://www.qt.io/licensing/open-source-lgpl-obligations
+PyInstaller • https://pyinstaller.org/en/stable/license.html
+PyUSB • https://github.com/pyusb/pyusb
+pySerial • https://github.com/pyserial/pyserial
+PyCryptodome • https://github.com/Legrandin/pycryptodome
+cryptography • https://cryptography.io/
+defusedxml • https://github.com/tiran/defusedxml
+Segno • https://github.com/heuer/segno
+Colorama • https://github.com/tartley/colorama
+
+Typography
+Manrope • https://github.com/google/fonts/tree/main/ofl/manrope
+JetBrains Mono • https://github.com/google/fonts/tree/main/ofl/jetbrainsmono
+SIL Open Font License 1.1 • The original notices and license texts are in
+pro3/assets/fonts/Manrope-OFL.txt and pro3/assets/fonts/JetBrainsMono-OFL.txt.
