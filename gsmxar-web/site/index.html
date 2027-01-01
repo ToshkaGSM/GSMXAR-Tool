@@ -1,0 +1,1539 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#0b0b0e">
+    <title>GSMXAR — Программный ремонт смартфонов</title>
+    <link rel="icon" type="image/svg+xml" href="/assets/gsmxar.svg">
+    <script>
+        // До первого кадра. Тёмная тема остаётся исходной даже при светлой теме ОС.
+        try {
+            if (localStorage.getItem('gsmTheme') === 'light') {
+                document.documentElement.dataset.theme = 'light';
+                document.querySelector('meta[name="theme-color"]').content = '#f7f7fa';
+            }
+        } catch (_) {}
+    </script>
+    <link rel="preload" href="/assets/manrope.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/symbols.woff2" as="font" type="font/woff2" crossorigin>
+    <meta name="description" content="Программный ремонт Xiaomi, Realme и OnePlus. Выберите услугу, уточните стоимость и отслеживайте заказ в GSMXAR.">
+    <meta property="og:title" content="GSMXAR — программный ремонт смартфонов">
+    <meta property="og:description" content="Услуги, цены и отзывы о ремонте Xiaomi, Realme и OnePlus.">
+    <meta property="og:type" content="website">
+    <link rel="stylesheet" href="/assets/controls.css">
+    <link rel="stylesheet" href="/assets/drive.css">
+    <link rel="stylesheet" href="/assets/gsmxar.css">
+    <link rel="stylesheet" href="/assets/workspace.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs><linearGradient id="chipGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff2e63"/><stop offset=".45" stop-color="#b23bff"/><stop offset="1" stop-color="#19e3ff"/></linearGradient></defs>
+    <symbol id="g-arrow" viewBox="0 0 24 24"><path d="M4 12H20M13 5l7 7-7 7"/></symbol>
+<symbol id="g-up" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="g-chevron" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+<symbol id="g-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="g-add" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+<symbol id="g-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+<symbol id="g-home" viewBox="0 0 24 24"><path d="M3 9.7 12 2l9 7.7V20a1 1 0 0 1-1 1h-5V14H9v7H4a1 1 0 0 1-1-1z"/></symbol>
+<symbol id="g-price" viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></symbol>
+<symbol id="g-files" viewBox="0 0 24 24"><path d="M3 7V5a1 1 0 0 1 1-1h5l2 3h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM3 10h18"/></symbol>
+<symbol id="g-orders" viewBox="0 0 24 24"><path d="M8 5H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2M9 3h6v4H9zM8 12h8M8 16h5"/></symbol>
+<symbol id="g-loyalty" viewBox="0 0 24 24"><path d="M20 20H4V10h16zM3 7h18v4H3zM12 7c-5.3 0-6.3-1.6-6.3-3s1-2.1 2.5-2C10 2 12 5 12 7Zm0 0c5.3 0 6.3-1.6 6.3-3s-1-2.1-2.5-2C14 2 12 5 12 7ZM12 8v12"/></symbol>
+<symbol id="g-reviews" viewBox="0 0 24 24"><path d="M20 12.5c0 4.3-3.6 7.6-8.5 7.6-1.4 0-2.8-.2-4-.7l-4.8 1.4 1.3-4.3a8 8 0 0 1-1.1-4.1C2.9 7.5 6.6 4 11.6 4S20 7.4 20 12.5ZM8.1 12h.2M11.5 12h.2M15 12h.2"/></symbol>
+<symbol id="g-cart" viewBox="0 0 24 24"><path d="M4.6 7.7h14.8l1.1 12a1.2 1.2 0 0 1-1.2 1.3H4.7a1.2 1.2 0 0 1-1.2-1.3zM8.2 9V6a3.8 3.8 0 0 1 7.6 0v3"/></symbol>
+<symbol id="g-profile" viewBox="0 0 24 24"><path d="M4.5 20.5c0-4.5 3.2-7 7.5-7s7.5 2.5 7.5 7M16.2 7A4.2 4.2 0 1 1 7.8 7a4.2 4.2 0 0 1 8.4 0Z"/></symbol>
+<symbol id="g-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 20 19v-4"/></symbol>
+<symbol id="g-search" viewBox="0 0 24 24"><path d="M17.2 10.1a7.1 7.1 0 1 1-14.2 0 7.1 7.1 0 1 1 14.2 0ZM15.2 15.1l5.8 5.8"/></symbol>
+<symbol id="g-expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6M9 21H3v-6"/></symbol>
+<symbol id="g-layers" viewBox="0 0 24 24"><path d="M12 3 2 8l10 5 10-5zM2 12l10 5 10-5M2 16l10 5 10-5"/></symbol>
+<symbol id="g-music" viewBox="0 0 24 24"><path d="M3 10v4m4.5-8v12M12 3v18m4.5-14v10M21 9v6"/></symbol>
+<symbol id="g-phone" viewBox="0 0 24 24"><path d="M7 2h10a1.5 1.5 0 0 1 1.5 1.5v17A1.5 1.5 0 0 1 17 22H7a1.5 1.5 0 0 1-1.5-1.5v-17A1.5 1.5 0 0 1 7 2ZM10 18.5h4"/></symbol>
+<symbol id="g-unlock" viewBox="0 0 24 24"><path d="M8 10V7a4 4 0 0 1 7.9-1M6.5 10h11a1.5 1.5 0 0 1 1.5 1.5v8a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 5 19.5v-8A1.5 1.5 0 0 1 6.5 10ZM12 14v3"/></symbol>
+<symbol id="g-device" viewBox="0 0 24 24"><path d="M5 5h14v14H5zM9 9h6v6H9zM9 2v3m6-3v3M2 9h3m-3 6h3m4 4v3m6-3v3m4-13h3m-3 6h3"/></symbol>
+<symbol id="g-backup" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 2.6-6.4L3 8M3 3v5h5m4-1v5l3 2"/></symbol>
+<symbol id="g-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+<symbol id="g-mail" viewBox="0 0 24 24"><path d="M3 5h18v14H3zm0 0 9 8 9-8"/></symbol>
+<symbol id="g-file" viewBox="0 0 24 24"><path d="M5 3h9l5 5v13H5zM14 3v6h5M9 13h6m-6 4h4"/></symbol>
+<symbol id="g-telegram" viewBox="0 0 24 24"><path d="M21.8 3.2C21.4 2.9 20.8 3 20 3.3L2.3 10.2c-1.1.4-1.2 1.2-.1 1.6l4.6 1.5 10.9-6.8c.4-.2.8-.1.4.3L9.4 14.7l-.3 4.6c.4 0 .6-.2.9-.5l2.4-2.3 5 3.7c.9.5 1.5.3 1.8-.8l3-14.6c.1-.8 0-1.3-.4-1.6Z" stroke="none" fill="currentColor"/></symbol>
+<symbol id="g-star" viewBox="0 0 24 24"><path d="m12 1.7 3.1 6.5 7.2 1-5.2 5 1.3 7.1-6.4-3.4-6.4 3.4 1.3-7.1-5.2-5 7.2-1Z" stroke="none" fill="currentColor"/></symbol>
+<symbol id="chipIco" viewBox="0 0 32 32">
+        <g fill="#d9c2ff"><rect x="10" y="2" width="2.4" height="5" rx="1"/><rect x="14.8" y="2" width="2.4" height="5" rx="1"/><rect x="19.6" y="2" width="2.4" height="5" rx="1"/>
+        <rect x="10" y="25" width="2.4" height="5" rx="1"/><rect x="14.8" y="25" width="2.4" height="5" rx="1"/><rect x="19.6" y="25" width="2.4" height="5" rx="1"/>
+        <rect x="2" y="10" width="5" height="2.4" rx="1"/><rect x="2" y="14.8" width="5" height="2.4" rx="1"/><rect x="2" y="19.6" width="5" height="2.4" rx="1"/>
+        <rect x="25" y="10" width="5" height="2.4" rx="1"/><rect x="25" y="14.8" width="5" height="2.4" rx="1"/><rect x="25" y="19.6" width="5" height="2.4" rx="1"/></g>
+        <rect x="6" y="6" width="20" height="20" rx="5" fill="url(#chipGrad)"/>
+        <rect x="10.5" y="10.5" width="11" height="11" rx="2.5" fill="rgba(0,0,0,.35)" stroke="rgba(255,255,255,.65)" stroke-width="1"/>
+        <path d="M17.6 12.4 L13.6 16.6 H16.2 L14.6 19.8 L18.6 15.4 H16 Z" fill="#fff"/>
+    </symbol>
+</svg>
+
+<!-- ===== РЕЖИМЫ САЙТА: "отключён" и "технические работы" (переключаются в админке) ===== -->
+<div class="gate" id="siteGate">
+    <div class="gate-screen gate-off">
+        <svg class="gate-smoke s1" viewBox="0 0 600 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><filter id="gsmoke1" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.007 0.011" numOctaves="4" seed="7"/><feColorMatrix values="0 0 0 0 0.62  0 0 0 0 0.18  0 0 0 0 1  2.6 0 0 0 -1.05"/></filter><rect width="600" height="600" filter="url(#gsmoke1)"/></svg>
+        <svg class="gate-smoke s2" viewBox="0 0 600 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><filter id="gsmoke2" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.005 0.008" numOctaves="3" seed="23"/><feColorMatrix values="0 0 0 0 0.85  0 0 0 0 0.2  0 0 0 0 0.75  0 2.6 0 0 -1.1"/></filter><rect width="600" height="600" filter="url(#gsmoke2)"/></svg>
+        <svg class="gate-smoke s3" viewBox="0 0 600 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><filter id="gsmoke3" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.009 0.006" numOctaves="3" seed="41"/><feColorMatrix values="0 0 0 0 0.3  0 0 0 0 0.25  0 0 0 0 1  0 0 2.4 0 -1.05"/></filter><rect width="600" height="600" filter="url(#gsmoke3)"/></svg>
+        <div class="gate-core">
+            <button type="button" class="gate-logo-wrap" aria-label="Вход администратора" onclick="openModal('adminLoginModal')"><img src="/assets/gsmxar.svg" class="gate-logo" alt=""></button>
+            <div class="gate-name">GSMXAR</div>
+        </div>
+    </div>
+    <div class="gate-screen gate-maint">
+        <button type="button" class="gate-brand" aria-label="GSMXAR, вход администратора" onclick="openModal('adminLoginModal')"><img src="/assets/gsmxar.svg" alt="">GSMXAR</button>
+        <svg class="gate-art" viewBox="0 0 360 240" aria-hidden="true">
+            <defs><linearGradient id="gateGrad" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#bdaaff"/><stop offset="1" stop-color="#8055f6"/></linearGradient></defs>
+            <g transform="translate(100 142)"><path class="gear g1" fill-rule="evenodd" d="M45.5 -6.5 L57.8 -4.6 L57.8 4.6 L45.5 6.5 L42.7 17.2 L52.3 25.0 L47.8 32.9 L36.2 28.4 L28.4 36.2 L32.9 47.8 L25.0 52.3 L17.2 42.7 L6.5 45.5 L4.6 57.8 L-4.6 57.8 L-6.5 45.5 L-17.2 42.7 L-25.0 52.3 L-32.9 47.8 L-28.4 36.2 L-36.2 28.4 L-47.8 32.9 L-52.3 25.0 L-42.7 17.2 L-45.5 6.5 L-57.8 4.6 L-57.8 -4.6 L-45.5 -6.5 L-42.7 -17.2 L-52.3 -25.0 L-47.8 -32.9 L-36.2 -28.4 L-28.4 -36.2 L-32.9 -47.8 L-25.0 -52.3 L-17.2 -42.7 L-6.5 -45.5 L-4.6 -57.8 L4.6 -57.8 L6.5 -45.5 L17.2 -42.7 L25.0 -52.3 L32.9 -47.8 L28.4 -36.2 L36.2 -28.4 L47.8 -32.9 L52.3 -25.0 L42.7 -17.2 Z M17 0 A17 17 0 1 0 -17 0 A17 17 0 1 0 17 0 Z"/></g>
+            <g transform="translate(175.1 98.65)"><path class="gear g2" fill-rule="evenodd" d="M28.1 -6.0 L40.4 -4.8 L40.4 4.8 L28.1 6.0 L24.1 15.6 L32.0 25.2 L25.2 32.0 L15.6 24.1 L6.0 28.1 L4.8 40.4 L-4.8 40.4 L-6.0 28.1 L-15.6 24.1 L-25.2 32.0 L-32.0 25.2 L-24.1 15.6 L-28.1 6.0 L-40.4 4.8 L-40.4 -4.8 L-28.1 -6.0 L-24.1 -15.6 L-32.0 -25.2 L-25.2 -32.0 L-15.6 -24.1 L-6.0 -28.1 L-4.8 -40.4 L4.8 -40.4 L6.0 -28.1 L15.6 -24.1 L25.2 -32.0 L32.0 -25.2 L24.1 -15.6 Z M11 0 A11 11 0 1 0 -11 0 A11 11 0 1 0 11 0 Z"/></g>
+            <path class="wire" d="M216 96 C 236 92, 232 150, 256 150"/>
+            <rect class="phone" x="256" y="38" width="88" height="164" rx="16"/>
+            <rect x="286" y="46" width="28" height="5" rx="2.5" fill="rgba(255,255,255,.18)"/>
+            <line class="code c1" x1="270" y1="76" x2="322" y2="76"/><line class="code c2" x1="270" y1="92" x2="308" y2="92"/>
+            <line class="code c3" x1="270" y1="108" x2="328" y2="108"/><line class="code c4" x1="270" y1="124" x2="300" y2="124"/>
+            <rect class="bar-bg" x="270" y="166" width="60" height="8" rx="4"/><rect class="bar" x="270" y="166" width="60" height="8" rx="4"/>
+            <circle class="spark" cx="150" cy="113" r="3.2" style="--dx:14px;--dy:-16px"/><circle class="spark k2" cx="147" cy="117" r="2.6" style="--dx:-12px;--dy:-18px"/><circle class="spark k3" cx="152" cy="118" r="2.2" style="--dx:16px;--dy:6px"/>
+        </svg>
+        <h1 class="gate-title">Технические <span>работы</span></h1>
+        <p class="gate-sub">Обновляем GSMXAR. Пока сайт закрыт, можно написать мастеру в Telegram.</p>
+        <div class="gate-links">
+            <a href="https://t.me/GSM_X_Already" target="_blank" rel="noopener" class="pill telegram"><svg class="gx-icon" aria-hidden="true"><use href="#g-telegram"/></svg>@GSM_X_Already</a>
+            <a href="https://t.me/antoshkagsm" target="_blank" rel="noopener" class="pill telegram"><svg class="gx-icon" aria-hidden="true"><use href="#g-telegram"/></svg>@antoshkagsm</a>
+        </div>
+    </div>
+</div>
+<script>
+    // если при прошлом заходе сайт был закрыт — сразу показываем заглушку, без мелькания страницы
+    try { var gsmM = localStorage.getItem('gsmSiteMode'); if (gsmM === 'off' || gsmM === 'maintenance') document.body.classList.add('site-locked', 'gate-' + gsmM); } catch (e) {}
+</script>
+
+<a class="skip-main" href="#content">Перейти к содержанию</a>
+<header class="masthead">
+    <div class="wrap header-inner">
+        <div class="identity">
+            <button type="button" id="adminBtn" title="GSMXAR" aria-label="Панель управления"><img src="/assets/gsmxar.svg" width="36" height="36" alt=""></button>
+            <a class="brand" data-view="home" href="/">GSMXAR</a>
+        </div>
+        <nav class="topnav" aria-label="Основная навигация"><a class="nav-link" data-view="home" href="/">Главная</a><a class="nav-link" data-view="price" href="/services">Услуги</a><a class="nav-link" data-view="files" href="/files">Файлы</a><a class="nav-link" data-view="orders" href="/orders">Мои заказы</a><a class="nav-link" data-view="loyalty" href="/loyalty">Бонусы</a><a class="nav-link" data-view="reviews" href="/reviews">Отзывы</a></nav>
+        <div class="header-controls">
+            <button id="soundBtn" class="sound-btn" type="button" onclick="onSoundBtn(event)" title="Включить музыку" aria-label="Включить музыку" aria-pressed="false">
+                <svg class="gx-icon" aria-hidden="true"><use href="#g-music"/></svg><span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            </button>
+            <button id="themeBtn" class="theme-btn" type="button" aria-label="Светлая тема" aria-pressed="false">
+                <svg class="sun" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+                    <circle cx="12" cy="12" r="4.3"/>
+                    <path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/>
+                </svg>
+                <svg class="moon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round">
+                    <path d="M20.7 14.1A9 9 0 0 1 9.9 3.3a9 9 0 1 0 10.8 10.8Z"/>
+                </svg>
+            </button>
+            <button type="button" aria-label="Корзина" class="cart-icon" onclick="openCart()" title="Корзина">
+                <svg class="gx-icon" aria-hidden="true"><use href="#g-cart"/></svg><span id="cart-count" class="cart-badge" hidden>0</span>
+            </button>
+            <button type="button" aria-label="Личный кабинет" aria-expanded="false" aria-controls="sideDrawer" class="profile-icon" onclick="handleProfileClick()" title="Личный кабинет">
+                <svg class="gx-icon" aria-hidden="true"><use href="#g-profile"/></svg><span>Кабинет</span>
+            </button>
+        </div>
+    </div>
+    <div class="admin-strip wrap admin-controls-flex">
+        <span>Администратор</span>
+        <button class="mode-chip admin-controls-flex" id="siteModeChip" type="button" onclick="openSiteMode()"><span id="siteModeChipText">Сайт: работает</span><span class="material-symbols-outlined">expand_less</span></button>
+        <button type="button" class="leave-admin" onclick="byId('adminBtn').click()">Выйти</button>
+    </div>
+</header>
+<aside id="np" class="np" aria-label="Музыкальный плеер"></aside>
+<nav class="tabbar" aria-label="Разделы сайта"><a class="tab-item" data-view="home" href="/"><svg class="gx-icon" aria-hidden="true"><use href="#g-home"/></svg>Главная</a><a class="tab-item" data-view="price" href="/services"><svg class="gx-icon" aria-hidden="true"><use href="#g-price"/></svg>Услуги</a><a class="tab-item" data-view="files" href="/files"><svg class="gx-icon" aria-hidden="true"><use href="#g-files"/></svg>Файлы</a><a class="tab-item" data-view="orders" href="/orders"><svg class="gx-icon" aria-hidden="true"><use href="#g-orders"/></svg>Заказы</a><a class="tab-item" data-view="loyalty" href="/loyalty"><svg class="gx-icon" aria-hidden="true"><use href="#g-loyalty"/></svg>Бонусы</a><a class="tab-item" data-view="reviews" href="/reviews"><svg class="gx-icon" aria-hidden="true"><use href="#g-reviews"/></svg>Отзывы</a></nav>
+
+<main id="content" tabindex="-1">
+
+<!-- ===== ГЛАВНАЯ ===== -->
+
+<div id="home-view" class="view-section active">
+    <section class="showroom">
+        <div class="wrap hero">
+            <div class="hero-copy">
+                <div class="makers"><i class="brand-bars" aria-hidden="true"></i>Xiaomi <b></b> POCO <b></b> realme <b></b> OnePlus</div>
+                <h1>Программный<br>ремонт смартфонов</h1>
+                <p class="hero-sub">Поможем, если телефон не включается, завис на логотипе или&nbsp;перестал работать после обновления.</p>
+                <div class="hero-cta">
+                    <button class="pill pill-solid" data-view="price">Услуги и цены <svg class="gx-icon" aria-hidden="true"><use href="#g-arrow"/></svg></button>
+                    <a class="pill telegram" href="https://t.me/GSM_X_Already" target="_blank" rel="noopener"><svg class="gx-icon" aria-hidden="true"><use href="#g-telegram"/></svg>Написать мастеру</a>
+                </div>
+                <a class="proof" data-view="reviews" href="/reviews" id="home-rating" hidden></a>
+            </div>
+            <figure class="specimen">
+                <div class="blueprint" aria-hidden="true"><i></i><i></i></div>
+                <button class="inspect" id="inspect-phone" type="button" aria-label="Рассмотреть устройство POCO X3 Pro" aria-haspopup="dialog">
+                    <span class="assembly" aria-hidden="true"><img class="part-frame" fetchpriority="high" draggable="false" alt="" width="1760" height="1654" src="/assets/x3-frame.webp" srcset="/assets/x3-frame-s.webp 820w, /assets/x3-frame.webp 1760w" sizes="(max-width: 760px) 96vw, (max-width: 1400px) 49vw, 680px"><img class="part-shield" loading="lazy" draggable="false" alt="" width="1760" height="1654" src="/assets/x3-shield.webp" srcset="/assets/x3-shield-s.webp 820w, /assets/x3-shield.webp 1760w" sizes="(max-width: 760px) 96vw, (max-width: 1400px) 49vw, 680px"><img class="part-lid" fetchpriority="high" draggable="false" alt="" width="1760" height="1654" src="/assets/x3-lid.webp" srcset="/assets/x3-lid-s.webp 820w, /assets/x3-lid.webp 1760w" sizes="(max-width: 760px) 96vw, (max-width: 1400px) 49vw, 680px"></span>
+                    <span class="expand"><svg class="gx-icon" aria-hidden="true"><use href="#g-expand"/></svg></span>
+                </button>
+                <figcaption>
+                    <span>POCO X3 Pro</span>
+                    <button type="button" id="explode" aria-pressed="true" aria-label="Разобранный вид"><svg class="gx-icon" aria-hidden="true"><use href="#g-layers"/></svg><span>Собрать</span></button>
+                </figcaption>
+            </figure>
+        </div>
+    </section>
+    <section class="wrap shelf" id="home-offers" aria-labelledby="offers">
+        <div class="shelf-head">
+            <h2 id="offers">Услуги и цены</h2>
+            <a class="text-link" data-view="price" href="/services">Все услуги <svg class="gx-icon" aria-hidden="true"><use href="#g-arrow"/></svg></a>
+        </div>
+        <div class="offer-list" id="offers-list" aria-busy="true">
+            <p class="fetching" role="status">Загружаем цены…</p>
+        </div>
+    </section>
+    <section class="wrap download-feature" id="home-download" hidden>
+        <div class="tool-band">
+            <div class="app-icon"><img src="/assets/gsmxar.svg" alt="" width="34" height="34"><span class="brand">GSMXAR</span></div>
+            <div class="tool-name">
+                <h2>GSMXAR Tool <span id="tool-release"></span></h2>
+                <p>Диагностика Android, работа с ADB, Fastboot и прошивками.</p>
+            </div>
+            <div class="download-actions">
+                <a class="pill" id="tool-direct" target="_blank" rel="noopener"><svg class="gx-icon" aria-hidden="true"><use href="#g-download"/></svg> Скачать для Windows</a>
+                <a class="text-link" data-view="files" href="/files">Все файлы <svg class="gx-icon" aria-hidden="true"><use href="#g-chevron"/></svg></a>
+            </div>
+        </div>
+    </section>
+    <section class="walkthrough">
+        <div class="wrap">
+            <h2>Как оформить заказ</h2>
+            <ol>
+                <li><span>01</span><h3>Выберите услугу</h3><p>Добавьте её в корзину. Если сомневаетесь, <a href="https://t.me/GSM_X_Already" target="_blank" rel="noopener">спросите мастера</a>.</p></li>
+                <li><span>02</span><h3>Опишите проблему</h3><p>Укажите модель телефона, что произошло и ваш ник в Telegram. Заказ можно оформить без регистрации.</p></li>
+                <li><span>03</span><h3>Дождитесь сообщения</h3><p>Мастер напишет в Telegram и согласует с вами работу. Статус можно проверить в разделе <a class="" data-view="orders" href="/orders">«Мои заказы»</a>.</p></li>
+            </ol>
+        </div>
+    </section>
+    <section class="wrap studio-end">
+        <div class="faq">
+            <h2>Частые вопросы</h2>
+            <details><summary>Как узнать, подойдёт ли услуга?</summary><p>Напишите модель и опишите, что происходит при включении. Если на экране есть ошибка, приложите её фото в переписке с мастером.</p></details>
+            <details><summary>Сохранятся ли данные?</summary><p>Это зависит от состояния телефона и выбранной процедуры. Скажите мастеру до начала работ, если важно сохранить данные. Если телефон доступен, заранее сделайте резервную копию.</p></details>
+            <details><summary>За что начисляются бонусы?</summary><p>За каждый одобренный отзыв начисляем 10 чипов. Это 5 ₽ скидки в корзине. Для клиентов с аккаунтом действует <a class="" data-view="loyalty" href="/loyalty">накопительная скидка</a>.</p></details>
+                        <details class="return-policy"><summary><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v1"/></svg>Условия возврата при скрытой неисправности</summary><p>В случае выявления скрытой аппаратной неисправности устройства (отвал памяти, процессора, физические повреждения платы и т.д.), возникшей не по нашей вине, денежные средства за оказанную услугу не возвращаются.</p></details>
+        </div>
+        <div class="music-station">
+            <h2>Плеер GSMXAR</h2>
+                    <div class="deck" id="deck" role="group" aria-label="Музыкальный плеер">
+            <div class="deck-stage" id="deckStage">
+                <div class="deck-halo" aria-hidden="true"><i></i><i></i></div>
+                <div class="deck-shadow" aria-hidden="true"></div>
+                <button class="deck-device" id="npDrive" type="button" aria-label="GSMXAR Digital Audio. Включить музыку">
+                    <span class="machine" aria-hidden="true">
+                        <span class="chassis"></span>
+                        <span class="face front-face">
+                            <b data-mark="GSMXAR"></b>
+                            <i class="drive-slot"></i>
+                            <i class="drive-light"></i>
+                            <i class="eject-key"></i>
+                        </span>
+                        <span class="face side-face"><i></i><i></i></span>
+                        <span class="top-plate">
+                            <i class="bolt"></i><i class="bolt"></i><i class="bolt"></i><i class="bolt"></i>
+                            <i class="vent"></i><i class="vent"></i>
+                        </span>
+                        <span class="carriage" id="npTray">
+                            <span class="bed"><i class="rail"></i><i class="laser"></i></span>
+                            <span class="disc-lift">
+                                <span class="optical-disc" id="npDisc">
+                                    <span class="disc-foil"></span>
+                                    <span class="disc-print" id="npLabel">
+                                        <svg viewBox="0 0 300 300" fill="none">
+                                            <defs>
+                                                <path id="labelArc" d="M 150,150 m-52,0 a52,52 0 1,1 104,0 a52,52 0 1,1 -104,0"/>
+                                            </defs>
+                                            <circle cx="150" cy="150" r="141" stroke="white" opacity=".3" stroke-width=".8" stroke-dasharray="24 3 2 4 1 4 1 180"/>
+                                            <text><textPath href="#labelArc" startOffset="25%" text-anchor="middle" fill="white" font-size="12" font-weight="850" letter-spacing="2">GSMXAR</textPath></text>
+                                            <text><textPath href="#labelArc" startOffset="75%" text-anchor="middle" fill="white" font-size="6.8" letter-spacing="1.7">DIGITAL AUDIO</textPath></text>
+                                        </svg>
+                                        <i class="cover" id="npArt"></i>
+                                        <i class="index-mark"></i>
+                                    </span>
+                                    <span class="disc-hub"></span>
+                                </span>
+                            </span>
+                        </span>
+                    </span>
+                </button>
+            </div>
+            <div class="transport" id="transport">
+                <i class="track-art" aria-hidden="true"></i>
+                <div class="track-info" aria-live="polite" aria-atomic="true">
+                    <span class="track-status"><i aria-hidden="true"></i><span id="npState">Музыка сайта</span></span>
+                    <b id="npTitle" dir="auto">GSMXAR</b>
+                    <span id="npArtist"></span>
+                </div>
+                <div class="track-controls">
+                    <button class="track-skip" id="npPrevBtn" type="button" aria-label="Предыдущий трек" title="Предыдущий трек">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h2.5v14H5zM19 5v14L8 12z"/></svg>
+                    </button>
+                    <button class="track-play" id="npPlayBtn" type="button" aria-label="Включить музыку" title="Включить музыку">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path class="play-icon" d="M7 4.7Q7 3.6 8.2 4.2L20 11.1Q21.3 12 20 12.9L8.2 19.8Q7 20.4 7 19.3Z"/><path class="pause-icon" d="M5 4h5v16H5zM14 4h5v16h-5z"/></svg>
+                    </button>
+                    <button class="track-skip" id="npNextBtn" type="button" aria-label="Следующий трек" title="Следующий трек">
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.5 5H19v14h-2.5zM5 5v14l11-7z"/></svg>
+                    </button>
+                </div>
+                <label class="track-seek">
+                    <input type="range" min="0" max="1000" value="0" disabled aria-label="Позиция в треке">
+                    <span class="track-time"></span>
+                </label>
+            </div>
+        </div>
+        </div>
+    </section>
+</div>
+
+<!-- ===== УСЛУГИ ===== -->
+<div id="price-view" class="view-section">
+    <div class="wrap">
+<div class="page-head">
+    <div><div class="crumb"><a class="" data-view="home" href="/">Главная</a><svg class="gx-icon" aria-hidden="true"><use href="#g-chevron"/></svg>Услуги</div>
+    <h1>Услуги и цены</h1>
+    <p>Выберите до пяти услуг для одного заказа.</p></div><label class="find"><svg class="gx-icon" aria-hidden="true"><use href="#g-search"/></svg><input type="search" class="input-field catalog-search" id="service-search" placeholder="Поиск по услугам и моделям" aria-label="Поиск по услугам и моделям" autocomplete="off"></label></div>
+        <div class="split">
+            <aside class="card sidebar">
+                <h2>Группы услуг</h2>
+                <div id="tabs-container" class="tabs-list"></div>
+                <button class="admin-controls admin-dashed" onclick="addCategory()">+ Группа</button>
+            </aside>
+            <section class="card content">
+                <div class="content-header">
+                    <div id="cat-img-container"></div>
+                    <h2 id="cat-title">Выберите группу</h2>
+                </div>
+                <div id="services-container"></div>
+                <button class="admin-controls admin-dashed" id="add-srv-btn" onclick="addService()" style="display:none;">+ Добавить услугу</button>
+            </section>
+        </div>
+    </div>
+</div>
+
+<!-- ===== ФАЙЛЫ ===== -->
+<div id="files-view" class="view-section">
+    <div class="wrap">
+<div class="page-head">
+    <div><div class="crumb"><a class="" data-view="home" href="/">Главная</a><svg class="gx-icon" aria-hidden="true"><use href="#g-chevron"/></svg>Файлы</div>
+    <h1>Файлы</h1>
+    <p>Программы, драйверы и другие загрузки для работы с устройствами.</p></div><label class="find"><svg class="gx-icon" aria-hidden="true"><use href="#g-search"/></svg><input type="search" class="input-field catalog-search" id="file-search" placeholder="Поиск по файлам и папкам" aria-label="Поиск по файлам и папкам" autocomplete="off"></label></div>
+        <div class="split">
+            <aside class="card sidebar">
+                <h2>Каталог файлов</h2>
+                <div id="file-folders-container" class="tabs-list"></div>
+                <button class="admin-controls admin-dashed" onclick="addFileFolder()">+ Папка</button>
+            </aside>
+            <section class="card content">
+                <div class="content-header">
+                    <div id="folder-img-container"></div>
+                    <h2 id="folder-title">Выберите папку</h2>
+                </div>
+                <div id="files-container"></div>
+                <div class="admin-controls-flex" id="add-file-btns-container" style="display:none; flex-direction:column; gap:10px; margin-top:16px; width:100%;">
+                    <button class="btn-primary" onclick="document.getElementById('file-uploader').click()">+ Загрузить с ПК</button>
+                    <button class="admin-dashed" style="margin-top:0;" onclick="addFile()">+ Добавить файл по ссылке</button>
+                    <input type="file" id="file-uploader" style="display:none" onchange="handleFileUpload(event)">
+                </div>
+            </section>
+        </div>
+    </div>
+</div>
+
+<!-- ===== ЗАКАЗЫ ===== -->
+<div id="orders-view" class="view-section">
+    <div class="wrap" style="max-width:860px;">
+<div class="page-head">
+    <div><div class="crumb"><a class="" data-view="home" href="/">Главная</a><svg class="gx-icon" aria-hidden="true"><use href="#g-chevron"/></svg>Заказы</div>
+    <h1>Мои заказы</h1>
+    <p>Здесь можно проверить статус и посмотреть историю заказов.</p></div></div>
+        <div class="card panel">
+            <div id="orders-container"></div>
+        </div>
+    </div>
+</div>
+
+<!-- ===== ЛОЯЛЬНОСТЬ ===== -->
+<div id="loyalty-view" class="view-section">
+    <div class="wrap" style="max-width:1100px;">
+<div class="page-head">
+    <div><div class="crumb"><a class="" data-view="home" href="/">Главная</a><svg class="gx-icon" aria-hidden="true"><use href="#g-chevron"/></svg>Бонусы</div>
+    <h1>Бонусы и скидки</h1>
+    <p>Войдите через Telegram, чтобы накапливать скидку за выполненные заказы.</p></div></div>
+    <div class="loyalty-grid">
+        <div>
+            <div class="member-card">
+                <div><img src="/assets/gsmxar.svg" alt="" width="34" height="34"><span class="brand">GSMXAR</span></div><div class="discount-label" id="benefit-label">Ваша скидка</div>
+                <strong id="personal-rate">0%</strong>
+                <div id="benefit-level">Старт</div>
+            </div>
+            <button type="button" class="pill account-link" onclick="handleProfileClick()"><svg class="gx-icon" aria-hidden="true"><use href="#g-profile"/></svg> Личный кабинет <svg class="gx-icon" aria-hidden="true"><use href="#g-arrow"/></svg></button>
+        </div>
+        <div class="rates">
+            <h2>Как растёт скидка</h2>
+            <table><thead><tr><th>Уровень</th><th>Сумма заказов</th><th>Скидка</th></tr></thead>
+            <tbody><tr><th scope="row">Старт</th><td>до 1 000 ₽</td><td>0%</td></tr><tr><th scope="row">Уровень 1</th><td>от 1 000 ₽</td><td>5%</td></tr><tr><th scope="row">Уровень 2</th><td>от 2 500 ₽</td><td>10%</td></tr><tr><th scope="row">Уровень 3</th><td>от 5 000 ₽</td><td>15%</td></tr><tr><th scope="row">Уровень 4</th><td>от 10 000 ₽</td><td>20%</td></tr></tbody></table>
+            <p class="expiry">Через 30 дней после последнего выполненного заказа скидка и сумма покупок обнуляются.</p>
+            <h3><svg class="chip-ico"><use href="#chipIco"/></svg> Бонусные чипы</h3>
+            <p>За каждый одобренный отзыв начисляем 10 чипов. Ими можно оплатить часть следующего заказа. 10 чипов дают 5 ₽ скидки.</p>
+            <a class="text-link" data-view="reviews" href="/reviews">Перейти к отзывам <svg class="gx-icon" aria-hidden="true"><use href="#g-arrow"/></svg></a>
+        </div>
+    </div>
+    </div>
+</div>
+
+<!-- ===== ОТЗЫВЫ ===== -->
+<div id="reviews-view" class="view-section">
+    <div class="wrap" style="max-width:1100px;">
+<div class="page-head">
+    <div><div class="crumb"><a class="" data-view="home" href="/">Главная</a><svg class="gx-icon" aria-hidden="true"><use href="#g-chevron"/></svg>Отзывы</div>
+    <h1>Отзывы клиентов</h1>
+    <p>Читайте о работе мастеров и делитесь своим опытом.</p></div>
+    <div class="review-actions">
+        <a href="https://t.me/death_otziv" target="_blank" rel="noopener" class="pill"><svg class="gx-icon" aria-hidden="true"><use href="#g-telegram"/></svg>В Telegram</a>
+        <button class="pill pill-solid" onclick="openReviewModal()"><svg class="gx-icon" aria-hidden="true"><use href="#g-add"/></svg>Оставить отзыв</button>
+    </div></div>
+    <div class="reviews-bar" id="reviews-bar" hidden>
+        <span id="score"></span>
+        <label><span class="sr-only">Порядок отзывов</span>
+            <select id="sort-feedback">
+                <option value="recent">Сначала новые</option><option value="best">Высокая оценка</option><option value="low">Низкая оценка</option>
+            </select>
+        </label>
+    </div>
+        <div id="reviews-container" class="reviews-grid" style="margin-bottom:60px;"></div>
+    </div>
+</div>
+
+</main>
+
+<!-- ===== ПОДВАЛ ===== -->
+
+<footer>
+    <div class="wrap footer-inner">
+        <div>
+            <a class="footer-brand" data-view="home" href="/"><img src="/assets/gsmxar.svg" alt="" width="34" height="34"><span class="brand">GSMXAR</span></a>
+            <p>Программный ремонт смартфонов</p>
+        </div>
+        <nav class="footer-links" aria-label="Ссылки в подвале">
+            <a class="" data-view="home" href="/">Главная</a><a class="" data-view="price" href="/services">Услуги и цены</a><a class="" data-view="files" href="/files">Файлы</a><a class="" data-view="orders" href="/orders">Мои заказы</a><a class="" data-view="loyalty" href="/loyalty">Бонусы</a><a class="" data-view="reviews" href="/reviews">Отзывы</a>
+        </nav>
+        <div class="footer-contacts">
+            <div class="contact-label">Связаться с мастером</div>
+            <a href="https://t.me/GSM_X_Already" target="_blank" rel="noopener"><svg class="gx-icon" aria-hidden="true"><use href="#g-telegram"/></svg>@GSM_X_Already</a>
+            <a href="https://t.me/antoshkagsm" target="_blank" rel="noopener"><svg class="gx-icon" aria-hidden="true"><use href="#g-telegram"/></svg>@antoshkagsm</a>
+            <a href="mailto:gsmxar@gmail.com"><svg class="gx-icon" aria-hidden="true"><use href="#g-mail"/></svg>gsmxar@gmail.com</a>
+        </div>
+    </div>
+    <div class="wrap footer-base">© <span id="year"></span> GSMXAR <button id="to-top" type="button">Наверх <svg class="gx-icon" aria-hidden="true"><use href="#g-arrow"/></svg></button></div>
+</footer>
+<div id="basket-dock" hidden>
+    <button class="pill pill-solid" type="button" onclick="openCart()"><svg class="gx-icon" aria-hidden="true"><use href="#g-cart"/></svg><span id="basket-label">Корзина</span><strong id="basket-sum"></strong><svg class="gx-icon" aria-hidden="true"><use href="#g-arrow"/></svg></button>
+</div>
+<div class="sr-only" role="status" id="cart-note"></div>
+<div class="modal-overlay" id="phoneModal">
+    <div class="modal-box">
+        <button type="button" aria-label="Закрыть" class="modal-close" onclick="closeModal('phoneModal')"><svg class="gx-icon" aria-hidden="true"><use href="#g-close"/></svg></button>
+        <div class="model-top">
+            <div class="modal-title">POCO X3 Pro</div>
+            <div class="model-modes" role="group" aria-label="Ракурс POCO X3 Pro">
+                <button id="mode-assembly" type="button" aria-pressed="true" aria-controls="assembly-screen">Разборка</button>
+                <button id="mode-board" type="button" aria-pressed="false" aria-controls="board-screen">Вид сверху</button>
+            </div>
+        </div>
+        <div id="assembly-screen">
+            <div class="viewer">
+                <div class="blueprint" aria-hidden="true"><i></i><i></i></div>
+                <span class="assembly" aria-hidden="true"><img class="part-frame" loading="lazy" draggable="false" alt="" width="1760" height="1654" src="/assets/x3-frame.webp" srcset="/assets/x3-frame-s.webp 820w, /assets/x3-frame.webp 1760w" sizes="100vw"><img class="part-shield" loading="lazy" draggable="false" alt="" width="1760" height="1654" src="/assets/x3-shield.webp" srcset="/assets/x3-shield-s.webp 820w, /assets/x3-shield.webp 1760w" sizes="100vw"><img class="part-lid" loading="lazy" draggable="false" alt="" width="1760" height="1654" src="/assets/x3-lid.webp" srcset="/assets/x3-lid-s.webp 820w, /assets/x3-lid.webp 1760w" sizes="100vw"></span>
+            </div>
+            <div class="viewer-controls">
+                <button type="button" data-aperture="0">Собрать</button>
+                <input id="assembly-range" type="range" min="0" max="100" step="1" value="100" aria-label="Расстояние между деталями">
+                <button type="button" data-aperture="100">Разобрать</button>
+            </div>
+            <p id="assembly-note">Перемещайте ползунок, чтобы собрать телефон по слоям.</p>
+        </div>
+        <section id="board-screen" aria-label="Под задней крышкой" hidden>
+            <div class="board-stage">
+                <div class="blueprint" aria-hidden="true"><i></i><i></i></div>
+                <div class="board-plate">
+                    <img alt="POCO X3 Pro со снятой крышкой и защитной накладкой" width="1760" height="880" loading="lazy"
+                         src="/assets/x3-board.webp" srcset="/assets/x3-board-s.webp 820w, /assets/x3-board.webp 1760w" sizes="(max-width:620px) 67vh, 810px">
+                    <button type="button" class="pin" aria-label="1. Блок камер" style="--u:88%;--v:26%">1</button>
+                    <button type="button" class="pin" aria-label="2. Системная плата" style="--u:74%;--v:75%">2</button>
+                    <button type="button" class="pin" aria-label="3. Аккумулятор" style="--u:38%;--v:32%">3</button>
+                    <button type="button" class="pin" aria-label="4. Межплатный шлейф" style="--u:51.5%;--v:60%">4</button>
+                </div>
+            </div>
+            <div class="board-caption">
+                <button type="button" class="board-prev" aria-label="Предыдущая деталь"><svg aria-hidden="true" class="gx-icon"><use href="#g-arrow"/></svg></button>
+                <div aria-live="polite" aria-atomic="true">
+                    <h3 id="part-title"></h3>
+                    <p id="part-caption"></p>
+                </div>
+                <button type="button" class="board-next" aria-label="Следующая деталь"><svg aria-hidden="true" class="gx-icon"><use href="#g-arrow"/></svg></button>
+            </div>
+        </section>
+    </div>
+</div>
+
+<!-- ===== МОДАЛКИ ===== -->
+<div class="modal-overlay" id="customUiModal" style="z-index:2000;"><div class="modal-box"><button type="button" aria-label="Закрыть" class="modal-close" onclick="closeModal('customUiModal')"><svg class="gx-icon" aria-hidden="true"><use href="#g-close"/></svg></button><div class="modal-title" id="c-ui-title">Внимание</div><div id="c-ui-text" style="margin-bottom:20px; line-height:1.55; color:var(--muted);"></div><input type="text" id="c-ui-input" class="input-field" style="display:none;"><div class="modal-actions"><button class="btn-primary" id="c-ui-ok">OK</button><button class="btn-secondary" id="c-ui-cancel">Отмена</button></div></div></div>
+
+<div class="modal-overlay" id="siteModeModal"><div class="modal-box"><button type="button" aria-label="Закрыть" class="modal-close" onclick="closeModal('siteModeModal')"><svg class="gx-icon" aria-hidden="true"><use href="#g-close"/></svg></button><div class="modal-title">Состояние сайта</div><div id="site-mode-list"></div></div></div>
+<div class="modal-overlay" id="authorModal"><div class="modal-box"><button type="button" aria-label="Закрыть" class="modal-close" onclick="closeModal('authorModal')"><svg class="gx-icon" aria-hidden="true"><use href="#g-close"/></svg></button><div class="modal-title">Профиль автора</div><div id="author-body"></div></div></div>
+<div class="modal-overlay" id="adminLoginModal"><div class="modal-box"><div class="modal-title">Панель управления</div><input type="text" id="admin-login" class="input-field" placeholder="Логин" autocomplete="username"><input type="password" id="admin-pass" class="input-field" placeholder="Пароль" autocomplete="current-password"><button class="btn-primary" onclick="handleAdminAuth()">Войти</button><button type="button" aria-label="Закрыть" class="modal-close" onclick="closeModal('adminLoginModal')"><svg class="gx-icon" aria-hidden="true"><use href="#g-close"/></svg></button></div></div>
+
+<div class="modal-overlay" id="cartModal">
+    <div class="modal-box" style="max-width:500px;">
+        <button type="button" aria-label="Закрыть" class="modal-close" onclick="closeModal('cartModal')"><svg class="gx-icon" aria-hidden="true"><use href="#g-close"/></svg></button>
+        <div class="modal-title">Корзина</div>
+        <div id="cart-empty" hidden><div class="big-icon"><svg class="gx-icon" aria-hidden="true"><use href="#g-cart"/></svg></div>
+            <h3>В корзине пока пусто</h3><p>Добавьте услуги, чтобы увидеть стоимость заказа с учётом скидок.</p>
+            <button type="button" class="pill pill-solid" data-view="price">Выбрать услугу <svg class="gx-icon" aria-hidden="true"><use href="#g-arrow"/></svg></button></div>
+            <div id="cart-items" class="cart-list"></div>
+        <div class="summary">
+            <div class="row"><span>Сумма услуг</span><b><span id="cart-total-base">0</span> ₽</b></div>
+            <div class="row" id="cart-discount-row" style="display:none; color:var(--cyan);"><span>Скидка (<span id="cart-discount-perc">0</span>%)</span><b style="color:var(--cyan);">− <span id="cart-discount-val">0</span> ₽</b></div>
+            <div class="row chips-row" id="cart-chips-row" style="display:none;">
+                <label class="chips-toggle"><input type="checkbox" id="cart-chips-on" onchange="updateCartUI()"><span class="tgl"></span><span>Списать <b id="cart-chips-n">0</b> <svg class="chip-ico"><use href="#chipIco"/></svg></span></label>
+                <b class="chips-minus">− <span id="cart-chips-rub">0</span> ₽</b>
+            </div>
+            <div class="row total"><span>Итого</span><span><span id="cart-total-final">0</span> ₽</span></div>
+        </div>
+        <div style="margin-bottom:14px;">
+            <label class="field-label" for="order-desc">Что нужно сделать</label>
+            <textarea id="order-desc" class="input-field" maxlength="1000" placeholder="Модель телефона и что случилось. Например: Redmi Note 10, после обновления не включается" style="height:92px; resize:vertical; margin-bottom:0;"></textarea>
+        </div>
+        <div id="guest-tg-input" style="margin-bottom:18px;">
+            <label class="field-label" for="order-tg">Ваш Telegram для связи</label>
+            <input type="text" id="order-tg" class="input-field" placeholder="@username" style="margin-bottom:6px;">
+            <div style="font-size:12.5px; color:var(--dim);">Укажите ник, по которому мастер сможет с вами связаться.</div>
+        </div>
+        <div id="logged-tg-display" style="margin-bottom:18px; display:none; padding:14px; border-radius:14px; border:1px solid var(--line); background:rgba(255,255,255,0.03);">
+            <div style="font-size:13px; color:var(--muted);">Заказ будет оформлен на:</div>
+            <div style="font-weight:800; font-size:16px; margin-top:4px;" id="logged-tg-name">@user</div>
+        </div>
+        <details class="terms"><summary>Условия возврата при скрытой неисправности</summary><p>В случае выявления скрытой аппаратной неисправности устройства (отвал памяти, процессора, физические повреждения платы и т.д.), возникшей не по нашей вине, денежные средства за оказанную услугу не возвращаются.</p></details>
+        <button class="btn-primary" id="submit-order" onclick="sendOrder()">Оформить заказ</button>
+    </div>
+</div>
+
+<div class="modal-overlay" id="profileModal">
+    <div class="modal-box">
+        <button type="button" aria-label="Закрыть" class="modal-close" onclick="closeModal('profileModal')"><svg class="gx-icon" aria-hidden="true"><use href="#g-close"/></svg></button>
+        <section id="social-box">
+            <div class="modal-title" id="social-title">Вход в GSMXAR</div>
+            <p id="social-info"></p>
+            <div id="provider-list"></div>
+            <p id="provider-status" role="status" aria-live="polite"></p>
+        </section>
+    </div>
+</div>
+
+<div class="modal-overlay" id="reviewModal">
+    <div class="modal-box">
+        <button type="button" aria-label="Закрыть" class="modal-close" onclick="closeModal('reviewModal')"><svg class="gx-icon" aria-hidden="true"><use href="#g-close"/></svg></button>
+        <div class="modal-title">Ваш отзыв</div>
+        <input type="text" id="rev-name" aria-label="Ваше имя или ник" class="input-field" placeholder="Ваше имя или ник">
+        <div style="margin-bottom:14px; text-align:center;">
+            <div style="color:var(--muted); margin-bottom:6px; font-size:14px; font-weight:600;">Оценка работы</div>
+            <div id="star-rating" role="group" aria-label="Оценка работы" style="display:flex; justify-content:center; gap:6px; font-size:36px; cursor:pointer;">
+                <span class="star" onclick="setRating(1)">★</span><span class="star" onclick="setRating(2)">★</span><span class="star" onclick="setRating(3)">★</span><span class="star" onclick="setRating(4)">★</span><span class="star" onclick="setRating(5)">★</span>
+            </div>
+        </div>
+        <textarea id="rev-text" aria-label="Текст отзыва" class="input-field" placeholder="Напишите пару слов о ремонте..." style="height:110px; resize:none;"></textarea>
+        <label class="upload-photo" style="display:flex; align-items:center; justify-content:center; gap:8px; margin-bottom:12px; padding:13px; border-radius:14px; cursor:pointer; border:1px dashed var(--line2); background:rgba(255,255,255,0.03); color:var(--muted); font-weight:600; font-size:14px;">
+            <span class="material-symbols-outlined">add_a_photo</span> Прикрепить скриншот или фото
+            <input type="file" id="rev-photo" accept="image/*" onchange="document.getElementById('photo-status').textContent = 'Фото выбрано'">
+        </label>
+        <div id="photo-status" style="text-align:center; color:var(--cyan); font-size:13px; margin-bottom:8px;"></div>
+        <button class="btn-primary" onclick="submitReview()">Отправить отзыв</button>
+    </div>
+</div>
+
+<div class="modal-overlay" id="adminUsersModal"><div class="modal-box" style="width:700px;"><button type="button" aria-label="Закрыть" class="modal-close" onclick="closeModal('adminUsersModal')"><svg class="gx-icon" aria-hidden="true"><use href="#g-close"/></svg></button><div class="modal-title">Клиенты</div><button onclick="adminUpdateLoyalty()" class="btn-primary" style="margin:0 0 16px;">Изменить лояльность вручную</button><div id="admin-users-list" style="max-height:60vh; overflow-y:auto;"></div></div></div>
+<div class="modal-overlay" id="adminUserOrdersModal"><div class="modal-box"><button type="button" aria-label="Закрыть" class="modal-close" onclick="closeModal('adminUserOrdersModal'); openModal('adminUsersModal');"><svg class="gx-icon" aria-hidden="true"><use href="#g-close"/></svg></button><div class="modal-title">Заказы <span id="auo-tg" style="color:var(--cyan)"></span></div><div id="admin-user-orders-list" style="max-height:55vh; overflow-y:auto;"></div></div></div>
+
+<!-- ===== ЛИЧНЫЙ КАБИНЕТ ===== -->
+<div class="drawer-overlay" id="drawerOverlay" onclick="closeDrawer()"></div>
+<div class="side-drawer" id="sideDrawer" role="dialog" aria-modal="true" aria-label="Личный кабинет" inert>
+    <div class="drawer-header">
+        <h2><span class="material-symbols-outlined">account_circle</span> Личный кабинет</h2>
+        <button type="button" aria-label="Закрыть" class="modal-close" style="position:static;" onclick="closeDrawer()"><svg class="gx-icon" aria-hidden="true"><use href="#g-close"/></svg></button>
+    </div>
+    <div class="drawer-user">
+        <div class="avatar" id="d-avatar">G</div>
+        <div>
+            <div style="font-size:18px; font-weight:800;" id="d-tg"></div>
+            <div style="color:var(--dim); font-size:13px; margin-top:3px;" id="d-email"></div>
+        </div>
+    </div>
+    <!-- бонусные чипы -->
+    <div class="chips-card" id="d-chips">
+        <svg class="chip-ico"><use href="#chipIco"/></svg>
+        <div class="chips-body">
+            <div class="chips-label">Бонусные чипы</div>
+            <div class="chips-val"><b id="d-chips-val">0</b><span id="d-chips-rub">= 0 ₽</span></div>
+            <small id="d-chips-hint">+10 чипов за каждый одобренный отзыв. 10 чипов = 5 ₽ скидки в корзине.</small>
+        </div>
+        <button class="chips-btn" id="d-chips-btn" type="button" onclick="closeDrawer(); switchView('reviews'); openReviewModal();">Отзыв</button>
+    </div>
+    <details id="chip-history" hidden><summary>Последние операции</summary><div></div></details>
+    <!-- гость: сумма выполненных заказов и приглашение зарегистрироваться -->
+    <div class="loyalty-card guest-card" id="d-guest-card">
+        <div style="color:var(--muted); font-size:13px; margin-bottom:6px;">Потрачено на выполненные заказы</div>
+        <div style="font-size:30px; font-weight:900;"><span id="d-guest-spent">0</span> ₽</div>
+        <div class="guest-stats" id="d-guest-stats"></div>
+        <div class="guest-promo">
+            <span class="material-symbols-outlined">workspace_premium</span>
+            <div><b>Скидки до 20%</b><small id="d-guest-promo">Зарегистрируйтесь, и сумма заказов начнёт копиться на постоянную скидку.</small></div>
+        </div>
+    </div>
+    <div class="loyalty-card" id="d-user-card">
+        <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:10px;">
+            <div>
+                <div style="color:var(--muted); font-size:13px; margin-bottom:6px;">Сумма выполненных заказов</div>
+                <div style="font-size:30px; font-weight:900;"><span id="d-spent-val">0</span> ₽</div>
+            </div>
+            <div class="tier-badge" id="d-tier-badge">Старт</div>
+        </div>
+        <div style="margin-top:20px;">
+            <div style="display:flex; justify-content:space-between; font-size:14px; margin-bottom:4px;">
+                <span style="color:var(--muted);">Текущая скидка</span>
+                <span style="font-weight:900; font-size:16px;" id="d-discount-val">0%</span>
+            </div>
+            <div class="progress-container"><div class="progress-bar" id="d-progress-bar"></div></div>
+            <small id="loyalty-note"></small>
+            <div class="progress-labels"><span id="d-current-goal">0 ₽</span><span id="d-next-goal">1 000 ₽</span></div>
+        </div>
+    </div>
+    <button class="btn-secondary" onclick="closeDrawer(); switchView('orders');">Мои заказы</button>
+    <button class="btn-secondary admin-controls" onclick="openAdminUsers()">База клиентов</button>
+    <div style="flex:1; min-height:20px;"></div>
+    <div class="guest-only" id="d-guest-actions">
+        <button class="btn-primary" onclick="siteLogin.open()">Войти или зарегистрироваться</button>
+    </div>
+    <button class="btn-secondary" id="d-connections" onclick="siteLogin.open()" hidden>Способы входа</button>
+    <button class="btn-primary" id="d-logout" onclick="logout()">Выйти из аккаунта</button>
+</div>
+
+<script src="/assets/showroom.js"></script>
+<script src="/assets/checkout.js?v=4"></script>
+<script src="/assets/login.js?v=2"></script>
+<script>
+    const themeBtn = document.getElementById('themeBtn');
+    function applyTheme(light) {
+        document.documentElement.dataset.theme = light ? 'light' : 'dark';
+        document.querySelector('meta[name="theme-color"]').content = light ? '#f7f7fa' : '#0b0b0e';
+        themeBtn.setAttribute('aria-pressed', String(light));
+        themeBtn.setAttribute('aria-label', light ? 'Включить тёмную тему' : 'Включить светлую тему');
+        themeBtn.title = light ? 'Включить тёмную тему' : 'Включить светлую тему';
+    }
+    applyTheme(document.documentElement.dataset.theme === 'light');
+    themeBtn.addEventListener('click', () => {
+        applyTheme(document.documentElement.dataset.theme !== 'light');
+        try { localStorage.setItem('gsmTheme', document.documentElement.dataset.theme); } catch (_) {}
+    });
+    window.addEventListener('storage', e => {
+        if (e.key === 'gsmTheme') applyTheme(e.newValue === 'light');
+    });
+
+    // АДРЕС СЕРВЕРА API (HTTPS — иначе браузер блокирует запросы с защищённого сайта)
+    const API_URL = "https://gsmxar.online/api";
+    let adminToken = null; let isAdmin = false;
+    let currentUser = null;
+    try { currentUser = JSON.parse(localStorage.getItem('gsmUser')) || null; } catch (e) { currentUser = null; }
+
+    // Подменяем старые адреса (по IP / по http) на актуальный HTTPS API
+    function fixAssetUrl(url) {
+        if (!url) return "";
+        return String(url)
+            .replace(/^https?:\/\/gsmxar\.online(:\d+)?\/api/, API_URL)
+            .replace("http://89.191.234.29/api", API_URL)
+            .replace("https://89.191.234.29/api", API_URL);
+    }
+
+    // Экранирование пользовательского текста (защита от вставки скриптов в отзывах)
+    function esc(s) { return String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+
+    async function apiCall(endpoint, method = 'GET', body = null, silent = false) {
+        const headers = {'Content-Type': 'application/json'};
+        if (adminToken) headers['X-Admin-Token'] = adminToken;
+        const ctrl = new AbortController(), timer = setTimeout(() => ctrl.abort(), 45000); // не ждём сервер вечно
+        const opts = { method, headers, signal: ctrl.signal }; if (body) opts.body = JSON.stringify(body);
+        try {
+            const res = await fetch(API_URL + endpoint, opts);
+            if (res.status === 409 && endpoint === '/orders') await refreshQuote();
+            if (!res.ok) { let errBody = {}; try { errBody = await res.json(); } catch (_) {} throw errBody; }
+            return await res.json();
+        } catch (e) {
+            if (silent) return null;
+            if (e && e.name === 'AbortError') { cAlert('Сервер слишком долго не отвечает. Попробуйте ещё раз чуть позже.'); return null; }
+            let msg = (e && e.detail) || "Ошибка сервера. Проверьте подключение и попробуйте ещё раз.";
+            if (typeof msg !== "string") msg = "Ошибка проверки данных. Попробуйте ещё раз.";
+            cAlert(esc(msg)); return null;
+        } finally { clearTimeout(timer); }
+    }
+
+    let prices = [], files = [], cart = [];
+    let activeCat = null, activeFileFolder = null;
+
+    async function initData() {
+        const data = await apiCall('/data', 'GET', null, true);
+        showroom.connection(Boolean(data));
+        if (data) {
+            setSiteMode(data.site_mode || 'work');
+            prices = data.prices || []; files = data.files || [];
+            if (prices.length > 0 && !prices.find(c => c.id === activeCat)) activeCat = prices[0].id;
+            if (files.length > 0 && !files.find(f => f.id === activeFileFolder)) activeFileFolder = files[0].id;
+        }
+        renderAll();
+    }
+
+    function generateIconHTML(iconStr, onClickAttr = "") {
+        if (!iconStr || iconStr === 'null' || iconStr === 'undefined') iconStr = 'settings';
+        let cursorStyle = isAdmin ? 'cursor: pointer;' : '';
+        if (iconStr.startsWith('http') || iconStr.startsWith('data:') || iconStr.startsWith('<svg')) {
+            if (iconStr.startsWith('<svg')) return `<div class="custom-icon" style="display:flex; align-items:center; justify-content:center; ${cursorStyle}" ${onClickAttr}>${iconStr}</div>`;
+            return `<img class="custom-icon" src="${esc(fixAssetUrl(iconStr))}" style="${cursorStyle}" ${onClickAttr} onerror="this.style.display='none'">`;
+        }
+        return `<span class="material-symbols-outlined custom-icon" style="${cursorStyle}" ${onClickAttr}>${esc(iconStr)}</span>`;
+    }
+
+    function customDialog(type, title, text, cb) {
+        // на заглушке посетителю не показываем окна с ошибками (кроме окна входа администратора)
+        if (document.body.classList.contains('site-locked') && document.getElementById('adminLoginModal').style.display !== 'flex') return;
+        document.getElementById('c-ui-title').textContent = title; document.getElementById('c-ui-text').innerHTML = text;
+        const i = document.getElementById('c-ui-input'), ok = document.getElementById('c-ui-ok'), cnl = document.getElementById('c-ui-cancel');
+        i.style.display = type === 'prompt' ? 'block' : 'none'; cnl.style.display = type !== 'alert' ? 'block' : 'none'; ok.style.display = 'block'; i.value = '';
+        openModal('customUiModal');
+        if (type === 'prompt') setTimeout(() => i.focus(), 50);
+        ok.onclick = () => { closeModal('customUiModal'); if(cb) cb(type === 'prompt' ? i.value : true); };
+        cnl.onclick = () => { closeModal('customUiModal'); if(cb) cb(type === 'prompt' ? null : false); };
+    }
+    function cAlert(msg, cb) { customDialog('alert', 'Внимание', msg, cb); }
+    function cConfirm(msg, cb) { customDialog('confirm', 'Подтвердите', msg, cb); }
+    function cPrompt(msg, cb) { customDialog('prompt', 'Ввод', msg, cb); }
+    function openModal(id) { showroom.open(id); syncScrollLock(); }
+    function closeModal(id) { if (id === 'profileModal') siteLogin.reset(); showroom.close(id); syncScrollLock(); }
+    function syncScrollLock() {
+        const lock = document.body.classList.contains('site-locked')
+            || (document.getElementById('sideDrawer') || {}).classList?.contains('open')
+            || [...document.querySelectorAll('.modal-overlay')].some(o => o.style.display === 'flex');
+        document.documentElement.classList.toggle('scroll-lock', !!lock);
+    }
+    // закрытие модалок кликом по фону
+    document.querySelectorAll('.modal-overlay').forEach(o => o.addEventListener('click', e => { if (e.target === o && o.id !== 'customUiModal') closeModal(o.id); }));
+
+    const paths = { home: '/', price: '/services', files: '/files', orders: '/orders', loyalty: '/loyalty', reviews: '/reviews' };
+    function routeView() {
+        const path = location.pathname.replace(/\/$/, '') || '/';
+        switchView(Object.keys(paths).find(key => paths[key] === path) || 'home', false);
+    }
+    window.addEventListener('popstate', routeView);
+    function switchView(v, push = true) {
+        if (push && location.pathname !== paths[v]) history.pushState(null, '', paths[v]);
+        document.title = v === 'home' ? 'GSMXAR — Программный ремонт смартфонов' : byId(v + '-view').querySelector('h1').textContent + ' — GSMXAR';
+        document.querySelectorAll('.view-section').forEach(e => e.classList.remove('active'));
+        document.getElementById(v + '-view').classList.add('active');
+        document.querySelectorAll('nav [data-view]').forEach(e => e.classList.toggle('active', e.dataset.view === v));
+        if (v === 'orders') renderOrders();
+        if (v === 'reviews') renderReviews();
+        showroom.view(v);
+        window.scrollTo({ top: 0, behavior: 'instant' });
+    }
+
+    // ================================================================
+    //  РЕЖИМ САЙТА: work — работает, maintenance — ремонт, off — отключён
+    //  Хранится на сервере, переключается в админке. Админ всегда видит сайт.
+    // ================================================================
+    const SITE_MODES = {
+        work: { icon: 'check_circle', color: 'var(--green)', chip: 'Сайт: работает', title: 'Рабочий режим', text: 'Сайт открыт для всех, заказы принимаются.' },
+        maintenance: { icon: 'construction', color: 'var(--gold)', chip: 'Сайт: ремонт', title: 'Режим ремонта', text: 'Посетители видят экран «Технические работы». Заказы и отзывы не принимаются.' },
+        off: { icon: 'power_settings_new', color: 'var(--danger)', chip: 'Сайт: отключён', title: 'Отключён', text: 'Посетители видят только логотип. Заказы и отзывы не принимаются.' }
+    };
+    let siteMode = 'work';
+    function setSiteMode(m) {
+        siteMode = SITE_MODES[m] ? m : 'work';
+        try { localStorage.setItem('gsmSiteMode', siteMode); } catch (_) {}
+        updateSiteGate();
+    }
+    function updateSiteGate() {
+        const b = document.body, locked = siteMode !== 'work' && !isAdmin, was = b.classList.contains('site-locked');
+        b.classList.toggle('site-locked', locked);
+        b.classList.toggle('gate-off', locked && siteMode === 'off');
+        b.classList.toggle('gate-maintenance', locked && siteMode === 'maintenance');
+        syncScrollLock();
+        if (locked && !was) {
+            closeDrawer();   // сайт только что закрылся: гасим музыку и окна
+            try { if (musicOn) toggleSound(true); disarmAutoplay(); } catch (_) {}
+            document.querySelectorAll('.modal-overlay').forEach(o => { if (o.id !== 'adminLoginModal') o.style.display = 'none'; });
+        }
+        const chip = document.getElementById('siteModeChip');
+        chip.className = 'mode-chip admin-controls-flex m-' + siteMode;
+        document.getElementById('siteModeChipText').textContent = SITE_MODES[siteMode].chip;
+    }
+    function openSiteMode() {
+        document.getElementById('site-mode-list').innerHTML = Object.entries(SITE_MODES).map(([k, m]) =>
+            `<button type="button" class="mode-opt ${k === siteMode ? 'active' : ''}" style="--mc:${m.color}" onclick="changeSiteMode('${k}')"><span class="material-symbols-outlined">${m.icon}</span><div><b>${m.title}</b><small>${m.text}</small></div>${k === siteMode ? '<span class="mode-now">СЕЙЧАС</span>' : ''}</button>`).join('');
+        openModal('siteModeModal');
+    }
+    function changeSiteMode(m) {
+        if (m === siteMode) return closeModal('siteModeModal');
+        const ask = m === 'work' ? 'Открыть сайт для всех посетителей?' : `Включить «${SITE_MODES[m].title}»? ${SITE_MODES[m].text}`;
+        cConfirm(ask, async (ok) => {
+            if (!ok) return;
+            let response;
+            try {
+                response = await fetch(API_URL + '/admin/site-mode', {
+                    method: 'PUT',
+                    headers: { 'Content-Type': 'application/json', 'X-Admin-Token': adminToken || '' },
+                    body: JSON.stringify({ mode: m })
+                });
+            } catch (_) {
+                // При потере ответа сервер мог уже сохранить режим. Повторно PUT не отправляем.
+                await pollSiteMode();
+                if (siteMode !== m) return cAlert('Не удалось подтвердить смену режима. Проверьте подключение и обновите страницу.');
+            }
+            if (response && !response.ok) {
+                if (response.status === 404 || response.status === 405) return cAlert('Сервер ещё не умеет переключать режим сайта. Обновите main.py на VPS — и переключатель заработает.');
+                const detail = await response.json().then(data => data.detail).catch(() => null);
+                return cAlert(typeof detail === 'string' && detail ? esc(detail) : 'Не удалось переключить режим сайта.');
+            }
+            setSiteMode(m);
+            closeModal('siteModeModal');
+            const message = m === 'work' ? 'Сайт снова открыт для всех.'
+                : `${SITE_MODES[m].text} Вам по-прежнему доступен весь сайт. Для повторного входа нажмите на логотип на заглушке.`;
+            customDialog('alert', 'Режим изменён', message);
+        });
+    }
+    // открытые вкладки посетителей сами узнают о смене режима (раз в 45 секунд и при возврате на вкладку)
+    let modePollOff = false;
+    async function pollSiteMode() {
+        if (modePollOff || document.hidden) return;
+        try {
+            const r = await fetch(API_URL + '/site-mode', { cache: 'no-store' });
+            if (r.status === 404) { modePollOff = true; return; }   // старый сервер без режимов
+            if (!r.ok) return;
+            const d = await r.json();
+            if (d && SITE_MODES[d.mode] && d.mode !== siteMode) { setSiteMode(d.mode); if (d.mode === 'work') initData(); }
+        } catch (_) {}
+    }
+    setInterval(pollSiteMode, 45000);
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) pollSiteMode(); });
+
+    byId('services-container').addEventListener('click', event => {
+        const button = event.target.closest('[data-service]');
+        if (button) addToCart(button.dataset.service);
+    });
+
+    function catalogGroup(type, groups, active) {
+        const q = byId(type + '-search').value.toLocaleLowerCase('ru').trim();
+        if (!q) return groups.find(g => g.id === active);
+        const terms = q.split(/\s+/);
+        const items = groups.flatMap(group => group.items.filter(item => {
+            const text = (group.name + ' ' + item.name).toLocaleLowerCase('ru');
+            return terms.every(term => text.includes(term));
+        }));
+        return {name: 'Найдено · ' + items.length, items};
+    }
+    document.querySelectorAll('.catalog-search').forEach(input => input.addEventListener('input', renderCatalog));
+
+    function renderAll() {
+        document.body.classList.toggle('is-admin', isAdmin);
+        const accountButton=document.querySelector('.profile-icon');
+        accountButton.setAttribute('aria-label', isAdmin?'Клиенты':'Личный кабинет');
+        accountButton.querySelector('span').textContent=isAdmin?'Клиенты':'Кабинет';
+        accountButton.title=isAdmin?'Клиенты':'Личный кабинет';
+        accountButton.setAttribute('aria-controls',isAdmin?'adminUsersModal':'sideDrawer');
+        updateSiteGate();
+        showroom.catalogue();
+
+        renderCatalog();
+        updateCartUI();
+        if (byId('reviews-view').classList.contains('active')) renderReviews();
+    }
+
+    function renderCatalog() {
+        document.getElementById('tabs-container').innerHTML = prices.map(c => `<div class="tab-btn ${c.id === activeCat ? 'active' : ''}" onclick="if(!event.target.closest('.delete-btn') && !(isAdmin && event.target.closest('.custom-icon')) && !event.target.hasAttribute('contenteditable')) {byId('service-search').value=''; activeCat='${c.id}'; renderCatalog();}">${generateIconHTML(c.img || 'category', `onclick="changeImg('cat', '${c.id}')"`)}<span style="flex:1" ${isAdmin?'contenteditable="true" onblur="uCat(\''+c.id+'\',this)"':''}>${esc(c.name)}</span>${isAdmin?`<span class="delete-btn" onclick="dCat('${c.id}')">✕</span>`:''}</div>`).join('');
+
+        const cat = catalogGroup('service', prices, activeCat);
+        if (cat) {
+            document.getElementById('cat-title').textContent = cat.name;
+            document.getElementById('cat-img-container').innerHTML = cat.id ? generateIconHTML(cat.img || 'category', `onclick="changeImg('cat', '${cat.id}')"`) : '';
+            document.getElementById('add-srv-btn').style.display = isAdmin && cat.id ? 'block' : 'none';
+            if (cat.items.length === 0) document.getElementById('services-container').innerHTML = '<div class="empty-state">Услуги не найдены</div>';
+            else document.getElementById('services-container').innerHTML = cat.items.map(i => `<div class="list-item">${generateIconHTML(i.img || 'build', `onclick="changeImg('item', '${i.id}')"`)}<div class="item-name" ${isAdmin?'contenteditable="true" onblur="uSrv(\''+i.id+'\',\'name\',this)"':''}>${esc(i.name)}</div><div class="item-info" ${isAdmin?'contenteditable="true" onblur="uSrv(\''+i.id+'\',\'extra1\',this)"':''}>${esc(i.price)}</div>${isAdmin?`<span class="delete-btn" onclick="dSrv('${i.id}')">✕</span>`:''}${i.price_rub ? `<button type="button" class="order-btn" data-service="${esc(i.id)}"><svg class="gx-icon" aria-hidden="true"><use href="#g-add"/></svg><span>В заказ</span></button>` : '<a href="https://t.me/GSM_X_Already" target="_blank" rel="noopener" class="order-btn">Уточнить цену</a>'}</div>`).join('');
+        } else {
+            document.getElementById('services-container').innerHTML = prices.length ? '' : '<div class="empty-state">Каталог пока пуст</div>'; document.getElementById('add-srv-btn').style.display = 'none'; document.getElementById('cat-title').textContent = "Выберите группу"; document.getElementById('cat-img-container').innerHTML = "";
+        }
+
+        document.getElementById('file-folders-container').innerHTML = files.map(f => `<div class="tab-btn ${f.id === activeFileFolder ? 'active' : ''}" onclick="if(!event.target.closest('.delete-btn') && !(isAdmin && event.target.closest('.custom-icon')) && !event.target.hasAttribute('contenteditable')) {byId('file-search').value=''; activeFileFolder='${f.id}'; renderCatalog();}">${generateIconHTML(f.img || 'folder', `onclick="changeImg('folder', '${f.id}')"`)}<span style="flex:1" ${isAdmin?'contenteditable="true" onblur="uFol(\''+f.id+'\',this)"':''}>${esc(f.name)}</span>${isAdmin?`<span class="delete-btn" onclick="dFol('${f.id}')">✕</span>`:''}</div>`).join('');
+
+        const fol = catalogGroup('file', files, activeFileFolder);
+        const fb = document.getElementById('add-file-btns-container');
+        if (fol) {
+            document.getElementById('folder-title').textContent = fol.name;
+            document.getElementById('folder-img-container').innerHTML = fol.id ? generateIconHTML(fol.img || 'folder', `onclick="changeImg('folder', '${fol.id}')"`) : '';
+            if (fb) fb.style.display = isAdmin && fol.id ? 'flex' : 'none';
+            if (fol.items.length === 0) document.getElementById('files-container').innerHTML = '<div class="empty-state">Файлы не найдены</div>';
+            else document.getElementById('files-container').innerHTML = fol.items.map(fi => `<div class="list-item${isAdmin ? '' : ' has-dl'}">${generateIconHTML(fi.img || 'description', `onclick="changeImg('file', '${fi.id}')"`)}<div class="item-name" ${isAdmin?'contenteditable="true" onblur="uFil(\''+fi.id+'\',\'name\',this)"':''}>${esc(fi.name)}</div><div class="item-info" style="color:var(--muted); font-weight:600;" ${isAdmin?'contenteditable="true" onblur="uFil(\''+fi.id+'\',\'extra1\',this)"':''}>${esc(fi.size)}</div>${isAdmin?`<button class="action-btn" onclick="uFilUrl('${fi.id}')">Ссылка</button><span class="delete-btn" onclick="dFil('${fi.id}')">✕</span>`:''}<a href="${esc(fixAssetUrl(fi.url))}" target="_blank" rel="noopener" class="action-btn dl-btn" title="Скачать" aria-label="Скачать ${esc(fi.name)}"><svg class="gx-icon" aria-hidden="true"><use href="#g-download"/></svg><span>Скачать</span></a></div>`).join('');
+        } else {
+            document.getElementById('files-container').innerHTML = files.length ? '' : '<div class="empty-state">Файлов пока нет</div>'; if (fb) fb.style.display = 'none'; document.getElementById('folder-title').textContent = "Выберите папку"; document.getElementById('folder-img-container').innerHTML = "";
+        }
+        showroom.list();
+    }
+
+    async function addCategory() { cPrompt('Название группы:', async (n) => { if(n) { await apiCall('/categories', 'POST', {name: n}); initData(); }}); }
+    async function dCat(id) { cConfirm('Удалить группу?', async (r) => { if(r) { await apiCall(`/categories/${id}`, 'DELETE'); initData(); }}); }
+    async function uCat(id, el) { const val = el.textContent.trim(); if(!val || val==='null') return; await apiCall(`/categories/${id}`, 'PUT', {name: val}); initData(); }
+
+    async function addService() { await apiCall('/services', 'POST', {parent_id: activeCat, name: "Новая услуга", extra1: "0₽"}); initData(); }
+    async function dSrv(id) { cConfirm('Удалить услугу?', async (r) => { if(r) { await apiCall(`/services/${id}`, 'DELETE'); initData(); }}); }
+    async function uSrv(id, field, el) { const val = el.textContent.trim(); if(!val || val==='null') return; await apiCall(`/services/${id}`, 'PUT', {[field]: val}); initData(); }
+
+    function changeImg(type, id) {
+        if(!isAdmin) return;
+        cPrompt('Название значка Google (например: smartphone) или ссылка на картинку/SVG:', async (val) => {
+            if(!val) return;
+            if(type === 'cat') await apiCall(`/categories/${id}`, 'PUT', {extra1: val});
+            else if(type === 'item') await apiCall(`/services/${id}`, 'PUT', {extra2: val});
+            else if(type === 'folder') await apiCall(`/folders/${id}`, 'PUT', {extra1: val});
+            else if(type === 'file') await apiCall(`/files/${id}`, 'PUT', {extra3: val});
+            initData();
+        });
+    }
+
+    async function handleFileUpload(e) {
+        const file = e.target.files[0];
+        if (!file) return;
+        if (!activeFileFolder) { e.target.value = ''; return cAlert('Сначала создайте папку кнопкой «+ Папка» и выберите её, потом загружайте файл.'); }
+
+        document.getElementById('c-ui-title').textContent = 'Загрузка файла';
+        document.getElementById('c-ui-text').innerHTML = `
+            <div style="margin-bottom:10px; font-size:14px;">Файл: <b style="color:var(--text);">${esc(file.name)}</b></div>
+            <div class="progress-container" style="height:14px;"><div id="upload-progress-bar" style="width:0%; height:100%; background:var(--grad); transition:width .2s;"></div></div>
+            <div id="upload-percent" style="text-align:center; margin-top:10px; font-weight:900; font-size:22px; color:var(--text);">0%</div>
+            <div id="upload-speed" style="text-align:center; color:var(--dim); font-size:13px; margin-top:4px;">Подготовка...</div>`;
+        document.getElementById('c-ui-input').style.display = 'none';
+        document.getElementById('c-ui-cancel').style.display = 'none';
+        const okBtn = document.getElementById('c-ui-ok');
+        okBtn.style.display = 'none';
+        openModal('customUiModal');
+
+        const chunkSize = 512 * 1024;
+        const totalChunks = Math.ceil(file.size / chunkSize);
+        let startTime = Date.now();
+
+        for (let i = 0; i < totalChunks; i++) {
+            const start = i * chunkSize;
+            const end = Math.min(start + chunkSize, file.size);
+            const chunk = file.slice(start, end);
+
+            const formData = new FormData();
+            formData.append('file', chunk, file.name);
+            formData.append('filename', file.name);
+            formData.append('chunk_index', i);
+            formData.append('total_chunks', totalChunks);
+            formData.append('parent_id', activeFileFolder || "");
+
+            try {
+                const headers = {};
+                if (adminToken) headers['X-Admin-Token'] = adminToken;
+                const res = await fetch(API_URL + '/files/upload_chunk', { method: 'POST', headers: headers, body: formData });
+                if (!res.ok) {
+                    let msg = `HTTP ${res.status}`;
+                    try { const j = await res.json(); if (typeof j.detail === 'string') msg = j.detail; } catch (_) {}
+                    throw new Error(msg);
+                }
+
+                const percent = Math.round(((i + 1) / totalChunks) * 100);
+                document.getElementById('upload-progress-bar').style.width = percent + '%';
+                document.getElementById('upload-percent').textContent = percent + '%';
+                let timeDiff = (Date.now() - startTime) / 1000;
+                if (timeDiff > 0) {
+                    let speedMB = ((end / (1024 * 1024)) / timeDiff).toFixed(1);
+                    document.getElementById('upload-speed').textContent = `Загружено: ${(end / (1024*1024)).toFixed(1)} МБ · Скорость: ~${speedMB} МБ/с`;
+                }
+                if (i === totalChunks - 1) {
+                    okBtn.style.display = 'block';
+                    closeModal('customUiModal');
+                    initData();
+                    cAlert('✅ Файл успешно загружен!');
+                }
+            } catch (err) {
+                okBtn.style.display = 'block';
+                closeModal('customUiModal');
+                e.target.value = '';
+                return cAlert('❌ Ошибка: ' + esc(err.message));
+            }
+        }
+        e.target.value = '';
+    }
+
+    async function addFileFolder() { cPrompt('Название папки:', async (n) => { if(n) { await apiCall('/folders', 'POST', {name: n}); initData(); }}); }
+    async function dFol(id) { cConfirm('Удалить папку?', async (r) => { if(r) { await apiCall(`/folders/${id}`, 'DELETE'); initData(); }}); }
+    async function uFol(id, el) { const val = el.textContent.trim(); if(!val || val==='null') return; await apiCall(`/folders/${id}`, 'PUT', {name: val}); initData(); }
+
+    async function addFile() {
+        if (!activeFileFolder) return cAlert('Сначала создайте папку кнопкой «+ Папка» и выберите её.');
+        cPrompt('Введите прямую ссылку на файл:', async (url) => {
+            if(url) {
+                let filename = url.split('/').pop().split('#')[0].split('?')[0];
+                if (!filename || filename.length < 2) filename = "Файл_по_ссылке";
+                await apiCall('/files', 'POST', {parent_id: activeFileFolder, name: decodeURIComponent(filename), extra1: "Вычисляется...", extra2: url});
+                initData();
+            }
+        });
+    }
+    async function dFil(id) { cConfirm('Удалить файл?', async (r) => { if(r) { await apiCall(`/files/${id}`, 'DELETE'); initData(); }}); }
+    async function uFil(id, field, el) { const val = el.textContent.trim(); if(!val || val==='null') return; await apiCall(`/files/${id}`, 'PUT', {[field]: val}); initData(); }
+    function uFilUrl(id) { cPrompt('Новая ссылка (размер обновится автоматически):', async (url) => { if(url) { await apiCall(`/files/${id}`, 'PUT', {extra2: url}); initData(); }}); }
+
+    function cleanTG(tg) {
+        if (!tg) return null;
+        let clean = tg.trim();
+        if (clean.startsWith('https://t.me/')) clean = clean.replace('https://t.me/', '');
+        if (!clean.startsWith('@')) clean = '@' + clean;
+        const regex = /^@[a-zA-Z0-9_]{5,32}$/;
+        return regex.test(clean) ? clean : null;
+    }
+
+    document.getElementById('adminBtn').onclick = () => { if (isAdmin) { isAdmin = false; adminToken = null; renderAll(); } else openModal('adminLoginModal'); };
+
+    async function handleAdminAuth() {
+        const l = document.getElementById('admin-login').value.trim(), p = document.getElementById('admin-pass').value;
+        if (!l || !p) return cAlert('Введите логин и пароль');
+        const res = await apiCall('/admin/login', 'POST', {email: l, password: p});
+        if (res && res.status === "ok") {
+            isAdmin = true; adminToken = p; currentUser = null; localStorage.removeItem('gsmUser');
+            document.getElementById('admin-pass').value = '';
+            closeModal('adminLoginModal'); renderAll();
+        }
+    }
+
+    function adminUpdateLoyalty() {
+        cPrompt('Введите Telegram клиента (например @username):', (tg) => {
+            if (!tg) return;
+            cPrompt(`Введите новую общую сумму покупок для ${esc(tg)}:`, async (spentStr) => {
+                if (spentStr === null) return;
+                const spent = parseFloat(spentStr);
+                if (isNaN(spent) || spent < 0) return cAlert('Ошибка: сумма должна быть числом!');
+                const res = await apiCall('/users/loyalty', 'PUT', {tg: tg, spent: spent});
+                if (res && res.status === "ok") cAlert(`Готово! Пользователю ${esc(tg)} установлена сумма ${spent} ₽.`);
+            });
+        });
+    }
+
+    function getDiscountTier(s) {
+        s = Number(s) || 0;
+        if (s >= 10000) return {p: 20, name: "Уровень 4", curGoal: "10 000 ₽", nextGoal: "МАКС.", perc: 100};
+        if (s >= 5000) return {p: 15, name: "Уровень 3", curGoal: "5 000 ₽", nextGoal: "10 000 ₽", perc: ((s - 5000) / 5000) * 100};
+        if (s >= 2500) return {p: 10, name: "Уровень 2", curGoal: "2 500 ₽", nextGoal: "5 000 ₽", perc: ((s - 2500) / 2500) * 100};
+        if (s >= 1000) return {p: 5, name: "Уровень 1", curGoal: "1 000 ₽", nextGoal: "2 500 ₽", perc: ((s - 1000) / 1500) * 100};
+        return {p: 0, name: "Старт", curGoal: "0 ₽", nextGoal: "1 000 ₽", perc: (s / 1000) * 100};
+    }
+
+    // ================================================================
+    //  ГОСТЬ: свой ник guest_XXXXXX и сумма выполненных заказов
+    // ================================================================
+    function guestId() {
+        let id = null;
+        try { id = localStorage.getItem('gsmGuestId'); } catch (_) {}
+        if (!id || !/^guest_[A-Za-z0-9]{4,12}$/.test(id)) {
+            const abc = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789', rnd = new Uint8Array(6);
+            (window.crypto || window.msCrypto).getRandomValues(rnd);
+            id = 'guest_' + Array.from(rnd, b => abc[b % abc.length]).join('');
+            try { localStorage.setItem('gsmGuestId', id); } catch (_) {}
+        }
+        return id;
+    }
+    function fmtRub(n) { return (Math.round(Number(n) || 0)).toLocaleString('ru-RU'); }
+
+    async function openGuestDrawer() {
+        const tg = localStorage.getItem('guestTg');
+        document.getElementById('d-tg').textContent = guestId();
+        document.getElementById('d-email').textContent = tg ? `Гость · Telegram ${tg}` : 'Гость · ещё нет заказов';
+        const av = document.getElementById('d-avatar'); av.classList.add('guest'); av.innerHTML = '<span class="material-symbols-outlined">person</span>';
+        document.getElementById('d-guest-spent').textContent = '0';
+        document.getElementById('d-guest-stats').innerHTML = tg ? '<span>Загрузка…</span>' : '<span>Оформите первый заказ — здесь появится сумма</span>';
+        document.getElementById('d-guest-promo').textContent = 'Зарегистрируйтесь, и сумма заказов начнёт копиться на постоянную скидку.';
+        setDrawerMode(true); renderChips(); loadChips();
+        showroom.drawer(true);
+        if (!tg) return;
+        const identity = walletAuth();
+        const res = await apiCall('/orders/mine', 'POST', identity);
+        if (JSON.stringify(identity) !== JSON.stringify(walletAuth())) return;
+        if (!Array.isArray(res)) { document.getElementById('d-guest-stats').innerHTML = ''; return; }
+        const done = res.filter(o => o.status === 'done'), active = res.filter(o => o.status === 'new' || o.status === 'accepted');
+        const spent = done.reduce((s, o) => s + (Number(o.total) || 0), 0);
+        document.getElementById('d-guest-spent').textContent = fmtRub(spent);
+        document.getElementById('d-guest-stats').innerHTML = `<span>Выполнено: <b>${done.length}</b></span><span>В работе: <b>${active.length}</b></span>`;
+        const t = getDiscountTier(spent);
+        if (t.p > 0) document.getElementById('d-guest-promo').textContent = `С такой суммой у зарегистрированного клиента была бы скидка ${t.p}%. Зарегистрируйтесь — скидка начнёт копиться.`;
+    }
+    function setDrawerMode(guest) {
+        siteLogin.syncDrawer(); siteLogin.configure();
+        document.getElementById('d-guest-card').style.display = guest ? 'block' : 'none';
+        document.getElementById('d-user-card').style.display = guest ? 'none' : 'block';
+        document.getElementById('d-guest-actions').style.display = guest ? 'flex' : 'none';
+        document.getElementById('d-logout').style.display = guest ? 'none' : 'block';
+        if (!guest) document.getElementById('d-avatar').classList.remove('guest');
+    }
+
+    // ================================================================
+    //  БОНУСНЫЕ ЧИПЫ: +10 за одобренный отзыв, 10 чипов = 5 ₽ скидки
+    // ================================================================
+    const RUB_PER_CHIP = 0.5;
+    const chips = { supported: true, balance: 0, relogin: false };
+    function guestKey() {
+        let k = null;
+        try { k = localStorage.getItem('gsmGuestKey'); } catch (_) {}
+        if (!k || !/^[A-Za-z0-9]{20,64}$/.test(k)) {
+            const abc = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789', rnd = new Uint8Array(32);
+            (window.crypto || window.msCrypto).getRandomValues(rnd);
+            k = Array.from(rnd, b => abc[b % abc.length]).join('');
+            try { localStorage.setItem('gsmGuestKey', k); } catch (_) {}
+        }
+        return k;
+    }
+    function walletAuth() {
+        if (currentUser) return currentUser.session ? { email: currentUser.email, session: currentUser.session } : null;
+        return { guest_id: guestId(), guest_key: guestKey() };
+    }
+    async function loadChips(retry = true) {
+        if (!chips.supported || isAdmin) return;
+        const auth = walletAuth();
+        chips.relogin = !auth;
+        if (!auth) { renderChips(); return; }
+        try {
+            const r = await fetch(API_URL + '/wallet', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(auth), cache: 'no-store' });
+            if (JSON.stringify(auth) !== JSON.stringify(walletAuth())) return;
+            if (r.status === 404 || r.status === 405) { chips.supported = false; renderChips(); return; }   // старый сервер без чипов
+            if (r.status === 403) {
+                if (currentUser) { logout(); return; }
+                else if (retry) { try { localStorage.removeItem('gsmGuestId'); localStorage.removeItem('gsmGuestKey'); } catch (_) {} return loadChips(false); }
+            } else if (r.ok) {
+                const state = await r.json();
+                if (JSON.stringify(auth) !== JSON.stringify(walletAuth())) return;
+                chips.balance = Number(state.chips) || 0;
+                chips.relogin = false;
+                showChipHistory(state.history || []);
+                if (currentUser && typeof state.spent === 'number') {
+                    if (state.providers) { currentUser.providers = state.providers; currentUser.display_name = state.display_name; siteLogin.syncDrawer(); }
+                    currentUser.spent = state.spent;
+                    currentUser.expires = state.expires;
+                    localStorage.setItem('gsmUser', JSON.stringify(currentUser));
+                    showLoyalty();
+                }
+            }
+        } catch (_) {}
+        renderChips();
+    }
+    function fmtChipRub(n) { const v = n * RUB_PER_CHIP; return (Number.isInteger(v) ? v : v.toFixed(1)).toLocaleString('ru-RU'); }
+    function renderChips() {
+        const card = document.getElementById('d-chips');
+        card.classList.toggle('on', chips.supported && !isAdmin);
+        document.getElementById('d-chips-val').textContent = chips.relogin ? '—' : chips.balance.toLocaleString('ru-RU');
+        document.getElementById('d-chips-rub').textContent = chips.relogin ? '' : `= ${fmtChipRub(chips.balance)} ₽`;
+        document.getElementById('d-chips-hint').textContent = chips.relogin
+            ? 'Войдите в аккаунт заново, чтобы увидеть и тратить чипы.'
+            : '+10 чипов за каждый одобренный отзыв. 10 чипов = 5 ₽ скидки в корзине.';
+        const btn = document.getElementById('d-chips-btn');
+        btn.textContent = chips.relogin ? 'Войти' : 'Отзыв';
+        btn.onclick = chips.relogin
+            ? () => { logout(); siteLogin.open(); }
+            : () => { closeDrawer(); switchView('reviews'); openReviewModal(); };
+        if (cart.length || byId('cartModal').style.display === 'flex') updateCartUI();
+    }
+    // сколько чипов можно списать на сумму f (чётное число, не больше баланса и суммы)
+    function chipsUsable(f) {
+        if (!chips.supported || chips.relogin || isAdmin) return 0;
+        let n = Math.min(chips.balance, Math.floor(f / RUB_PER_CHIP));
+        return n - (n % 2);
+    }
+    function openCart() { updateCartUI(); openModal('cartModal'); loadChips(); }
+
+    function handleProfileClick() { if (isAdmin) { openAdminUsers(); return; } if (currentUser) openDrawer(); else openGuestDrawer(); }
+
+    function openDrawer() {
+        if (!currentUser) return openGuestDrawer();
+        setDrawerMode(false); renderChips(); loadChips();
+        showLoyalty();
+        showroom.drawer(true);
+    }
+    function showLoyalty() {
+        showroom.benefits();
+        const name = currentUser.display_name || currentUser.email;
+        byId('d-tg').textContent = currentUser.tg || name;
+        byId('d-email').textContent = currentUser.tg ? name : (currentUser.providers || []).map(p => p === 'google' ? 'Google' : 'Telegram').join(' · ');
+        document.getElementById('d-avatar').textContent = ((currentUser.tg || name || 'G').replace('@', '')[0] || 'G').toUpperCase();
+        document.getElementById('d-spent-val').textContent = currentUser.spent || 0;
+        const tier = getDiscountTier(currentUser.spent);
+        byId('d-tier-badge').textContent = tier.name;
+        byId('d-discount-val').textContent = tier.p + '%';
+        byId('d-current-goal').textContent = tier.curGoal;
+        byId('d-next-goal').textContent = tier.nextGoal;
+        byId('d-progress-bar').style.width = Math.min(Math.max(tier.perc, 0), 100) + '%';
+        const next = [1000, 2500, 5000, 10000].find(n => n > currentUser.spent);
+        const expiry = currentUser.expires ? ` Сумма обнулится ${fmtDate(currentUser.expires, false)}, если не будет выполненных заказов.` : '';
+        byId('loyalty-note').textContent = (next ? `До следующего уровня ${rubles(Math.round((next - currentUser.spent) * 100))} ₽.` : 'Максимальная скидка.') + expiry;
+    }
+    function closeDrawer() { showroom.drawer(false); }
+
+    // кнопка на время запроса: блокируется и показывает, что идёт работа
+    function btnBusy(btn, text) {
+        if (!btn) return () => {};
+        const old = btn.innerHTML; btn.disabled = true; btn.style.opacity = '.7'; btn.style.pointerEvents = 'none';
+        btn.innerHTML = `<span class="material-symbols-outlined btn-spin">progress_activity</span>${text}`;
+        return () => { btn.innerHTML = old; btn.disabled = false; btn.style.opacity = ''; btn.style.pointerEvents = ''; };
+    }
+
+    function signedIn(account) {
+        currentUser = account;
+        localStorage.setItem('gsmUser', JSON.stringify(account));
+        chips.balance = account.chips || 0;
+        chips.relogin = false;
+        showChipHistory([]);
+        closeModal('profileModal');
+        updateCartUI();
+        if (byId('orders-view').classList.contains('active')) renderOrders();
+        openDrawer();
+    }
+
+    function logout() {
+        byId('orders-container').replaceChildren();
+        showChipHistory([]);
+        currentUser = null;
+        localStorage.removeItem('gsmUser');
+        chips.balance = 0;
+        closeDrawer();
+        renderAll();
+        loadChips();
+        if (byId('orders-view').classList.contains('active')) renderOrders();
+    }
+
+    function fmtDate(ts, withTime = true) {
+        const o = withTime ? {day:'2-digit', month:'2-digit', year:'numeric', hour:'2-digit', minute:'2-digit'} : {day:'2-digit', month:'2-digit', year:'numeric'};
+        return new Date(ts * 1000).toLocaleString('ru-RU', o);
+    }
+
+    async function renderOrders(silent = false) {
+        const tg = currentUser ? currentUser.tg : localStorage.getItem('guestTg'); const container = document.getElementById('orders-container');
+        if (!currentUser && !tg) { showroom.noOrders(container); return; }
+        if (!silent) container.innerHTML = "<div class='empty-state'>Загрузка...</div>";
+        const identity = walletAuth();
+        const res = await apiCall('/orders/mine', 'POST', identity, silent);
+        if (!res && silent) return;
+        if (JSON.stringify(identity) !== JSON.stringify(walletAuth())) return;
+        if (!res) { container.textContent = "Не удалось загрузить заказы"; return; }
+        if (!res.length) { showroom.noOrders(container); return; }
+        container.innerHTML = res.map(o => orderCardHtml(o, orderActionHtml(o))).join('');
+    }
+
+    // статус заказа: new — ждёт мастера, accepted — в работе, done — выполнен, canceled — отменён
+    const ORDER_ST = {
+        new: ['s-new', 'schedule', 'Ждёт мастера'],
+        accepted: ['s-accepted', 'build', 'В работе'],
+        done: ['s-done', 'check_circle', 'Выполнен'],
+        canceled: ['s-canceled', 'cancel', 'Отменён']
+    };
+    const CANCEL_WHO = { client: 'Вы отменили заказ', rejected: 'Мастер отклонил заказ', stopped: 'Мастер прервал выполнение', admin: 'Заказ отменён администратором' };
+    function orderCardHtml(o, actionHtml) {
+        const st = ORDER_ST[o.status] ? o.status : 'new';
+        const [cls, icon, label] = ORDER_ST[st];
+        let html = `<div class="order-card is-${st}">
+                <div class="order-top"><div class="order-left"><span class="order-status ${cls}"><span class="material-symbols-outlined">${icon}</span>${label}</span><span class="order-date">${fmtDate(o.date)}</span></div>${actionHtml}</div>`;
+        if (o.description) html += `<div class="order-desc"><b>Что нужно сделать</b>${esc(o.description)}</div>`;
+        html += `<div class="order-items">${esc(o.items).replace(/\n/g, '<br>')}</div>
+                <div class="order-total">Итого: ${esc(o.total)} ₽</div>`;
+        if (st === 'accepted' && o.master) html += `<div class="order-master">Заказ принял мастер <b>${esc(o.master)}</b></div>`;
+        else if (st === 'done') html += `<div class="order-master">Выполнено${o.master ? ` мастером <b>${esc(o.master)}</b>` : ''}${o.status_date ? ' · ' + fmtDate(o.status_date) : ''}</div>`;
+        else if (st === 'canceled') html += `<div class="order-master">${CANCEL_WHO[o.canceled_by] || 'Заказ отменён'}</div>`;
+        return html + `</div>`;
+    }
+    function orderActionHtml(o) {
+        const st = o.status || 'new', total = Number(o.total) || 0;
+        if (st === 'done') return `<span class="material-symbols-outlined order-done-mark" title="Заказ выполнен">check</span>`;
+        if (st === 'canceled') return `<span class="material-symbols-outlined icon-action" title="Убрать из списка" onclick="cancelMyOrder('${esc(o.id)}', ${total}, 'canceled')">delete</span>`;
+        return `<span class="material-symbols-outlined icon-action" title="Отменить заказ" onclick="cancelMyOrder('${esc(o.id)}', ${total}, '${st}')">close</span>`;
+    }
+
+    async function cancelMyOrder(id, orderTotal, status = 'new') {
+        if (status === 'canceled') {
+            return cConfirm('Убрать отменённый заказ из списка?', async (ok) => { if (ok) { await apiCall(`/orders/${id}?hide=true`, 'DELETE', walletAuth()); renderOrders(); } });
+        }
+        let msg = status === 'accepted' ? 'Мастер уже взял этот заказ в работу. Точно отменить?' : 'Точно отменить этот заказ?';
+
+        cConfirm(msg, async (ok) => {
+            if (ok) {
+                const r = await apiCall(`/orders/${id}`, 'DELETE', walletAuth());
+                if (r) await loadChips();
+                renderOrders();
+            }
+        });
+    }
+
+    async function openAdminUsers() {
+        const res = await apiCall('/admin/users');
+        if (!res) return;
+        const container = document.getElementById('admin-users-list');
+        if (res.length === 0) container.innerHTML = '<div class="empty-state">Нет клиентов</div>';
+        else container.innerHTML = res.map(u => `
+            <div class="user-row">
+                <div><div style="font-weight:800;">${esc(u.tg)}</div><div style="font-size:12.5px; color:var(--dim); margin-top:2px;">${esc(u.display_name || u.email)}</div><div style="font-size:13px; color:var(--cyan); margin-top:6px; font-weight:700;">Потрачено: ${esc(u.spent)} ₽</div></div>
+                <div class="u-actions">
+                    <button data-owner="${esc(u.order_account ? 'profile:' + u.order_account : u.tg)}" onclick="viewAdminUserOrders(this.dataset.owner)" class="admin-neon-blue">Заказы</button>
+                    <button data-email="${esc(u.email)}" onclick="deleteAdminUser(this.dataset.email)" class="admin-danger">Удалить</button>
+                </div>
+            </div>`).join('');
+        openModal('adminUsersModal');
+    }
+
+    async function deleteAdminUser(email) { cConfirm(`Удалить аккаунт ${esc(email)}?`, async (res) => { if (res) { await apiCall(`/admin/users/${encodeURIComponent(email)}`, 'DELETE'); openAdminUsers(); } }); }
+
+    async function viewAdminUserOrders(tg) {
+        if (!tg) return;
+        const profile = tg.startsWith('profile:');
+        byId('auo-tg').textContent = profile ? 'Профиль клиента' : tg;
+        const res = await apiCall(profile ? `/admin/users/${encodeURIComponent(tg.slice(8))}/orders` : `/orders/${encodeURIComponent(tg)}`);
+        const container = document.getElementById('admin-user-orders-list');
+        if (!res || !res.length) container.innerHTML = "<div class='empty-state'>Нет заказов</div>";
+        else container.innerHTML = res.map(o => orderCardHtml(o, `<span class="material-symbols-outlined icon-action" title="Удалить заказ" onclick="deleteAdminUserOrder('${esc(o.id)}', '${esc(tg)}')">delete</span>`)).join('');
+        closeModal('adminUsersModal');
+        openModal('adminUserOrdersModal');
+    }
+    async function deleteAdminUserOrder(id, tg) { cConfirm('Удалить заказ клиента? Если он ещё не закрыт — в боте он отметится как отменённый.', async (res) => { if (res) { await apiCall(`/orders/${id}`, 'DELETE'); viewAdminUserOrders(tg); } }); }
+
+    let currentRating = 5;
+    function setRating(r) {
+        currentRating = r;
+        document.querySelectorAll('#star-rating .star').forEach((star, i) => {
+            star.style.color = i < r ? 'var(--gold)' : 'var(--line2)';
+            star.setAttribute('aria-pressed',String(i+1 === r));
+        });
+    }
+
+    // ================================================================
+    //  АВТОМОДЕРАЦИЯ ОТЗЫВОВ: мат/оскорбления/мусор (копия backend/moderation.py)
+    //  Сайт проверяет сразу, а главная защита и баны по IP — на сервере.
+    // ================================================================
+    const MOD = (() => {
+        const LOOK = { a: 'а', b: 'в', c: 'с', e: 'е', h: 'н', k: 'к', m: 'м', o: 'о', p: 'р', t: 'т', x: 'х', y: 'у', u: 'и', r: 'г', n: 'п' };
+        const TR_MULTI = [['shch', 'щ'], ['sch', 'щ'], ['yo', 'е'], ['jo', 'е'], ['zh', 'ж'], ['kh', 'х'], ['ch', 'ч'], ['sh', 'ш'], ['ya', 'я'], ['ja', 'я'], ['yu', 'ю'], ['ju', 'ю'], ['ts', 'ц']];
+        const TR = { a: 'а', b: 'б', c: 'с', d: 'д', e: 'е', f: 'ф', g: 'г', h: 'х', i: 'и', j: 'й', k: 'к', l: 'л', m: 'м', n: 'н', o: 'о', p: 'п', q: 'к', r: 'р', s: 'с', t: 'т', u: 'у', v: 'в', w: 'в', x: 'х', y: 'й', z: 'з' };
+        const DIG = { '0': 'о', '3': 'з', '4': 'ч', '6': 'б', '@': 'а', '$': 'с' };
+        const P = '(?:на|по|за|от|ото|отъ|вы|у|о|об|обо|до|про|при|раз|рас|разъ|с|съ|из|изъ|недо|пере|под|подъ|въ|долбо|пиздо)?';
+        const PE = '(?:на|по|за|от|отъ|вы|у|до|про|при|разъ|съ|изъ|подъ|въ|недо|пере|долбо)?';
+        const E = '(?= |$)';
+        const ROOTS = [
+            P + 'х[у](?:й|е|я|и|ю)[а-яё]*', 'хул[еи]' + E, P + 'п[иеё]?зд[а-яё]*', PE + '[её]б[а-яё]*',
+            'бля(?!ш|х)[а-яё]*', 'сук(?:а|и|у|е|ой|ам|ами|ах|ин[а-яё]*)' + E, 'залуп[а-яё]*',
+            'муд(?:ак|ач|ил|озвон|ень|ло)[а-яё]*', '(?:пид[оа]?р|педераст|педик)[а-яё]*', 'г[ао]ндон[а-яё]*',
+            'шлюх[а-яё]*', '(?:на|по)?хер(?:а|у|ня|ни|ню|ов[а-яё]*)?' + E, 'говн[а-яё]*', 'дерьм[а-яё]*',
+            'мраз[а-яё]*', 'ублюд[а-яё]*', 'дебил[а-яё]*', 'идиот[а-яё]*', 'долб(?:о|ан)[а-яё]*',
+            'урод(?:ы|ов|ина|ины|ец|цы)?' + E, 'чмо(?:ш[а-яё]*)?' + E, 'лох(?:и|ам|ов|а|у)?' + E,
+            'жоп[а-яё]*', 'твар(?:ь|и)' + E, 'дроч[а-яё]*'
+        ];
+        const BAD = new RegExp('(?:^| )(?:' + ROOTS.join('|') + ')', 'g');
+        const BAD_EN = /\b(?:f+u+c+k+\w*|motherfuck\w*|shit\w*|bitch\w*|cunt\w*|asshole\w*)\b/g;
+        const LINK = /(?:https?:\/\/|www\.|t\.me\/|\b[a-z0-9-]+\.(?:ru|com|net|org|io|xyz|su|me|рф)\b)/i;
+        const WORDS = /[a-zа-яё]{3,}/g;
+
+        function tokens(s) {
+            const out = []; let run = '';
+            for (const t of s.split(/[^0-9a-zа-яё@$]+/)) {
+                if (!t) continue;
+                if (t.length === 1) { run += t; continue; }   // "х у й" -> "хуй"
+                if (run) { out.push(run); run = ''; }
+                out.push(t);
+            }
+            if (run) out.push(run);
+            return out;
+        }
+        function variant(toks, mode) {
+            return toks.map(t => {
+                if (mode === 'look') t = [...t].map(c => LOOK[c] || DIG[c] || c).join('');
+                else {
+                    TR_MULTI.forEach(([a, b]) => { t = t.split(a).join(b); });
+                    t = [...t].map(c => TR[c] || DIG[c] || c).join('');
+                }
+                return t.replace(/(.)\1+/g, '$1');
+            }).join(' ');
+        }
+        const cnt = (s, re) => (s.match(re) || []).length;
+        function countBad(text) {
+            const s = String(text || '').toLowerCase().replace(/ё/g, 'е');
+            const toks = tokens(s);
+            return Math.max(cnt(variant(toks, 'look'), BAD), cnt(variant(toks, 'tr'), BAD)) + cnt(s, BAD_EN);
+        }
+        function junkReason(text) {
+            const t = String(text || '').trim().toLowerCase();
+            if (LINK.test(t)) return 'link';
+            const words = cnt(t, WORDS);
+            if (t.length < 8 || words < 2) return 'short';
+            const nonspace = t.replace(/\s/g, '').length, letters = cnt(t, /[a-zа-яё]/g);
+            if (nonspace && letters / nonspace < 0.6) return 'garbage';
+            if (/\d{6,}/.test(t) || /(.)\1{5,}/.test(t) || /(.{2,4})\1{3,}/.test(t)) return 'garbage';
+            return '';
+        }
+        function classify(name, text) {
+            const hits = countBad(text) + countBad(name), junk = junkReason(text);
+            if (hits) {
+                const clean = cnt(String(text).toLowerCase(), WORDS) - hits;
+                return (hits >= 2 || junk || clean < 4) ? ['ban', 'abuse'] : ['strike', 'abuse'];
+            }
+            return junk ? ['reject', junk] : ['ok', ''];
+        }
+        const MSG = {
+            short: 'Отзыв слишком короткий — напишите хотя бы пару слов о ремонте.',
+            garbage: 'Похоже на бессмысленный текст. Напишите, пожалуйста, нормальный отзыв.',
+            link: 'Ссылки в отзывах запрещены.',
+            strike: 'Отзыв не принят: уберите, пожалуйста, мат и оскорбления — конструктивная критика приветствуется. Повторное нарушение — блокировка.'
+        };
+        const BAN_STEPS = [1, 7, 30, null];
+        const fmtUntil = ts => ts >= 4e12 ? 'навсегда' : 'до ' + new Date(ts).toLocaleString('ru-RU', { day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit' });
+        const load = () => { try { return JSON.parse(localStorage.getItem('gsmRevMod')) || {}; } catch (_) { return {}; } };
+        const save = st => { try { localStorage.setItem('gsmRevMod', JSON.stringify(st)); } catch (_) {} };
+
+        // -> '' если можно отправлять, иначе текст ошибки
+        function check(name, text) {
+            const st = load(), now = Date.now();
+            if (st.until > now) return 'Отправка отзывов для вас заблокирована ' + fmtUntil(st.until) + ' за нарушение правил.';
+            const [action, reason] = classify(name, text);
+            const recentStrike = st.strike && now - st.strike < 7 * 864e5;
+            if (action === 'ban' || (action === 'strike' && recentStrike)) {
+                st.bans = (st.bans || 0) + 1; st.strike = 0;
+                const d = BAN_STEPS[Math.min(st.bans, BAN_STEPS.length) - 1];
+                st.until = d === null ? 4.1e12 : now + d * 864e5; save(st);
+                return 'Отзыв не принят: мат и оскорбления запрещены. Отправка отзывов для вас заблокирована ' + fmtUntil(st.until) + '.';
+            }
+            if (action === 'strike') { st.strike = now; save(st); return MSG.strike; }
+            if (action === 'reject') return MSG[reason];
+            return '';
+        }
+        return { check, classify, countBad };
+    })();
+
+    function openReviewModal() {
+        document.getElementById('rev-name').value = currentUser ? (currentUser.tg || 'Клиент') : '';
+        document.getElementById('rev-text').value = '';
+        document.getElementById('rev-photo').value = '';
+        document.getElementById('photo-status').textContent = '';
+        setRating(5);
+        openModal('reviewModal');
+    }
+
+    async function submitReview() {
+        const name = document.getElementById('rev-name').value.trim();
+        const text = document.getElementById('rev-text').value.trim();
+        const photo = document.getElementById('rev-photo').files[0];
+        if (!name || !text) return cAlert('Пожалуйста, заполните имя и текст отзыва.');
+        const modErr = MOD.check(name, text);
+        if (modErr) return cAlert(modErr);
+
+        const formData = new FormData();
+        formData.append('name', name);
+        formData.append('text', text);
+        formData.append('rating', currentRating);
+        if (photo) formData.append('photo', photo);
+        const auth = walletAuth();
+        if (auth && chips.supported) Object.entries(auth).forEach(([k, v]) => formData.append(k, v));
+
+        cAlert("Отправка отзыва...");
+        try {
+            const res = await fetch(API_URL + '/reviews', { method: 'POST', body: formData });
+            if (res.ok) {
+                closeModal('reviewModal');
+                cAlert(auth && chips.supported
+                    ? 'Отзыв отправлен на проверку! Когда его одобрят, на ваш бонусный счёт придёт 10 чипов.'
+                    : 'Отзыв отправлен на проверку! Он появится на сайте после модерации.');
+                return;
+            }
+            let detail = ''; try { detail = (await res.json()).detail; } catch (_) {}
+            if (typeof detail === 'string' && detail) { if (res.status === 403) closeModal('reviewModal'); return cAlert(detail); }
+            throw new Error();
+        } catch (e) { cAlert('Ошибка при отправке отзыва. Возможно, файл слишком большой.'); }
+    }
+
+    async function renderReviews() {
+        const container = document.getElementById('reviews-container');
+        container.innerHTML = '<div class="empty-state">Загрузка...</div>';
+        const res = await apiCall('/reviews');
+        showroom.feedback(res);
+        if (!res || !res.length) { container.innerHTML = '<div class="empty-state">'+(res?'Отзывов пока нет. Будьте первыми!':'Не удалось загрузить отзывы')+'</div>'; return; }
+
+        container.innerHTML = res.map(r => {
+            const rating = Math.max(0, Math.min(5, parseInt(r.rating) || 0));
+            const stars = '★'.repeat(rating) + '☆'.repeat(5 - rating);
+            const photoUrl = esc(fixAssetUrl(r.photo_url));
+            const initial = esc((String(r.name || '?').replace('@', '')[0] || '?').toUpperCase());
+            let html = `<article class="card review-card" data-score="${rating}" data-date="${Number(r.date)||0}">`;
+            if (isAdmin) {
+                if (r.status === 'pending') html += `<div class="pending-tag">ОЖИДАЕТ ПРОВЕРКИ</div>`;
+                html += `<div class="review-admin">`;
+                if (r.status === 'pending') html += `<button onclick="approveReview('${r.id}')" class="admin-neon-green">Одобрить</button>`;
+                html += `<button onclick="deleteReview('${r.id}')" class="admin-danger">Удалить</button></div>`;
+            }
+            const who = r.author_kind
+                ? `<button type="button" class="review-author ${r.author_kind}" onclick="openAuthor('${esc(r.id)}')" title="Профиль автора"><span class="material-symbols-outlined">${r.author_kind === 'user' ? 'verified_user' : 'person'}</span>${esc(r.author)}</button>`
+                : '';
+            html += `<div class="review-head"><div class="avatar">${initial}</div><div style="min-width:0;"><div class="review-name">${esc(r.name)}</div><div class="review-date">${fmtDate(r.date, false)}</div>${who}</div></div>
+                     <div class="review-stars" role="img" aria-label="Оценка ${rating} из 5">${stars}</div>
+                     <div class="review-text">${esc(r.text).replace(/\n/g, '<br>')}</div>`;
+            if (photoUrl) html += `<img src="${photoUrl}" class="review-photo" alt="Фото из отзыва" loading="lazy" onclick="window.open(this.src, '_blank')">`;
+            html += `</article>`; return html;
+        }).join('');
+        showroom.sortReviews();
+    }
+
+    // профиль автора отзыва: кто он на самом деле, независимо от имени в отзыве
+    async function openAuthor(rid) {
+        const box = document.getElementById('author-body');
+        box.innerHTML = '<div class="empty-state">Загрузка…</div>';
+        openModal('authorModal');
+        const a = await apiCall(`/reviews/${encodeURIComponent(rid)}/author`);
+        if (!a || !a.author_kind) { box.innerHTML = '<div class="empty-state">Этот отзыв оставлен до появления профилей — автор не известен.</div>'; return; }
+        const user = a.author_kind === 'user';
+        const plural = (n, f) => { const m = n % 10, h = n % 100; return f[(m === 1 && h !== 11) ? 0 : (m >= 2 && m <= 4 && (h < 10 || h >= 20)) ? 1 : 2]; };
+        let html = `<div class="au-head"><div class="avatar ${user ? '' : 'guest'}">${user ? esc((a.author.replace('@', '')[0] || 'К').toUpperCase()) : '<span class="material-symbols-outlined">person</span>'}</div>
+            <div style="min-width:0;"><div class="au-name">${esc(a.author)}</div>
+            <div class="au-kind ${user ? 'user' : ''}"><span class="material-symbols-outlined">${user ? 'verified_user' : 'person'}</span>${user ? 'Клиент с аккаунтом' : 'Гость сайта'}</div></div></div>
+            <div class="au-stats">
+                <div><b>${a.reviews}</b><small>${plural(a.reviews, ['отзыв', 'отзыва', 'отзывов'])}</small></div>
+                <div><b>${a.orders_done}</b><small>${plural(a.orders_done, ['выполненный заказ', 'выполненных заказа', 'выполненных заказов'])}</small></div>
+                <div><b>${a.since ? fmtDate(a.since, false) : '—'}</b><small>на сайте с</small></div>
+            </div>`;
+        if (a.names && a.names.length) html += `<div class="au-names">Подписывал отзывы как: ${a.names.map(n => `<b>${esc(n)}</b>`).join(', ')}</div>`;
+        (a.last_reviews || []).forEach(x => { html += `<div class="au-rev"><span class="st">${'★'.repeat(Math.max(0, Math.min(5, x.rating || 0)))}</span>${esc(x.text)}</div>`; });
+        if (a.admin) html += `<div class="au-admin">Видно только админу:<br>Telegram: <b>${esc(a.admin.tg || '—')}</b><br>Email: <b>${esc(a.admin.email || '—')}</b><br>Чипов на счёте: <b>${esc(a.admin.chips)}</b></div>`;
+        box.innerHTML = html;
+    }
+    async function approveReview(id) { await apiCall(`/reviews/${id}/approve`, 'PUT'); renderReviews(); }
+    async function deleteReview(id) { cConfirm('Удалить этот отзыв?', async (ok) => { if (ok) { await apiCall(`/reviews/${id}`, 'DELETE'); renderReviews(); } }); }
+
+    // Enter — отправка форм; Esc — закрытие окон
+    document.addEventListener('keydown', (ev) => {
+        if (ev.key === 'Escape') { showroom.escape(); return; }
+        if (ev.key === 'Tab') { showroom.trap(ev); return; }
+        if (ev.key !== 'Enter' || ev.target.closest('button,a,textarea,select,[contenteditable]')) return;
+        if (byId('customUiModal').style.display === 'flex') { byId('c-ui-ok').click(); return; }
+        if (byId('adminLoginModal').style.display === 'flex') handleAdminAuth();
+    });
+
+    showroom.setup();
+    routeView();
+    initData();
+    loadChips();
+    setInterval(() => {
+        if (!document.hidden && !isAdmin && byId('orders-view').classList.contains('active') && !submittingOrder && !chips.relogin) {
+            renderOrders(true);
+            loadChips();
+        }
+    }, 30000);
+</script>
+<script type="application/json" id="musicManifest"><!--PLAYLIST--></script>
+<script src="/assets/player.js"></script>
+</body>
+</html>

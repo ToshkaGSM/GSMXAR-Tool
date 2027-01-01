@@ -1,0 +1,13 @@
+    location ^~ /mtkguard/v3/ {
+        limit_except GET { deny all; }
+        client_max_body_size 1k;
+        proxy_pass_request_body off;
+        proxy_set_header Content-Length "";
+        proxy_set_header Host $host;
+        proxy_set_header Authorization $http_authorization;
+        proxy_set_header X-MTK-Hwid $http_x_mtk_hwid;
+        proxy_set_header Range $http_range;
+        proxy_buffering off;
+        proxy_read_timeout 75s;
+        proxy_pass http://127.0.0.1:8711/;
+    }

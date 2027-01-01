@@ -1,0 +1,39 @@
+[Unit]
+Description=MTKClient Pro 3 signed releases and DA catalog
+After=network.target mtkguard.service
+
+[Service]
+Type=simple
+User=mtkguard
+Group=mtkguard
+WorkingDirectory=/opt/mtkclient-channel
+ExecStart=/usr/bin/python3 -B -s -m pro3_channel
+Restart=on-failure
+RestartSec=5
+UMask=0077
+NoNewPrivileges=true
+CapabilityBoundingSet=
+ProtectHome=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectSystem=strict
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectKernelLogs=true
+ProtectControlGroups=true
+ProtectClock=true
+ProtectHostname=true
+ProtectProc=invisible
+ReadOnlyPaths=/var/lib/mtkguard /srv/mtkclient-v3
+InaccessiblePaths=/opt/mtkguard
+RestrictAddressFamilies=AF_INET AF_UNIX
+RestrictSUIDSGID=true
+RestrictNamespaces=true
+LockPersonality=true
+IPAddressDeny=any
+IPAddressAllow=localhost
+TasksMax=48
+MemoryMax=192M
+
+[Install]
+WantedBy=multi-user.target

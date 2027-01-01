@@ -1,0 +1,22 @@
+00:02.109  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+cycles GPU
+C:\mtkclient-2.1.4.1\gsmxar-web\art\model.py:47: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  WORLD.use_nodes=True
+C:\mtkclient-2.1.4.1\gsmxar-web\art\model.py:64: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=b.data.materials.new(name);m.use_nodes=True
+Info: Applied modifier was not first, result may not be as expected
+Info: Saved as "poco-x3-pro.blend"
+render renders\glass-full.png 1612 offset% 26.3529
+00:14.531  render           | Saved: 'C:\mtkclient-2.1.4.1\gsmxar-web\renders\glass-full.png'
+render renders\glass-open.png 1612 offset% 26.3529
+00:24.078  render           | Saved: 'C:\mtkclient-2.1.4.1\gsmxar-web\renders\glass-open.png'
+render renders\glass-closed.png 1612 offset% 26.3529
+00:32.875  render           | Saved: 'C:\mtkclient-2.1.4.1\gsmxar-web\renders\glass-closed.png'
+render renders\glass-lid.png 1612 offset% 26.3529
+00:40.969  render           | Saved: 'C:\mtkclient-2.1.4.1\gsmxar-web\renders\glass-lid.png'
+render renders\glass-base.png 1612 offset% 26.3529
+00:49.859  render           | Saved: 'C:\mtkclient-2.1.4.1\gsmxar-web\renders\glass-base.png'
+render renders\glass-nfc.png 1612 offset% 26.3529
+00:57.516  render           | Saved: 'C:\mtkclient-2.1.4.1\gsmxar-web\renders\glass-nfc.png'
+render renders\glass-board.png 1612 offset% 26.3529
+01:06.703  render           | Saved: 'C:\mtkclient-2.1.4.1\gsmxar-web\renders\glass-board.png'

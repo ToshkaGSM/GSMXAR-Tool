@@ -1,0 +1,11 @@
+{
+  "name": "gsmxar",
+  "private": true,
+  "scripts": {
+    "build": "node make-playlist.js"
+  },
+  "dependencies": {
+    "@ffmpeg-installer/ffmpeg": "1.1.0",
+    "music-metadata": "13.5.1"
+  }
+}

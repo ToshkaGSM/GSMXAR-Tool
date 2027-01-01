@@ -1,0 +1,7 @@
+{
+  "buildCommand": "node make-playlist.js",
+  "outputDirectory": "public",
+  "rewrites": [
+    { "source": "/:section(services|files|orders|loyalty|reviews)", "destination": "/index.html" }
+  ]
+}

@@ -1,0 +1,19 @@
+[Unit]
+Description=MTK Guard (MTKClient Pro access server)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=mtkguard
+WorkingDirectory=/opt/mtkguard
+ExecStart=/usr/bin/python3 /opt/mtkguard/mtkguard_server.py
+Restart=always
+RestartSec=3
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadWritePaths=/opt/mtkguard
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,23 @@
+00:02.141  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+cycles GPU
+C:\mtkclient-2.1.4.1\gsmxar-web\art\model.py:47: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  WORLD.use_nodes=True
+C:\mtkclient-2.1.4.1\gsmxar-web\art\model.py:64: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=b.data.materials.new(name);m.use_nodes=True
+render renders\x3-detail.png 1612 offset% 28.5104
+00:10.750  render           | Saved: 'C:\mtkclient-2.1.4.1\gsmxar-web\renders\x3-detail.png'
+Info: Saved as "poco-x3-pro.blend"
+render renders\x3-full.png 1612 offset% 26.3529
+00:20.735  render           | Saved: 'C:\mtkclient-2.1.4.1\gsmxar-web\renders\x3-full.png'
+render renders\x3-base.png 1612 offset% 26.3529
+00:29.657  render           | Saved: 'C:\mtkclient-2.1.4.1\gsmxar-web\renders\x3-base.png'
+render renders\x3-nfc.png 1612 offset% 26.3529
+00:37.282  render           | Saved: 'C:\mtkclient-2.1.4.1\gsmxar-web\renders\x3-nfc.png'
+render renders\x3-lid.png 1612 offset% 26.3529
+00:45.485  render           | Saved: 'C:\mtkclient-2.1.4.1\gsmxar-web\renders\x3-lid.png'
+render renders\x3-open.png 1612 offset% 26.3529
+00:55.063  render           | Saved: 'C:\mtkclient-2.1.4.1\gsmxar-web\renders\x3-open.png'
+render renders\x3-closed.png 1612 offset% 26.3529
+01:04.000  render           | Saved: 'C:\mtkclient-2.1.4.1\gsmxar-web\renders\x3-closed.png'
+render renders\x3-board.png 1612 offset% 26.3529
+01:13.313  render           | Saved: 'C:\mtkclient-2.1.4.1\gsmxar-web\renders\x3-board.png'

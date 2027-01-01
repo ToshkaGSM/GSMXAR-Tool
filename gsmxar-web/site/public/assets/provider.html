@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Вход в GSMXAR</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;display:grid;place-items:center;min-height:44px;font:600 14px system-ui;color:#818798}
+button{color:white;background:#167abf;border:0;border-radius:22px;width:100%;height:42px;cursor:pointer;font:inherit;display:flex;align-items:center;justify-content:center;gap:10px}
+button:hover{background:#116cae}
+button:focus-visible{outline:2px solid #65dbff;outline-offset:-3px}
+svg{width:20px;height:20px;fill:currentColor}
+#slot{width:100%;text-align:center}
+</style>
+<body>
+<div id="slot" role="status">Загружаем…</div>
+<script>
+// Each new document initializes Google's SDK once with a fresh nonce.
+const slot = document.getElementById('slot');
+const send = data => parent.postMessage(data, location.origin);
+function unavailable() {
+    slot.replaceChildren();
+    send({failed:true});
+}
+function googleButton(opts) {
+    google.accounts.id.initialize({
+        client_id: opts.client, nonce: opts.nonce, auto_select: false,
+        callback: res => send({credential:res.credential})
+    });
+    slot.replaceChildren();
+    google.accounts.id.renderButton(slot, {
+        type:'standard', size:'large', text:'continue_with', locale:'ru',
+        shape:'pill', theme:opts.light ? 'outline' : 'filled_black',
+        width:Math.min(400, slot.clientWidth)
+    });
+}
+function telegramButton(opts) {
+    const button = document.createElement('button');
+    button.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.8 3.6 18.6 20q-.3 1.6-1.8.8L10 15.9q-.9-.7.1-1.6l7.2-6.7q.4-.5-.3-.2L7.8 13.2q-1 .6-2.1.2L2 12.2q-1.4-.6.1-1.4L20.4 3q1.6-.6 1.4.6Z"/></svg>';
+    button.append(opts.link ? 'Привязать Telegram' : 'Войти через Telegram');
+    button.onclick = () => {
+        try {
+            Telegram.Login.auth({client_id:Number(opts.client), scope:['profile'], nonce:opts.nonce, lang:'ru'}, res => {
+                if (res?.id_token) send({credential:res.id_token});
+                else if (res?.error !== 'popup_closed') send({cancelled:true});
+            });
+        } catch { send({cancelled:true}); }
+    };
+    slot.replaceChildren(button);
+}
+function start(event) {
+    if (parent === window || event.source !== parent || event.origin !== location.origin) return;
+    const opts = event.data;
+    if (!opts?.nonce || !['telegram','google'].includes(opts.provider)) return;
+    window.removeEventListener('message', start);
+    const script = document.createElement('script');
+    script.src = opts.provider === 'telegram' ? 'https://oauth.telegram.org/js/telegram-login.js?6'
+        : 'https://accounts.google.com/gsi/client?hl=ru';
+    script.onerror = unavailable;
+    script.onload = () => {
+        try {
+            if (opts.provider === 'telegram') telegramButton(opts);
+            else googleButton(opts);
+            send({loaded:true});
+        } catch { unavailable(); }
+    };
+    document.head.append(script);
+}
+window.addEventListener('message', start);
+if (parent !== window) send({ready:true});
+</script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+00:02.110  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+cycles GPU
+C:\mtkclient-2.1.4.1\gsmxar-web\art\model.py:46: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  WORLD.use_nodes=True
+C:\mtkclient-2.1.4.1\gsmxar-web\art\model.py:63: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=b.data.materials.new(name);m.use_nodes=True
+render renders\m1-open.png 1456 offset% 25.7441
+00:06.516  render           | Saved: 'C:\mtkclient-2.1.4.1\gsmxar-web\renders\m1-open.png'
+render renders\m1-closed.png 1456 offset% 25.7441
+00:08.547  render           | Saved: 'C:\mtkclient-2.1.4.1\gsmxar-web\renders\m1-closed.png'
+render renders\m1-board.png 1456 offset% 25.7441
+00:10.532  render           | Saved: 'C:\mtkclient-2.1.4.1\gsmxar-web\renders\m1-board.png'

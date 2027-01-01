@@ -1,0 +1,119 @@
+{
+  "prices": [
+    {
+      "id": "c_c299dc09",
+      "name": "Смартфоны",
+      "img": "smartphone",
+      "items": [
+        {
+          "id": "i_13b13ae2",
+          "name": "ROOT - Права",
+          "price": "300₽ | 5$",
+          "price_rub": 300,
+          "img": ""
+        },
+        {
+          "id": "i_ac3cd784",
+          "name": "Разблокировка загрузчика",
+          "price": "500₽ | 7$",
+          "price_rub": 500,
+          "img": ""
+        },
+        {
+          "id": "i_b2ae2223",
+          "name": "Установка кастомной | стоковой прошивки",
+          "price": "600₽ | 8$",
+          "price_rub": 600,
+          "img": ""
+        },
+        {
+          "id": "i_b530d970",
+          "name": "Прошивка Xiaomi с авторизацией QC & MTK",
+          "price": "800₽ | 10$",
+          "price_rub": 800,
+          "img": ""
+        },
+        {
+          "id": "i_70718454",
+          "name": "Сброс FRP",
+          "price": "1100₽ | 15$",
+          "price_rub": 1100,
+          "img": ""
+        },
+        {
+          "id": "i_bc98d0a7",
+          "name": "Проверка информации и стране производства устройства по IMEI",
+          "price": "200₽ | 4$",
+          "price_rub": 200,
+          "img": ""
+        },
+        {
+          "id": "i_4f047522",
+          "name": "Fastboot To EDL Xiaomi",
+          "price": "400₽ | 6$",
+          "price_rub": 400,
+          "img": ""
+        },
+        {
+          "id": "i_68dd9783",
+          "name": "Полное резервное копирование разделов Xiaomi с авторизацией",
+          "price": "700₽ | 9$",
+          "price_rub": 700,
+          "img": ""
+        },
+        {
+          "id": "i_526d1a69",
+          "name": "Отвязка от Mi Account (СНГ)",
+          "price": "1400₽ | 18$",
+          "price_rub": 1400,
+          "img": ""
+        },
+        {
+          "id": "i_7c548713",
+          "name": "Huawei | Homor FRP (новые модели)",
+          "price": "3500₽ | 50$",
+          "price_rub": 3500,
+          "img": ""
+        }
+      ]
+    }
+  ],
+  "files": [
+    {
+      "id": "f_bacfddfc",
+      "name": "Утилиты",
+      "img": null,
+      "items": [
+        {
+          "id": "fi_2d18c49c",
+          "name": "GSMXAR Tool 1.1.1.exe",
+          "size": "85.8 MB",
+          "url": "https://gsmxar.online/api/uploads/GSMXARTool.exe",
+          "img": null
+        },
+        {
+          "id": "fi_1941db4c",
+          "name": "usb_drivers.zip",
+          "size": "21.6 MB",
+          "url": "https://gsmxar.online/api/uploads/usb_drivers.zip",
+          "img": null
+        },
+        {
+          "id": "fi_5473bfff",
+          "name": "QcomMtk_Driver_2.0.1_(MTK+Qualcomm).exe",
+          "size": "42.0 MB",
+          "url": "https://gsmxar.online/api/uploads/QcomMtk_Driver_2.0.1_(MTK+Qualcomm).exe",
+          "img": null
+        },
+        {
+          "id": "fi_8e92e22d",
+          "name": "SP_Drivers_EXE_v2.0.zip",
+          "size": "8.4 MB",
+          "url": "https://gsmxar.online/api/uploads/SP_Drivers_EXE_v2.0.zip",
+          "img": null
+        }
+      ]
+    }
+  ],
+  "site_mode": "work"
+}

@@ -1,0 +1,112 @@
+{
+  "index.html": {
+    "sha": "2138f8beea43226db5804e6e2fa65142f5c05f41",
+    "size": 122169,
+    "sha256": "5feba41b5fd261081147857ceaba8dfc69d4f7927ee47085e1574f819df87ff8"
+  },
+  "assets/checkout.js": {
+    "sha": "d700d1c829c284ef36e7a388e92159eb9261382c",
+    "size": 5450,
+    "sha256": "fdead528a85140a54efb191072f61a49cdb65dd6ee2849df16e872712eff4b1c"
+  },
+  "assets/controls.css": {
+    "sha": "83f948da18001b05df53e226c72d8e6201e88f3b",
+    "size": 26003,
+    "sha256": "21e71a71e1a0937a393589656ef8409629143b7260fe384ed22d7dae7514fd27"
+  },
+  "assets/gsmxar.css": {
+    "sha": "8ce7ca9ffcea81262a42d7323cbf101d34c36383",
+    "size": 30723,
+    "sha256": "5cbe0ef126c7090f5558d0092e1ca62ad0d2ffaadf8b7fd90128d504dd81e40d"
+  },
+  "assets/gsmxar.svg": {
+    "sha": "029a4a924a2955341f24119187c0df00c993414c",
+    "size": 339,
+    "sha256": "37aa42d88b55a032a0242d1df4e846f67b4fb50e1bf97498bfcfa9358474152b"
+  },
+  "assets/LICENSE-Manrope.txt": {
+    "sha": "e271172a9ed0cddc895aabb6509f1c7d880b492d",
+    "size": 4387,
+    "sha256": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b"
+  },
+  "assets/manrope.woff2": {
+    "sha": "f2319a91db0dd78686ff783c0995bc4a50796265",
+    "size": 53760,
+    "sha256": "30d042c6e7757345743c4817806bae94a0cf6cfda0be94661b061cee180766b5"
+  },
+  "assets/NOTICE.txt": {
+    "sha": "a7defa9d3202941629133488cffcf0637e9121fd",
+    "size": 323,
+    "sha256": "6af0419278ed25243450bbc96d39fd7b6e17d39732cda933e2f9fe24f22bc6c8"
+  },
+  "assets/player.js": {
+    "sha": "187b0e45fe65ad66d8d368f6b74e32668d1bf5cf",
+    "size": 19749,
+    "sha256": "0d062f1ac2fef085c9402012326b9621abd4d99c7f661a98bba1b3601d0642e0"
+  },
+  "assets/showroom.js": {
+    "sha": "a8d1c347cba3b150af7047dd6f6e11fdd0d23850",
+    "size": 22961,
+    "sha256": "c856b548122cdf5ce22faf9917401e3f9336b943fe83962c36c8dd33b72bca71"
+  },
+  "assets/workspace.css": {
+    "sha": "fd80f6e49bc580fad818e6c789dbcf99f9c8d6a5",
+    "size": 25564,
+    "sha256": "4197cf22b37b2fcc8d354f8af9e3b8e3041b21042cdf4ee301b9332ea8c6260e"
+  },
+  "assets/x3-board.webp": {
+    "sha": "6e939001597083874d2cd5cb141741ccb02b7628",
+    "size": 118692,
+    "sha256": "33311cdfdaa80870255b52a448c3903263b85b153048df7a4a1f53d6ee099557"
+  },
+  "assets/x3-board-s.webp": {
+    "sha": "cd86c74b83556e39b20a46175f8c08b5dfb92998",
+    "size": 38558,
+    "sha256": "3406930ce81e1ab548079405d0a1309efc513f90fadf79d30c5887d45e5e7083"
+  },
+  "assets/x3-frame.webp": {
+    "sha": "c2557038daa55b5fdbb96f3894a67eb916e169ef",
+    "size": 139364,
+    "sha256": "48656ceb36524bc7d2a33135db7d454a153c75bf9562a1e37ef8bb6d5f3f6f12"
+  },
+  "assets/x3-frame-s.webp": {
+    "sha": "c5bce40c06329106b5dcd574668b89fbaaa91209",
+    "size": 44882,
+    "sha256": "16d83c08dbe7349fc62c8925216b5bf11a02f096d0255d95dca46d40e25270be"
+  },
+  "assets/x3-lid.webp": {
+    "sha": "8c342be9b1ce28bea9e2b65546d6a191d01fead8",
+    "size": 80616,
+    "sha256": "e04ffeafa3b2182fd1fd2f34616107c81c4783bbb971431958648df2f6a698d5"
+  },
+  "assets/x3-lid-s.webp": {
+    "sha": "ac1b5a9562e211e71af2d350dbbdde7509579f30",
+    "size": 26200,
+    "sha256": "c9fee9b5a41480a6ca37c2182ee2c7c209d6a9a6f04637c80a6599440e5abddb"
+  },
+  "assets/x3-shield.webp": {
+    "sha": "3374d8f8ee058322929c379eb8afa769d20ffb48",
+    "size": 28246,
+    "sha256": "cd616980dcbd56ef3f46a2c659a3213963738cbdd3d880f3d5705a9221e83eab"
+  },
+  "assets/x3-shield-s.webp": {
+    "sha": "7bc7ef0fd04140a3879bd7ebb3d08f836cb8a177",
+    "size": 11016,
+    "sha256": "f81acd0a5c04c95aa4ee39a7648c95f5806fc361bed0a0b5168ac37926bed859"
+  },
+  "tests/browser_checkout.py": {
+    "sha": "7c19550575eacd9540b87b2d17433ebdf614db40",
+    "size": 5075,
+    "sha256": "1c7b75eb646efa16bfa7cd5249339dd4caeb099d895a041339e1e3047040d49d"
+  },
+  "tests/browser_player.py": {
+    "sha": "f6758138d8af5e2053c48be7c4ce57d776b413a7",
+    "size": 3848,
+    "sha256": "83e038783bb5c1479869bf1c909cb2ac9bba4a09c72d1700eb568a9888bd1b42"
+  },
+  "tests/browser_showroom.py": {
+    "sha": "ddb4ec831fa27aeaf01d2d20a7f355b539bd06bb",
+    "size": 8495,
+    "sha256": "fa073883245cf30ed6407dcbafa9f723b351eaba87c5b4fe16bd4b4700a8b293"
+  }
+}

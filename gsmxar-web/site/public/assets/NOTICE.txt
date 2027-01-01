@@ -1,0 +1,7 @@
+Material Symbols Outlined by Google, subset from Google Fonts (v391).
+https://github.com/google/material-design-icons
+Distributed under the Apache License, Version 2.0.
+
+Manrope by The Manrope Project Authors.
+https://github.com/googlefonts/manrope
+Distributed under the SIL Open Font License 1.1. See LICENSE-Manrope.txt.

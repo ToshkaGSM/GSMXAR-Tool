@@ -1,0 +1,254 @@
+chromium loaded on home x3-frame-s.webp,x3-lid-s.webp,x3-shield-s.webp
+issue home 320 568 three lines
+issue home 320 568 drawer-header bounds
+issue home 350 665 three lines
+issue home 350 665 drawer-header bounds
+issue home 360 800 drawer-header bounds
+issue home 375 812 drawer-header bounds
+issue home 390 844 drawer-header bounds
+issue home 412 915 drawer-header bounds
+issue home 430 932 drawer-header bounds
+issue home 761 985 three lines
+issue home 761 985 caption clipped
+issue home 768 1024 too close
+issue home 768 1024 three lines
+issue home 810 1080 too close
+issue home 810 1080 three lines
+issue home 820 1180 too close
+issue home 820 1180 three lines
+issue home 844 390 too close
+issue home 844 390 three lines
+issue home 915 412 too close
+issue home 920 960 too close
+chromium home 38 sizes. Issues 53
+issue price 320 568 masthead scroll
+issue price 320 568 list-item scroll
+issue price 320 568 drawer-header bounds
+issue price 320 568 wrap footer-inner scroll
+issue price 320 568 root overflow
+issue price 320 568 card content scroll
+issue price 320 568 wrap header-inner scroll
+issue price 320 568 nav outside
+issue price 350 665 masthead scroll
+issue price 350 665 list-item scroll
+issue price 350 665 drawer-header bounds
+issue price 350 665 wrap footer-inner scroll
+issue price 350 665 root overflow
+issue price 350 665 item-name scroll
+issue price 350 665 item-info scroll
+issue price 350 665 card content scroll
+issue price 350 665 wrap header-inner scroll
+issue price 350 665 nav outside
+issue price 360 800 list-item scroll
+issue price 360 800 card content scroll
+issue price 360 800 drawer-header bounds
+issue price 375 812 list-item scroll
+issue price 375 812 card content scroll
+issue price 375 812 drawer-header bounds
+issue price 390 844 list-item scroll
+issue price 390 844 card content scroll
+issue price 390 844 drawer-header bounds
+issue price 412 915 list-item scroll
+issue price 412 915 card content scroll
+issue price 412 915 drawer-header bounds
+issue price 430 932 list-item scroll
+issue price 430 932 card content scroll
+issue price 430 932 drawer-header bounds
+chromium price 38 sizes. Issues 126
+issue files 320 568 masthead scroll
+issue files 320 568 drawer-header bounds
+issue files 320 568 root overflow
+issue files 320 568 card content scroll
+issue files 320 568 wrap header-inner scroll
+issue files 320 568 list-item has-dl scroll
+issue files 320 568 nav outside
+issue files 350 665 drawer-header bounds
+issue files 350 665 root overflow
+issue files 350 665 item-name scroll
+issue files 350 665 item-info scroll
+issue files 350 665 card content scroll
+issue files 350 665 wrap header-inner scroll
+issue files 350 665 list-item has-dl scroll
+issue files 360 800 drawer-header bounds
+issue files 360 800 root overflow
+issue files 360 800 item-info scroll
+issue files 360 800 card content scroll
+issue files 360 800 wrap header-inner scroll
+issue files 360 800 list-item has-dl scroll
+issue files 375 812 card content scroll
+issue files 375 812 list-item has-dl scroll
+issue files 375 812 drawer-header bounds
+issue files 390 844 card content scroll
+issue files 390 844 list-item has-dl scroll
+issue files 390 844 drawer-header bounds
+issue files 412 915 card content scroll
+issue files 412 915 list-item has-dl scroll
+issue files 412 915 drawer-header bounds
+issue files 430 932 card content scroll
+issue files 430 932 list-item has-dl scroll
+issue files 430 932 drawer-header bounds
+chromium files 38 sizes. Issues 125
+issue reviews 320 568 masthead scroll
+issue reviews 320 568 drawer-header bounds
+issue reviews 320 568 wrap footer-inner scroll
+issue reviews 320 568 root overflow
+issue reviews 320 568 card review-card scroll
+issue reviews 320 568 H1 bounds
+issue reviews 320 568 wrap header-inner scroll
+issue reviews 320 568 nav outside
+issue reviews 350 665 masthead scroll
+issue reviews 350 665 drawer-header bounds
+issue reviews 350 665 wrap footer-inner scroll
+issue reviews 350 665 root overflow
+issue reviews 350 665 wrap header-inner scroll
+issue reviews 350 665 nav outside
+issue reviews 360 800 drawer-header bounds
+issue reviews 375 812 drawer-header bounds
+issue reviews 390 844 drawer-header bounds
+issue reviews 412 915 drawer-header bounds
+issue reviews 430 932 drawer-header bounds
+chromium reviews 38 sizes. Issues 50
+issue orders 320 568 masthead scroll
+issue orders 320 568 drawer-header bounds
+issue orders 320 568 root overflow
+issue orders 320 568 wrap header-inner scroll
+issue orders 320 568 nav outside
+issue orders 350 665 wrap header-inner scroll
+issue orders 350 665 drawer-header bounds
+issue orders 360 800 drawer-header bounds
+issue orders 375 812 drawer-header bounds
+issue orders 390 844 drawer-header bounds
+issue orders 412 915 drawer-header bounds
+issue orders 430 932 drawer-header bounds
+chromium orders 38 sizes. Issues 43
+issue loyalty 320 568 drawer-header bounds
+issue loyalty 320 568 rates bounds
+issue loyalty 320 568 root overflow
+issue loyalty 320 568 H2 bounds
+issue loyalty 320 568 wrap header-inner scroll
+issue loyalty 320 568 nav outside
+issue loyalty 350 665 rates bounds
+issue loyalty 350 665 root overflow
+issue loyalty 350 665 H2 bounds
+issue loyalty 350 665 drawer-header bounds
+issue loyalty 360 800 drawer-header bounds
+issue loyalty 375 812 drawer-header bounds
+issue loyalty 390 844 drawer-header bounds
+issue loyalty 412 915 drawer-header bounds
+issue loyalty 430 932 drawer-header bounds
+chromium loyalty 38 sizes. Issues 46
+issue modal 320 568 drawer-header bounds
+issue modal 350 665 drawer-header bounds
+issue modal 360 800 drawer-header bounds
+issue modal 375 812 drawer-header bounds
+issue modal 390 844 drawer-header bounds
+issue modal 412 915 drawer-header bounds
+issue modal 430 932 drawer-header bounds
+chromium modal 38 sizes. Issues 38
+issue board 320 568 pill telegram bounds
+issue board 320 568 masthead scroll
+issue board 320 568 H2 scroll
+issue board 320 568 drawer-header bounds
+issue board 320 568 wrap footer-inner scroll
+issue board 320 568 tool-band scroll
+issue board 320 568 hero-copy scroll
+issue board 320 568 hero-cta scroll
+issue board 320 568 H1 bounds
+issue board 320 568 wrap header-inner scroll
+issue board 320 568 nav outside
+issue board 350 665 pill telegram bounds
+issue board 350 665 masthead scroll
+issue board 350 665 H2 scroll
+issue board 350 665 drawer-header bounds
+issue board 350 665 wrap footer-inner scroll
+issue board 350 665 tool-band scroll
+issue board 350 665 hero-copy scroll
+issue board 350 665 hero-cta scroll
+issue board 350 665 H1 bounds
+issue board 350 665 wrap header-inner scroll
+issue board 350 665 nav outside
+issue board 360 800 drawer-header bounds
+issue board 375 812 drawer-header bounds
+issue board 390 844 drawer-header bounds
+issue board 412 915 drawer-header bounds
+issue board 430 932 drawer-header bounds
+chromium board 38 sizes. Issues 58
+issue cart 320 568 masthead scroll
+issue cart 320 568 list-item scroll
+issue cart 320 568 drawer-header bounds
+issue cart 320 568 wrap footer-inner scroll
+issue cart 320 568 card content scroll
+issue cart 320 568 order-btn added scroll
+issue cart 320 568 wrap header-inner scroll
+issue cart 320 568 nav outside
+issue cart 350 665 masthead scroll
+issue cart 350 665 list-item scroll
+issue cart 350 665 drawer-header bounds
+issue cart 350 665 wrap footer-inner scroll
+issue cart 350 665 item-name scroll
+issue cart 350 665 item-info scroll
+issue cart 350 665 card content scroll
+issue cart 350 665 order-btn added scroll
+issue cart 350 665 wrap header-inner scroll
+issue cart 350 665 nav outside
+issue cart 360 800 masthead scroll
+issue cart 360 800 list-item scroll
+issue cart 360 800 drawer-header bounds
+issue cart 360 800 wrap footer-inner scroll
+issue cart 360 800 item-info scroll
+issue cart 360 800 card content scroll
+issue cart 360 800 order-btn added scroll
+issue cart 360 800 wrap header-inner scroll
+issue cart 360 800 nav outside
+issue cart 375 812 order-btn added scroll
+issue cart 375 812 list-item scroll
+issue cart 375 812 card content scroll
+issue cart 375 812 drawer-header bounds
+issue cart 390 844 order-btn added scroll
+issue cart 390 844 list-item scroll
+issue cart 390 844 card content scroll
+issue cart 390 844 drawer-header bounds
+issue cart 412 915 order-btn added scroll
+issue cart 412 915 list-item scroll
+issue cart 412 915 card content scroll
+issue cart 412 915 drawer-header bounds
+issue cart 430 932 order-btn added scroll
+issue cart 430 932 list-item scroll
+issue cart 430 932 card content scroll
+issue cart 430 932 drawer-header bounds
+chromium cart 38 sizes. Issues 141
+issue profile 320 568 masthead scroll
+issue profile 320 568 list-item scroll
+issue profile 320 568 drawer-header bounds
+issue profile 320 568 wrap footer-inner scroll
+issue profile 320 568 card content scroll
+issue profile 320 568 order-btn added scroll
+issue profile 320 568 wrap header-inner scroll
+issue profile 320 568 nav outside
+issue profile 350 665 masthead scroll
+issue profile 350 665 list-item scroll
+issue profile 350 665 drawer-header bounds
+issue profile 350 665 wrap footer-inner scroll
+issue profile 350 665 item-name scroll
+issue profile 350 665 item-info scroll
+issue profile 350 665 card content scroll
+issue profile 350 665 order-btn added scroll
+issue profile 350 665 wrap header-inner scroll
+issue profile 350 665 nav outside
+issue profile 360 800 order-btn added scroll
+issue profile 360 800 list-item scroll
+issue profile 360 800 card content scroll
+issue profile 375 812 order-btn added scroll
+issue profile 375 812 list-item scroll
+issue profile 375 812 card content scroll
+issue profile 390 844 order-btn added scroll
+issue profile 390 844 list-item scroll
+issue profile 390 844 card content scroll
+issue profile 412 915 order-btn added scroll
+issue profile 412 915 list-item scroll
+issue profile 412 915 card content scroll
+issue profile 430 932 order-btn added scroll
+issue profile 430 932 list-item scroll
+issue profile 430 932 card content scroll
+chromium profile 38 sizes. Issues 100
+Bad {('home', 'three lines'): 8, ('home', 'drawer-header bounds'): 38, ('home', 'caption clipped'): 1, ('home', 'too close'): 6, ('price', 'masthead scroll'): 2, ('price', 'list-item scroll'): 38, ('price', 'drawer-header bounds'): 38, ('price', 'wrap footer-inner scroll'): 2, ('price', 'root overflow'): 2, ('price', 'card content scroll'): 38, ('price', 'wrap header-inner scroll'): 2, ('price', 'nav outside'): 2, ('price', 'item-name scroll'): 1, ('price', 'item-info scroll'): 1, ('files', 'masthead scroll'): 1, ('files', 'drawer-header bounds'): 38, ('files', 'root overflow'): 3, ('files', 'card content scroll'): 38, ('files', 'wrap header-inner scroll'): 3, ('files', 'list-item has-dl scroll'): 38, ('files', 'nav outside'): 1, ('files', 'item-name scroll'): 1, ('files', 'item-info scroll'): 2, ('reviews', 'masthead scroll'): 2, ('reviews', 'drawer-header bounds'): 38, ('reviews', 'wrap footer-inner scroll'): 2, ('reviews', 'root overflow'): 2, ('reviews', 'card review-card scroll'): 1, ('reviews', 'H1 bounds'): 1, ('reviews', 'wrap header-inner scroll'): 2, ('reviews', 'nav outside'): 2, ('orders', 'masthead scroll'): 1, ('orders', 'drawer-header bounds'): 38, ('orders', 'root overflow'): 1, ('orders', 'wrap header-inner scroll'): 2, ('orders', 'nav outside'): 1, ('loyalty', 'drawer-header bounds'): 38, ('loyalty', 'rates bounds'): 2, ('loyalty', 'root overflow'): 2, ('loyalty', 'H2 bounds'): 2, ('loyalty', 'wrap header-inner scroll'): 1, ('loyalty', 'nav outside'): 1, ('modal', 'drawer-header bounds'): 38, ('board', 'pill telegram bounds'): 2, ('board', 'masthead scroll'): 2, ('board', 'H2 scroll'): 2, ('board', 'drawer-header bounds'): 38, ('board', 'wrap footer-inner scroll'): 2, ('board', 'tool-band scroll'): 2, ('board', 'hero-copy scroll'): 2, ('board', 'hero-cta scroll'): 2, ('board', 'H1 bounds'): 2, ('board', 'wrap header-inner scroll'): 2, ('board', 'nav outside'): 2, ('cart', 'masthead scroll'): 3, ('cart', 'list-item scroll'): 38, ('cart', 'drawer-header bounds'): 38, ('cart', 'wrap footer-inner scroll'): 3, ('cart', 'card content scroll'): 38, ('cart', 'order-btn added scroll'): 12, ('cart', 'wrap header-inner scroll'): 3, ('cart', 'nav outside'): 3, ('cart', 'item-name scroll'): 1, ('cart', 'item-info scroll'): 2, ('profile', 'masthead scroll'): 2, ('profile', 'list-item scroll'): 38, ('profile', 'drawer-header bounds'): 2, ('profile', 'wrap footer-inner scroll'): 2, ('profile', 'card content scroll'): 38, ('profile', 'order-btn added scroll'): 12, ('profile', 'wrap header-inner scroll'): 2, ('profile', 'nav outside'): 2, ('profile', 'item-name scroll'): 1, ('profile', 'item-info scroll'): 1} errors []

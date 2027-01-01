@@ -1,0 +1,22 @@
+00:02.125  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+cycles GPU
+C:\mtkclient-2.1.4.1\gsmxar-web\art\model.py:46: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  WORLD.use_nodes=True
+C:\mtkclient-2.1.4.1\gsmxar-web\art\model.py:63: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=b.data.materials.new(name);m.use_nodes=True
+Info: Applied modifier was not first, result may not be as expected
+Info: Saved as "poco-x3-pro.blend"
+render renders\poco-full.png 1612 offset% 26.3529
+00:14.219  render           | Saved: 'C:\mtkclient-2.1.4.1\gsmxar-web\renders\poco-full.png'
+render renders\poco-open.png 1612 offset% 26.3529
+00:23.547  render           | Saved: 'C:\mtkclient-2.1.4.1\gsmxar-web\renders\poco-open.png'
+render renders\poco-closed.png 1612 offset% 26.3529
+00:32.235  render           | Saved: 'C:\mtkclient-2.1.4.1\gsmxar-web\renders\poco-closed.png'
+render renders\poco-lid.png 1612 offset% 26.3529
+00:40.188  render           | Saved: 'C:\mtkclient-2.1.4.1\gsmxar-web\renders\poco-lid.png'
+render renders\poco-base.png 1612 offset% 26.3529
+00:48.829  render           | Saved: 'C:\mtkclient-2.1.4.1\gsmxar-web\renders\poco-base.png'
+render renders\poco-nfc.png 1612 offset% 26.3529
+00:56.360  render           | Saved: 'C:\mtkclient-2.1.4.1\gsmxar-web\renders\poco-nfc.png'
+render renders\poco-board.png 1612 offset% 26.3529
+01:05.188  render           | Saved: 'C:\mtkclient-2.1.4.1\gsmxar-web\renders\poco-board.png'
