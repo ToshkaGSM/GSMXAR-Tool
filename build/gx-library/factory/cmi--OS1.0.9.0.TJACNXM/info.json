@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "cmi",
+  "date": "2025-09-16",
+  "link": "https://cdnorg.d.miui.com/OS1.0.9.0.TJACNXM/miui_CMI_OS1.0.9.0.TJACNXM_97d57df703_13.0.zip",
+  "md5": "97d57df703a10594af1a692c13976e26",
+  "method": "Recovery",
+  "name": "Mi 10 Pro China",
+  "size": "4.4 GB",
+  "version": "OS1.0.9.0.TJACNXM",
+  "actual_size": 4388977650,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

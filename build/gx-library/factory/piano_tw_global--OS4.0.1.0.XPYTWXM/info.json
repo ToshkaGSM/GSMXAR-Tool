@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "piano_tw_global",
+  "date": "2026-12-23",
+  "link": "https://cdnorg.d.miui.com/OS4.0.1.0.XPYTWXM/piano_tw_global-ota_full-OS4.0.1.0.XPYTWXM-user-17.0-f12b96f393.zip",
+  "md5": "f12b96f393b8c8c6955e1bfaf433eb5b",
+  "method": "Recovery",
+  "name": "Xiaomi Pad 8 Pro Taiwan",
+  "size": "9.0 GB",
+  "version": "OS4.0.1.0.XPYTWXM",
+  "actual_size": 8980732606,
+  "received": 465111,
+  "partitions": 47,
+  "files": []
+}

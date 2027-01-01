@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "lapis_global",
+  "date": "2026-12-14",
+  "link": "https://cdnorg.d.miui.com/OS4.0.12.0.XPPMIXM/lapis_global-ota_full-OS4.0.12.0.XPPMIXM-user-17.0-d812c19407.zip",
+  "md5": "d812c194072ee64fa4dfb1a40cbc096d",
+  "method": "Recovery",
+  "name": "Redmi Note 15 Pro 5G Global",
+  "size": "7.1 GB",
+  "version": "OS4.0.12.0.XPPMIXM",
+  "actual_size": 7130343797,
+  "received": 746146,
+  "partitions": 37,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 868352,
+      "sha256": "10a7ede916281e3effc4bf2d4b497f54f8273ac0c986141266fd9ddce0d9d4a4",
+      "kind": "no-emi"
+    }
+  ]
+}

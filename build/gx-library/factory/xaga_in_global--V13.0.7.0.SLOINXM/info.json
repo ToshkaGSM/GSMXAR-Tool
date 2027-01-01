@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "xaga_in_global",
+  "date": "2022-10-18",
+  "link": "https://cdnorg.d.miui.com/V13.0.7.0.SLOINXM/miui_XAGAINGlobal_V13.0.7.0.SLOINXM_155a0699ab_12.0.zip",
+  "md5": "155a0699ab98a992ce3ef49b1d6f4346",
+  "method": "Recovery",
+  "name": "Redmi K50i / Pro India",
+  "size": "4.3 GB",
+  "version": "V13.0.7.0.SLOINXM",
+  "actual_size": 4346144288,
+  "received": 534357,
+  "partitions": 29,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 471040,
+      "sha256": "f7226586cab9cccf6fa233b51c3a3525b852f2aa137b24a8fce98d1a69edb2c4",
+      "kind": "gfh"
+    }
+  ]
+}

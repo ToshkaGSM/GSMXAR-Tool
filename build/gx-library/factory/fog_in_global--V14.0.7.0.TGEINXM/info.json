@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "fog_in_global",
+  "date": "2024-09-05",
+  "link": "https://cdnorg.d.miui.com/V14.0.7.0.TGEINXM/miui_FOGINGlobal_V14.0.7.0.TGEINXM_c668fab80f_13.0.zip",
+  "md5": "c668fab80f5b0b69ec14b74e16965835",
+  "method": "Recovery",
+  "name": "Redmi 10C India",
+  "size": "3.5 GB",
+  "version": "V14.0.7.0.TGEINXM",
+  "actual_size": 3535663948,
+  "received": 368115,
+  "partitions": 25,
+  "files": []
+}

@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "frost_eea_global",
+  "date": "2024-03-12",
+  "link": "https://cdnorg.d.miui.com/V13.0.12.0.RGFEUXM/miui_FROSTEEAGlobal_V13.0.12.0.RGFEUXM_2e140f4eb5_11.0.zip",
+  "md5": "2e140f4eb5d18e8d86bacb2cea1bf2bb",
+  "method": "Recovery",
+  "name": "POCO C40 EEA",
+  "size": "2.7 GB",
+  "version": "V13.0.12.0.RGFEUXM",
+  "actual_size": 2656866504,
+  "received": 325625,
+  "partitions": 21,
+  "files": []
+}

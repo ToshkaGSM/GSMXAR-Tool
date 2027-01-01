@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "koto_in_global",
+  "date": "2026-11-06",
+  "link": "https://cdnorg.d.miui.com/OS3.0.303.0.WOWINXM/koto_in_global-ota_full-OS3.0.303.0.WOWINXM-user-16.0-17f3a30603.zip",
+  "md5": "17f3a30603b09a5e11c67c25c8a03530",
+  "method": "Recovery",
+  "name": "Redmi Pad 2 4G India",
+  "size": "5.3 GB",
+  "version": "OS3.0.303.0.WOWINXM",
+  "actual_size": 5300988254,
+  "received": 533697,
+  "partitions": 27,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 372736,
+      "sha256": "b77018be69da55b85c542aeaf23d2e622b9b9a7b3a78aa7ac623fdd88bfb6114",
+      "kind": "no-emi"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "klee_tw_global",
+  "date": "2026-12-29",
+  "link": "https://cdnorg.d.miui.com/OS4.0.2.0.XPJTWXM/klee_tw_global-ota_full-OS4.0.2.0.XPJTWXM-user-17.0-38bb6c3649.zip",
+  "md5": "38bb6c36497096812f93ff8b5a13264a",
+  "method": "Recovery",
+  "name": "POCO X8 Pro Taiwan",
+  "size": "7.4 GB",
+  "version": "OS4.0.2.0.XPJTWXM",
+  "actual_size": 7416814899,
+  "received": 760770,
+  "partitions": 40,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 954368,
+      "sha256": "ea6a3c306de82f1a74e7a3811a9d51980f9b76a474eb6d3ec59b75ac2ebdd55a",
+      "kind": "no-emi"
+    }
+  ]
+}

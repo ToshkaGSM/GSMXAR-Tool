@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "fleur_tw_global",
+  "date": "2024-12-30",
+  "link": "https://cdnorg.d.miui.com/OS1.0.8.0.TKETWXM/miui_FLEURTWGlobal_OS1.0.8.0.TKETWXM_76a0cc7db0_13.0.zip",
+  "md5": "76a0cc7db03c5e30958eaa458b1fa4df",
+  "method": "Recovery",
+  "name": "Redmi Note 11S 4G / POCO M4 Pro 4G Taiwan",
+  "size": "3.7 GB",
+  "version": "OS1.0.8.0.TKETWXM",
+  "actual_size": 3602826837,
+  "received": 544926,
+  "partitions": 20,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 364544,
+      "sha256": "43c1f2fd0b5b8b7e0c4325310fc558087f990cc26701b590c32e3301d20314d1",
+      "kind": "gfh"
+    }
+  ]
+}

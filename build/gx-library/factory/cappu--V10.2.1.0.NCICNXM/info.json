@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "cappu",
+  "date": "2019-01-14",
+  "link": "https://cdnorg.d.miui.com/V10.2.1.0.NCICNXM/miui_MIPAD3_V10.2.1.0.NCICNXM_b3ef80b9e2_7.0.zip",
+  "md5": "b3ef80b9e22441ab1c921e8a4750ca07",
+  "method": "Recovery",
+  "name": "Mi Pad 3 China",
+  "size": "1.2 GB",
+  "version": "V10.2.1.0.NCICNXM",
+  "actual_size": 1085420955,
+  "received": 219171,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader.bin",
+      "member": "firmware-update/preloader.bin",
+      "origin": "zip-crc",
+      "length": 133832,
+      "sha256": "ab77845da8ec5c00f884b03d142659cde3d033f4af696275f0498e3366335035",
+      "kind": "gfh"
+    }
+  ]
+}

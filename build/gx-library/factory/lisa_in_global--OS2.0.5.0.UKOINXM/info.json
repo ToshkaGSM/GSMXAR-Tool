@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "lisa_in_global",
+  "date": "2025-08-27",
+  "link": "https://cdnorg.d.miui.com/OS2.0.5.0.UKOINXM/lisa_in_global-ota_full-OS2.0.5.0.UKOINXM-user-14.0-68631e8d0e.zip",
+  "md5": "68631e8d0e3f5a252ba647d0b6ea6b00",
+  "method": "Recovery",
+  "name": "Xiaomi 11 Lite 5G NE India",
+  "size": "5.2 GB",
+  "version": "OS2.0.5.0.UKOINXM",
+  "actual_size": 5100968962,
+  "received": 340717,
+  "partitions": 28,
+  "files": []
+}

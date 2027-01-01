@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "water_id_global",
+  "date": "2024-10-25",
+  "link": "https://cdnorg.d.miui.com/V14.0.16.0.TGOIDXM/miui_WATERIDGlobal_V14.0.16.0.TGOIDXM_583926f892_13.0.zip",
+  "md5": "583926f892cc1f998658737dae98b9f4",
+  "method": "Recovery",
+  "name": "Redmi A2 / A2+ / POCO C51 Indonesia",
+  "size": "1.5 GB",
+  "version": "V14.0.16.0.TGOIDXM",
+  "actual_size": 1550044860,
+  "received": 358417,
+  "partitions": 16,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 249856,
+      "sha256": "67326e16796a7a178fef4510bae8fd0a191c395460210b981c3a731562daea39",
+      "kind": "other"
+    }
+  ]
+}

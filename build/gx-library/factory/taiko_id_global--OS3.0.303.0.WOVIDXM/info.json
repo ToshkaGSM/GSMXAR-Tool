@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "taiko_id_global",
+  "date": "2026-11-06",
+  "link": "https://cdnorg.d.miui.com/OS3.0.303.0.WOVIDXM/taiko_id_global-ota_full-OS3.0.303.0.WOVIDXM-user-16.0-90b74d7ebb.zip",
+  "md5": "90b74d7ebbedf5a84566a9a567e9ba70",
+  "method": "Recovery",
+  "name": "Redmi Pad 2 Indonesia",
+  "size": "5.5 GB",
+  "version": "OS3.0.303.0.WOVIDXM",
+  "actual_size": 5455935714,
+  "received": 537574,
+  "partitions": 27,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 372736,
+      "sha256": "ecee86597ea6263c9aa762dece9f99e103725facde11142f8d7cb605178cfba4",
+      "kind": "no-emi"
+    }
+  ]
+}

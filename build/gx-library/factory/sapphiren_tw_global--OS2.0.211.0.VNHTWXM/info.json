@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "sapphiren_tw_global",
+  "date": "2026-08-25",
+  "link": "https://cdnorg.d.miui.com/OS2.0.211.0.VNHTWXM/sapphiren_tw_global-ota_full-OS2.0.211.0.VNHTWXM-user-15.0-47d0f81fe3.zip",
+  "md5": "47d0f81fe3f6bb86122611223fdbba8b",
+  "method": "Recovery",
+  "name": "Redmi Note 13 NFC Taiwan",
+  "size": "4.7 GB",
+  "version": "OS2.0.211.0.VNHTWXM",
+  "actual_size": 4695328280,
+  "received": 323047,
+  "partitions": 31,
+  "files": []
+}

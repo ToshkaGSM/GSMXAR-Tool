@@ -1,0 +1,71 @@
+test_admin_id_has_priority (test_guard.GuardTests.test_admin_id_has_priority) ... ok
+test_denial_and_duplicate (test_guard.GuardTests.test_denial_and_duplicate) ... ok
+test_direct_offline_launch (test_guard.GuardTests.test_direct_offline_launch) ... ok
+test_entire_offline_flow (test_guard.GuardTests.test_entire_offline_flow) ... ok
+test_expiry (test_guard.GuardTests.test_expiry) ... ok
+test_invalid_requests (test_guard.GuardTests.test_invalid_requests) ... ok
+test_local_http_online_approval (test_guard.GuardTests.test_local_http_online_approval) ... 2026-12-31 01:27:28,823 [INFO] Новый запрос #f4b616b1 от TEST-PC (127.0.0.1)
+ok
+test_lost_connection (test_guard.GuardTests.test_lost_connection) ... ok
+test_switch_renew_and_stale_reply (test_guard.GuardTests.test_switch_renew_and_stale_reply) ... ok
+test_tampering_and_attempts (test_guard.GuardTests.test_tampering_and_attempts) ... ok
+test_whitelist_and_legacy_requests (test_guard.GuardTests.test_whitelist_and_legacy_requests) ... 2026-12-31 01:27:29,241 [INFO] Новый запрос #b27c7d55 от TEST-PC (legacy)
+ok
+test_async_detection_without_hardware (test_pro_ui.ProTests.test_async_detection_without_hardware) ... ok
+test_log_and_missing_drivers (test_pro_ui.ProTests.test_log_and_missing_drivers) ... ok
+test_scrolling_and_navigation (test_pro_ui.ProTests.test_scrolling_and_navigation) ... ok
+test_guard_private_range_resume_interrupt_and_revocation (test_v3_channel.SignedChannel.test_guard_private_range_resume_interrupt_and_revocation) ... ok
+test_matching_local_profiles_and_agents (test_v3_channel.SignedChannel.test_matching_local_profiles_and_agents) ... ok
+test_refuse_redirect (test_v3_channel.SignedChannel.test_refuse_redirect) ... ok
+test_signed_metadata (test_v3_channel.SignedChannel.test_signed_metadata) ... ok
+test_abort_while_waiting_does_not_open_usb (test_v3_devices.DeviceTests.test_abort_while_waiting_does_not_open_usb) ... ok
+test_device_binding_and_restore_verification (test_v3_devices.DeviceTests.test_device_binding_and_restore_verification) ... ok
+test_dump_never_overwrites_or_publishes_partial (test_v3_devices.DeviceTests.test_dump_never_overwrites_or_publishes_partial) ... ok
+test_primary_gpt (test_v3_devices.DeviceTests.test_primary_gpt) ... ok
+test_read_requires_final_ack (test_v3_devices.DeviceTests.test_read_requires_final_ack) ... ok
+test_real_xflash_frames_and_short_writes (test_v3_devices.DeviceTests.test_real_xflash_frames_and_short_writes) ... ok
+test_stock_xml_short_reply_and_zero_packet (test_v3_devices.DeviceTests.test_stock_xml_short_reply_and_zero_packet) ... ok
+test_strict_usb_rejects_repeated_headers_and_empty_reads (test_v3_devices.DeviceTests.test_strict_usb_rejects_repeated_headers_and_empty_reads) ... ok
+test_broken_boot_header_without_oem_image_stops (test_v3_firmware.FirmwareTest.test_broken_boot_header_without_oem_image_stops) ... ok
+test_erase_and_calibration_not_default (test_v3_firmware.FirmwareTest.test_erase_and_calibration_not_default) ... ok
+test_fail_before_first_write_when_layout_missing_or_mismatch (test_v3_firmware.FirmwareTest.test_fail_before_first_write_when_layout_missing_or_mismatch) ... ok
+test_invalid_scatter_and_unsafe_paths (test_v3_firmware.FirmwareTest.test_invalid_scatter_and_unsafe_paths) ... ok
+test_no_reset_or_success_after_interruption (test_v3_firmware.FirmwareTest.test_no_reset_or_success_after_interruption) ... ok
+test_no_success_when_readback_differs (test_v3_firmware.FirmwareTest.test_no_success_when_readback_differs) ... ok
+test_reject_oversized_truncated_and_broken_crc (test_v3_firmware.FirmwareTest.test_reject_oversized_truncated_and_broken_crc) ... ok
+test_scatter_xml (test_v3_firmware.FirmwareTest.test_scatter_xml) ... ok
+test_sparse_skip_and_boot_last (test_v3_firmware.FirmwareTest.test_sparse_skip_and_boot_last) ... ok
+test_unchanged_files_only (test_v3_firmware.FirmwareTest.test_unchanged_files_only) ... ok
+test_usb_combines_frames_and_fails_short_without_retry (test_v3_firmware.FirmwareTest.test_usb_combines_frames_and_fails_short_without_retry) ... ok
+test_usb_short_status (test_v3_firmware.FirmwareTest.test_usb_short_status) ... ok
+test_agent_search_and_local_pair (test_v3_gui.GuiTests.test_agent_search_and_local_pair) ... ok
+test_batch_exit_zero_without_acknowledgment (test_v3_gui.GuiTests.test_batch_exit_zero_without_acknowledgment) ... ok
+test_driver_requires_consent_and_no_reboot (test_v3_gui.GuiTests.test_driver_requires_consent_and_no_reboot) ... ok
+test_pac_filter_change_port_and_cancel (test_v3_gui.GuiTests.test_pac_filter_change_port_and_cancel) ... ok
+test_scatter_default_manual_reset_and_usb_free_check (test_v3_gui.GuiTests.test_scatter_default_manual_reset_and_usb_free_check) ... ok
+test_spreadtrum_protocol_without_hardware (test_v3_gui.GuiTests.test_spreadtrum_protocol_without_hardware) ... ok
+test_spreadtrum_read_only_memory_check (test_v3_gui.GuiTests.test_spreadtrum_read_only_memory_check) ... ok
+test_usb_error_even_after_code_zero (test_v3_gui.GuiTests.test_usb_error_even_after_code_zero) ... ok
+test_bad_indices_protected_and_ports (test_v3_pac.PacTests.test_bad_indices_protected_and_ports) ... ok
+test_changed_after_open (test_v3_pac.PacTests.test_changed_after_open) ... ok
+test_duplicate_invalid_layout_and_no_dtd (test_v3_pac.PacTests.test_duplicate_invalid_layout_and_no_dtd) ... ok
+test_extract_only_chosen_and_no_path_following (test_v3_pac.PacTests.test_extract_only_chosen_and_no_path_following) ... ok
+test_header_and_options (test_v3_pac.PacTests.test_header_and_options) ... ok
+test_invalid_length_crc_overlap_and_truncation (test_v3_pac.PacTests.test_invalid_length_crc_overlap_and_truncation) ... ok
+test_native_preflight_without_hardware (test_v3_pac.PacTests.test_native_preflight_without_hardware) ... ok
+test_need_final_exit_and_all_ack_once_in_order (test_v3_pac.TransferTests.test_need_final_exit_and_all_ack_once_in_order) ... ok
+test_user_photo_no_false_complete_even_if_zero (test_v3_pac.TransferTests.test_user_photo_no_false_complete_even_if_zero) ... ok
+test_migration (test_v3_update.Migration.test_migration) ... ok
+test_reject_multiple_links_and_traversal (test_v3_update.Migration.test_reject_multiple_links_and_traversal) ... ok
+test_rollback_on_failed_check (test_v3_update.Migration.test_rollback_on_failed_check) ... ok
+test_temp_short_path_and_unicode_name (test_v3_update.Migration.test_temp_short_path_and_unicode_name) ... ok
+test_unknown_exe_same_size_and_old_collision (test_v3_update.Migration.test_unknown_exe_same_size_and_old_collision) ... ok
+test_wrong_payload_and_serial (test_v3_update.Migration.test_wrong_payload_and_serial) ... ok
+test_build_only_with_product_check (test_v3_xiaomi.StockScriptTests.test_build_only_with_product_check) ... ok
+test_guards (test_v3_xiaomi.StockScriptTests.test_guards) ... ok
+test_incomplete_or_unsupported_script_fails_before_preview (test_v3_xiaomi.StockScriptTests.test_incomplete_or_unsupported_script_fails_before_preview) ... ok
+
+----------------------------------------------------------------------
+Ran 64 tests in 6.401s
+
+OK

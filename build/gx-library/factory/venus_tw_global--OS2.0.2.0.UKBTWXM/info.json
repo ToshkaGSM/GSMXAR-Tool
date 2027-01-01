@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "venus_tw_global",
+  "date": "2026-01-14",
+  "link": "https://cdnorg.d.miui.com/OS2.0.2.0.UKBTWXM/venus_tw_global-ota_full-OS2.0.2.0.UKBTWXM-user-14.0-8d959be769.zip",
+  "md5": "8d959be769ce8c98f5185c1e57969cbe",
+  "method": "Recovery",
+  "name": "Mi 11 Taiwan",
+  "size": "5.0 GB",
+  "version": "OS2.0.2.0.UKBTWXM",
+  "actual_size": 5080641957,
+  "received": 339579,
+  "partitions": 28,
+  "files": []
+}

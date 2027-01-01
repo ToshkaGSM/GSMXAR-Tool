@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "duchamp_eea_global",
+  "date": "2024-11-13",
+  "link": "https://cdnorg.d.miui.com/OS1.0.14.0.UNLEUXM/miui_DUCHAMPEEAGlobal_OS1.0.14.0.UNLEUXM_dceb886266_14.0.zip",
+  "md5": "dceb886266b8253cd8ced5c3902473ce",
+  "method": "Recovery",
+  "name": "POCO X6 Pro 5G EEA",
+  "size": "5.4 GB",
+  "version": "OS1.0.14.0.UNLEUXM",
+  "actual_size": 5422295041,
+  "received": 630764,
+  "partitions": 38,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 749568,
+      "sha256": "f66ef74107a7e8e2440a5fae9ebb6d09e5a3ffd0a9ba59d943402d7e71b2259f",
+      "kind": "no-emi"
+    }
+  ]
+}

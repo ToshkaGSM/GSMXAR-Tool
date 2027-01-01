@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "alioth_tw_global",
+  "date": "2024-05-20",
+  "link": "https://cdnorg.d.miui.com/OS1.0.1.0.TKHTWXM/miui_ALIOTHTWGlobal_OS1.0.1.0.TKHTWXM_80a5b3cee4_13.0.zip",
+  "md5": "80a5b3cee490a703072218d927654c47",
+  "method": "Recovery",
+  "name": "POCO F3 Taiwan",
+  "size": "3.9 GB",
+  "version": "OS1.0.1.0.TKHTWXM",
+  "actual_size": 3857479221,
+  "received": 389079,
+  "partitions": 28,
+  "files": []
+}

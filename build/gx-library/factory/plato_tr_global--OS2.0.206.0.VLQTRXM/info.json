@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "plato_tr_global",
+  "date": "2025-12-12",
+  "link": "https://cdnorg.d.miui.com/OS2.0.206.0.VLQTRXM/plato_tr_global-ota_full-OS2.0.206.0.VLQTRXM-user-15.0-c9f72566e8.zip",
+  "md5": "c9f72566e858138ad65259fe39fe6dbc",
+  "method": "Recovery",
+  "name": "Xiaomi 12T Turkey",
+  "size": "5.8 GB",
+  "version": "OS2.0.206.0.VLQTRXM",
+  "actual_size": 5841120543,
+  "received": 595022,
+  "partitions": 33,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 487424,
+      "sha256": "598e8a556cb81ed6beef9a7361483b0fa108ae249fd59842b1e7d3c7330a5f60",
+      "kind": "gfh"
+    }
+  ]
+}

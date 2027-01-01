@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "vince",
+  "date": "2019-11-27",
+  "link": "https://cdnorg.d.miui.com/V11.0.3.0.OEGCNXM/miui_HM5Plus_V11.0.3.0.OEGCNXM_e47aba1020_8.1.zip",
+  "md5": "e47aba1020f103280113e343f800986c",
+  "method": "Recovery",
+  "name": "Redmi 5 Plus China",
+  "size": "1.6 GB",
+  "version": "V11.0.3.0.OEGCNXM",
+  "actual_size": 1626615024,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "wayne",
+  "date": "2021-04-07",
+  "link": "https://cdnorg.d.miui.com/V12.0.2.0.PDCCNXM/miui_MI6X_V12.0.2.0.PDCCNXM_7c0078f6ae_9.0.zip",
+  "md5": "7c0078f6aeb3b5d92be9966008d92c86",
+  "method": "Recovery",
+  "name": "Mi 6X China",
+  "size": "2.0 GB",
+  "version": "V12.0.2.0.PDCCNXM",
+  "actual_size": 2026885811,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

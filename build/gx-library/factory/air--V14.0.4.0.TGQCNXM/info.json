@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "air",
+  "date": "2023-12-08",
+  "link": "https://cdnorg.d.miui.com/V14.0.4.0.TGQCNXM/miui_AIR_V14.0.4.0.TGQCNXM_6de1aac17c_13.0.zip",
+  "md5": "6de1aac17cbab72ef3503807048b451b",
+  "method": "Recovery",
+  "name": "Redmi 13R 5G / 13C 5G China",
+  "size": "4.2 GB",
+  "version": "V14.0.4.0.TGQCNXM",
+  "actual_size": 4237457862,
+  "received": 475032,
+  "partitions": 32,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 376832,
+      "sha256": "d3f474c00fcaf1e982ac40ac7bdbffc6804599d9bf2ea093eb278039c35f9a41",
+      "kind": "gfh"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "sea_eea_global",
+  "date": "2024-11-19",
+  "link": "https://cdnorg.d.miui.com/OS1.0.11.0.UHZEUXM/miui_SEAEEAGlobal_OS1.0.11.0.UHZEUXM_1e3eb1699a_14.0.zip",
+  "md5": "1e3eb1699a65d0c81f9e478738ed4a00",
+  "method": "Recovery",
+  "name": "Redmi Note 12S EEA",
+  "size": "4.3 GB",
+  "version": "OS1.0.11.0.UHZEUXM",
+  "actual_size": 4268492773,
+  "received": 469500,
+  "partitions": 20,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 331776,
+      "sha256": "32c57733f1df7d5592d0365b86927b625584b58699f816f5e4284d44cb5ba278",
+      "kind": "gfh"
+    }
+  ]
+}

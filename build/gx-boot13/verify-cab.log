@@ -1,0 +1,11 @@
+Valid
+CN=Microsoft Windows Hardware Compatibility Publisher, OU=MOPR, O=Microsoft Corporation, L=Redmond, S=Washington, C=US
+0      sha1       Authenticode 
+Successfully verified: C:\mtkclient-2.1.4.1\build\gx-boot13\cab\cdc-acm.inf
+
+0      sha1       Authenticode 
+Successfully verified: C:\mtkclient-2.1.4.1\build\gx-boot13\cab\x64\usb2ser.sys
+
+0      sha1       Authenticode 
+Successfully verified: C:\mtkclient-2.1.4.1\build\gx-boot13\cab\x86\usb2ser.sys
+

@@ -1,0 +1,40 @@
+{
+  "branch": "Stable",
+  "codename": "dandelion",
+  "date": "2023-04-20",
+  "link": "https://cdnorg.d.miui.com/V12.5.21.0.RCDCNXM/miui_DANDELION_V12.5.21.0.RCDCNXM_14420d3780_11.0.zip",
+  "md5": "14420d378061a41ca6c1ad79a52a4682",
+  "method": "Recovery",
+  "name": "Redmi 9A China",
+  "size": "2.1 GB",
+  "version": "V12.5.21.0.RCDCNXM",
+  "actual_size": 2103383146,
+  "received": 590548,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 237476,
+      "sha256": "1fefcac1a40eb5766e68789a30cd52e2b8195dda66a4471cab1345552489dc29",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw.img",
+      "origin": "zip-crc",
+      "length": 235428,
+      "sha256": "6224a400db32bf156b80b5fdf6b1f7b8f4e5e54f416281aaf4b0f2141a64dc59",
+      "kind": "gfh"
+    },
+    {
+      "name": "preloader_ufs.img",
+      "member": "preloader_ufs.img",
+      "origin": "zip-crc",
+      "length": 237476,
+      "sha256": "1fefcac1a40eb5766e68789a30cd52e2b8195dda66a4471cab1345552489dc29",
+      "kind": "other"
+    }
+  ]
+}

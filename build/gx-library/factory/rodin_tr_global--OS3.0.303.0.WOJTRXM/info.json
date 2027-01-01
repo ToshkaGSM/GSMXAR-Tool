@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "rodin_tr_global",
+  "date": "2026-11-04",
+  "link": "https://cdnorg.d.miui.com/OS3.0.303.0.WOJTRXM/rodin_tr_global-ota_full-OS3.0.303.0.WOJTRXM-user-16.0-99f18c96a7.zip",
+  "md5": "99f18c96a758cd1376abd18da0f2deb1",
+  "method": "Recovery",
+  "name": "POCO X7 Pro Turkey",
+  "size": "6.7 GB",
+  "version": "OS3.0.303.0.WOJTRXM",
+  "actual_size": 6709705778,
+  "received": 733582,
+  "partitions": 39,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 946176,
+      "sha256": "12d7678bf05d28b4120c8d5a2f65213372c1c67be9b4f163bdbac6ce92d110e2",
+      "kind": "no-emi"
+    }
+  ]
+}

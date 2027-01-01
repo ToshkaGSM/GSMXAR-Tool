@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "malachite_ru_global",
+  "date": "2026-11-20",
+  "link": "https://cdnorg.d.miui.com/OS3.0.304.0.WOORUXM/malachite_ru_global-ota_full-OS3.0.304.0.WOORUXM-user-16.0-a24217bd8f.zip",
+  "md5": "a24217bd8f25d2c5ddece3b0888b74b7",
+  "method": "Recovery",
+  "name": "Redmi Note 14 Pro 5G / POCO X7 Russia",
+  "size": "6.4 GB",
+  "version": "OS3.0.304.0.WOORUXM",
+  "actual_size": 6400754121,
+  "received": 709316,
+  "partitions": 36,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 847872,
+      "sha256": "8c022d39b3c552e197f3974b0c080cfae0827721003467388b6f0f6243739e05",
+      "kind": "no-emi"
+    }
+  ]
+}

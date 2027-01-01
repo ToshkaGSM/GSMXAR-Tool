@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "ice_in_global",
+  "date": "2022-11-18",
+  "link": "https://cdnorg.d.miui.com/V13.0.5.0.SGMINXM/miui_ICEINGlobal_V13.0.5.0.SGMINXM_ee9b1c505f_12.0.zip",
+  "md5": "ee9b1c505fad25b0623e92f3dd74a997",
+  "method": "Recovery",
+  "name": "Redmi A1 / A1+ / POCO C50 India",
+  "size": "1.5 GB",
+  "version": "V13.0.5.0.SGMINXM",
+  "actual_size": 1463365692,
+  "received": 325913,
+  "partitions": 15,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 245760,
+      "sha256": "7f4455d53cb0158c2cd7acd9ad44ba4b603f3b8d49c249445a3e9149a6d645b4",
+      "kind": "other"
+    }
+  ]
+}

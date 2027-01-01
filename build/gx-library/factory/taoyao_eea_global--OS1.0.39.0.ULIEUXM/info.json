@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "taoyao_eea_global",
+  "date": "2026-06-09",
+  "link": "https://cdnorg.d.miui.com/OS1.0.39.0.ULIEUXM/miui_TAOYAOEEAGlobal_OS1.0.39.0.ULIEUXM_23371ecf31_14.0.zip",
+  "md5": "23371ecf3196cb678d927a12a79df633",
+  "method": "Recovery",
+  "name": "Xiaomi 12 Lite EEA",
+  "size": "5.4 GB",
+  "version": "OS1.0.39.0.ULIEUXM",
+  "actual_size": 5329405018,
+  "received": 348916,
+  "partitions": 28,
+  "files": []
+}

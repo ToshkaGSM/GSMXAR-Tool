@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "tornado_in_global",
+  "date": "2026-12-25",
+  "link": "https://cdnorg.d.miui.com/OS3.0.311.0.WPOINXM/tornado_in_global-ota_full-OS3.0.311.0.WPOINXM-user-16.0-8b1db72305.zip",
+  "md5": "8b1db72305974844dfc00b435164b2ae",
+  "method": "Recovery",
+  "name": "Redmi 15C 5G / POCO C85 5G India",
+  "size": "5.4 GB",
+  "version": "OS3.0.311.0.WPOINXM",
+  "actual_size": 5396788379,
+  "received": 535452,
+  "partitions": 32,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 393216,
+      "sha256": "19435c9b2fdef7f4c8ea3992a02e3eb2b4515b55d57ea1ad5e92bd6771766b8f",
+      "kind": "gfh"
+    }
+  ]
+}

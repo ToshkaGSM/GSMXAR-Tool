@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "aries_global",
+  "date": "2018-09-07",
+  "link": "https://cdnorg.d.miui.com/V9.2.2.0.LXAMIEK/miui_MI2Global_V9.2.2.0.LXAMIEK_ecf9dfbeb9_5.0.zip",
+  "md5": "ecf9dfbeb964bae8fa99e3f304dad199",
+  "method": "Recovery",
+  "name": "Mi 2S Global",
+  "size": "661.9 MB",
+  "version": "V9.2.2.0.LXAMIEK",
+  "actual_size": 631190218,
+  "received": 291854,
+  "partitions": 0,
+  "files": []
+}

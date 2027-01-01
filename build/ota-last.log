@@ -1,0 +1,14 @@
+139 INFO: PyInstaller: 6.22.3, contrib hooks: 2026.8
+139 INFO: Python: 3.13.0
+160 INFO: Platform: Windows-11-10.0.26100-SP0
+161 INFO: Python environment: C:\Program Files\Python313
+161 INFO: wrote C:\mtkclient-2.1.4.1\build\v3-handoff-h4qt40k2\src-0\fixture.spec
+Built 0 12764828
+139 INFO: PyInstaller: 6.22.3, contrib hooks: 2026.8
+140 INFO: Python: 3.13.0
+160 INFO: Platform: Windows-11-10.0.26100-SP0
+160 INFO: Python environment: C:\Program Files\Python313
+160 INFO: wrote C:\mtkclient-2.1.4.1\build\v3-handoff-h4qt40k2\src-1\fixture.spec
+Built 1 12764468
+Verified update and .old
+Verified automatic rollback

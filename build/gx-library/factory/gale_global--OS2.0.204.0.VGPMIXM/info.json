@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "gale_global",
+  "date": "2025-11-11",
+  "link": "https://cdnorg.d.miui.com/OS2.0.204.0.VGPMIXM/gale_global-ota_full-OS2.0.204.0.VGPMIXM-user-15.0-c3b3e3f704.zip",
+  "md5": "c3b3e3f7049b934f5ba79eaa0be8fd39",
+  "method": "Recovery",
+  "name": "Redmi 13C / POCO C65 Global",
+  "size": "4.6 GB",
+  "version": "OS2.0.204.0.VGPMIXM",
+  "actual_size": 4588860770,
+  "received": 489116,
+  "partitions": 21,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 335872,
+      "sha256": "4e2ca99c7663ba69ce522f5b069eec86e5b2e82f9e0b1f25b3f4b8ef2920af8f",
+      "kind": "other"
+    }
+  ]
+}

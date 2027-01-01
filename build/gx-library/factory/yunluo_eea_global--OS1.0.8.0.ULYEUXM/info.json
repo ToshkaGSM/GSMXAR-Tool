@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "yunluo_eea_global",
+  "date": "2024-10-16",
+  "link": "https://cdnorg.d.miui.com/OS1.0.8.0.ULYEUXM/miui_YUNLUOEEAGlobal_OS1.0.8.0.ULYEUXM_cd79b792b9_14.0.zip",
+  "md5": "cd79b792b947b55d494dfaab66384dc4",
+  "method": "Recovery",
+  "name": "Redmi Pad EEA",
+  "size": "4.2 GB",
+  "version": "OS1.0.8.0.ULYEUXM",
+  "actual_size": 4149097697,
+  "received": 479330,
+  "partitions": 24,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 360448,
+      "sha256": "58c49776ca32d208204ee656a1781d28c88fba23831cc8327bbb88e887eeb1cb",
+      "kind": "gfh"
+    }
+  ]
+}

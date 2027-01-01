@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "citrus_global",
+  "date": "2023-04-07",
+  "link": "https://cdnorg.d.miui.com/V14.0.2.0.SJFMIXM/miui_CITRUSGlobal_V14.0.2.0.SJFMIXM_ed10060e54_12.0.zip",
+  "md5": "ed10060e5495324fbb915591ea05adeb",
+  "method": "Recovery",
+  "name": "POCO M3 Global",
+  "size": "3.3 GB",
+  "version": "V14.0.2.0.SJFMIXM",
+  "actual_size": 3316551622,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

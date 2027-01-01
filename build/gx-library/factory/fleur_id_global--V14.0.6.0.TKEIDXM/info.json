@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "fleur_id_global",
+  "date": "2023-12-05",
+  "link": "https://cdnorg.d.miui.com/V14.0.6.0.TKEIDXM/miui_FLEURIDGlobal_V14.0.6.0.TKEIDXM_a764c8f425_13.0.zip",
+  "md5": "a764c8f4254f0543cc5562db62ce693e",
+  "method": "Recovery",
+  "name": "Redmi Note 11S 4G / POCO M4 Pro 4G Indonesia",
+  "size": "3.7 GB",
+  "version": "V14.0.6.0.TKEIDXM",
+  "actual_size": 3649843341,
+  "received": 523060,
+  "partitions": 20,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 307200,
+      "sha256": "026768ead7b595cc05e027c77b2e1f1db5694b08442b57a716b20326a403fbfd",
+      "kind": "gfh"
+    }
+  ]
+}

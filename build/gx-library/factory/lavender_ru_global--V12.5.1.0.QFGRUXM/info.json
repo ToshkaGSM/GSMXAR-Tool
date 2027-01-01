@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "lavender_ru_global",
+  "date": "2021-09-13",
+  "link": "https://cdnorg.d.miui.com/V12.5.1.0.QFGRUXM/miui_LAVENDERRUGlobal_V12.5.1.0.QFGRUXM_32f42d84aa_10.0.zip",
+  "md5": "32f42d84aa473334d270edca7a7d4736",
+  "method": "Recovery",
+  "name": "Redmi Note 7 Russia",
+  "size": "2.4 GB",
+  "version": "V12.5.1.0.QFGRUXM",
+  "actual_size": 2314313709,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "air_global",
+  "date": "2026-11-14",
+  "link": "https://cdnorg.d.miui.com/OS2.0.209.0.VGQMIXM/air_global-ota_full-OS2.0.209.0.VGQMIXM-user-15.0-332077227f.zip",
+  "md5": "332077227f60eb91fed71df56cac5479",
+  "method": "Recovery",
+  "name": "Redmi 13R 5G / 13C 5G Global",
+  "size": "4.8 GB",
+  "version": "OS2.0.209.0.VGQMIXM",
+  "actual_size": 4832884307,
+  "received": 502867,
+  "partitions": 32,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 372736,
+      "sha256": "ec9426d052ebcfe5f93256e8b78c0d26485bfa4402e8662cdf7ef65eabb259cf",
+      "kind": "gfh"
+    }
+  ]
+}

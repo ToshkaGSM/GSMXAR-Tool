@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "plato_id_global",
+  "date": "2024-11-11",
+  "link": "https://cdnorg.d.miui.com/OS1.0.9.0.ULQIDXM/miui_PLATOIDGlobal_OS1.0.9.0.ULQIDXM_c0e7e1399a_14.0.zip",
+  "md5": "c0e7e1399a7fb63060e9e3602c446965",
+  "method": "Recovery",
+  "name": "Xiaomi 12T Indonesia",
+  "size": "5.4 GB",
+  "version": "OS1.0.9.0.ULQIDXM",
+  "actual_size": 5345273943,
+  "received": 576812,
+  "partitions": 33,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 487424,
+      "sha256": "6df37b24eb5cb8d2c66cd643f6626826effe8f752455e8adee9d6dc7aa176273",
+      "kind": "gfh"
+    }
+  ]
+}

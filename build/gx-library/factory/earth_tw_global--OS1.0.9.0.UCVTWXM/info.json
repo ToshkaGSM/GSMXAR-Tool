@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "earth_tw_global",
+  "date": "2025-07-02",
+  "link": "https://cdnorg.d.miui.com/OS1.0.9.0.UCVTWXM/miui_EARTHTWGlobal_OS1.0.9.0.UCVTWXM_229f47204a_14.0.zip",
+  "md5": "229f47204a311c68259ebc3d3aaa9eac",
+  "method": "Recovery",
+  "name": "Redmi 12C / POCO C55 Taiwan",
+  "size": "4.1 GB",
+  "version": "OS1.0.9.0.UCVTWXM",
+  "actual_size": 4121900913,
+  "received": 453324,
+  "partitions": 19,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 315392,
+      "sha256": "f4fca8148ebc453b258664c7c9b06c7af66e488209b5070309fe4c504ba034ca",
+      "kind": "other"
+    }
+  ]
+}

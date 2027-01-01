@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "canberra",
+  "date": "2026-12-22",
+  "link": "https://cdnorg.d.miui.com/OS4.0.3.0.XDUCNXM/canberra-ota_full-OS4.0.3.0.XDUCNXM-user-17.0-213dc2334f.zip",
+  "md5": "213dc2334f42102a249eef47c7e29d2c",
+  "method": "Recovery",
+  "name": "Redmi Note 18 Pro Max 5G China",
+  "size": "8.0 GB",
+  "version": "OS4.0.3.0.XDUCNXM",
+  "actual_size": 7980482509,
+  "received": 774780,
+  "partitions": 37,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 950272,
+      "sha256": "a03d59c082e6756059e01e86447b9c9fae3071452bd0ef231c7a891fddc0aa02",
+      "kind": "no-emi"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "moon_tr_global",
+  "date": "2026-07-16",
+  "link": "https://cdnorg.d.miui.com/OS3.0.302.0.WNTTRXM/moon_tr_global-ota_full-OS3.0.302.0.WNTTRXM-user-16.0-f30203077e.zip",
+  "md5": "f30203077e7b3a99e19214903fef591a",
+  "method": "Recovery",
+  "name": "Redmi 13 / POCO M6 Turkey",
+  "size": "4.9 GB",
+  "version": "OS3.0.302.0.WNTTRXM",
+  "actual_size": 4933032877,
+  "received": 502509,
+  "partitions": 23,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 335872,
+      "sha256": "b234d1beb3ba0fbdc5a3a3d5a969b8f72924919c0558da7fd117d05d26ffc571",
+      "kind": "gfh"
+    }
+  ]
+}

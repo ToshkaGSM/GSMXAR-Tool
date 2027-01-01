@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "rubens",
+  "date": "2023-07-21",
+  "link": "https://cdnorg.d.miui.com/V14.0.7.0.TLNCNXM/miui_RUBENS_V14.0.7.0.TLNCNXM_c0ff116acf_13.0.zip",
+  "md5": "c0ff116acf58355802d15150ec27fb74",
+  "method": "Recovery",
+  "name": "Redmi K50 China",
+  "size": "5.9 GB",
+  "version": "V14.0.7.0.TLNCNXM",
+  "actual_size": 5890024613,
+  "received": 584268,
+  "partitions": 33,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 483328,
+      "sha256": "23a9ac67fd517648f77e266be9d7cfeb19c9b24f712917443e5bba2d39660c90",
+      "kind": "gfh"
+    }
+  ]
+}

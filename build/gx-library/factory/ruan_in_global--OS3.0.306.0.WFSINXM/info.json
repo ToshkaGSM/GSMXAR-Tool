@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "ruan_in_global",
+  "date": "2026-10-29",
+  "link": "https://cdnorg.d.miui.com/OS3.0.306.0.WFSINXM/ruan_in_global-ota_full-OS3.0.306.0.WFSINXM-user-16.0-06bc0bedf0.zip",
+  "md5": "06bc0bedf0429a4f7a99bd0527e93f20",
+  "method": "Recovery",
+  "name": "Redmi Pad Pro 5G / POCO Pad 5G India",
+  "size": "5.0 GB",
+  "version": "OS3.0.306.0.WFSINXM",
+  "actual_size": 5026890680,
+  "received": 341503,
+  "partitions": 35,
+  "files": []
+}

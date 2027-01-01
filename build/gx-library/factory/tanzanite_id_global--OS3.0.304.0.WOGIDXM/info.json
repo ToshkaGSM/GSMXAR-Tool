@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "tanzanite_id_global",
+  "date": "2026-12-11",
+  "link": "https://cdnorg.d.miui.com/OS3.0.304.0.WOGIDXM/tanzanite_id_global-ota_full-OS3.0.304.0.WOGIDXM-user-16.0-9ff96dfd88.zip",
+  "md5": "9ff96dfd884872019204482ea01f6d9a",
+  "method": "Recovery",
+  "name": "Redmi Note 14 4G Indonesia",
+  "size": "5.3 GB",
+  "version": "OS3.0.304.0.WOGIDXM",
+  "actual_size": 5309601484,
+  "received": 533022,
+  "partitions": 26,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 376832,
+      "sha256": "ddec3dc54c865313f39a6d90f3ae2f01ff2a651fa378ce4a9e275adb5c0d8d3e",
+      "kind": "no-emi"
+    }
+  ]
+}

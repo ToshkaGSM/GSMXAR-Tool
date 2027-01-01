@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "creek_tw_global",
+  "date": "2026-12-02",
+  "link": "https://cdnorg.d.miui.com/OS3.0.303.0.WBOTWXM/creek_tw_global-ota_full-OS3.0.303.0.WBOTWXM-user-16.0-cfccfbed2f.zip",
+  "md5": "cfccfbed2fbd6f846c3b4c8536b69121",
+  "method": "Recovery",
+  "name": "Redmi 15 / POCO M7 Taiwan",
+  "size": "5.0 GB",
+  "version": "OS3.0.303.0.WBOTWXM",
+  "actual_size": 4975979344,
+  "received": 333002,
+  "partitions": 30,
+  "files": []
+}

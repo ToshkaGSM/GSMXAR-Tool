@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "selene_in_global",
+  "date": "2021-10-25",
+  "link": "https://cdnorg.d.miui.com/V12.5.3.0.RKUINXM/miui_SELENEINGlobal_V12.5.3.0.RKUINXM_42e1202f8a_11.0.zip",
+  "md5": "42e1202f8ab626143f3a46626a7e51cb",
+  "method": "Recovery",
+  "name": "Redmi 10 Prime India",
+  "size": "2.4 GB",
+  "version": "V12.5.3.0.RKUINXM",
+  "actual_size": 2398703568,
+  "received": 438909,
+  "partitions": 16,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 303104,
+      "sha256": "35c8d1e8b1101581dadd6b3d8fb81390c5a241487bf50a79cefd36223055ed6b",
+      "kind": "other"
+    }
+  ]
+}

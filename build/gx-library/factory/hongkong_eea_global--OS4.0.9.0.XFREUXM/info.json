@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "hongkong_eea_global",
+  "date": "2026-12-22",
+  "link": "https://cdnorg.d.miui.com/OS4.0.9.0.XFREUXM/hongkong_eea_global-ota_full-OS4.0.9.0.XFREUXM-user-17.0-c61846b750.zip",
+  "md5": "c61846b750dc7ee6da0eee168fd35e89",
+  "method": "Recovery",
+  "name": "Xiaomi 18 Pro EEA",
+  "size": "11.4 GB",
+  "version": "OS4.0.9.0.XFREUXM",
+  "actual_size": 11425155481,
+  "received": 555404,
+  "partitions": 66,
+  "files": []
+}

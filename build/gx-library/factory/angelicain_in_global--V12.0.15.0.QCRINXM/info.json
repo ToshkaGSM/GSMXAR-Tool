@@ -1,0 +1,32 @@
+{
+  "branch": "Stable",
+  "codename": "angelicain_in_global",
+  "date": "2021-11-19",
+  "link": "https://cdnorg.d.miui.com/V12.0.15.0.QCRINXM/miui_ANGELICAININGlobal_V12.0.15.0.QCRINXM_47ccced03d_10.0.zip",
+  "md5": "47ccced03d35a4a3d4ce51657ce35f8f",
+  "method": "Recovery",
+  "name": "POCO C3 India",
+  "size": "1.7 GB",
+  "version": "V12.0.15.0.QCRINXM",
+  "actual_size": 1763890671,
+  "received": 444500,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader.img",
+      "origin": "zip-crc",
+      "length": 245648,
+      "sha256": "5a06fe2497ca92a45cb8f6d7fc31eabc03fd43d7e987add58f61e62ba2c8efec",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 245648,
+      "sha256": "b83b369cc63bc41d4e289912a45ae64b459dde8532d926873c6b26f7e77ffc9e",
+      "kind": "other"
+    }
+  ]
+}

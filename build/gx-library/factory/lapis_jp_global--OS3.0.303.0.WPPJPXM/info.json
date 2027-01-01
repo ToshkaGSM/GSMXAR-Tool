@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "lapis_jp_global",
+  "date": "2026-10-26",
+  "link": "https://cdnorg.d.miui.com/OS3.0.303.0.WPPJPXM/lapis_jp_global-ota_full-OS3.0.303.0.WPPJPXM-user-16.0-03702f98bc.zip",
+  "md5": "03702f98bc44b19376c488fae4264681",
+  "method": "Recovery",
+  "name": "Redmi Note 15 Pro 5G Japan",
+  "size": "6.5 GB",
+  "version": "OS3.0.303.0.WPPJPXM",
+  "actual_size": 6558817356,
+  "received": 724248,
+  "partitions": 36,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 868352,
+      "sha256": "af79f33bd6b43b93f6bcb7035466b37278717f97ab79f71a1609419c9a67aaa7",
+      "kind": "no-emi"
+    }
+  ]
+}

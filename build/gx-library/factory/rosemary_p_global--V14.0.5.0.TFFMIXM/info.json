@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "rosemary_p_global",
+  "date": "2023-11-14",
+  "link": "https://cdnorg.d.miui.com/V14.0.5.0.TFFMIXM/miui_ROSEMARYPGlobal_V14.0.5.0.TFFMIXM_0971be36bd_13.0.zip",
+  "md5": "0971be36bdf069bfdbf59b802c36b70f",
+  "method": "Recovery",
+  "name": "POCO M5S Global",
+  "size": "3.8 GB",
+  "version": "V14.0.5.0.TFFMIXM",
+  "actual_size": 3774221423,
+  "received": 557866,
+  "partitions": 22,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 348160,
+      "sha256": "e4dc6f022ae521fe80f3c64e5b4cc3dec40a9abc7ad4dd5b0c24f021e41be205",
+      "kind": "gfh"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "goya_id_global",
+  "date": "2026-10-29",
+  "link": "https://cdnorg.d.miui.com/OS3.0.303.0.WOEIDXM/goya_id_global-ota_full-OS3.0.303.0.WOEIDXM-user-16.0-df94783b1f.zip",
+  "md5": "df94783b1fff62717ce6b1d765a3fc0c",
+  "method": "Recovery",
+  "name": "Xiaomi 15T Indonesia",
+  "size": "7.0 GB",
+  "version": "OS3.0.303.0.WOEIDXM",
+  "actual_size": 7010441941,
+  "received": 745365,
+  "partitions": 39,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 950272,
+      "sha256": "386df687a881f5d62161eaaacc3479535b44f1c24cdd30a6cba1856417627098",
+      "kind": "no-emi"
+    }
+  ]
+}

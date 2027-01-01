@@ -1,0 +1,40 @@
+{
+  "branch": "Stable",
+  "codename": "cereus_ru_global",
+  "date": "2020-09-19",
+  "link": "https://cdnorg.d.miui.com/V11.0.5.0.PCGRUXM/miui_HM6RUGlobal_V11.0.5.0.PCGRUXM_9be9598f94_9.0.zip",
+  "md5": "9be9598f94254cd7006f24c27a36de4b",
+  "method": "Recovery",
+  "name": "Redmi 6 Russia",
+  "size": "1.5 GB",
+  "version": "V11.0.5.0.PCGRUXM",
+  "actual_size": 1488730685,
+  "received": 588204,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader.img",
+      "origin": "zip-crc",
+      "length": 237056,
+      "sha256": "558f832f732eb7558f19b9fe59493856cb1a49d7a9607f909c8b70f31668ff71",
+      "kind": "full"
+    },
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 236720,
+      "sha256": "37d373f1b23a5f3b0db3570932dd24513c468009548717a54a532aecd9a91a77",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_ufs.img",
+      "member": "preloader_ufs.img",
+      "origin": "zip-crc",
+      "length": 238768,
+      "sha256": "2291984846043b6c96a5f542ec790244e43c58f01c428ee69d7dc24a9045242d",
+      "kind": "other"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+test_drop_and_plan_includes_hidden (test_gx_ui.Workspace.test_drop_and_plan_includes_hidden) ... ok
+test_file_check_transfer_and_stale_result (test_gx_ui.Workspace.test_file_check_transfer_and_stale_result) ... ok
+test_global_shortcuts (test_gx_ui.Workspace.test_global_shortcuts) ... ok
+test_guarded_actions_and_transfer_focus (test_gx_ui.Workspace.test_guarded_actions_and_transfer_focus) ... ok
+test_history_filter_clear_cancel_and_search_log (test_gx_ui.Workspace.test_history_filter_clear_cancel_and_search_log) ... ok
+test_motion_toggle_quiescent_on_hidden_page (test_gx_ui.Workspace.test_motion_toggle_quiescent_on_hidden_page) ... ok
+test_no_background_flash_bat_and_preview (test_gx_ui.Workspace.test_no_background_flash_bat_and_preview) ... ok
+test_palette_keyboard_and_displayed_data (test_gx_ui.Workspace.test_palette_keyboard_and_displayed_data) ... ok
+test_read_only_scan_and_auth_required (test_gx_ui.Workspace.test_read_only_scan_and_auth_required) ... ok
+test_scaled_desktop_and_context_help (test_gx_ui.Workspace.test_scaled_desktop_and_context_help) ... ok
+test_serial_events_are_not_guesses (test_gx_ui.Workspace.test_serial_events_are_not_guesses) ... ok
+test_workspace_switch_and_narrow (test_gx_ui.Workspace.test_workspace_switch_and_narrow) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 4.671s
+
+OK

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "turner_tw_global",
+  "date": "2026-12-14",
+  "link": "https://cdnorg.d.miui.com/OS4.0.1.0.XAOTWXM/turner_tw_global-ota_full-OS4.0.1.0.XAOTWXM-user-17.0-cac59eaf0b.zip",
+  "md5": "cac59eaf0b75c6f45a1421ccc8724556",
+  "method": "Recovery",
+  "name": "Xiaomi Pad Mini Taiwan",
+  "size": "6.8 GB",
+  "version": "OS4.0.1.0.XAOTWXM",
+  "actual_size": 6808788294,
+  "received": 754256,
+  "partitions": 36,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 1036288,
+      "sha256": "d64cc6b6021b1257733ea0aacb4f33934efd3b3b10c40ab00056833c18422ef6",
+      "kind": "no-emi"
+    }
+  ]
+}

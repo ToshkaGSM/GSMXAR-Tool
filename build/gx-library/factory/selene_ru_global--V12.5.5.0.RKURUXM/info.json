@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "selene_ru_global",
+  "date": "2021-12-17",
+  "link": "https://cdnorg.d.miui.com/V12.5.5.0.RKURUXM/miui_SELENERUGlobal_V12.5.5.0.RKURUXM_348a479e4e_11.0.zip",
+  "md5": "348a479e4e1a7a3e131a70769117fd64",
+  "method": "Recovery",
+  "name": "Redmi 10 Russia",
+  "size": "2.5 GB",
+  "version": "V12.5.5.0.RKURUXM",
+  "actual_size": 2492228353,
+  "received": 443810,
+  "partitions": 16,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 303104,
+      "sha256": "acea9f8eb79267cb3bd545d7e28561f7779ab2f772a59b66102d5c8db40e97dd",
+      "kind": "other"
+    }
+  ]
+}

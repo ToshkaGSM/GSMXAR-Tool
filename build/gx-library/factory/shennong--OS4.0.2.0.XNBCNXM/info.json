@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "shennong",
+  "date": "2026-12-01",
+  "link": "https://cdnorg.d.miui.com/OS4.0.2.0.XNBCNXM/shennong-ota_full-OS4.0.2.0.XNBCNXM-user-17.0-5f60e1d828.zip",
+  "md5": "5f60e1d82839314eb0b380796d57a81f",
+  "method": "Recovery",
+  "name": "Xiaomi 14 Pro / Ti China",
+  "size": "6.9 GB",
+  "version": "OS4.0.2.0.XNBCNXM",
+  "actual_size": 6940923891,
+  "received": 394288,
+  "partitions": 41,
+  "files": []
+}

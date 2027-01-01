@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "natrium_global",
+  "date": "2019-05-13",
+  "link": "https://cdnorg.d.miui.com/V10.2.4.0.OBGMIXM/miui_MI5SPlusGlobal_V10.2.4.0.OBGMIXM_d3a51ce7d3_8.0.zip",
+  "md5": "d3a51ce7d3ed9ac784717d6cf3bce8da",
+  "method": "Recovery",
+  "name": "Mi 5s Plus Global",
+  "size": "1.7 GB",
+  "version": "V10.2.4.0.OBGMIXM",
+  "actual_size": 1618733322,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

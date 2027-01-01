@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "duchamp",
+  "date": "2025-12-01",
+  "link": "https://cdnorg.d.miui.com/OS3.0.3.0.WNLCNXM/duchamp-ota_full-OS3.0.3.0.WNLCNXM-user-16.0-52961fcbc2.zip",
+  "md5": "52961fcbc2d880961b9c5f9b458e3c64",
+  "method": "Recovery",
+  "name": "Redmi K70E China",
+  "size": "7.0 GB",
+  "version": "OS3.0.3.0.WNLCNXM",
+  "actual_size": 7006831455,
+  "received": 679994,
+  "partitions": 38,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 749568,
+      "sha256": "df06032494a9dc93c729fa82ab2608c2464f2a2746d3c468a48cef55818e3ad4",
+      "kind": "no-emi"
+    }
+  ]
+}

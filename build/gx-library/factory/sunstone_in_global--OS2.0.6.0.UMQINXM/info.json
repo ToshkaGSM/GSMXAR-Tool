@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "sunstone_in_global",
+  "date": "2025-08-28",
+  "link": "https://cdnorg.d.miui.com/OS2.0.6.0.UMQINXM/sunstone_in_global-ota_full-OS2.0.6.0.UMQINXM-user-14.0-e4b2765578.zip",
+  "md5": "e4b27655782aa847fd6e7b27b649ddfc",
+  "method": "Recovery",
+  "name": "Redmi Note 12 5G India",
+  "size": "4.0 GB",
+  "version": "OS2.0.6.0.UMQINXM",
+  "actual_size": 3928562517,
+  "received": 380179,
+  "partitions": 27,
+  "files": []
+}

@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "socrates",
+  "date": "2026-12-14",
+  "link": "https://cdnorg.d.miui.com/OS3.0.305.0.WMKCNXM/socrates-ota_full-OS3.0.305.0.WMKCNXM-user-16.0-24ae40c1d2.zip",
+  "md5": "24ae40c1d2a371ab0f93b8f4d8724282",
+  "method": "Recovery",
+  "name": "Redmi K60 Pro China",
+  "size": "7.1 GB",
+  "version": "OS3.0.305.0.WMKCNXM",
+  "actual_size": 7127980578,
+  "received": 404818,
+  "partitions": 36,
+  "files": []
+}

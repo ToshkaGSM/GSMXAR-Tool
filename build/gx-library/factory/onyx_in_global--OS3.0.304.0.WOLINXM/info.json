@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "onyx_in_global",
+  "date": "2026-11-25",
+  "link": "https://cdnorg.d.miui.com/OS3.0.304.0.WOLINXM/onyx_in_global-ota_full-OS3.0.304.0.WOLINXM-user-16.0-3f6a23fc1f.zip",
+  "md5": "3f6a23fc1fc7a7b46adc461d0c7b3c3e",
+  "method": "Recovery",
+  "name": "POCO F7 India",
+  "size": "7.1 GB",
+  "version": "OS3.0.304.0.WOLINXM",
+  "actual_size": 7059469255,
+  "received": 405443,
+  "partitions": 45,
+  "files": []
+}

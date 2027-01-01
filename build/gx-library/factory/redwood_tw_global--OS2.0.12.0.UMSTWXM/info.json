@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "redwood_tw_global",
+  "date": "2026-01-14",
+  "link": "https://cdnorg.d.miui.com/OS2.0.12.0.UMSTWXM/redwood_tw_global-ota_full-OS2.0.12.0.UMSTWXM-user-14.0-1024eae4dd.zip",
+  "md5": "1024eae4dd33ce50192dbdbff1a84a9f",
+  "method": "Recovery",
+  "name": "POCO X5 Pro 5G Taiwan",
+  "size": "5.0 GB",
+  "version": "OS2.0.12.0.UMSTWXM",
+  "actual_size": 5093857716,
+  "received": 339132,
+  "partitions": 28,
+  "files": []
+}

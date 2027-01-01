@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "taoyao_id_global",
+  "date": "2026-06-09",
+  "link": "https://cdnorg.d.miui.com/OS1.0.29.0.ULIIDXM/miui_TAOYAOIDGlobal_OS1.0.29.0.ULIIDXM_fd0220001a_14.0.zip",
+  "md5": "fd0220001aaead036d47568a2c4911f2",
+  "method": "Recovery",
+  "name": "Xiaomi 12 Lite Indonesia",
+  "size": "5.2 GB",
+  "version": "OS1.0.29.0.ULIIDXM",
+  "actual_size": 5189671394,
+  "received": 344192,
+  "partitions": 28,
+  "files": []
+}

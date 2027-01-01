@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "corot_tr_global",
+  "date": "2025-11-17",
+  "link": "https://cdnorg.d.miui.com/OS2.0.205.0.VMLTRXM/corot_tr_global-ota_full-OS2.0.205.0.VMLTRXM-user-15.0-4b549d2acc.zip",
+  "md5": "4b549d2acc40206816a228c71b75f9e2",
+  "method": "Recovery",
+  "name": "Xiaomi 13T Pro Turkey",
+  "size": "6.1 GB",
+  "version": "OS2.0.205.0.VMLTRXM",
+  "actual_size": 6116811786,
+  "received": 627964,
+  "partitions": 36,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 659456,
+      "sha256": "6f5271a4ee5d9612a9dd326da57813a9dd435926d8dce9e545ee56169b7d3a4f",
+      "kind": "gfh"
+    }
+  ]
+}

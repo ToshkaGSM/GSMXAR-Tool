@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "madrid_id_global",
+  "date": "2026-12-17",
+  "link": "https://cdnorg.d.miui.com/OS4.0.3.0.XEOIDXM/madrid_id_global-ota_full-OS4.0.3.0.XEOIDXM-user-17.0-75c392d3e4.zip",
+  "md5": "75c392d3e4a1f7164006d14e3a04d831",
+  "method": "Recovery",
+  "name": "Xiaomi 18 Pro Max Indonesia",
+  "size": "11.5 GB",
+  "version": "OS4.0.3.0.XEOIDXM",
+  "actual_size": 11461158208,
+  "received": 558587,
+  "partitions": 67,
+  "files": []
+}

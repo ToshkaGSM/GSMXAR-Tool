@@ -1,0 +1,40 @@
+{
+  "branch": "Stable",
+  "codename": "cannon",
+  "date": "2021-11-05",
+  "link": "https://cdnorg.d.miui.com/V12.5.8.0.RJECNXM/miui_CANNON_V12.5.8.0.RJECNXM_1201c1e8c1_11.0.zip",
+  "md5": "1201c1e8c1484a03d11c37807d032ebd",
+  "method": "Recovery",
+  "name": "Redmi Note 9 5G China",
+  "size": "3.3 GB",
+  "version": "V12.5.8.0.RJECNXM",
+  "actual_size": 3294630754,
+  "received": 815497,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 375532,
+      "sha256": "4410c6339bf028d96b6ff1f4f6b45a9d97b6be1f4f0fcd0d2722ec92fd8ab59e",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw.img",
+      "origin": "zip-crc",
+      "length": 371436,
+      "sha256": "50ae30f2e013d624b3af3d34190333195a6ebd89c2516c68770e97e2681949f1",
+      "kind": "gfh"
+    },
+    {
+      "name": "preloader_ufs.img",
+      "member": "preloader_ufs.img",
+      "origin": "zip-crc",
+      "length": 375532,
+      "sha256": "4410c6339bf028d96b6ff1f4f6b45a9d97b6be1f4f0fcd0d2722ec92fd8ab59e",
+      "kind": "other"
+    }
+  ]
+}

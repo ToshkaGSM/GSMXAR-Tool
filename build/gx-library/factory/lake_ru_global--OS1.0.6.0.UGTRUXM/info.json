@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "lake_ru_global",
+  "date": "2024-11-30",
+  "link": "https://cdnorg.d.miui.com/OS1.0.6.0.UGTRUXM/miui_LAKERUGlobal_OS1.0.6.0.UGTRUXM_e160cd59f0_14.0.zip",
+  "md5": "e160cd59f01c15ff2da39f29dfe2c669",
+  "method": "Recovery",
+  "name": "Redmi 14C / POCO C75 / Redmi A3 Pro Russia",
+  "size": "4.1 GB",
+  "version": "OS1.0.6.0.UGTRUXM",
+  "actual_size": 4072772984,
+  "received": 466662,
+  "partitions": 20,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 339968,
+      "sha256": "c95df7b7a8500361ff4e8e1143377baf08c9346ace692c945f0aeb87e0864d12",
+      "kind": "other"
+    }
+  ]
+}

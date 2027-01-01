@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "iolite_global",
+  "date": "2026-12-11",
+  "link": "https://cdnorg.d.miui.com/OS4.0.8.0.XDQMIXM/iolite_global-ota_full-OS4.0.8.0.XDQMIXM-user-17.0-bbabcb2393.zip",
+  "md5": "bbabcb2393f4bdca4ba6dea69f4e6012",
+  "method": "Recovery",
+  "name": "Redmi Note 17 Pro 5G / POCO X8 Global",
+  "size": "5.9 GB",
+  "version": "OS4.0.8.0.XDQMIXM",
+  "actual_size": 5917422727,
+  "received": 372611,
+  "partitions": 42,
+  "files": []
+}

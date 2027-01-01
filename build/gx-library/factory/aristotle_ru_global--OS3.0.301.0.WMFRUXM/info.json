@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "aristotle_ru_global",
+  "date": "2026-12-16",
+  "link": "https://cdnorg.d.miui.com/OS3.0.301.0.WMFRUXM/aristotle_ru_global-ota_full-OS3.0.301.0.WMFRUXM-user-16.0-c17559f0e2.zip",
+  "md5": "c17559f0e211388b9bce03d27c6d7d28",
+  "method": "Recovery",
+  "name": "Xiaomi 13T Russia",
+  "size": "6.6 GB",
+  "version": "OS3.0.301.0.WMFRUXM",
+  "actual_size": 6579127729,
+  "received": 630419,
+  "partitions": 34,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 479232,
+      "sha256": "34109efddfa19a4d4bc71996c01e1b85a9932ecb52d81c186c72fcc333ae6436",
+      "kind": "no-emi"
+    }
+  ]
+}

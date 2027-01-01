@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "umi_global",
+  "date": "2026-01-05",
+  "link": "https://cdnorg.d.miui.com/OS1.0.4.0.TJBMIXM/miui_UMIGlobal_OS1.0.4.0.TJBMIXM_aa90233eb7_13.0.zip",
+  "md5": "aa90233eb78637b10b7905f220b7a247",
+  "method": "Recovery",
+  "name": "Mi 10 Global",
+  "size": "4.3 GB",
+  "version": "OS1.0.4.0.TJBMIXM",
+  "actual_size": 4249341010,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

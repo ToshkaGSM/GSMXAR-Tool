@@ -1,0 +1,32 @@
+{
+  "branch": "Stable",
+  "codename": "angelican_global",
+  "date": "2020-11-05",
+  "link": "https://cdnorg.d.miui.com/V12.0.3.0.QCSMIXM/miui_ANGELICANGlobal_V12.0.3.0.QCSMIXM_a35644ae9e_10.0.zip",
+  "md5": "a35644ae9ee85572151cc4fc71d9433d",
+  "method": "Recovery",
+  "name": "Redmi 9C NFC Global",
+  "size": "1.6 GB",
+  "version": "V12.0.3.0.QCSMIXM",
+  "actual_size": 1642298770,
+  "received": 444306,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader.img",
+      "origin": "zip-crc",
+      "length": 245116,
+      "sha256": "9cdb3bc5e60715775a39d1936a59f9f71a89c6d956abf36a000d5496dea4bd30",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 245116,
+      "sha256": "32cd8027451df1730c046997c17614e7357c8b968181fcadb7ce1c372159b40d",
+      "kind": "other"
+    }
+  ]
+}

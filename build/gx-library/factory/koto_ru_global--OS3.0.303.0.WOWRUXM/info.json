@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "koto_ru_global",
+  "date": "2026-11-03",
+  "link": "https://cdnorg.d.miui.com/OS3.0.303.0.WOWRUXM/koto_ru_global-ota_full-OS3.0.303.0.WOWRUXM-user-16.0-f1933bfb38.zip",
+  "md5": "f1933bfb3847151a150dfd86bed3e6d0",
+  "method": "Recovery",
+  "name": "Redmi Pad 2 4G Russia",
+  "size": "5.4 GB",
+  "version": "OS3.0.303.0.WOWRUXM",
+  "actual_size": 5418596137,
+  "received": 536986,
+  "partitions": 27,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 372736,
+      "sha256": "0649d11c04896618f2f0901c866d4c36e26bbdd97d302b1e6342ed0efcbb6a2a",
+      "kind": "no-emi"
+    }
+  ]
+}

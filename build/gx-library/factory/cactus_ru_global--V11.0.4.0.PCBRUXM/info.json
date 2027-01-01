@@ -1,0 +1,40 @@
+{
+  "branch": "Stable",
+  "codename": "cactus_ru_global",
+  "date": "2020-07-13",
+  "link": "https://cdnorg.d.miui.com/V11.0.4.0.PCBRUXM/miui_HM6ARUGlobal_V11.0.4.0.PCBRUXM_00e71ddc2b_9.0.zip",
+  "md5": "00e71ddc2bea39811e82d3b3363c1f08",
+  "method": "Recovery",
+  "name": "Redmi 6A Russia",
+  "size": "1.5 GB",
+  "version": "V11.0.4.0.PCBRUXM",
+  "actual_size": 1479292605,
+  "received": 588106,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader.img",
+      "origin": "zip-crc",
+      "length": 236544,
+      "sha256": "2fc1548bb9c8f5138722372180cd89bb68c5b28cb61fbe6d3ed566c68675eb1b",
+      "kind": "full"
+    },
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 236400,
+      "sha256": "e1d7a84e4505f55d304e17b97a5cee8daa7fef97bbbf13d7ba7ddc9416c17e18",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_ufs.img",
+      "member": "preloader_ufs.img",
+      "origin": "zip-crc",
+      "length": 238448,
+      "sha256": "bf6d6555ec3af40283c19123e37722e485eb1ab9ad63d163e80730fa25357dc1",
+      "kind": "other"
+    }
+  ]
+}

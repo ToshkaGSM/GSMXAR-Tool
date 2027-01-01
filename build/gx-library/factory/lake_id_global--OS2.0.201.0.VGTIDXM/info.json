@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "lake_id_global",
+  "date": "2025-11-04",
+  "link": "https://cdnorg.d.miui.com/OS2.0.201.0.VGTIDXM/lake_id_global-ota_full-OS2.0.201.0.VGTIDXM-user-15.0-1a06f48e76.zip",
+  "md5": "1a06f48e76b705b9053f695f772f881e",
+  "method": "Recovery",
+  "name": "Redmi 14C / POCO C75 / Redmi A3 Pro Indonesia",
+  "size": "4.6 GB",
+  "version": "OS2.0.201.0.VGTIDXM",
+  "actual_size": 4566833286,
+  "received": 489359,
+  "partitions": 24,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 339968,
+      "sha256": "cff9f14b6e2071888d5123410081f042e097b61ce6ec10290c1e0ccdf7ccc68a",
+      "kind": "other"
+    }
+  ]
+}

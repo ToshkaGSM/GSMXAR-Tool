@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "ishtar_eea_global",
+  "date": "2026-12-18",
+  "link": "https://cdnorg.d.miui.com/OS4.0.1.0.XMAEUXM/ishtar_eea_global-ota_full-OS4.0.1.0.XMAEUXM-user-17.0-7482760edb.zip",
+  "md5": "7482760edbe457e048797138fb3ee52e",
+  "method": "Recovery",
+  "name": "Xiaomi 13 Ultra EEA",
+  "size": "7.2 GB",
+  "version": "OS4.0.1.0.XMAEUXM",
+  "actual_size": 7227917478,
+  "received": 412472,
+  "partitions": 37,
+  "files": []
+}

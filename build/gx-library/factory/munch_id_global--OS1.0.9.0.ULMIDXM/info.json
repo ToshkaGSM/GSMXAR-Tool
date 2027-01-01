@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "munch_id_global",
+  "date": "2026-06-12",
+  "link": "https://cdnorg.d.miui.com/OS1.0.9.0.ULMIDXM/miui_MUNCHIDGlobal_OS1.0.9.0.ULMIDXM_c4cead1837_14.0.zip",
+  "md5": "c4cead18374c16f18567b7c99dfdf806",
+  "method": "Recovery",
+  "name": "POCO F4 Indonesia",
+  "size": "4.6 GB",
+  "version": "OS1.0.9.0.ULMIDXM",
+  "actual_size": 4656076138,
+  "received": 327503,
+  "partitions": 28,
+  "files": []
+}

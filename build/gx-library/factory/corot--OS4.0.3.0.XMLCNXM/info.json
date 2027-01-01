@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "corot",
+  "date": "2026-12-16",
+  "link": "https://cdnorg.d.miui.com/OS4.0.3.0.XMLCNXM/corot-ota_full-OS4.0.3.0.XMLCNXM-user-17.0-c4c5842cd5.zip",
+  "md5": "null",
+  "method": "Recovery",
+  "name": "Redmi K60 Ultra China",
+  "size": "7.4 GB",
+  "version": "OS4.0.3.0.XMLCNXM",
+  "actual_size": 7357469048,
+  "received": 658822,
+  "partitions": 37,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 659456,
+      "sha256": "d1d124b2bc084460134c15323e0b128ffaaf1f13a43aaac90a1f44633738234f",
+      "kind": "gfh"
+    }
+  ]
+}

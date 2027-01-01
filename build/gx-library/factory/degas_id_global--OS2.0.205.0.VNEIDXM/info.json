@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "degas_id_global",
+  "date": "2025-11-22",
+  "link": "https://cdnorg.d.miui.com/OS2.0.205.0.VNEIDXM/degas_id_global-ota_full-OS2.0.205.0.VNEIDXM-user-15.0-cf4e607704.zip",
+  "md5": "cf4e60770429ce3f5a2e8ac23c24524c",
+  "method": "Recovery",
+  "name": "Xiaomi 14T Indonesia",
+  "size": "6.2 GB",
+  "version": "OS2.0.205.0.VNEIDXM",
+  "actual_size": 6249676733,
+  "received": 663545,
+  "partitions": 39,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 753664,
+      "sha256": "f81d9fc441eb5eaea01de129d178c6d3c431770c0197b6a5d06d2ad0a5afdeeb",
+      "kind": "no-emi"
+    }
+  ]
+}

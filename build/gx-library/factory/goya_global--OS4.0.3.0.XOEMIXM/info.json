@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "goya_global",
+  "date": "2026-12-23",
+  "link": "https://cdnorg.d.miui.com/OS4.0.3.0.XOEMIXM/goya_global-ota_full-OS4.0.3.0.XOEMIXM-user-17.0-61c0acbd59.zip",
+  "md5": "61c0acbd59773b78f922b71a9e2acae7",
+  "method": "Recovery",
+  "name": "Xiaomi 15T Global",
+  "size": "7.5 GB",
+  "version": "OS4.0.3.0.XOEMIXM",
+  "actual_size": 7455482324,
+  "received": 763205,
+  "partitions": 40,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 950272,
+      "sha256": "e1df67d19f8291ee077ff717703a672c3af77835184593cf9401c89e8c2d7e45",
+      "kind": "no-emi"
+    }
+  ]
+}

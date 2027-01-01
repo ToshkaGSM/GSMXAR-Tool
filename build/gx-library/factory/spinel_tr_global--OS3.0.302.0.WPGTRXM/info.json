@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "spinel_tr_global",
+  "date": "2026-10-20",
+  "link": "https://cdnorg.d.miui.com/OS3.0.302.0.WPGTRXM/spinel_tr_global-ota_full-OS3.0.302.0.WPGTRXM-user-16.0-5acf71afa1.zip",
+  "md5": "5acf71afa1aa0974b64018b9c2337832",
+  "method": "Recovery",
+  "name": "Redmi Note 15 4G Turkey",
+  "size": "5.9 GB",
+  "version": "OS3.0.302.0.WPGTRXM",
+  "actual_size": 5930594191,
+  "received": 563599,
+  "partitions": 27,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 376832,
+      "sha256": "160d3a1f9a59c1044f32927cefbc30d83ac7e0d9ce3f133852a9175384e2a5de",
+      "kind": "no-emi"
+    }
+  ]
+}

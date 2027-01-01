@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "sapphiren_eea_global",
+  "date": "2026-11-26",
+  "link": "https://cdnorg.d.miui.com/OS2.0.216.0.VNHEUXM/sapphiren_eea_global-ota_full-OS2.0.216.0.VNHEUXM-user-15.0-a9f06b4548.zip",
+  "md5": "a9f06b4548433d09768176d6d418d82c",
+  "method": "Recovery",
+  "name": "Redmi Note 13 NFC EEA",
+  "size": "4.9 GB",
+  "version": "OS2.0.216.0.VNHEUXM",
+  "actual_size": 4929740790,
+  "received": 331670,
+  "partitions": 31,
+  "files": []
+}

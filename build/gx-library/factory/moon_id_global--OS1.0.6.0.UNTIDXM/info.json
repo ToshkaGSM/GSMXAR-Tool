@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "moon_id_global",
+  "date": "2024-12-03",
+  "link": "https://cdnorg.d.miui.com/OS1.0.6.0.UNTIDXM/miui_MOONIDGlobal_OS1.0.6.0.UNTIDXM_9ef899d26d_14.0.zip",
+  "md5": "9ef899d26d2864358bf246e7157c42db",
+  "method": "Recovery",
+  "name": "Redmi 13 / POCO M6 Indonesia",
+  "size": "4.4 GB",
+  "version": "OS1.0.6.0.UNTIDXM",
+  "actual_size": 4378719359,
+  "received": 475959,
+  "partitions": 20,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 331776,
+      "sha256": "08587c2871d0c66b5daaa6e1189f92a0db916cbfaf9c6b6fa7dd560de72995f2",
+      "kind": "other"
+    }
+  ]
+}

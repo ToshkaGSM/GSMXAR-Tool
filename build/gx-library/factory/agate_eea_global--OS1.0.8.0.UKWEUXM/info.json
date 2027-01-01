@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "agate_eea_global",
+  "date": "2024-11-19",
+  "link": "https://cdnorg.d.miui.com/OS1.0.8.0.UKWEUXM/miui_AGATEEEAGlobal_OS1.0.8.0.UKWEUXM_a8b2bb6069_14.0.zip",
+  "md5": "a8b2bb60693e21417f0cdbc196de8a6b",
+  "method": "Recovery",
+  "name": "Xiaomi 11T EEA",
+  "size": "4.9 GB",
+  "version": "OS1.0.8.0.UKWEUXM",
+  "actual_size": 4936026413,
+  "received": 541668,
+  "partitions": 25,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 462848,
+      "sha256": "ac5262c9698912f94dcd167d4d1f9f1195405c954fbf7a83bd5c86637054a5cc",
+      "kind": "gfh"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "nezha_id_global",
+  "date": "2026-12-21",
+  "link": "https://cdnorg.d.miui.com/OS4.0.2.0.XPAIDXM/nezha_id_global-ota_full-OS4.0.2.0.XPAIDXM-user-17.0-edbf5c4830.zip",
+  "md5": "edbf5c483092ac0aa601f5112a578638",
+  "method": "Recovery",
+  "name": "Xiaomi 17 Ultra Indonesia",
+  "size": "9.8 GB",
+  "version": "OS4.0.2.0.XPAIDXM",
+  "actual_size": 9789852870,
+  "received": 504724,
+  "partitions": 59,
+  "files": []
+}

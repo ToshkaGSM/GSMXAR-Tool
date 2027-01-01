@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "enuma",
+  "date": "2024-05-17",
+  "link": "https://cdnorg.d.miui.com/OS1.0.3.0.TKZCNXM/miui_ENUMA_OS1.0.3.0.TKZCNXM_e1128c5324_13.0.zip",
+  "md5": "e1128c5324d5bdfcee153695109a849f",
+  "method": "Recovery",
+  "name": "Xiaomi Pad 5 Pro 5G China",
+  "size": "4.5 GB",
+  "version": "OS1.0.3.0.TKZCNXM",
+  "actual_size": 4487460060,
+  "received": 383304,
+  "partitions": 28,
+  "files": []
+}

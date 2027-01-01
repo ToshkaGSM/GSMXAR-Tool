@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "obsidian_tr_global",
+  "date": "2026-11-26",
+  "link": "https://cdnorg.d.miui.com/OS3.0.304.0.WOFTRXM/obsidian_tr_global-ota_full-OS3.0.304.0.WOFTRXM-user-16.0-2924015e29.zip",
+  "md5": "2924015e29a4d518300c265d90f1474c",
+  "method": "Recovery",
+  "name": "Redmi Note 14 Pro 4G Turkey",
+  "size": "5.3 GB",
+  "version": "OS3.0.304.0.WOFTRXM",
+  "actual_size": 5305669366,
+  "received": 532979,
+  "partitions": 26,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 376832,
+      "sha256": "9f1ea00d8fbf13e6b06ea0f0a7009617d44e7e4880237d24cc88fdf36f7027c6",
+      "kind": "no-emi"
+    }
+  ]
+}

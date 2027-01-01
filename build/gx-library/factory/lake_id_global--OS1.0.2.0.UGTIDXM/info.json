@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "lake_id_global",
+  "date": "2024-11-06",
+  "link": "https://cdnorg.d.miui.com/OS1.0.2.0.UGTIDXM/miui_LAKEIDGlobal_OS1.0.2.0.UGTIDXM_eebd324c2f_14.0.zip",
+  "md5": "eebd324c2f1b31e5ffb59999b61e8a01",
+  "method": "Recovery",
+  "name": "Redmi 14C / POCO C75 / Redmi A3 Pro Indonesia",
+  "size": "4.2 GB",
+  "version": "OS1.0.2.0.UGTIDXM",
+  "actual_size": 4139781872,
+  "received": 469285,
+  "partitions": 20,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 339968,
+      "sha256": "df8754b84f5c28e7e671cbb7f24b0692128d3ad83e78c11cb5339889ea745996",
+      "kind": "other"
+    }
+  ]
+}

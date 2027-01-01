@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "songyuan_id_global",
+  "date": "2026-12-24",
+  "link": "https://cdnorg.d.miui.com/OS4.0.1.0.XGNIDXM/songyuan_id_global-ota_full-OS4.0.1.0.XGNIDXM-user-17.0-87c48945ba.zip",
+  "md5": "87c48945ba8908d568ff600618598be6",
+  "method": "Recovery",
+  "name": "POCO F9 Ultra Indonesia",
+  "size": "9.2 GB",
+  "version": "OS4.0.1.0.XGNIDXM",
+  "actual_size": 9190269966,
+  "received": 483903,
+  "partitions": 59,
+  "files": []
+}

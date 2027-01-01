@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "fleur_ru_global",
+  "date": "2024-12-06",
+  "link": "https://cdnorg.d.miui.com/OS1.0.7.0.TKERUXM/miui_FLEURRUGlobal_OS1.0.7.0.TKERUXM_f3bbb4b389_13.0.zip",
+  "md5": "f3bbb4b3891a035c7f8d1f6a0777e8b1",
+  "method": "Recovery",
+  "name": "Redmi Note 11S 4G / POCO M4 Pro 4G Russia",
+  "size": "3.7 GB",
+  "version": "OS1.0.7.0.TKERUXM",
+  "actual_size": 3702626363,
+  "received": 552498,
+  "partitions": 20,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 364544,
+      "sha256": "3e659c1d9fb2e694134257c37fd0eaa248d2a8761f4b7a6881cc6f312eefa4c3",
+      "kind": "gfh"
+    }
+  ]
+}

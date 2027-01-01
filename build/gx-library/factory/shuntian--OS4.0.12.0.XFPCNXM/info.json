@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "shuntian",
+  "date": "2026-12-11",
+  "link": "https://cdnorg.d.miui.com/OS4.0.12.0.XFPCNXM/shuntian-ota_full-OS4.0.12.0.XFPCNXM-user-17.0-96973b9a0b.zip",
+  "md5": "96973b9a0bd04db36bf150927293ba5f",
+  "method": "Recovery",
+  "name": "Xiaomi Pad 9 Pro China",
+  "size": "9.3 GB",
+  "version": "OS4.0.12.0.XFPCNXM",
+  "actual_size": 9310315969,
+  "received": 471239,
+  "partitions": 56,
+  "files": []
+}

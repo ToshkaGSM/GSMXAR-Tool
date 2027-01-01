@@ -1,0 +1,32 @@
+{
+  "branch": "Stable",
+  "codename": "merlin_ru_global",
+  "date": "2020-11-19",
+  "link": "https://cdnorg.d.miui.com/V12.0.3.0.QJORUXM/miui_MERLINRUGlobal_V12.0.3.0.QJORUXM_8a54a2f428_10.0.zip",
+  "md5": "8a54a2f428ec30683ba5955e3f365cb6",
+  "method": "Recovery",
+  "name": "Redmi Note 9 Russia",
+  "size": "2.0 GB",
+  "version": "V12.0.3.0.QJORUXM",
+  "actual_size": 2042571153,
+  "received": 486707,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader.img",
+      "origin": "zip-crc",
+      "length": 278512,
+      "sha256": "65dd4180ab59d4431ae648ca34d357d43b9c4c0efb956a47a5d075c81e258f3a",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 278512,
+      "sha256": "87d8051f406ce39b2d07868950bb8b6efe185cff654fddea67cd5dbfdfa76e2b",
+      "kind": "other"
+    }
+  ]
+}

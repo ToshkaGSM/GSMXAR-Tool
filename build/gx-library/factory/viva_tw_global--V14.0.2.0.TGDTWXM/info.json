@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "viva_tw_global",
+  "date": "2023-06-20",
+  "link": "https://cdnorg.d.miui.com/V14.0.2.0.TGDTWXM/miui_VIVATWGlobal_V14.0.2.0.TGDTWXM_7b3528861c_13.0.zip",
+  "md5": "7b3528861c004a0f30c807be54e61ee2",
+  "method": "Recovery",
+  "name": "Redmi Note 11 Pro 4G Taiwan",
+  "size": "3.4 GB",
+  "version": "V14.0.2.0.TGDTWXM",
+  "actual_size": 3462095447,
+  "received": 541570,
+  "partitions": 21,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 360448,
+      "sha256": "deb459abbd716fc30002ad2d902026b48230421206b8e6b8d1ce8a9fb4fb306d",
+      "kind": "gfh"
+    }
+  ]
+}

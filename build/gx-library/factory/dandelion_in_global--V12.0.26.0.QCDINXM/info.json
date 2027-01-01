@@ -1,0 +1,32 @@
+{
+  "branch": "Stable",
+  "codename": "dandelion_in_global",
+  "date": "2023-02-17",
+  "link": "https://cdnorg.d.miui.com/V12.0.26.0.QCDINXM/miui_DANDELIONINGlobal_V12.0.26.0.QCDINXM_0179984aa5_10.0.zip",
+  "md5": "0179984aa5ed3b7a1fe47213016bdbfc",
+  "method": "Recovery",
+  "name": "Redmi 9A / 9i / 9A Sport India",
+  "size": "1.8 GB",
+  "version": "V12.0.26.0.QCDINXM",
+  "actual_size": 1812063612,
+  "received": 444678,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader.img",
+      "origin": "zip-crc",
+      "length": 245464,
+      "sha256": "e06518ea22dcd02f37a7c64369b43ea7a8f5d31ae52937000688444a2f18bacf",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 245464,
+      "sha256": "a36f6c642d6af88bce39af0cb40f46d1de5f1e482e521f2575d1cd1bd1ac1adc",
+      "kind": "other"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "munch_in_global",
+  "date": "2025-04-21",
+  "link": "https://cdnorg.d.miui.com/OS1.0.7.0.ULMINXM/miui_MUNCHINGlobal_OS1.0.7.0.ULMINXM_324fb78647_14.0.zip",
+  "md5": "324fb78647cc0a606d915e283542374b",
+  "method": "Recovery",
+  "name": "POCO F4 India",
+  "size": "4.6 GB",
+  "version": "OS1.0.7.0.ULMINXM",
+  "actual_size": 4573648762,
+  "received": 324200,
+  "partitions": 28,
+  "files": []
+}

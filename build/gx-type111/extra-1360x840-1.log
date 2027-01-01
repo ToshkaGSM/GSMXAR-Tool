@@ -1,0 +1,17 @@
+testing C:\mtkclient-2.1.4.1\build\gx-type111\extra-1360x840-1 windows 1.0
+size 1360 840 content 1360 840
+screens 51 controls 1888 checks 0
+('QLabel', 'brand') ('Manrope', 17, 800, 2176, 2)
+('QLabel', 'navVersion') ('JetBrains Mono', 11, 500, 2176, 2)
+('QLabel', 'strong') ('Manrope', 14, 700, 2176, 2)
+('QLabel', 'micro') ('JetBrains Mono', 11, 500, 2176, 2)
+('QLabel', 'muted') ('Manrope', 13, 500, 2176, 2)
+('FitLabel', 'muted') ('Manrope', 13, 500, 2176, 2)
+('QLabel', 'key') ('JetBrains Mono', 11, 600, 2176, 2)
+('QLabel', 'section') ('Manrope', 16, 700, 2176, 2)
+('Button', '') ('Manrope', 13, 800, 2176, 2)
+('QLabel', 'overline') ('JetBrains Mono', 11, 600, 2176, 2)
+('QLabel', 'note') ('Manrope', 13, 500, 2176, 2)
+('FitLabel', 'strong') ('Manrope', 14, 700, 2176, 2)
+('FitLabel', 'note') ('Manrope', 13, 500, 2176, 2)
+('FitLabel', 'section') ('Manrope', 16, 700, 2176, 2)

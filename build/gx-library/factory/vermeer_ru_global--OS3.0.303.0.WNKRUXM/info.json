@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "vermeer_ru_global",
+  "date": "2026-10-28",
+  "link": "https://cdnorg.d.miui.com/OS3.0.303.0.WNKRUXM/vermeer_ru_global-ota_full-OS3.0.303.0.WNKRUXM-user-16.0-9534344f20.zip",
+  "md5": "9534344f20012cce71f8087efed3b124",
+  "method": "Recovery",
+  "name": "POCO F6 Pro Russia",
+  "size": "7.0 GB",
+  "version": "OS3.0.303.0.WNKRUXM",
+  "actual_size": 7003059800,
+  "received": 409205,
+  "partitions": 36,
+  "files": []
+}

@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "nabu_tw_global",
+  "date": "2024-09-29",
+  "link": "https://cdnorg.d.miui.com/OS1.0.6.0.TKXTWXM/miui_NABUTWGlobal_OS1.0.6.0.TKXTWXM_23eaa511ec_13.0.zip",
+  "md5": "23eaa511ec081a17f5891def7b1958a1",
+  "method": "Recovery",
+  "name": "Xiaomi Pad 5 Taiwan",
+  "size": "3.5 GB",
+  "version": "OS1.0.6.0.TKXTWXM",
+  "actual_size": 3571261081,
+  "received": 365424,
+  "partitions": 27,
+  "files": []
+}

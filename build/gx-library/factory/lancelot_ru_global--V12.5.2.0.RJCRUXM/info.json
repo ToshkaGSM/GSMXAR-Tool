@@ -1,0 +1,40 @@
+{
+  "branch": "Stable",
+  "codename": "lancelot_ru_global",
+  "date": "2021-11-19",
+  "link": "https://cdnorg.d.miui.com/V12.5.2.0.RJCRUXM/miui_LANCELOTRUGlobal_V12.5.2.0.RJCRUXM_d4136112b1_11.0.zip",
+  "md5": "d4136112b1d6a8b905a067ac087b441e",
+  "method": "Recovery",
+  "name": "Redmi 9 Russia",
+  "size": "2.4 GB",
+  "version": "V12.5.2.0.RJCRUXM",
+  "actual_size": 2404938937,
+  "received": 671839,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 282536,
+      "sha256": "3c15283d0e29792a26084b1a6c745810292fdf2b7c29ff67068c61c0380a6ba4",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw.img",
+      "origin": "zip-crc",
+      "length": 280488,
+      "sha256": "55338c281b15514f153c8443ba2f1835b1a1ae3e89520eaea4d5097fa11c32f6",
+      "kind": "gfh"
+    },
+    {
+      "name": "preloader_ufs.img",
+      "member": "preloader_ufs.img",
+      "origin": "zip-crc",
+      "length": 282536,
+      "sha256": "3c15283d0e29792a26084b1a6c745810292fdf2b7c29ff67068c61c0380a6ba4",
+      "kind": "other"
+    }
+  ]
+}

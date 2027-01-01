@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "tapas_global",
+  "date": "2026-11-02",
+  "link": "https://cdnorg.d.miui.com/OS2.0.210.0.VMTMIXM/tapas_global-ota_full-OS2.0.210.0.VMTMIXM-user-15.0-8fb4f15c80.zip",
+  "md5": "8fb4f15c806a777a9150c1bc00d58dc1",
+  "method": "Recovery",
+  "name": "Redmi Note 12 4G Global",
+  "size": "4.8 GB",
+  "version": "OS2.0.210.0.VMTMIXM",
+  "actual_size": 4854192090,
+  "received": 333230,
+  "partitions": 30,
+  "files": []
+}

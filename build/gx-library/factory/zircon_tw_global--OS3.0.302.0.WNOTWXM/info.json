@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "zircon_tw_global",
+  "date": "2026-11-11",
+  "link": "https://cdnorg.d.miui.com/OS3.0.302.0.WNOTWXM/zircon_tw_global-ota_full-OS3.0.302.0.WNOTWXM-user-16.0-066b83fd8d.zip",
+  "md5": "066b83fd8d79e77df48a7ef6032b3ae8",
+  "method": "Recovery",
+  "name": "Redmi Note 13 Pro+ 5G Taiwan",
+  "size": "6.3 GB",
+  "version": "OS3.0.302.0.WNOTWXM",
+  "actual_size": 6355597226,
+  "received": 629179,
+  "partitions": 38,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 626688,
+      "sha256": "545cc74bf7b68da6cc2864a6a70acfc57c497b4a32200e7b1fbcdd76e44441d0",
+      "kind": "gfh"
+    }
+  ]
+}

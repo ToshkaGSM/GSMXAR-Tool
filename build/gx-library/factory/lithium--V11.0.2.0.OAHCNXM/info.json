@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "lithium",
+  "date": "2019-11-08",
+  "link": "https://cdnorg.d.miui.com/V11.0.2.0.OAHCNXM/miui_MIMIX_V11.0.2.0.OAHCNXM_4b2fbb5687_8.0.zip",
+  "md5": "4b2fbb5687daf74b621b8c27255d75c1",
+  "method": "Recovery",
+  "name": "Mi MIX China",
+  "size": "2.0 GB",
+  "version": "V11.0.2.0.OAHCNXM",
+  "actual_size": 1871470449,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

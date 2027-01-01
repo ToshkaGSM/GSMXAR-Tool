@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "spinel_global",
+  "date": "2026-11-27",
+  "link": "https://cdnorg.d.miui.com/OS4.0.8.0.XPGMIXM/spinel_global-ota_full-OS4.0.8.0.XPGMIXM-user-17.0-d019887261.zip",
+  "md5": "d019887261cbc9ca5b2e244687e9dda4",
+  "method": "Recovery",
+  "name": "Redmi Note 15 4G Global",
+  "size": "6.5 GB",
+  "version": "OS4.0.8.0.XPGMIXM",
+  "actual_size": 6518252076,
+  "received": 581354,
+  "partitions": 27,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 376832,
+      "sha256": "67b07f9a85197e4b12755230e14820c567e914b70c330ecc81ae2d8f537b7b48",
+      "kind": "no-emi"
+    }
+  ]
+}

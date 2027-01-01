@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "topaz_global",
+  "date": "2026-12-18",
+  "link": "https://cdnorg.d.miui.com/OS2.0.211.0.VMGMIXM/topaz_global-ota_full-OS2.0.211.0.VMGMIXM-user-15.0-00b08f91f6.zip",
+  "md5": "00b08f91f64094bbd34872adeb08d4a3",
+  "method": "Recovery",
+  "name": "Redmi Note 12 4G NFC Global",
+  "size": "4.9 GB",
+  "version": "OS2.0.211.0.VMGMIXM",
+  "actual_size": 4918985201,
+  "received": 335240,
+  "partitions": 30,
+  "files": []
+}

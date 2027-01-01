@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "opal_eea_global",
+  "date": "2024-09-20",
+  "link": "https://cdnorg.d.miui.com/OS1.0.4.0.TGLEUXM/miui_OPALEEAGlobal_OS1.0.4.0.TGLEUXM_31868364f9_13.0.zip",
+  "md5": "31868364f943c7ba3bb21d3a16f90da1",
+  "method": "Recovery",
+  "name": "Redmi Note 11S 5G EEA",
+  "size": "3.9 GB",
+  "version": "OS1.0.4.0.TGLEUXM",
+  "actual_size": 3854986550,
+  "received": 590601,
+  "partitions": 22,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 413696,
+      "sha256": "c4eb8999a4546ad696030fb890205038a591f92f78b542e90b013b82adf024f5",
+      "kind": "gfh"
+    }
+  ]
+}

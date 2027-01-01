@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "lake_tw_global",
+  "date": "2024-11-01",
+  "link": "https://cdnorg.d.miui.com/OS1.0.3.0.UGTTWXM/miui_LAKETWGlobal_OS1.0.3.0.UGTTWXM_13f643ab06_14.0.zip",
+  "md5": "13f643ab06662ef832e6685a8d08bda2",
+  "method": "Recovery",
+  "name": "Redmi 14C / POCO C75 / Redmi A3 Pro Taiwan",
+  "size": "4.1 GB",
+  "version": "OS1.0.3.0.UGTTWXM",
+  "actual_size": 4056126287,
+  "received": 466100,
+  "partitions": 20,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 339968,
+      "sha256": "a898b59c8d79b4c9518a5416b024eb25cc3a6b6bac3cfd9178dadfdec50ef838",
+      "kind": "other"
+    }
+  ]
+}

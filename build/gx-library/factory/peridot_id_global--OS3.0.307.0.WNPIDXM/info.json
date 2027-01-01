@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "peridot_id_global",
+  "date": "2026-12-09",
+  "link": "https://cdnorg.d.miui.com/OS3.0.307.0.WNPIDXM/peridot_id_global-ota_full-OS3.0.307.0.WNPIDXM-user-16.0-c23cf4ff6a.zip",
+  "md5": "c23cf4ff6a6815224994d085364dca4c",
+  "method": "Recovery",
+  "name": "POCO F6 Indonesia",
+  "size": "6.3 GB",
+  "version": "OS3.0.307.0.WNPIDXM",
+  "actual_size": 6342533810,
+  "received": 383320,
+  "partitions": 39,
+  "files": []
+}

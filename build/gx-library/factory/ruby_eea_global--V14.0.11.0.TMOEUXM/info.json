@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "ruby_eea_global",
+  "date": "2023-11-16",
+  "link": "https://cdnorg.d.miui.com/V14.0.11.0.TMOEUXM/miui_RUBYEEAGlobal_V14.0.11.0.TMOEUXM_d941e00fe2_13.0.zip",
+  "md5": "d941e00fe27678bf690732229738d0b1",
+  "method": "Recovery",
+  "name": "Redmi Note 12 Pro / Pro+ 5G EEA",
+  "size": "4.5 GB",
+  "version": "V14.0.11.0.TMOEUXM",
+  "actual_size": 4561645772,
+  "received": 552892,
+  "partitions": 26,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 475136,
+      "sha256": "77ca3f942d63b53d7fc24767304e682b041f5c174f8aa351706ceb60b7f1fcdb",
+      "kind": "gfh"
+    }
+  ]
+}

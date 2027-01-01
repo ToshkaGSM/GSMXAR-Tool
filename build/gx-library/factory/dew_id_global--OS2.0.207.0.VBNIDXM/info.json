@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "dew_id_global",
+  "date": "2025-12-12",
+  "link": "https://cdnorg.d.miui.com/OS2.0.207.0.VBNIDXM/dew_id_global-ota_full-OS2.0.207.0.VBNIDXM-user-15.0-2a1e9cee46.zip",
+  "md5": "2a1e9cee4682223c46c5aeab93c6fe15",
+  "method": "Recovery",
+  "name": "Redmi 15C / POCO C85 Indonesia",
+  "size": "4.6 GB",
+  "version": "OS2.0.207.0.VBNIDXM",
+  "actual_size": 4669205882,
+  "received": 494657,
+  "partitions": 24,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 344064,
+      "sha256": "c08a58db876b289b353d34e77d0634698e6175ae324abaa9bfc9a77a474fdd92",
+      "kind": "other"
+    }
+  ]
+}

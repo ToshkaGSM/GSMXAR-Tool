@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "earth_in_global",
+  "date": "2024-10-23",
+  "link": "https://cdnorg.d.miui.com/OS1.0.7.0.UCVINXM/miui_EARTHINGlobal_OS1.0.7.0.UCVINXM_72384ccb4b_14.0.zip",
+  "md5": "72384ccb4b670da129a47ad52c6855c2",
+  "method": "Recovery",
+  "name": "Redmi 12C / POCO C55 India",
+  "size": "4.0 GB",
+  "version": "OS1.0.7.0.UCVINXM",
+  "actual_size": 4026304384,
+  "received": 450082,
+  "partitions": 19,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 315392,
+      "sha256": "0f20fa4dac09c1aa21d84a5f62817a939aec99ca57a42229226e9d195e9e1a82",
+      "kind": "other"
+    }
+  ]
+}

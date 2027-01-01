@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "fuxi",
+  "date": "2026-12-23",
+  "link": "https://cdnorg.d.miui.com/OS4.0.3.0.XMCCNXM/fuxi-ota_full-OS4.0.3.0.XMCCNXM-user-17.0-7f54af4693.zip",
+  "md5": "7f54af46934a13a08d480c75dcb7a0a4",
+  "method": "Recovery",
+  "name": "Xiaomi 13 China",
+  "size": "7.5 GB",
+  "version": "OS4.0.3.0.XMCCNXM",
+  "actual_size": 7481566581,
+  "received": 412592,
+  "partitions": 37,
+  "files": []
+}

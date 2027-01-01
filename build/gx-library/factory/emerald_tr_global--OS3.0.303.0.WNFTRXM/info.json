@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "emerald_tr_global",
+  "date": "2026-10-12",
+  "link": "https://cdnorg.d.miui.com/OS3.0.303.0.WNFTRXM/emerald_tr_global-ota_full-OS3.0.303.0.WNFTRXM-user-16.0-0264d9510a.zip",
+  "md5": "0264d9510a1b3cef4209a1e119a924d4",
+  "method": "Recovery",
+  "name": "Redmi Note 13 Pro 4G / POCO M6 Pro Turkey",
+  "size": "5.4 GB",
+  "version": "OS3.0.303.0.WNFTRXM",
+  "actual_size": 5337034590,
+  "received": 533681,
+  "partitions": 26,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 376832,
+      "sha256": "572f5e62c8788166966787c11b380e44d18dbc0dc9bfbf51c67361c2040f4ffe",
+      "kind": "no-emi"
+    }
+  ]
+}

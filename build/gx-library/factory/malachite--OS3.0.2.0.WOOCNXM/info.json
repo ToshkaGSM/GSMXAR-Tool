@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "malachite",
+  "date": "2025-12-10",
+  "link": "https://cdnorg.d.miui.com/OS3.0.2.0.WOOCNXM/malachite-ota_full-OS3.0.2.0.WOOCNXM-user-16.0-20bb8d0382.zip",
+  "md5": "20bb8d0382f42475fc350ef7e8f76ca0",
+  "method": "Recovery",
+  "name": "Redmi Note 14 Pro 5G / POCO X7 China",
+  "size": "7.1 GB",
+  "version": "OS3.0.2.0.WOOCNXM",
+  "actual_size": 7128278298,
+  "received": 727101,
+  "partitions": 36,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 847872,
+      "sha256": "f2bfd7526920548b442d930e614ac3c6368e4a05fc3ebbcaddd997ba09a5bac1",
+      "kind": "no-emi"
+    }
+  ]
+}

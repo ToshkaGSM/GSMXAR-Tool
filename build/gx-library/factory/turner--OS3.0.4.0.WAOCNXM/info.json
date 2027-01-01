@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "turner",
+  "date": "2025-11-09",
+  "link": "https://cdnorg.d.miui.com/OS3.0.4.0.WAOCNXM/turner-ota_full-OS3.0.4.0.WAOCNXM-user-16.0-25ab0170bb.zip",
+  "md5": "25ab0170bbf8d262f2c915c815c82af2",
+  "method": "Recovery",
+  "name": "Redmi K Pad China",
+  "size": "7.4 GB",
+  "version": "OS3.0.4.0.WAOCNXM",
+  "actual_size": 7444973099,
+  "received": 775414,
+  "partitions": 35,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 1036288,
+      "sha256": "afc394b5432520a8eded8f8016ebaac4bf43104f2512158bc909e8cd7dcc5743",
+      "kind": "no-emi"
+    }
+  ]
+}

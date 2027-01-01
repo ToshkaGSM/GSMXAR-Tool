@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "fire_eea_global",
+  "date": "2025-12-11",
+  "link": "https://cdnorg.d.miui.com/OS2.0.206.0.VMXEUXM/fire_eea_global-ota_full-OS2.0.206.0.VMXEUXM-user-15.0-5d3011bf76.zip",
+  "md5": "5d3011bf760dd6bacec412d50776ab61",
+  "method": "Recovery",
+  "name": "Redmi 12 EEA",
+  "size": "4.7 GB",
+  "version": "OS2.0.206.0.VMXEUXM",
+  "actual_size": 4690841916,
+  "received": 485231,
+  "partitions": 22,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 323584,
+      "sha256": "e891048cecbcc5d9d037e5a5f91f351a4a3c9af802c390d4bfb7f34808799840",
+      "kind": "other"
+    }
+  ]
+}

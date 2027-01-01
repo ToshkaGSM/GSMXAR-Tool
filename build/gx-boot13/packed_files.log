@@ -1,0 +1,4 @@
+Independently signed bundle and server metadata, identical except for increasing serial 1798669290183 1798669290187
+79 profiles match the channel, 3 signed DA file hashes match the shipped bytes
+Packed ADB, Fastboot, UsbDk, filter and UNISOC VCOM file hashes match
+New client modules confirmed in the release image 328

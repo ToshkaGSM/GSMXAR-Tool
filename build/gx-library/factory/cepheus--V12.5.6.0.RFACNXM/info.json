@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "cepheus",
+  "date": "2021-12-01",
+  "link": "https://cdnorg.d.miui.com/V12.5.6.0.RFACNXM/miui_CEPHEUS_V12.5.6.0.RFACNXM_5d1239a6d1_11.0.zip",
+  "md5": "5d1239a6d150a95b9f27f9e5969b5ebd",
+  "method": "Recovery",
+  "name": "Mi 9 China",
+  "size": "2.8 GB",
+  "version": "V12.5.6.0.RFACNXM",
+  "actual_size": 2834117801,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

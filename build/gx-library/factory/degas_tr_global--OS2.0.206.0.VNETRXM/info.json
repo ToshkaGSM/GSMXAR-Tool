@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "degas_tr_global",
+  "date": "2025-11-21",
+  "link": "https://cdnorg.d.miui.com/OS2.0.206.0.VNETRXM/degas_tr_global-ota_full-OS2.0.206.0.VNETRXM-user-15.0-557f9568c0.zip",
+  "md5": "557f9568c0f199fd30298522029492b7",
+  "method": "Recovery",
+  "name": "Xiaomi 14T Turkey",
+  "size": "6.2 GB",
+  "version": "OS2.0.206.0.VNETRXM",
+  "actual_size": 6222404313,
+  "received": 662511,
+  "partitions": 39,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 753664,
+      "sha256": "c0e3596ae3cae3d0007268d496ad5a60a9d92e063c156a85b5bfbd2fc5c0f1ca",
+      "kind": "no-emi"
+    }
+  ]
+}

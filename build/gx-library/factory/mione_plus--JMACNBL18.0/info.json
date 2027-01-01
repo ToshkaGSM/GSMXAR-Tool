@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "mione_plus",
+  "date": "2015-04-12",
+  "link": "https://cdnorg.d.miui.com/JMACNBL18.0/miui_Mioneplus_JMACNBL18.0_6b0e616a48_4.1.zip",
+  "md5": "6b0e616a48e5bdf677316b25f5d15389",
+  "method": "Recovery",
+  "name": "Mi 1S China",
+  "size": "197.2 MB",
+  "version": "JMACNBL18.0",
+  "actual_size": 188084932,
+  "received": 256768,
+  "partitions": 0,
+  "files": []
+}

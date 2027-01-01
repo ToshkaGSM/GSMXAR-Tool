@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "rock_eea_global",
+  "date": "2022-11-12",
+  "link": "https://cdnorg.d.miui.com/V13.0.8.0.SLUEUXM/miui_ROCKEEAGlobal_V13.0.8.0.SLUEUXM_0ae9392c62_12.0.zip",
+  "md5": "0ae9392c628fef8be05d2ced8fa295d2",
+  "method": "Recovery",
+  "name": "POCO M5 EEA",
+  "size": "3.2 GB",
+  "version": "V13.0.8.0.SLUEUXM",
+  "actual_size": 3189941568,
+  "received": 523881,
+  "partitions": 21,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 385024,
+      "sha256": "9f278972976146cc654ecc9bea59c9e4b46227e3fca1ddf593c2974e34f6a607",
+      "kind": "gfh"
+    }
+  ]
+}

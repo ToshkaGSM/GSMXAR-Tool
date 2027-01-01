@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "charoite_tr_global",
+  "date": "2026-12-08",
+  "link": "https://cdnorg.d.miui.com/OS3.0.304.0.WPFTRXM/charoite_tr_global-ota_full-OS3.0.304.0.WPFTRXM-user-16.0-83fc5a5531.zip",
+  "md5": "83fc5a55314a69faa161c68b55557631",
+  "method": "Recovery",
+  "name": "Redmi Note 15 Pro 4G Turkey",
+  "size": "6.0 GB",
+  "version": "OS3.0.304.0.WPFTRXM",
+  "actual_size": 6024337917,
+  "received": 564381,
+  "partitions": 28,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 372736,
+      "sha256": "310e11ee3babc018831fddd5d004acc2fab63e54b05cdb8e1e8ac9263144326a",
+      "kind": "no-emi"
+    }
+  ]
+}

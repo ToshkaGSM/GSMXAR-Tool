@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "ingres",
+  "date": "2025-12-12",
+  "link": "https://cdnorg.d.miui.com/OS2.0.8.0.ULJCNXM/ingres-ota_full-OS2.0.8.0.ULJCNXM-user-14.0-e181db717d.zip",
+  "md5": "null",
+  "method": "Recovery",
+  "name": "Redmi K50G China",
+  "size": "6.1 GB",
+  "version": "OS2.0.8.0.ULJCNXM",
+  "actual_size": 6071621413,
+  "received": 370290,
+  "partitions": 33,
+  "files": []
+}

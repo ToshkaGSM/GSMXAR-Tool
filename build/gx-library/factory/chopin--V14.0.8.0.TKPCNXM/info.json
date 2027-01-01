@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "chopin",
+  "date": "2023-11-14",
+  "link": "https://cdnorg.d.miui.com/V14.0.8.0.TKPCNXM/miui_CHOPIN_V14.0.8.0.TKPCNXM_c0252cdcc5_13.0.zip",
+  "md5": "c0252cdcc5252f78f1abf90a6b2df78a",
+  "method": "Recovery",
+  "name": "Redmi Note 10 Pro 5G China",
+  "size": "4.2 GB",
+  "version": "V14.0.8.0.TKPCNXM",
+  "actual_size": 4190913152,
+  "received": 585764,
+  "partitions": 26,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 454656,
+      "sha256": "cc2dcc77b98b207fc65cfc63dc5456006d1570394afffe62802455385e4b3b87",
+      "kind": "gfh"
+    }
+  ]
+}

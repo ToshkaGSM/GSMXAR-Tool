@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "flare_eea_global",
+  "date": "2024-11-24",
+  "link": "https://cdnorg.d.miui.com/OS1.0.5.0.UHXEUXM/miui_FLAREEEAGlobal_OS1.0.5.0.UHXEUXM_d3998ab7c6_14.0.zip",
+  "md5": "d3998ab7c67c0815d3b835e74d39a771",
+  "method": "Recovery",
+  "name": "Redmi Pad SE 8.7 5G EEA",
+  "size": "4.1 GB",
+  "version": "OS1.0.5.0.UHXEUXM",
+  "actual_size": 4036009222,
+  "received": 463472,
+  "partitions": 20,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 331776,
+      "sha256": "643d913a0096450a2043586169c9dbd2b7faa3fc230df7df0a2d985a9f42275d",
+      "kind": "other"
+    }
+  ]
+}

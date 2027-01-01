@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "opal_ru_global",
+  "date": "2022-10-27",
+  "link": "https://cdnorg.d.miui.com/V13.0.1.0.RGLRUXM/miui_OPALRUGlobal_V13.0.1.0.RGLRUXM_1a6321b69e_11.0.zip",
+  "md5": "1a6321b69e10335d94c263fa9468acc4",
+  "method": "Recovery",
+  "name": "Redmi Note 11S 5G Russia",
+  "size": "2.7 GB",
+  "version": "V13.0.1.0.RGLRUXM",
+  "actual_size": 2690930032,
+  "received": 505331,
+  "partitions": 20,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 397312,
+      "sha256": "a5ab0b0e55e7f6e80ef70b7572d3970aa2f30f31f447017032e7c9ffa43b6fb5",
+      "kind": "gfh"
+    }
+  ]
+}

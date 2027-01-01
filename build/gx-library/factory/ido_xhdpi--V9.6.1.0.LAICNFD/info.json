@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "ido_xhdpi",
+  "date": "2018-09-08",
+  "link": "https://cdnorg.d.miui.com/V9.6.1.0.LAICNFD/miui_HM3_V9.6.1.0.LAICNFD_0e8630d551_5.1.zip",
+  "md5": "0e8630d5518807f9065ce1e0608a65fa",
+  "method": "Recovery",
+  "name": "Redmi 3 China",
+  "size": "1.2 GB",
+  "version": "V9.6.1.0.LAICNFD",
+  "actual_size": 1121494501,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

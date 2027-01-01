@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "serenity_in_global",
+  "date": "2026-12-22",
+  "link": "https://cdnorg.d.miui.com/A15.0.22.0.VGWINXM/miui_SERENITYINGlobal_A15.0.22.0.VGWINXM_f6ad510cd0_15.0.zip",
+  "md5": "f6ad510cd0cb2bdd614f887643fc1090",
+  "method": "Recovery",
+  "name": "Redmi A5 / A7 / POCO C71 / C81x India",
+  "size": "3.1 GB",
+  "version": "A15.0.22.0.VGWINXM",
+  "actual_size": 3099805482,
+  "received": 267855,
+  "partitions": 32,
+  "files": []
+}

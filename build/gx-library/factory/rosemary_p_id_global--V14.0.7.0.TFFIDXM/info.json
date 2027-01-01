@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "rosemary_p_id_global",
+  "date": "2024-09-02",
+  "link": "https://cdnorg.d.miui.com/V14.0.7.0.TFFIDXM/miui_ROSEMARYPIDGlobal_V14.0.7.0.TFFIDXM_ca571ca359_13.0.zip",
+  "md5": "ca571ca35939e0b503b756c4cf8d7e0a",
+  "method": "Recovery",
+  "name": "POCO M5S Indonesia",
+  "size": "3.8 GB",
+  "version": "V14.0.7.0.TFFIDXM",
+  "actual_size": 3714340594,
+  "received": 550489,
+  "partitions": 22,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 352256,
+      "sha256": "ae9234755b09d8c9aeb18449b7b34c61a3659f583addd408ced52346f131a070",
+      "kind": "gfh"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "ares",
+  "date": "2021-12-07",
+  "link": "https://cdnorg.d.miui.com/V12.5.12.0.RKJCNXM/miui_ARES_V12.5.12.0.RKJCNXM_0fab614862_11.0.zip",
+  "md5": "0fab61486206d8db800e7eea64aa9e4d",
+  "method": "Recovery",
+  "name": "Redmi K40 Gaming China",
+  "size": "3.8 GB",
+  "version": "V12.5.12.0.RKJCNXM",
+  "actual_size": 3799972531,
+  "received": 539748,
+  "partitions": 26,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 442368,
+      "sha256": "71952fc2445731cb13b87213eb6cbc0f4b0e7a59438139b813057b495de16076",
+      "kind": "gfh"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "flare_id_global",
+  "date": "2025-11-21",
+  "link": "https://cdnorg.d.miui.com/OS2.0.202.0.VHXIDXM/flare_id_global-ota_full-OS2.0.202.0.VHXIDXM-user-15.0-a2f81fa335.zip",
+  "md5": "a2f81fa335ef46790cd2ac901e292cf9",
+  "method": "Recovery",
+  "name": "Redmi Pad SE 8.7 5G Indonesia",
+  "size": "4.5 GB",
+  "version": "OS2.0.202.0.VHXIDXM",
+  "actual_size": 4488581484,
+  "received": 496219,
+  "partitions": 23,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 335872,
+      "sha256": "5cde71d3ede5ec6b6698a4c7c40f4a822a0f24ca62900b341962c6eb13a4e0ec",
+      "kind": "other"
+    }
+  ]
+}

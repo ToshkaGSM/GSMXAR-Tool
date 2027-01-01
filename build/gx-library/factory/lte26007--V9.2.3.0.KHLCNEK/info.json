@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "lte26007",
+  "date": "2018-09-07",
+  "link": "https://cdnorg.d.miui.com/V9.2.3.0.KHLCNEK/miui_HM2A_V9.2.3.0.KHLCNEK_26c08b155f_4.4.zip",
+  "md5": "26c08b155f2b028ed67ad215c7105c1b",
+  "method": "Recovery",
+  "name": "Redmi 2A China",
+  "size": "556.3 MB",
+  "version": "V9.2.3.0.KHLCNEK",
+  "actual_size": 530518996,
+  "received": 276790,
+  "partitions": 0,
+  "files": []
+}

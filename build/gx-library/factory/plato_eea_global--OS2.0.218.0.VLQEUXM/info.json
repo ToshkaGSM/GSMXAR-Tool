@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "plato_eea_global",
+  "date": "2026-09-30",
+  "link": "https://cdnorg.d.miui.com/OS2.0.218.0.VLQEUXM/plato_eea_global-ota_full-OS2.0.218.0.VLQEUXM-user-15.0-573f9bd85e.zip",
+  "md5": "573f9bd85ecc1570aee1eb23dc2f8662",
+  "method": "Recovery",
+  "name": "Xiaomi 12T EEA",
+  "size": "6.0 GB",
+  "version": "OS2.0.218.0.VLQEUXM",
+  "actual_size": 5987248965,
+  "received": 600236,
+  "partitions": 33,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 487424,
+      "sha256": "c759bd96ace32bf930ef530089f41a2bd0f6150c8710ea7b5990f1e6de3ae3de",
+      "kind": "gfh"
+    }
+  ]
+}

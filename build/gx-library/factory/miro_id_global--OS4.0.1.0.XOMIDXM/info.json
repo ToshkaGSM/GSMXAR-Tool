@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "miro_id_global",
+  "date": "2026-12-09",
+  "link": "https://cdnorg.d.miui.com/OS4.0.1.0.XOMIDXM/miro_id_global-ota_full-OS4.0.1.0.XOMIDXM-user-17.0-407ae20119.zip",
+  "md5": "407ae201199cf56619c8679a806681c0",
+  "method": "Recovery",
+  "name": "Redmi K80 Pro / POCO F7 Ultra Indonesia",
+  "size": "8.3 GB",
+  "version": "OS4.0.1.0.XOMIDXM",
+  "actual_size": 8347438272,
+  "received": 450868,
+  "partitions": 48,
+  "files": []
+}

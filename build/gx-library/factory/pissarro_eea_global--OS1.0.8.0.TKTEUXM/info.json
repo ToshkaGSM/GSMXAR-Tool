@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "pissarro_eea_global",
+  "date": "2024-11-04",
+  "link": "https://cdnorg.d.miui.com/OS1.0.8.0.TKTEUXM/miui_PISSARROEEAGlobal_OS1.0.8.0.TKTEUXM_915b012ef6_13.0.zip",
+  "md5": "915b012ef68b06da5f7c3ae70829357e",
+  "method": "Recovery",
+  "name": "Redmi Note 11 Pro+ 5G EEA",
+  "size": "3.8 GB",
+  "version": "OS1.0.8.0.TKTEUXM",
+  "actual_size": 3805709231,
+  "received": 618926,
+  "partitions": 25,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 466944,
+      "sha256": "32ac37939326edc66c168a4edb276b5d903eba423ec0060cbf4243eb4078d868",
+      "kind": "gfh"
+    }
+  ]
+}

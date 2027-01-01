@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "jason",
+  "date": "2020-08-20",
+  "link": "https://cdnorg.d.miui.com/V12.0.1.0.PCHCNXM/miui_MINote3_V12.0.1.0.PCHCNXM_b412afcc14_9.0.zip",
+  "md5": "b412afcc14d5e7065033d2026ec41b71",
+  "method": "Recovery",
+  "name": "Mi Note 3 China",
+  "size": "2.3 GB",
+  "version": "V12.0.1.0.PCHCNXM",
+  "actual_size": 2220877870,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

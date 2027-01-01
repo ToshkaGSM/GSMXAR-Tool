@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "flute_in_global",
+  "date": "2026-10-20",
+  "link": "https://cdnorg.d.miui.com/OS3.0.303.0.WPWINXM/flute_in_global-ota_full-OS3.0.303.0.WPWINXM-user-16.0-beb03f67cb.zip",
+  "md5": "beb03f67cb07101493f463e38c89f601",
+  "method": "Recovery",
+  "name": "Redmi Pad 2 Pro / POCO Pad M1 India",
+  "size": "4.9 GB",
+  "version": "OS3.0.303.0.WPWINXM",
+  "actual_size": 4937708516,
+  "received": 331381,
+  "partitions": 37,
+  "files": []
+}

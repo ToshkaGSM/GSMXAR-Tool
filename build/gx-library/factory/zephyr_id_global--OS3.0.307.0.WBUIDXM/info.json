@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "zephyr_id_global",
+  "date": "2026-12-07",
+  "link": "https://cdnorg.d.miui.com/OS3.0.307.0.WBUIDXM/zephyr_id_global-ota_full-OS3.0.307.0.WBUIDXM-user-16.0-3f69296eb5.zip",
+  "md5": "3f69296eb5a2df6ef52dbd5c8d34edbc",
+  "method": "Recovery",
+  "name": "Redmi Note 17 4G Indonesia",
+  "size": "5.3 GB",
+  "version": "OS3.0.307.0.WBUIDXM",
+  "actual_size": 5301098827,
+  "received": 345621,
+  "partitions": 32,
+  "files": []
+}

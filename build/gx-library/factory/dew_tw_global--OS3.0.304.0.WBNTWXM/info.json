@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "dew_tw_global",
+  "date": "2026-11-30",
+  "link": "https://cdnorg.d.miui.com/OS3.0.304.0.WBNTWXM/dew_tw_global-ota_full-OS3.0.304.0.WBNTWXM-user-16.0-ac1aad2493.zip",
+  "md5": "ac1aad24932648c24ba20b4c049a9e68",
+  "method": "Recovery",
+  "name": "Redmi 15C / POCO C85 Taiwan",
+  "size": "4.8 GB",
+  "version": "OS3.0.304.0.WBNTWXM",
+  "actual_size": 4770929087,
+  "received": 498633,
+  "partitions": 24,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 344064,
+      "sha256": "4dad7bcfedf8ea23a1be2bb63140d3a9124dfcd24c45d223032a3785c462f8f0",
+      "kind": "other"
+    }
+  ]
+}

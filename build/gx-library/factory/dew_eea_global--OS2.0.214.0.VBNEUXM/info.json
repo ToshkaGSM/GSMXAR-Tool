@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "dew_eea_global",
+  "date": "2025-11-18",
+  "link": "https://cdnorg.d.miui.com/OS2.0.214.0.VBNEUXM/dew_eea_global-ota_full-OS2.0.214.0.VBNEUXM-user-15.0-a5037f51cd.zip",
+  "md5": "a5037f51cdade9f2831346b3767e90b4",
+  "method": "Recovery",
+  "name": "Redmi 15C / POCO C85 EEA",
+  "size": "4.8 GB",
+  "version": "OS2.0.214.0.VBNEUXM",
+  "actual_size": 4787579671,
+  "received": 498820,
+  "partitions": 24,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 344064,
+      "sha256": "d31f5b3e9cd45564b861e5630c48ab9538c69ca8fc0cdbf7eddb0c45a20e7980",
+      "kind": "other"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "klee_ru_global",
+  "date": "2026-12-17",
+  "link": "https://cdnorg.d.miui.com/OS4.0.2.0.XPJRUXM/klee_ru_global-ota_full-OS4.0.2.0.XPJRUXM-user-17.0-39890ca662.zip",
+  "md5": "39890ca662ddf202a2d7af0cf70f4d91",
+  "method": "Recovery",
+  "name": "POCO X8 Pro Russia",
+  "size": "7.4 GB",
+  "version": "OS4.0.2.0.XPJRUXM",
+  "actual_size": 7438198608,
+  "received": 761376,
+  "partitions": 40,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 954368,
+      "sha256": "0fe5bb7fd55f67c891e63bfc820cb61b7e983d7156d0adadb26af8eb13024a53",
+      "kind": "no-emi"
+    }
+  ]
+}

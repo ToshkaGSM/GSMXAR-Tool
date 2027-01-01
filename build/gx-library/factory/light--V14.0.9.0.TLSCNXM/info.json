@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "light",
+  "date": "2023-11-29",
+  "link": "https://cdnorg.d.miui.com/V14.0.9.0.TLSCNXM/miui_LIGHT_V14.0.9.0.TLSCNXM_027d3de4a4_13.0.zip",
+  "md5": "027d3de4a490d4a80ba48ff62282b829",
+  "method": "Recovery",
+  "name": "Redmi Note 11E China",
+  "size": "4.2 GB",
+  "version": "V14.0.9.0.TLSCNXM",
+  "actual_size": 4182217243,
+  "received": 563767,
+  "partitions": 22,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 405504,
+      "sha256": "d4f73fe99b51d2a5f737a817030c122be161013a7a78a78c7b3f00cc72d4bb07",
+      "kind": "gfh"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "xun_in_global",
+  "date": "2026-10-27",
+  "link": "https://cdnorg.d.miui.com/OS2.0.207.0.VMUINXM/xun_in_global-ota_full-OS2.0.207.0.VMUINXM-user-15.0-01423089c1.zip",
+  "md5": "01423089c1d4697b2a0e2c3ee20f0ccd",
+  "method": "Recovery",
+  "name": "Redmi Pad SE India",
+  "size": "4.6 GB",
+  "version": "OS2.0.207.0.VMUINXM",
+  "actual_size": 4574073692,
+  "received": 321352,
+  "partitions": 30,
+  "files": []
+}

@@ -1,0 +1,40 @@
+{
+  "branch": "Stable",
+  "codename": "angelica_global",
+  "date": "2022-07-29",
+  "link": "https://cdnorg.d.miui.com/V12.5.4.0.RCRMIXM/miui_ANGELICAGlobal_V12.5.4.0.RCRMIXM_e206a639c8_11.0.zip",
+  "md5": "e206a639c8123dea3d1d9452d4705221",
+  "method": "Recovery",
+  "name": "Redmi 9C Global",
+  "size": "2.0 GB",
+  "version": "V12.5.4.0.RCRMIXM",
+  "actual_size": 2043217840,
+  "received": 589926,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 237020,
+      "sha256": "af5977772f4197f8db858b3aa6bae237ef7f7411be1982a12a098cfa2505d7f7",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw.img",
+      "origin": "zip-crc",
+      "length": 234972,
+      "sha256": "82688608a53a3de7a35f98bc64c7cef1eea76e11e00c1fe7f968cdc6044f327d",
+      "kind": "gfh"
+    },
+    {
+      "name": "preloader_ufs.img",
+      "member": "preloader_ufs.img",
+      "origin": "zip-crc",
+      "length": 237020,
+      "sha256": "af5977772f4197f8db858b3aa6bae237ef7f7411be1982a12a098cfa2505d7f7",
+      "kind": "other"
+    }
+  ]
+}

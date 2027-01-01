@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "moon_global",
+  "date": "2026-11-19",
+  "link": "https://cdnorg.d.miui.com/OS3.0.306.0.WNTMIXM/moon_global-ota_full-OS3.0.306.0.WNTMIXM-user-16.0-c875cca6e5.zip",
+  "md5": "c875cca6e536d2d2fa6b2f3bfe4a6b16",
+  "method": "Recovery",
+  "name": "Redmi 13 / POCO M6 Global",
+  "size": "5.0 GB",
+  "version": "OS3.0.306.0.WNTMIXM",
+  "actual_size": 4997965744,
+  "received": 504603,
+  "partitions": 23,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 335872,
+      "sha256": "4c7822065a404e1a25e5008604ccad3a71c741b4beea759972620c5f2580d509",
+      "kind": "gfh"
+    }
+  ]
+}

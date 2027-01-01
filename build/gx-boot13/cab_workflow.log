@@ -1,0 +1,8 @@
+Quick commands 32
+Real CAB passed: open, save, block corruption, cache, real expand, four hashes and cleanup. No PnPUtil or USB.
+test_offline_cab (test_gx_13_ui.UI.test_offline_cab) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.763s
+
+OK

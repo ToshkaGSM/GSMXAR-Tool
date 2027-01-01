@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "annibale_ru_global",
+  "date": "2026-11-20",
+  "link": "https://cdnorg.d.miui.com/OS4.0.2.0.XPKRUXM/annibale_ru_global-ota_full-OS4.0.2.0.XPKRUXM-user-17.0-7fd49f6f2c.zip",
+  "md5": "7fd49f6f2c7b0ed326e62d5f18ea5a1b",
+  "method": "Recovery",
+  "name": "Redmi K90 / POCO F8 Pro Russia",
+  "size": "8.2 GB",
+  "version": "OS4.0.2.0.XPKRUXM",
+  "actual_size": 8213561892,
+  "received": 448935,
+  "partitions": 48,
+  "files": []
+}

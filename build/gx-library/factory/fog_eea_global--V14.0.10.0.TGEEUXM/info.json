@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "fog_eea_global",
+  "date": "2025-03-10",
+  "link": "https://cdnorg.d.miui.com/V14.0.10.0.TGEEUXM/miui_FOGEEAGlobal_V14.0.10.0.TGEEUXM_34cf63ebcc_13.0.zip",
+  "md5": "34cf63ebcc5ed9d9b65ddc5a77e81823",
+  "method": "Recovery",
+  "name": "Redmi 10C EEA",
+  "size": "3.5 GB",
+  "version": "V14.0.10.0.TGEEUXM",
+  "actual_size": 3585303439,
+  "received": 368082,
+  "partitions": 25,
+  "files": []
+}

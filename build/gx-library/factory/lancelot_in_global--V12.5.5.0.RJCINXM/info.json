@@ -1,0 +1,40 @@
+{
+  "branch": "Stable",
+  "codename": "lancelot_in_global",
+  "date": "2022-07-26",
+  "link": "https://cdnorg.d.miui.com/V12.5.5.0.RJCINXM/miui_LANCELOTINGlobal_V12.5.5.0.RJCINXM_b75857cc01_11.0.zip",
+  "md5": "b75857cc01f0db0a40fd7c6b42b5e2e9",
+  "method": "Recovery",
+  "name": "Redmi 9 Prime India",
+  "size": "2.4 GB",
+  "version": "V12.5.5.0.RJCINXM",
+  "actual_size": 2340697716,
+  "received": 671841,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 282536,
+      "sha256": "112fcad49f81ab151715aede4d7c1b9ea005a15eb8e5c9819e4473a1dbcd13d0",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw.img",
+      "origin": "zip-crc",
+      "length": 280488,
+      "sha256": "5165dd9b2138348037daa1d3580115c595f7c2c50127eda8db2355e456d01aea",
+      "kind": "gfh"
+    },
+    {
+      "name": "preloader_ufs.img",
+      "member": "preloader_ufs.img",
+      "origin": "zip-crc",
+      "length": 282536,
+      "sha256": "112fcad49f81ab151715aede4d7c1b9ea005a15eb8e5c9819e4473a1dbcd13d0",
+      "kind": "other"
+    }
+  ]
+}

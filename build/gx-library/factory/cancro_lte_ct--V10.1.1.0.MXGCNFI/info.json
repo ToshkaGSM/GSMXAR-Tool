@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "cancro_lte_ct",
+  "date": "2018-10-10",
+  "link": "https://cdnorg.d.miui.com/V10.1.1.0.MXGCNFI/miui_MI4LTECT_V10.1.1.0.MXGCNFI_282a6572ea_6.0.zip",
+  "md5": "282a6572ea7e44e8bc2bf3cfc9b2857a",
+  "method": "Recovery",
+  "name": "Mi 4 LTE CT China",
+  "size": "783.2 MB",
+  "version": "V10.1.1.0.MXGCNFI",
+  "actual_size": 746910474,
+  "received": 339833,
+  "partitions": 0,
+  "files": []
+}

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "viva_ru_global",
+  "date": "2023-10-09",
+  "link": "https://cdnorg.d.miui.com/V14.0.5.0.TGDRUXM/miui_VIVARUGlobal_V14.0.5.0.TGDRUXM_9f650dc15a_13.0.zip",
+  "md5": "9f650dc15a9d39f7b6ef0b8745fa4140",
+  "method": "Recovery",
+  "name": "Redmi Note 11 Pro 4G Russia",
+  "size": "3.5 GB",
+  "version": "V14.0.5.0.TGDRUXM",
+  "actual_size": 3586141780,
+  "received": 549053,
+  "partitions": 21,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 360448,
+      "sha256": "6c37ce5655342f116b3c990c9e10c818bc3bf6bf73bfe98dbe3062e5a5a357da",
+      "kind": "gfh"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "gold_global",
+  "date": "2025-11-07",
+  "link": "https://cdnorg.d.miui.com/OS2.0.210.0.VNQMIXM/gold_global-ota_full-OS2.0.210.0.VNQMIXM-user-15.0-441b1ca45b.zip",
+  "md5": "441b1ca45b8614f21e484e702be3610b",
+  "method": "Recovery",
+  "name": "Redmi Note 13 5G / POCO X6 Neo 5G Global",
+  "size": "5.2 GB",
+  "version": "OS2.0.210.0.VNQMIXM",
+  "actual_size": 5155032576,
+  "received": 558226,
+  "partitions": 25,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 430080,
+      "sha256": "6544fec32349a1b6c85de19d38df5e673c4d6cfabea0b29fd2fe295eadb7716e",
+      "kind": "gfh"
+    }
+  ]
+}

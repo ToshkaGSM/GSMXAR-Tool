@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "viva_id_global",
+  "date": "2023-05-11",
+  "link": "https://cdnorg.d.miui.com/V13.0.7.0.SGDIDXM/miui_VIVAIDGlobal_V13.0.7.0.SGDIDXM_8d9f789df9_12.0.zip",
+  "md5": "8d9f789df9f837477f3042174b1d7472",
+  "method": "Recovery",
+  "name": "Redmi Note 11 Pro 4G Indonesia",
+  "size": "3.1 GB",
+  "version": "V13.0.7.0.SGDIDXM",
+  "actual_size": 3149045102,
+  "received": 513128,
+  "partitions": 19,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 360448,
+      "sha256": "3952024304d6299d59d29cdb2cd3e714dfd7c7c0cee0b169788e50988ee2dd37",
+      "kind": "gfh"
+    }
+  ]
+}

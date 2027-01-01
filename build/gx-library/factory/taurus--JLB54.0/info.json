@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "taurus",
+  "date": "2015-04-27",
+  "link": "https://cdnorg.d.miui.com/JLB54.0/miui_MI2A_JLB54.0_48f53d8c3d_4.1.zip",
+  "md5": "48f53d8c3dcce6a1c0bbfb1bc667f353",
+  "method": "Recovery",
+  "name": "Mi 2A China",
+  "size": "334.5 MB",
+  "version": "JLB54.0",
+  "actual_size": 333724737,
+  "received": 286401,
+  "partitions": 0,
+  "files": []
+}

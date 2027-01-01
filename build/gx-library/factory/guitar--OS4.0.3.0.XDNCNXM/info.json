@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "guitar",
+  "date": "2026-12-21",
+  "link": "https://cdnorg.d.miui.com/OS4.0.3.0.XDNCNXM/guitar-ota_full-OS4.0.3.0.XDNCNXM-user-17.0-996b5f3ab9.zip",
+  "md5": "996b5f3ab9edf34f2a7374f182d4b333",
+  "method": "Recovery",
+  "name": "Redmi Pad 2 SE / Pad 2 9.7 / POCO Pad C1 China",
+  "size": "5.7 GB",
+  "version": "OS4.0.3.0.XDNCNXM",
+  "actual_size": 5687263023,
+  "received": 349482,
+  "partitions": 32,
+  "files": []
+}

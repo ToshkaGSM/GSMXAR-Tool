@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "ice_eea_global",
+  "date": "2023-07-18",
+  "link": "https://cdnorg.d.miui.com/V13.0.13.0.SGMEUXM/miui_ICEEEAGlobal_V13.0.13.0.SGMEUXM_a1a839e3cc_12.0.zip",
+  "md5": "a1a839e3cc8ce51c12673c4a3c2111cf",
+  "method": "Recovery",
+  "name": "Redmi A1 / POCO C50 EEA",
+  "size": "1.6 GB",
+  "version": "V13.0.13.0.SGMEUXM",
+  "actual_size": 1565014885,
+  "received": 329970,
+  "partitions": 15,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 249856,
+      "sha256": "003261d9e09844d6d8d526fc6eb0d402656b9e66011eb82882579e6a362e0fa1",
+      "kind": "other"
+    }
+  ]
+}

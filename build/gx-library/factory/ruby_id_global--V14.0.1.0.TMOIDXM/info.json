@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "ruby_id_global",
+  "date": "2023-08-15",
+  "link": "https://cdnorg.d.miui.com/V14.0.1.0.TMOIDXM/miui_RUBYIDGlobal_V14.0.1.0.TMOIDXM_1ea16c563f_13.0.zip",
+  "md5": "1ea16c563f3a8b6cd7b30d50eab84dab",
+  "method": "Recovery",
+  "name": "Redmi Note 12 Pro / Pro+ 5G Indonesia",
+  "size": "4.4 GB",
+  "version": "V14.0.1.0.TMOIDXM",
+  "actual_size": 4410724330,
+  "received": 547920,
+  "partitions": 26,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 475136,
+      "sha256": "2d32cbfe671c18a05a1aceace02f877d3b100be42034f4ca745d0619cb7d9c9a",
+      "kind": "gfh"
+    }
+  ]
+}

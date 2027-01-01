@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "garnet_tr_global",
+  "date": "2026-11-11",
+  "link": "https://cdnorg.d.miui.com/OS3.0.303.0.WNRTRXM/garnet_tr_global-ota_full-OS3.0.303.0.WNRTRXM-user-16.0-a332d69004.zip",
+  "md5": "a332d69004bc6fbfee865c1b88f3e2c8",
+  "method": "Recovery",
+  "name": "Redmi Note 13 Pro 5G / POCO X6 5G Turkey",
+  "size": "5.9 GB",
+  "version": "OS3.0.303.0.WNRTRXM",
+  "actual_size": 5902408460,
+  "received": 377268,
+  "partitions": 33,
+  "files": []
+}

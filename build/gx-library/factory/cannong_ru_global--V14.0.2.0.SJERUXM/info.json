@@ -1,0 +1,40 @@
+{
+  "branch": "Stable",
+  "codename": "cannong_ru_global",
+  "date": "2023-05-17",
+  "link": "https://cdnorg.d.miui.com/V14.0.2.0.SJERUXM/miui_CANNONGRUGlobal_V14.0.2.0.SJERUXM_38d4b9e6eb_12.0.zip",
+  "md5": "38d4b9e6eb2616684c0e7855b2653a1b",
+  "method": "Recovery",
+  "name": "Redmi Note 9T Russia",
+  "size": "3.2 GB",
+  "version": "V14.0.2.0.SJERUXM",
+  "actual_size": 3250746681,
+  "received": 840057,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 392064,
+      "sha256": "2f5b3564312e5424913a970c26071827bca8ec7d757a234078abdf9bd8b3021b",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw.img",
+      "origin": "zip-crc",
+      "length": 387968,
+      "sha256": "0f0a04a381f49e1263cc6e28a106547a3792f5d3644762e387ddff6cf80bc63a",
+      "kind": "gfh"
+    },
+    {
+      "name": "preloader_ufs.img",
+      "member": "preloader_ufs.img",
+      "origin": "zip-crc",
+      "length": 392064,
+      "sha256": "2f5b3564312e5424913a970c26071827bca8ec7d757a234078abdf9bd8b3021b",
+      "kind": "other"
+    }
+  ]
+}

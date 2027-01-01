@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "vermeer",
+  "date": "2026-12-07",
+  "link": "https://cdnorg.d.miui.com/OS4.0.2.0.XNKCNXM/vermeer-ota_full-OS4.0.2.0.XNKCNXM-user-17.0-089177a947.zip",
+  "md5": "089177a9472f644f63a224e49a85848b",
+  "method": "Recovery",
+  "name": "Redmi K70 China",
+  "size": "7.9 GB",
+  "version": "OS4.0.2.0.XNKCNXM",
+  "actual_size": 7885045754,
+  "received": 424482,
+  "partitions": 37,
+  "files": []
+}

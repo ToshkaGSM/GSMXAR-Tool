@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "moon_tw_global",
+  "date": "2025-11-06",
+  "link": "https://cdnorg.d.miui.com/OS2.0.203.0.VNTTWXM/moon_tw_global-ota_full-OS2.0.203.0.VNTTWXM-user-15.0-3c9182b216.zip",
+  "md5": "3c9182b2168d48f754b788d3cc9c98a0",
+  "method": "Recovery",
+  "name": "Redmi 13 / POCO M6 Taiwan",
+  "size": "4.5 GB",
+  "version": "OS2.0.203.0.VNTTWXM",
+  "actual_size": 4473290844,
+  "received": 485024,
+  "partitions": 23,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 335872,
+      "sha256": "9a5b6bd4e9c98238ceec833ce637fd10b768a402106fea231962493c118badf3",
+      "kind": "gfh"
+    }
+  ]
+}

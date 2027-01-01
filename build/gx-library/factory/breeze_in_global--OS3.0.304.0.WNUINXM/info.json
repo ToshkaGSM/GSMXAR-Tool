@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "breeze_in_global",
+  "date": "2026-11-03",
+  "link": "https://cdnorg.d.miui.com/OS3.0.304.0.WNUINXM/breeze_in_global-ota_full-OS3.0.304.0.WNUINXM-user-16.0-67d8185fa9.zip",
+  "md5": "67d8185fa9a45ae544bc97ea370e424a",
+  "method": "Recovery",
+  "name": "Redmi 13 5G / POCO M6 Plus 5G India",
+  "size": "4.9 GB",
+  "version": "OS3.0.304.0.WNUINXM",
+  "actual_size": 4914413717,
+  "received": 338430,
+  "partitions": 34,
+  "files": []
+}

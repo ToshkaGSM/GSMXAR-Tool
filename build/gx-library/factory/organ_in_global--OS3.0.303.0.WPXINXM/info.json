@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "organ_in_global",
+  "date": "2026-10-16",
+  "link": "https://cdnorg.d.miui.com/OS3.0.303.0.WPXINXM/organ_in_global-ota_full-OS3.0.303.0.WPXINXM-user-16.0-1f67b2189c.zip",
+  "md5": "1f67b2189cfad23d4edb0a6c3ae1a7d0",
+  "method": "Recovery",
+  "name": "Redmi Pad 2 Pro 5G India",
+  "size": "4.9 GB",
+  "version": "OS3.0.303.0.WPXINXM",
+  "actual_size": 4925262408,
+  "received": 334718,
+  "partitions": 37,
+  "files": []
+}

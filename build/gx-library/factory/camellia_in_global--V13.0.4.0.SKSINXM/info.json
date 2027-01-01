@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "camellia_in_global",
+  "date": "2022-11-08",
+  "link": "https://cdnorg.d.miui.com/V13.0.4.0.SKSINXM/miui_CAMELLIAINGlobal_V13.0.4.0.SKSINXM_a6ebd1373b_12.0.zip",
+  "md5": "a6ebd1373b98c86a489f9f6ee30d8886",
+  "method": "Recovery",
+  "name": "Redmi Note 10T 5G / POCO M3 Pro 5G India",
+  "size": "3.1 GB",
+  "version": "V13.0.4.0.SKSINXM",
+  "actual_size": 3138923098,
+  "received": 527810,
+  "partitions": 19,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 401408,
+      "sha256": "a287ac4b4d77f0f5963c5fa2ce72c271ea042f984562c6d114cf82f9cc14be6a",
+      "kind": "gfh"
+    }
+  ]
+}

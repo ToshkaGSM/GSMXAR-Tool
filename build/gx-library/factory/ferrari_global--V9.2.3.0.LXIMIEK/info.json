@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "ferrari_global",
+  "date": "2018-09-07",
+  "link": "https://cdnorg.d.miui.com/V9.2.3.0.LXIMIEK/miui_MI4iGlobal_V9.2.3.0.LXIMIEK_10478f16c8_5.0.zip",
+  "md5": "10478f16c83235e6a539d62afad56b08",
+  "method": "Recovery",
+  "name": "Mi 4i Global",
+  "size": "893.1 MB",
+  "version": "V9.2.3.0.LXIMIEK",
+  "actual_size": 851692130,
+  "received": 386184,
+  "partitions": 0,
+  "files": []
+}

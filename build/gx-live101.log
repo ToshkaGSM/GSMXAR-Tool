@@ -1,0 +1,10 @@
+2027-01-01T15:14:04.978740+00:00
+Site catalog [('Утилиты', 'fi_2d18c49c', 'GSMXAR Tool 1.0.1.exe', '85.8 MB', 'https://gsmxar.online/api/uploads/GSMXARTool.exe')]
+HEAD + 3 ranges matched https://gsmxar.online/api/uploads/GSMXARTool.exe
+HEAD + 3 ranges matched https://gsmxar.online/api/uploads/MTKClientPro.exe
+Private channel health 204
+Private channel release.json 401
+Private channel catalog.json 401
+Private channel files/632053 401
+GSMXAR site matches release 632053eb6df5468efd9168d3e92968f9e4cbf0d7e29a0f649655a8a15fa6eb91
+GSMXAR Tool 1.0.1 public checks OK

@@ -1,0 +1,13 @@
+test_agent_search_and_local_pair (test_v3_gui.GuiTests.test_agent_search_and_local_pair) ... ok
+test_batch_exit_zero_without_acknowledgment (test_v3_gui.GuiTests.test_batch_exit_zero_without_acknowledgment) ... ok
+test_driver_requires_consent_and_no_reboot (test_v3_gui.GuiTests.test_driver_requires_consent_and_no_reboot) ... ok
+test_pac_filter_change_port_and_cancel (test_v3_gui.GuiTests.test_pac_filter_change_port_and_cancel) ... ok
+test_scatter_default_manual_reset_and_usb_free_check (test_v3_gui.GuiTests.test_scatter_default_manual_reset_and_usb_free_check) ... ok
+test_spreadtrum_protocol_without_hardware (test_v3_gui.GuiTests.test_spreadtrum_protocol_without_hardware) ... ok
+test_spreadtrum_read_only_memory_check (test_v3_gui.GuiTests.test_spreadtrum_read_only_memory_check) ... ok
+test_usb_error_even_after_code_zero (test_v3_gui.GuiTests.test_usb_error_even_after_code_zero) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.710s
+
+OK

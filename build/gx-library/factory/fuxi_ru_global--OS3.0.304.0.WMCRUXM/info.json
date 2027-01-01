@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "fuxi_ru_global",
+  "date": "2026-11-13",
+  "link": "https://cdnorg.d.miui.com/OS3.0.304.0.WMCRUXM/fuxi_ru_global-ota_full-OS3.0.304.0.WMCRUXM-user-16.0-396333fb15.zip",
+  "md5": "396333fb151684b1aa02acf27903e182",
+  "method": "Recovery",
+  "name": "Xiaomi 13 Russia",
+  "size": "6.4 GB",
+  "version": "OS3.0.304.0.WMCRUXM",
+  "actual_size": 6431451451,
+  "received": 392745,
+  "partitions": 36,
+  "files": []
+}

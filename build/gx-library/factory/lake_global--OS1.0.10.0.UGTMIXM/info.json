@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "lake_global",
+  "date": "2024-11-29",
+  "link": "https://cdnorg.d.miui.com/OS1.0.10.0.UGTMIXM/miui_LAKEGlobal_OS1.0.10.0.UGTMIXM_aa1c80c252_14.0.zip",
+  "md5": "aa1c80c2520612e9537c81a57b69f6ec",
+  "method": "Recovery",
+  "name": "Redmi 14C / POCO C75 / Redmi A3 Pro Global",
+  "size": "4.2 GB",
+  "version": "OS1.0.10.0.UGTMIXM",
+  "actual_size": 4220731912,
+  "received": 471989,
+  "partitions": 20,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 339968,
+      "sha256": "e5d1c08fdc01321962e9bb8d42380f56044b0228973a45d91b23681c00a437c0",
+      "kind": "other"
+    }
+  ]
+}

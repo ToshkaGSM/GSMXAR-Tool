@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "light_id_global",
+  "date": "2023-09-26",
+  "link": "https://cdnorg.d.miui.com/V14.0.4.0.TLSIDXM/miui_LIGHTIDGlobal_V14.0.4.0.TLSIDXM_1259a7393a_13.0.zip",
+  "md5": "1259a7393a5b10b444f0772b32929104",
+  "method": "Recovery",
+  "name": "Redmi 10 5G / POCO M4 5G Indonesia",
+  "size": "3.5 GB",
+  "version": "V14.0.4.0.TLSIDXM",
+  "actual_size": 3557329956,
+  "received": 561576,
+  "partitions": 22,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 405504,
+      "sha256": "c55d0c6eda4e763bcf662c2281155bc6410c1a6d90000307dc7349ce2ed4b186",
+      "kind": "gfh"
+    }
+  ]
+}

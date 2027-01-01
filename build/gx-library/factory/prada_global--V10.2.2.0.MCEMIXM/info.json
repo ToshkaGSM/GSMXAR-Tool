@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "prada_global",
+  "date": "2019-05-21",
+  "link": "https://cdnorg.d.miui.com/V10.2.2.0.MCEMIXM/miui_HM4Global_V10.2.2.0.MCEMIXM_0a6d0684b5_6.0.zip",
+  "md5": "0a6d0684b592fe94fd9b74ab4224d897",
+  "method": "Recovery",
+  "name": "Redmi 4 Global",
+  "size": "1.6 GB",
+  "version": "V10.2.2.0.MCEMIXM",
+  "actual_size": 1468407177,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

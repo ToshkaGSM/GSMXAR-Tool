@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "citrus_eea_global",
+  "date": "2023-05-19",
+  "link": "https://cdnorg.d.miui.com/V14.0.2.0.SJFEUXM/miui_CITRUSEEAGlobal_V14.0.2.0.SJFEUXM_30b1d56aba_12.0.zip",
+  "md5": "30b1d56abac7d224b55fd9c893587af5",
+  "method": "Recovery",
+  "name": "POCO M3 EEA",
+  "size": "3.2 GB",
+  "version": "V14.0.2.0.SJFEUXM",
+  "actual_size": 3253300478,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "gale_in_global",
+  "date": "2026-11-04",
+  "link": "https://cdnorg.d.miui.com/OS2.0.209.0.VGPINXM/gale_in_global-ota_full-OS2.0.209.0.VGPINXM-user-15.0-96c74a4a5b.zip",
+  "md5": "96c74a4a5bb5023469a16f873027d5d0",
+  "method": "Recovery",
+  "name": "Redmi 13C / POCO C65 India",
+  "size": "4.3 GB",
+  "version": "OS2.0.209.0.VGPINXM",
+  "actual_size": 4308692960,
+  "received": 479699,
+  "partitions": 21,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 335872,
+      "sha256": "a68afb928c392ef0d4b0e0551d759b11029e2e541d1a38f2ced1544622a3589c",
+      "kind": "other"
+    }
+  ]
+}

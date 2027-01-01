@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "gauguin_tr_global",
+  "date": "2023-05-08",
+  "link": "https://cdnorg.d.miui.com/V14.0.2.0.SJSTRXM/miui_GAUGUINTRGlobal_V14.0.2.0.SJSTRXM_ebd62578c1_12.0.zip",
+  "md5": "ebd62578c1fdc72e3fbc6a2d4548d9eb",
+  "method": "Recovery",
+  "name": "Mi 10T Lite Turkey",
+  "size": "3.3 GB",
+  "version": "V14.0.2.0.SJSTRXM",
+  "actual_size": 3282380971,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

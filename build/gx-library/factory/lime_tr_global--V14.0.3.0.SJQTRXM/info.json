@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "lime_tr_global",
+  "date": "2023-05-19",
+  "link": "https://cdnorg.d.miui.com/V14.0.3.0.SJQTRXM/miui_LIMETRGlobal_V14.0.3.0.SJQTRXM_5d7c1c3f2e_12.0.zip",
+  "md5": "5d7c1c3f2e817e10c9c6119a1443f0ac",
+  "method": "Recovery",
+  "name": "Redmi 9T Turkey",
+  "size": "3.3 GB",
+  "version": "V14.0.3.0.SJQTRXM",
+  "actual_size": 3286647004,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

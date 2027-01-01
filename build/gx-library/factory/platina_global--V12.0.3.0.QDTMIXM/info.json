@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "platina_global",
+  "date": "2020-09-21",
+  "link": "https://cdnorg.d.miui.com/V12.0.3.0.QDTMIXM/miui_MI8LiteGlobal_V12.0.3.0.QDTMIXM_ac83b9d20c_10.0.zip",
+  "md5": "ac83b9d20c73ab713458de7592af6f52",
+  "method": "Recovery",
+  "name": "Mi 8 Lite Global",
+  "size": "2.0 GB",
+  "version": "V12.0.3.0.QDTMIXM",
+  "actual_size": 2084168453,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

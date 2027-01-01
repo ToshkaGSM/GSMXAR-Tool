@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "light_tw_global",
+  "date": "2023-06-19",
+  "link": "https://cdnorg.d.miui.com/V13.0.5.0.SLSTWXM/miui_LIGHTTWGlobal_V13.0.5.0.SLSTWXM_cee5ddb29a_12.0.zip",
+  "md5": "cee5ddb29a777cbcdf968ef21610dfe6",
+  "method": "Recovery",
+  "name": "Redmi 10 5G / POCO M4 5G Taiwan",
+  "size": "3.1 GB",
+  "version": "V13.0.5.0.SLSTWXM",
+  "actual_size": 3106137653,
+  "received": 529552,
+  "partitions": 20,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 401408,
+      "sha256": "cbd4bc09b41b297070998564e0cc2dd8da9fece5feb00238091350e23d0c66e2",
+      "kind": "gfh"
+    }
+  ]
+}

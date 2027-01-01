@@ -1,0 +1,40 @@
+{
+  "branch": "Stable",
+  "codename": "begonia_eea_global",
+  "date": "2021-11-05",
+  "link": "https://cdnorg.d.miui.com/V12.5.4.0.RGGEUXM/miui_BEGONIAEEAGlobal_V12.5.4.0.RGGEUXM_e3824d960a_11.0.zip",
+  "md5": "e3824d960a55a1a5e58f1e92cbecad96",
+  "method": "Recovery",
+  "name": "Redmi Note 8 Pro EEA",
+  "size": "2.4 GB",
+  "version": "V12.5.4.0.RGGEUXM",
+  "actual_size": 2403778646,
+  "received": 735149,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 327016,
+      "sha256": "762aefc43aa2dfc9cd5b16f2da62b9d2ab4798b999cc1445d26c098f5224f3d3",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw.img",
+      "origin": "zip-crc",
+      "length": 322920,
+      "sha256": "e70f67f8e2177e77ff632ffc4525ff0a52264240811dc98bde996180fe948f08",
+      "kind": "gfh"
+    },
+    {
+      "name": "preloader_ufs.img",
+      "member": "preloader_ufs.img",
+      "origin": "zip-crc",
+      "length": 327016,
+      "sha256": "762aefc43aa2dfc9cd5b16f2da62b9d2ab4798b999cc1445d26c098f5224f3d3",
+      "kind": "other"
+    }
+  ]
+}

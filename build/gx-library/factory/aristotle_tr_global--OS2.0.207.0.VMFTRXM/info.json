@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "aristotle_tr_global",
+  "date": "2025-12-04",
+  "link": "https://cdnorg.d.miui.com/OS2.0.207.0.VMFTRXM/aristotle_tr_global-ota_full-OS2.0.207.0.VMFTRXM-user-15.0-16cbb8f8ab.zip",
+  "md5": "16cbb8f8ab98f4e895563c5290ae3df9",
+  "method": "Recovery",
+  "name": "Xiaomi 13T Turkey",
+  "size": "6.0 GB",
+  "version": "OS2.0.207.0.VMFTRXM",
+  "actual_size": 6005259879,
+  "received": 601784,
+  "partitions": 33,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 487424,
+      "sha256": "da4d491e66ea0d1f3fa377bdb90a54f7db6da661260767b024651b14b95a08da",
+      "kind": "gfh"
+    }
+  ]
+}

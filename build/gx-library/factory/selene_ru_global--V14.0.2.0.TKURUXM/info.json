@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "selene_ru_global",
+  "date": "2023-10-13",
+  "link": "https://cdnorg.d.miui.com/V14.0.2.0.TKURUXM/miui_SELENERUGlobal_V14.0.2.0.TKURUXM_e9652693d2_13.0.zip",
+  "md5": "e9652693d209bf026db3c6687d541eef",
+  "method": "Recovery",
+  "name": "Redmi 10 / Redmi 10 2022 Russia",
+  "size": "3.4 GB",
+  "version": "V14.0.2.0.TKURUXM",
+  "actual_size": 3414761143,
+  "received": 507499,
+  "partitions": 18,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 307200,
+      "sha256": "38a4de6d5b315891b17dd43cc4ab5cf862a65d007609c783952d495b47987276",
+      "kind": "other"
+    }
+  ]
+}

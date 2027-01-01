@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "hydrogen",
+  "date": "2019-06-18",
+  "link": "https://cdnorg.d.miui.com/V10.3.2.0.NBCCNXM/miui_MIMAX_V10.3.2.0.NBCCNXM_a513f4849b_7.0.zip",
+  "md5": "a513f4849b8ace0a0c1f2ad13796894c",
+  "method": "Recovery",
+  "name": "Mi Max China",
+  "size": "1.5 GB",
+  "version": "V10.3.2.0.NBCCNXM",
+  "actual_size": 1498346883,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

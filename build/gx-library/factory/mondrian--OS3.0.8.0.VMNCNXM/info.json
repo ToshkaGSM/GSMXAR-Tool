@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "mondrian",
+  "date": "2026-06-09",
+  "link": "https://cdnorg.d.miui.com/OS3.0.8.0.VMNCNXM/mondrian-ota_full-OS3.0.8.0.VMNCNXM-user-15.0-3fb07519a6.zip",
+  "md5": "3fb07519a602c98b98615fc55f28b5e9",
+  "method": "Recovery",
+  "name": "Redmi K60 China",
+  "size": "6.3 GB",
+  "version": "OS3.0.8.0.VMNCNXM",
+  "actual_size": 6373064548,
+  "received": 388784,
+  "partitions": 34,
+  "files": []
+}

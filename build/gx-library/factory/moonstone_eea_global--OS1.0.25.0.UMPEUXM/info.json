@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "moonstone_eea_global",
+  "date": "2026-01-04",
+  "link": "https://cdnorg.d.miui.com/OS1.0.25.0.UMPEUXM/miui_MOONSTONEEEAGlobal_OS1.0.25.0.UMPEUXM_19772f89c5_14.0.zip",
+  "md5": "19772f89c59c2c93637e2e5fbd641dfa",
+  "method": "Recovery",
+  "name": "POCO X5 5G EEA",
+  "size": "3.9 GB",
+  "version": "OS1.0.25.0.UMPEUXM",
+  "actual_size": 3855417880,
+  "received": 376557,
+  "partitions": 27,
+  "files": []
+}

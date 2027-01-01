@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "fire_eea_global",
+  "date": "2023-10-23",
+  "link": "https://cdnorg.d.miui.com/V14.0.11.0.TMXEUXM/miui_FIREEEAGlobal_V14.0.11.0.TMXEUXM_e92d347fbb_13.0.zip",
+  "md5": "e92d347fbb6ab6a5ff02225c5787991b",
+  "method": "Recovery",
+  "name": "Redmi 12 EEA",
+  "size": "4.1 GB",
+  "version": "V14.0.11.0.TMXEUXM",
+  "actual_size": 4085653930,
+  "received": 453550,
+  "partitions": 19,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 315392,
+      "sha256": "32daef6367a7a2e0479a187f7b078052c4c72e274db88f7aaabc4194f7f46b11",
+      "kind": "other"
+    }
+  ]
+}

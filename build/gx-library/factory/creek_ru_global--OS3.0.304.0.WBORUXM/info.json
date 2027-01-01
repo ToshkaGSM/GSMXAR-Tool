@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "creek_ru_global",
+  "date": "2026-12-01",
+  "link": "https://cdnorg.d.miui.com/OS3.0.304.0.WBORUXM/creek_ru_global-ota_full-OS3.0.304.0.WBORUXM-user-16.0-0aa7c99967.zip",
+  "md5": "0aa7c999679d336d23ce0116924258f0",
+  "method": "Recovery",
+  "name": "Redmi 15 / POCO M7 Russia",
+  "size": "5.0 GB",
+  "version": "OS3.0.304.0.WBORUXM",
+  "actual_size": 5003339128,
+  "received": 333802,
+  "partitions": 30,
+  "files": []
+}

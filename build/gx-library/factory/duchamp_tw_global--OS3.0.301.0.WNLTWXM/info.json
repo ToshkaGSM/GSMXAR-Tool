@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "duchamp_tw_global",
+  "date": "2026-08-27",
+  "link": "https://cdnorg.d.miui.com/OS3.0.301.0.WNLTWXM/duchamp_tw_global-ota_full-OS3.0.301.0.WNLTWXM-user-16.0-f2ccb23ed2.zip",
+  "md5": "f2ccb23ed21135615540a95409a9c937",
+  "method": "Recovery",
+  "name": "POCO X6 Pro 5G Taiwan",
+  "size": "6.3 GB",
+  "version": "OS3.0.301.0.WNLTWXM",
+  "actual_size": 6285457628,
+  "received": 662576,
+  "partitions": 38,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 749568,
+      "sha256": "cbf785f24da9131659cb29d21f9f4ebcc258e4a2420284f4accadb3e76ff9971",
+      "kind": "no-emi"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "spring",
+  "date": "2026-12-21",
+  "link": "https://cdnorg.d.miui.com/OS4.0.3.0.XOUCNXM/spring-ota_full-OS4.0.3.0.XOUCNXM-user-17.0-a691da5b1d.zip",
+  "md5": "a691da5b1d9c39308f95bf180d4a504b",
+  "method": "Recovery",
+  "name": "Redmi 15R 5G China",
+  "size": "6.1 GB",
+  "version": "OS4.0.3.0.XOUCNXM",
+  "actual_size": 6141899740,
+  "received": 371513,
+  "partitions": 33,
+  "files": []
+}

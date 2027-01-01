@@ -1,0 +1,32 @@
+{
+  "branch": "Stable",
+  "codename": "angelica_tr_global",
+  "date": "2021-11-23",
+  "link": "https://cdnorg.d.miui.com/V12.0.9.0.QCRTRXM/miui_ANGELICATRGlobal_V12.0.9.0.QCRTRXM_3f9eabf89d_10.0.zip",
+  "md5": "3f9eabf89d9eaff43777c55a6f8b468b",
+  "method": "Recovery",
+  "name": "Redmi 9C Turkey",
+  "size": "1.8 GB",
+  "version": "V12.0.9.0.QCRTRXM",
+  "actual_size": 1856605485,
+  "received": 444506,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader.img",
+      "origin": "zip-crc",
+      "length": 245624,
+      "sha256": "d15152236ece3a5e34a9b3e75c487852fc451e50e311df174a8303e13e922b2f",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 245624,
+      "sha256": "8190cdb940bd848b06706d339d71c5efa94e20f16e764cd869e26432fd10a9c9",
+      "kind": "other"
+    }
+  ]
+}

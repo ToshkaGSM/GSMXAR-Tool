@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "klimt_jp_global",
+  "date": "2026-10-22",
+  "link": "https://cdnorg.d.miui.com/OS3.0.303.0.WOSJPXM/klimt_jp_global-ota_full-OS3.0.303.0.WOSJPXM-user-16.0-b4393b58e8.zip",
+  "md5": "b4393b58e80e6ebf928f749c6993f7ab",
+  "method": "Recovery",
+  "name": "Xiaomi 15T Pro Japan",
+  "size": "7.3 GB",
+  "version": "OS3.0.303.0.WOSJPXM",
+  "actual_size": 7266488920,
+  "received": 778541,
+  "partitions": 38,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 1056768,
+      "sha256": "f47b5e875a7d97264e6e318e730f778d701d4d47a16df35428d557c93d75d1c7",
+      "kind": "no-emi"
+    }
+  ]
+}

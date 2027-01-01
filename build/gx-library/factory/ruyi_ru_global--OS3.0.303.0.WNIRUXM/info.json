@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "ruyi_ru_global",
+  "date": "2026-09-21",
+  "link": "https://cdnorg.d.miui.com/OS3.0.303.0.WNIRUXM/ruyi_ru_global-ota_full-OS3.0.303.0.WNIRUXM-user-16.0-fc481d2689.zip",
+  "md5": "fc481d2689682611d4c58830b058dfd1",
+  "method": "Recovery",
+  "name": "MIX Flip Russia",
+  "size": "7.1 GB",
+  "version": "OS3.0.303.0.WNIRUXM",
+  "actual_size": 7074541255,
+  "received": 408456,
+  "partitions": 40,
+  "files": []
+}

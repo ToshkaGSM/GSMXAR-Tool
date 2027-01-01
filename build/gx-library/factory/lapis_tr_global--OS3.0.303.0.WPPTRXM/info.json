@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "lapis_tr_global",
+  "date": "2026-10-08",
+  "link": "https://cdnorg.d.miui.com/OS3.0.303.0.WPPTRXM/lapis_tr_global-ota_full-OS3.0.303.0.WPPTRXM-user-16.0-d18db98640.zip",
+  "md5": "d18db98640fb7cbe4b0ea32ced6ecb4b",
+  "method": "Recovery",
+  "name": "Redmi Note 15 Pro 5G Turkey",
+  "size": "6.5 GB",
+  "version": "OS3.0.303.0.WPPTRXM",
+  "actual_size": 6561384727,
+  "received": 724251,
+  "partitions": 36,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 868352,
+      "sha256": "29ff944c70a98822e0e0a37aa853549d05e38c0a7ab746ce3e27a75616f9bd5d",
+      "kind": "no-emi"
+    }
+  ]
+}

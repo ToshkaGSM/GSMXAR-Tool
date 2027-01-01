@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "dizi_eea_global",
+  "date": "2026-11-02",
+  "link": "https://cdnorg.d.miui.com/OS3.0.304.0.WNSEUXM/dizi_eea_global-ota_full-OS3.0.304.0.WNSEUXM-user-16.0-60704a9164.zip",
+  "md5": "60704a9164cd80da2f99e9aad3b62b8f",
+  "method": "Recovery",
+  "name": "Redmi Pad Pro / POCO Pad EEA",
+  "size": "5.2 GB",
+  "version": "OS3.0.304.0.WNSEUXM",
+  "actual_size": 5111322649,
+  "received": 341127,
+  "partitions": 35,
+  "files": []
+}

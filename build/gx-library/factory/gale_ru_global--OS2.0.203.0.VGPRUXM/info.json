@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "gale_ru_global",
+  "date": "2025-11-11",
+  "link": "https://cdnorg.d.miui.com/OS2.0.203.0.VGPRUXM/gale_ru_global-ota_full-OS2.0.203.0.VGPRUXM-user-15.0-af2b96b978.zip",
+  "md5": "af2b96b97872e4cc295560e6accaba83",
+  "method": "Recovery",
+  "name": "Redmi 13C / POCO C65 Russia",
+  "size": "4.5 GB",
+  "version": "OS2.0.203.0.VGPRUXM",
+  "actual_size": 4462119397,
+  "received": 484272,
+  "partitions": 21,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 335872,
+      "sha256": "daffbe5e94258e7861f247dd5d5ddf325635e05a5a1be86fc2afff3491340d6c",
+      "kind": "other"
+    }
+  ]
+}

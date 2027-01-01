@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "pissarro_tw_global",
+  "date": "2026-06-26",
+  "link": "https://cdnorg.d.miui.com/OS1.0.13.0.TKTTWXM/miui_PISSARROTWGlobal_OS1.0.13.0.TKTTWXM_3c0736979e_13.0.zip",
+  "md5": "3c0736979e26a81c90a89b49a2578d3e",
+  "method": "Recovery",
+  "name": "Redmi Note 11 Pro+ 5G Taiwan",
+  "size": "3.7 GB",
+  "version": "OS1.0.13.0.TKTTWXM",
+  "actual_size": 3696494650,
+  "received": 611761,
+  "partitions": 25,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 466944,
+      "sha256": "d95cfcc0e019d7e423d5e2540864ebd2758858211291e8068bb675e3b28ec597",
+      "kind": "gfh"
+    }
+  ]
+}

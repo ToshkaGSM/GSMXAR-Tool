@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "degas_eea_global",
+  "date": "2026-12-01",
+  "link": "https://cdnorg.d.miui.com/OS4.0.2.0.XNEEUXM/degas_eea_global-ota_full-OS4.0.2.0.XNEEUXM-user-17.0-bdf04f57d5.zip",
+  "md5": "bdf04f57d56e9627d0def550fe47a2d8",
+  "method": "Recovery",
+  "name": "Xiaomi 14T EEA",
+  "size": "6.9 GB",
+  "version": "OS4.0.2.0.XNEEUXM",
+  "actual_size": 6934457733,
+  "received": 687055,
+  "partitions": 40,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 753664,
+      "sha256": "05f28aa5b6f67132d6bcbb6d0a2efc41478d29a96aa744e6c7bcb29f3ceb4117",
+      "kind": "no-emi"
+    }
+  ]
+}

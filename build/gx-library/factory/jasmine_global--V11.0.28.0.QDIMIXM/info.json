@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "jasmine_global",
+  "date": "2021-07-15",
+  "link": "https://cdnorg.d.miui.com/V11.0.28.0.QDIMIXM/miui_JASMINEGlobal_V11.0.28.0.QDIMIXM_70b96d01bf_10.0.zip",
+  "md5": "70b96d01bf7303bde9eca89491b74269",
+  "method": "Recovery",
+  "name": "Mi A2 Global",
+  "size": "1.4 GB",
+  "version": "V11.0.28.0.QDIMIXM",
+  "actual_size": 1345013605,
+  "received": 288710,
+  "partitions": 18,
+  "files": []
+}

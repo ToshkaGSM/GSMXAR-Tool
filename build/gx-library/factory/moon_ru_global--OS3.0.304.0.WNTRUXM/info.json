@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "moon_ru_global",
+  "date": "2026-11-27",
+  "link": "https://cdnorg.d.miui.com/OS3.0.304.0.WNTRUXM/moon_ru_global-ota_full-OS3.0.304.0.WNTRUXM-user-16.0-c3b4980597.zip",
+  "md5": "c3b49805973091b1e3b3aaa3f01a7f2e",
+  "method": "Recovery",
+  "name": "Redmi 13 / POCO M6 Russia",
+  "size": "4.8 GB",
+  "version": "OS3.0.304.0.WNTRUXM",
+  "actual_size": 4846897075,
+  "received": 498799,
+  "partitions": 23,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 335872,
+      "sha256": "0d7f0b7860bb445073bbb7caf5359a2354bf7424f24e78b1ea654e19aa3da73c",
+      "kind": "gfh"
+    }
+  ]
+}

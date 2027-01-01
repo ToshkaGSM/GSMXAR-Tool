@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "raphael_eea_global",
+  "date": "2021-07-06",
+  "link": "https://cdnorg.d.miui.com/V12.5.1.0.RFKEUXM/miui_RAPHAELEEAGlobal_V12.5.1.0.RFKEUXM_dd92b7128a_11.0.zip",
+  "md5": "dd92b7128adcd5f733abf6cb654e4713",
+  "method": "Recovery",
+  "name": "Mi 9T Pro EEA",
+  "size": "2.7 GB",
+  "version": "V12.5.1.0.RFKEUXM",
+  "actual_size": 2631923806,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

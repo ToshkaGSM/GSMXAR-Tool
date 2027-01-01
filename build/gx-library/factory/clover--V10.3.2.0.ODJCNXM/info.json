@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "clover",
+  "date": "2019-05-24",
+  "link": "https://cdnorg.d.miui.com/V10.3.2.0.ODJCNXM/miui_MIPAD4_V10.3.2.0.ODJCNXM_371ac63e9e_8.1.zip",
+  "md5": "371ac63e9eaa6267eed83a5a556eea08",
+  "method": "Recovery",
+  "name": "Mi Pad 4 (Plus) China",
+  "size": "1.4 GB",
+  "version": "V10.3.2.0.ODJCNXM",
+  "actual_size": 1337181280,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

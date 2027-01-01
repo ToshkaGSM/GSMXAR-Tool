@@ -1,0 +1,32 @@
+{
+  "branch": "Stable",
+  "codename": "angelican_eea_global",
+  "date": "2022-08-25",
+  "link": "https://cdnorg.d.miui.com/V12.0.14.0.QCSEUXM/miui_ANGELICANEEAGlobal_V12.0.14.0.QCSEUXM_b8dd81fed5_10.0.zip",
+  "md5": "b8dd81fed538212d5bd372ea867f0820",
+  "method": "Recovery",
+  "name": "Redmi 9C NFC EEA",
+  "size": "1.8 GB",
+  "version": "V12.0.14.0.QCSEUXM",
+  "actual_size": 1864198980,
+  "received": 444616,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader.img",
+      "origin": "zip-crc",
+      "length": 245288,
+      "sha256": "8fc10a9dde00e0a41d50cddc89c7f1e390c76ceeac7d87e12bf428b3e246eeaf",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 245288,
+      "sha256": "150f16244644f3a50d3fef98b46141e1144600f8452bd808b6f938538169a78f",
+      "kind": "other"
+    }
+  ]
+}

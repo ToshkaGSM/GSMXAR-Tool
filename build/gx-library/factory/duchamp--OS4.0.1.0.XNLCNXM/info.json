@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "duchamp",
+  "date": "2026-12-07",
+  "link": "https://cdnorg.d.miui.com/OS4.0.1.0.XNLCNXM/duchamp-ota_full-OS4.0.1.0.XNLCNXM-user-17.0-615c5c10a4.zip",
+  "md5": "615c5c10a4a695373a3a551b57f0b1d2",
+  "method": "Recovery",
+  "name": "Redmi K70E China",
+  "size": "7.3 GB",
+  "version": "OS4.0.1.0.XNLCNXM",
+  "actual_size": 7295517289,
+  "received": 686505,
+  "partitions": 39,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 749568,
+      "sha256": "4e9a4256ef14ea05686eaf9d94396533984c67ea9ea87833f012b54c985c4f84",
+      "kind": "no-emi"
+    }
+  ]
+}

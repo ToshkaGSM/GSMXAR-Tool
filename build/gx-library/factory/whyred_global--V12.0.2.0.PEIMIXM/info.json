@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "whyred_global",
+  "date": "2021-01-04",
+  "link": "https://cdnorg.d.miui.com/V12.0.2.0.PEIMIXM/miui_HMNote5Global_V12.0.2.0.PEIMIXM_e714180088_9.0.zip",
+  "md5": "e714180088c0a750259e63f6bd9a1517",
+  "method": "Recovery",
+  "name": "Redmi Note 5 / Note 5 Pro Global",
+  "size": "2.0 GB",
+  "version": "V12.0.2.0.PEIMIXM",
+  "actual_size": 2054967854,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

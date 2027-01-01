@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "andromeda_global",
+  "date": "2021-03-29",
+  "link": "https://cdnorg.d.miui.com/V12.0.4.0.PEMMIXM/miui_ANDROMEDAGlobal_V12.0.4.0.PEMMIXM_9ac8cec738_9.0.zip",
+  "md5": "9ac8cec7384c07152ae3c7544ad8d8be",
+  "method": "Recovery",
+  "name": "Mi MIX 3 5G Global",
+  "size": "2.4 GB",
+  "version": "V12.0.4.0.PEMMIXM",
+  "actual_size": 2404824004,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

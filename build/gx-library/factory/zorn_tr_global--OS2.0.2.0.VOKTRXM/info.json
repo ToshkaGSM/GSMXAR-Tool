@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "zorn_tr_global",
+  "date": "2025-03-27",
+  "link": "https://cdnorg.d.miui.com/OS2.0.2.0.VOKTRXM/zorn_tr_global-ota_full-OS2.0.2.0.VOKTRXM-user-15.0-424313df03.zip",
+  "md5": "424313df0390dc4e4f3f4d98f11ec976",
+  "method": "Recovery",
+  "name": "POCO F7 Pro Turkey",
+  "size": "6.0 GB",
+  "version": "OS2.0.2.0.VOKTRXM",
+  "actual_size": 6018609298,
+  "received": 373565,
+  "partitions": 40,
+  "files": []
+}

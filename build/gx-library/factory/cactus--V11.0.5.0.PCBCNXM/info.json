@@ -1,0 +1,40 @@
+{
+  "branch": "Stable",
+  "codename": "cactus",
+  "date": "2020-03-19",
+  "link": "https://cdnorg.d.miui.com/V11.0.5.0.PCBCNXM/miui_HM6A_V11.0.5.0.PCBCNXM_fb305209d9_9.0.zip",
+  "md5": "fb305209d9f428b56f2257d4874f51f8",
+  "method": "Recovery",
+  "name": "Redmi 6A China",
+  "size": "1.9 GB",
+  "version": "V11.0.5.0.PCBCNXM",
+  "actual_size": 1912138351,
+  "received": 588108,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader.img",
+      "origin": "zip-crc",
+      "length": 236544,
+      "sha256": "344ecbb3fddc5be84ade1e6cbb330cc7761c71a6ce0e8f1846f3b99e05f713df",
+      "kind": "full"
+    },
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 236400,
+      "sha256": "d8c94a9fcc5a6552a23f12f54386caa49087c271be479846f4b05a26eab093f4",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_ufs.img",
+      "member": "preloader_ufs.img",
+      "origin": "zip-crc",
+      "length": 238448,
+      "sha256": "1b7122ac1963a06064108254d0189913ca3aa63834f0f7bfab60f8fc5d063043",
+      "kind": "other"
+    }
+  ]
+}

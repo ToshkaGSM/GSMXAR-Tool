@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "chenfeng_in_global",
+  "date": "2026-11-11",
+  "link": "https://cdnorg.d.miui.com/OS3.0.304.0.WNJINXM/chenfeng_in_global-ota_full-OS3.0.304.0.WNJINXM-user-16.0-31154e8c9e.zip",
+  "md5": "31154e8c9e19a310b855cfe05d613815",
+  "method": "Recovery",
+  "name": "Xiaomi Civi 4 Pro India",
+  "size": "6.4 GB",
+  "version": "OS3.0.304.0.WNJINXM",
+  "actual_size": 6436477040,
+  "received": 389081,
+  "partitions": 38,
+  "files": []
+}

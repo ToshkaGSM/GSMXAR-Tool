@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "rothko_jp_global",
+  "date": "2024-12-06",
+  "link": "https://cdnorg.d.miui.com/OS1.0.6.0.UNNJPXM/miui_ROTHKOJPGlobal_OS1.0.6.0.UNNJPXM_e69b5781ff_14.0.zip",
+  "md5": "e69b5781ff787220c3d0976706ee993c",
+  "method": "Recovery",
+  "name": "Xiaomi 14T Pro Japan",
+  "size": "5.8 GB",
+  "version": "OS1.0.6.0.UNNJPXM",
+  "actual_size": 5799946779,
+  "received": 689555,
+  "partitions": 38,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 905216,
+      "sha256": "4bc7bea69b6d80438baeee0232dca47f18d83f573678fd3226f791b67ca1b912",
+      "kind": "no-emi"
+    }
+  ]
+}

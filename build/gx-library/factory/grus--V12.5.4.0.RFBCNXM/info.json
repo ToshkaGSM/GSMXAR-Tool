@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "grus",
+  "date": "2021-11-22",
+  "link": "https://cdnorg.d.miui.com/V12.5.4.0.RFBCNXM/miui_GRUS_V12.5.4.0.RFBCNXM_4c2e342d60_11.0.zip",
+  "md5": "4c2e342d60e35b489e87bc9f9bd310bb",
+  "method": "Recovery",
+  "name": "Mi 9 SE China",
+  "size": "2.7 GB",
+  "version": "V12.5.4.0.RFBCNXM",
+  "actual_size": 2717011978,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "plato_ru_global",
+  "date": "2023-08-23",
+  "link": "https://cdnorg.d.miui.com/V14.0.4.0.TLQRUXM/miui_PLATORUGlobal_V14.0.4.0.TLQRUXM_15d78b7392_13.0.zip",
+  "md5": "15d78b7392193acab0044d77b1dd05df",
+  "method": "Recovery",
+  "name": "Xiaomi 12T Russia",
+  "size": "5.0 GB",
+  "version": "V14.0.4.0.TLQRUXM",
+  "actual_size": 5002547411,
+  "received": 563226,
+  "partitions": 33,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 483328,
+      "sha256": "5af3b16e6346e8200b52e6663957535c89530e190dcecd6263f80259a3c6d8f7",
+      "kind": "gfh"
+    }
+  ]
+}

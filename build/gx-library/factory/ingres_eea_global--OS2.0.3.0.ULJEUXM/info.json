@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "ingres_eea_global",
+  "date": "2026-01-20",
+  "link": "https://cdnorg.d.miui.com/OS2.0.3.0.ULJEUXM/ingres_eea_global-ota_full-OS2.0.3.0.ULJEUXM-user-14.0-9eedac1adf.zip",
+  "md5": "9eedac1adfca07fe02d787ae9621fc4b",
+  "method": "Recovery",
+  "name": "POCO F4 GT EEA",
+  "size": "5.4 GB",
+  "version": "OS2.0.3.0.ULJEUXM",
+  "actual_size": 5355932862,
+  "received": 355467,
+  "partitions": 33,
+  "files": []
+}

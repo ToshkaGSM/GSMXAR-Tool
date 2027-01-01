@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "ruan_eea_global",
+  "date": "2026-12-03",
+  "link": "https://cdnorg.d.miui.com/OS3.0.304.0.WFSEUXM/ruan_eea_global-ota_full-OS3.0.304.0.WFSEUXM-user-16.0-3ac20ddfea.zip",
+  "md5": "3ac20ddfea4674a885c7b35205d79fc4",
+  "method": "Recovery",
+  "name": "Redmi Pad Pro 5G / POCO Pad 5G EEA",
+  "size": "5.3 GB",
+  "version": "OS3.0.304.0.WFSEUXM",
+  "actual_size": 5253770942,
+  "received": 349486,
+  "partitions": 35,
+  "files": []
+}

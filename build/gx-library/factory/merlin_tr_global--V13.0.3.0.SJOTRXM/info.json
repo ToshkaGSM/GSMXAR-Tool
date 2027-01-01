@@ -1,0 +1,40 @@
+{
+  "branch": "Stable",
+  "codename": "merlin_tr_global",
+  "date": "2023-01-28",
+  "link": "https://cdnorg.d.miui.com/V13.0.3.0.SJOTRXM/miui_MERLINTRGlobal_V13.0.3.0.SJOTRXM_7bff68e47d_12.0.zip",
+  "md5": "7bff68e47def799f78d50ca19a9e4eaa",
+  "method": "Recovery",
+  "name": "Redmi Note 9 Turkey",
+  "size": "2.8 GB",
+  "version": "V13.0.3.0.SJOTRXM",
+  "actual_size": 2760508472,
+  "received": 682171,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 289124,
+      "sha256": "ca6e5d43b53202b7f692ecbcc5633b7841cbe586e8f75cf990df10443cc82913",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw.img",
+      "origin": "zip-crc",
+      "length": 287076,
+      "sha256": "e960132c1a721a525fcfdbc42f251f0b044f7b89e2788c1ecf97b3bf08e78b59",
+      "kind": "gfh"
+    },
+    {
+      "name": "preloader_ufs.img",
+      "member": "preloader_ufs.img",
+      "origin": "zip-crc",
+      "length": 289124,
+      "sha256": "ca6e5d43b53202b7f692ecbcc5633b7841cbe586e8f75cf990df10443cc82913",
+      "kind": "other"
+    }
+  ]
+}

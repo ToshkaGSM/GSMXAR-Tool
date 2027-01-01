@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "rosemary_global",
+  "date": "2021-11-17",
+  "link": "https://cdnorg.d.miui.com/V12.5.14.0.RKLMIXM/miui_ROSEMARYGlobal_V12.5.14.0.RKLMIXM_5834d5ad4f_11.0.zip",
+  "md5": "5834d5ad4fb2ee2d8a56fd62b7bc013e",
+  "method": "Recovery",
+  "name": "Redmi Note 10S Global",
+  "size": "2.7 GB",
+  "version": "V12.5.14.0.RKLMIXM",
+  "actual_size": 2680652962,
+  "received": 476195,
+  "partitions": 20,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 327680,
+      "sha256": "0793534f57e2627bae191f1b1eb08a36c4dc7139deddca7e8a538ba17b5b9618",
+      "kind": "gfh"
+    }
+  ]
+}

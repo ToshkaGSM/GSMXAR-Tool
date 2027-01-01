@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "scorpio",
+  "date": "2019-12-04",
+  "link": "https://cdnorg.d.miui.com/V11.0.2.0.OADCNXM/miui_MINote2_V11.0.2.0.OADCNXM_7224e431a4_8.0.zip",
+  "md5": "7224e431a49d5893f7e62c9a2c408573",
+  "method": "Recovery",
+  "name": "Mi Note 2 China",
+  "size": "2.0 GB",
+  "version": "V11.0.2.0.OADCNXM",
+  "actual_size": 1884453227,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

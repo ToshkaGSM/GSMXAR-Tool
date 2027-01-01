@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "polaris_ru_global",
+  "date": "2020-12-22",
+  "link": "https://cdnorg.d.miui.com/V12.0.2.0.QDGRUXM/miui_MIMIX2SRUGlobal_V12.0.2.0.QDGRUXM_72fc5eefa2_10.0.zip",
+  "md5": "72fc5eefa2a1a0630a8318b5dd1f8e52",
+  "method": "Recovery",
+  "name": "Mi MIX 2S Russia",
+  "size": "2.0 GB",
+  "version": "V12.0.2.0.QDGRUXM",
+  "actual_size": 2085004173,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

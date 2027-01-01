@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "marble_tw_global",
+  "date": "2026-05-28",
+  "link": "https://cdnorg.d.miui.com/OS3.0.2.0.VMRTWXM/marble_tw_global-ota_full-OS3.0.2.0.VMRTWXM-user-15.0-e6fb009504.zip",
+  "md5": "e6fb009504ab48e264d45e9368f796af",
+  "method": "Recovery",
+  "name": "POCO F5 Taiwan",
+  "size": "5.6 GB",
+  "version": "OS3.0.2.0.VMRTWXM",
+  "actual_size": 5573612755,
+  "received": 363532,
+  "partitions": 33,
+  "files": []
+}

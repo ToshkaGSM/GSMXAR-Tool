@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "earth",
+  "date": "2023-11-14",
+  "link": "https://cdnorg.d.miui.com/V14.0.4.0.TCVCNXM/miui_EARTH_V14.0.4.0.TCVCNXM_1238757265_13.0.zip",
+  "md5": "12387572650d20373d800cb96b48e305",
+  "method": "Recovery",
+  "name": "Redmi 12C China",
+  "size": "3.1 GB",
+  "version": "V14.0.4.0.TCVCNXM",
+  "actual_size": 3157643763,
+  "received": 415574,
+  "partitions": 19,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 315392,
+      "sha256": "86733b0169cf068687a17cd545589a61bcdbe1af65abf7d06cd72deb3ac01845",
+      "kind": "other"
+    }
+  ]
+}

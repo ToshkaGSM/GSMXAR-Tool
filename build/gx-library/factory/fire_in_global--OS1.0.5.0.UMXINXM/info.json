@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "fire_in_global",
+  "date": "2024-10-28",
+  "link": "https://cdnorg.d.miui.com/OS1.0.5.0.UMXINXM/miui_FIREINGlobal_OS1.0.5.0.UMXINXM_33ea4a629f_14.0.zip",
+  "md5": "33ea4a629f62a58e99809904b313c80c",
+  "method": "Recovery",
+  "name": "Redmi 12 India",
+  "size": "4.3 GB",
+  "version": "OS1.0.5.0.UMXINXM",
+  "actual_size": 4251624421,
+  "received": 459914,
+  "partitions": 19,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 315392,
+      "sha256": "234aa811df88b28bcfc6971ec66d9ef60a26109fce0b1328f7a0c9f429af86bf",
+      "kind": "other"
+    }
+  ]
+}

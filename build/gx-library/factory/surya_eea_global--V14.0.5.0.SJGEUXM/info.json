@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "surya_eea_global",
+  "date": "2023-08-17",
+  "link": "https://cdnorg.d.miui.com/V14.0.5.0.SJGEUXM/miui_SURYAEEAGlobal_V14.0.5.0.SJGEUXM_b6b33a8d86_12.0.zip",
+  "md5": "b6b33a8d865b95f899da53068b78820c",
+  "method": "Recovery",
+  "name": "POCO X3 NFC EEA",
+  "size": "2.9 GB",
+  "version": "V14.0.5.0.SJGEUXM",
+  "actual_size": 2937633383,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

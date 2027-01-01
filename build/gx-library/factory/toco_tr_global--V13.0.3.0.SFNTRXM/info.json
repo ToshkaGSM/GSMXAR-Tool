@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "toco_tr_global",
+  "date": "2022-11-08",
+  "link": "https://cdnorg.d.miui.com/V13.0.3.0.SFNTRXM/miui_TOCOTRGlobal_V13.0.3.0.SFNTRXM_44ce6eb8e2_12.0.zip",
+  "md5": "44ce6eb8e2accf48593e2a5dd2172aab",
+  "method": "Recovery",
+  "name": "Mi Note 10 Lite Turkey",
+  "size": "3.1 GB",
+  "version": "V13.0.3.0.SFNTRXM",
+  "actual_size": 3095548374,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

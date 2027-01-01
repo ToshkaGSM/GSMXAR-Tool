@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "toco_eea_global",
+  "date": "2023-01-21",
+  "link": "https://cdnorg.d.miui.com/V13.0.6.0.SFNEUXM/miui_TOCOEEAGlobal_V13.0.6.0.SFNEUXM_a54964644b_12.0.zip",
+  "md5": "a54964644b697e94d209a41759c59986",
+  "method": "Recovery",
+  "name": "Mi Note 10 Lite EEA",
+  "size": "3.1 GB",
+  "version": "V13.0.6.0.SFNEUXM",
+  "actual_size": 3122957654,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

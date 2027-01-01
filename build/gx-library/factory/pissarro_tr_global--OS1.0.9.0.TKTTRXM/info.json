@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "pissarro_tr_global",
+  "date": "2025-02-12",
+  "link": "https://cdnorg.d.miui.com/OS1.0.9.0.TKTTRXM/miui_PISSARROTRGlobal_OS1.0.9.0.TKTTRXM_fc3ed6f2d7_13.0.zip",
+  "md5": "fc3ed6f2d798c406eb6296ad8651926c",
+  "method": "Recovery",
+  "name": "Redmi Note 11 Pro+ 5G Turkey",
+  "size": "3.8 GB",
+  "version": "OS1.0.9.0.TKTTRXM",
+  "actual_size": 3795404058,
+  "received": 618829,
+  "partitions": 25,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 466944,
+      "sha256": "dc36ab37bcc5cf03b793ac82594ed049dd164373db5047d915aa4a150025133d",
+      "kind": "gfh"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "lisa",
+  "date": "2025-12-25",
+  "link": "https://cdnorg.d.miui.com/OS2.0.16.0.UKOCNXM/lisa-ota_full-OS2.0.16.0.UKOCNXM-user-14.0-6326c122fd.zip",
+  "md5": "6326c122fd42e207506f0658877acc79",
+  "method": "Recovery",
+  "name": "Mi 11 LE China",
+  "size": "5.8 GB",
+  "version": "OS2.0.16.0.UKOCNXM",
+  "actual_size": 5773158931,
+  "received": 354365,
+  "partitions": 28,
+  "files": []
+}

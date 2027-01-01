@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "venus",
+  "date": "2025-12-17",
+  "link": "https://cdnorg.d.miui.com/OS2.0.6.0.UKBCNXM/venus-ota_full-OS2.0.6.0.UKBCNXM-user-14.0-f0e38b04bc.zip",
+  "md5": "f0e38b04bc91ce17b1b4926abdaa3eab",
+  "method": "Recovery",
+  "name": "Mi 11 China",
+  "size": "5.8 GB",
+  "version": "OS2.0.6.0.UKBCNXM",
+  "actual_size": 5843729790,
+  "received": 356737,
+  "partitions": 28,
+  "files": []
+}

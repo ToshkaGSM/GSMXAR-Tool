@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "taiko",
+  "date": "2025-11-14",
+  "link": "https://cdnorg.d.miui.com/OS3.0.2.0.WOVCNXM/taiko-ota_full-OS3.0.2.0.WOVCNXM-user-16.0-c3e8d7319b.zip",
+  "md5": "c3e8d7319b7b2227b3c2c89791c8c9e6",
+  "method": "Recovery",
+  "name": "Redmi Pad 2 China",
+  "size": "5.7 GB",
+  "version": "OS3.0.2.0.WOVCNXM",
+  "actual_size": 5723706942,
+  "received": 541504,
+  "partitions": 27,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 372736,
+      "sha256": "d817f9c910f570efad44664738411935a92c62e80b3f593988323627b238e3ed",
+      "kind": "no-emi"
+    }
+  ]
+}

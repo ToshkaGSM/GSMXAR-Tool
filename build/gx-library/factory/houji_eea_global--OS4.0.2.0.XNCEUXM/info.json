@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "houji_eea_global",
+  "date": "2026-12-09",
+  "link": "https://cdnorg.d.miui.com/OS4.0.2.0.XNCEUXM/houji_eea_global-ota_full-OS4.0.2.0.XNCEUXM-user-17.0-fd8406630d.zip",
+  "md5": "fd8406630de54dfd780bcacf91d8b5e2",
+  "method": "Recovery",
+  "name": "Xiaomi 14 EEA",
+  "size": "7.1 GB",
+  "version": "OS4.0.2.0.XNCEUXM",
+  "actual_size": 7060509689,
+  "received": 403153,
+  "partitions": 41,
+  "files": []
+}

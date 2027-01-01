@@ -1,0 +1,11 @@
+test_expansion_failure_never_invokes_installer (test_gx_brom.Transport.test_expansion_failure_never_invokes_installer) ... ok
+test_explicit_download_exact_cache_and_offline (test_gx_brom.Transport.test_explicit_download_exact_cache_and_offline) ... ok
+test_inf_files_and_all_three_ports_must_match (test_gx_brom.Transport.test_inf_files_and_all_three_ports_must_match) ... ok
+test_redirect_http_errors_and_wrong_data_do_not_replace_good_cache (test_gx_brom.Transport.test_redirect_http_errors_and_wrong_data_do_not_replace_good_cache) ... ok
+test_tampered_cab_cannot_install_or_extract (test_gx_brom.Transport.test_tampered_cab_cannot_install_or_extract) ... ok
+test_unsupported_machine (test_gx_brom.Transport.test_unsupported_machine) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.082s
+
+OK

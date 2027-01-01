@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "biloba_global",
+  "date": "2021-11-15",
+  "link": "https://cdnorg.d.miui.com/V12.5.8.0.RCUMIXM/miui_BILOBAGlobal_V12.5.8.0.RCUMIXM_046ea65d00_11.0.zip",
+  "md5": "046ea65d00f0caabb275a86250024064",
+  "method": "Recovery",
+  "name": "Redmi Note 8 (2021) Global",
+  "size": "2.5 GB",
+  "version": "V12.5.8.0.RCUMIXM",
+  "actual_size": 2418915825,
+  "received": 432993,
+  "partitions": 16,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 294912,
+      "sha256": "9b5b1a669ffb153222187fe3fdb574550d5dc63422f73e4ec8b705dcfcb32827",
+      "kind": "other"
+    }
+  ]
+}

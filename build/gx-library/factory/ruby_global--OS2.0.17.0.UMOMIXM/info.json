@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "ruby_global",
+  "date": "2026-11-23",
+  "link": "https://cdnorg.d.miui.com/OS2.0.17.0.UMOMIXM/ruby_global-ota_full-OS2.0.17.0.UMOMIXM-user-14.0-64ddfbffa2.zip",
+  "md5": "64ddfbffa258682f5726e55777cc82a0",
+  "method": "Recovery",
+  "name": "Redmi Note 12 Pro / Pro+ 5G Global",
+  "size": "5.0 GB",
+  "version": "OS2.0.17.0.UMOMIXM",
+  "actual_size": 5071133215,
+  "received": 570980,
+  "partitions": 26,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 475136,
+      "sha256": "94f32cc2aec4017431aa450dd1c96b74bd351fda6e07dfa6a9e480a90d785664",
+      "kind": "gfh"
+    }
+  ]
+}

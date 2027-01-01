@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "steppe_tw_global",
+  "date": "2026-09-15",
+  "link": "https://cdnorg.d.miui.com/OS3.0.304.0.WAVTWXM/steppe_tw_global-ota_full-OS3.0.304.0.WAVTWXM-user-16.0-28a78e5e06.zip",
+  "md5": "28a78e5e060e72eeffaa0c21f19e7077",
+  "method": "Recovery",
+  "name": "Redmi 17 5G Taiwan",
+  "size": "4.6 GB",
+  "version": "OS3.0.304.0.WAVTWXM",
+  "actual_size": 4663143539,
+  "received": 325838,
+  "partitions": 35,
+  "files": []
+}

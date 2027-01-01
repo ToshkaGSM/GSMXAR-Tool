@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "corot_tw_global",
+  "date": "2026-11-12",
+  "link": "https://cdnorg.d.miui.com/OS3.0.306.0.WMLTWXM/corot_tw_global-ota_full-OS3.0.306.0.WMLTWXM-user-16.0-14cf4f05a3.zip",
+  "md5": "14cf4f05a340f79139cbfafe779d4315",
+  "method": "Recovery",
+  "name": "Xiaomi 13T Pro Taiwan",
+  "size": "6.4 GB",
+  "version": "OS3.0.306.0.WMLTWXM",
+  "actual_size": 6440904792,
+  "received": 640143,
+  "partitions": 36,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 659456,
+      "sha256": "2b5c287aed8d40f49d63a97a2fbe7695a8b03d28445ed00f994b18bbf04a2fc6",
+      "kind": "gfh"
+    }
+  ]
+}

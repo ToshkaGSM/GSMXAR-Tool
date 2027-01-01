@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "pipa_tw_global",
+  "date": "2026-05-10",
+  "link": "https://cdnorg.d.miui.com/OS2.0.13.0.UMZTWXM/pipa_tw_global-ota_full-OS2.0.13.0.UMZTWXM-user-14.0-cab7384c4f.zip",
+  "md5": "cab7384c4f2ec6405caf42ff571929b5",
+  "method": "Recovery",
+  "name": "Xiaomi Pad 6 Taiwan",
+  "size": "4.6 GB",
+  "version": "OS2.0.13.0.UMZTWXM",
+  "actual_size": 4617480081,
+  "received": 323804,
+  "partitions": 28,
+  "files": []
+}

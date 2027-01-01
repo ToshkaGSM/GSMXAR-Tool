@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "fleur_tr_global",
+  "date": "2022-09-05",
+  "link": "https://cdnorg.d.miui.com/V13.0.1.0.SKETRXM/miui_FLEURTRGlobal_V13.0.1.0.SKETRXM_b5e01e9667_12.0.zip",
+  "md5": "b5e01e96671f8a6d72fef54d0df022f1",
+  "method": "Recovery",
+  "name": "Redmi Note 11S 4G / POCO M4 Pro 4G Turkey",
+  "size": "3.1 GB",
+  "version": "V13.0.1.0.SKETRXM",
+  "actual_size": 3069642441,
+  "received": 484698,
+  "partitions": 18,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 307200,
+      "sha256": "dfe9fe8c010e0196d17db8e65cb810f6220e878ae62d05fb0eb2468561d2d1d8",
+      "kind": "gfh"
+    }
+  ]
+}

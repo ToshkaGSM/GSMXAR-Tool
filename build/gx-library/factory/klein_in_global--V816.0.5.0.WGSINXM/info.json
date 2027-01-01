@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "klein_in_global",
+  "date": "2026-07-29",
+  "link": "https://cdnorg.d.miui.com/V816.0.5.0.WGSINXM/miui_KLEININGlobal_V816.0.5.0.WGSINXM_f9266d1a51_16.0.zip",
+  "md5": "f9266d1a513c11ca7f0e4a190d3ea13c",
+  "method": "Recovery",
+  "name": "Redmi A3x India",
+  "size": "3.0 GB",
+  "version": "V816.0.5.0.WGSINXM",
+  "actual_size": 3007026536,
+  "received": 259964,
+  "partitions": 30,
+  "files": []
+}

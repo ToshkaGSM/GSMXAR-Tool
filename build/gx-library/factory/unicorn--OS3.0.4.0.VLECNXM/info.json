@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "unicorn",
+  "date": "2026-06-25",
+  "link": "https://cdnorg.d.miui.com/OS3.0.4.0.VLECNXM/unicorn-ota_full-OS3.0.4.0.VLECNXM-user-15.0-9be4b80759.zip",
+  "md5": "9be4b807591b30510d6c577baa06b5a5",
+  "method": "Recovery",
+  "name": "Xiaomi 12S Pro China",
+  "size": "6.4 GB",
+  "version": "OS3.0.4.0.VLECNXM",
+  "actual_size": 6446620122,
+  "received": 393387,
+  "partitions": 34,
+  "files": []
+}

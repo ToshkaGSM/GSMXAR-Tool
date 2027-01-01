@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "athens_ru_global",
+  "date": "2026-12-16",
+  "link": "https://cdnorg.d.miui.com/OS4.0.1.0.XPIRUXM/athens_ru_global-ota_full-OS4.0.1.0.XPIRUXM-user-17.0-9c6aee1da2.zip",
+  "md5": "9c6aee1da2c6d489b5338b80eceef5b1",
+  "method": "Recovery",
+  "name": "POCO F9 Pro Russia",
+  "size": "8.9 GB",
+  "version": "OS4.0.1.0.XPIRUXM",
+  "actual_size": 8933629116,
+  "received": 473083,
+  "partitions": 59,
+  "files": []
+}

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "water_eea_global",
+  "date": "2024-10-23",
+  "link": "https://cdnorg.d.miui.com/V14.0.20.0.TGOEUXM/miui_WATEREEAGlobal_V14.0.20.0.TGOEUXM_d467dec457_13.0.zip",
+  "md5": "d467dec45719e5a14d8df88bc4e9fefe",
+  "method": "Recovery",
+  "name": "Redmi A2 / A2+ / POCO C51 EEA",
+  "size": "1.6 GB",
+  "version": "V14.0.20.0.TGOEUXM",
+  "actual_size": 1569469060,
+  "received": 359680,
+  "partitions": 16,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 249856,
+      "sha256": "433dec8f18c0edb314f7f9b31a1efad32cb55ce9af2d49d4b47bfca90bbc044f",
+      "kind": "other"
+    }
+  ]
+}

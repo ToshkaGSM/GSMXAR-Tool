@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "malachite_id_global",
+  "date": "2026-11-20",
+  "link": "https://cdnorg.d.miui.com/OS3.0.304.0.WOOIDXM/malachite_id_global-ota_full-OS3.0.304.0.WOOIDXM-user-16.0-d4532b8892.zip",
+  "md5": "d4532b8892b7ca6840f236aefdc99dc3",
+  "method": "Recovery",
+  "name": "Redmi Note 14 Pro 5G / POCO X7 Indonesia",
+  "size": "6.4 GB",
+  "version": "OS3.0.304.0.WOOIDXM",
+  "actual_size": 6482832382,
+  "received": 712709,
+  "partitions": 36,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 847872,
+      "sha256": "ec0d226a56a16ba811cd0d8a41df99265fa1d95e1a4c32c4d76f82148c22ca0d",
+      "kind": "no-emi"
+    }
+  ]
+}

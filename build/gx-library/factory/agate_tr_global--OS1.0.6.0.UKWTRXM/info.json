@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "agate_tr_global",
+  "date": "2024-11-27",
+  "link": "https://cdnorg.d.miui.com/OS1.0.6.0.UKWTRXM/miui_AGATETRGlobal_OS1.0.6.0.UKWTRXM_1b26f68081_14.0.zip",
+  "md5": "1b26f680817a54c9f0cb3352c4f46750",
+  "method": "Recovery",
+  "name": "Xiaomi 11T Turkey",
+  "size": "4.9 GB",
+  "version": "OS1.0.6.0.UKWTRXM",
+  "actual_size": 4918331318,
+  "received": 541322,
+  "partitions": 25,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 462848,
+      "sha256": "ac09f5ee38f94b7680625394499d4103f37dfb04361da6553f52befd894525ce",
+      "kind": "gfh"
+    }
+  ]
+}

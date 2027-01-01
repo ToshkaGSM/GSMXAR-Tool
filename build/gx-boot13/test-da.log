@@ -1,0 +1,21 @@
+DAconfig - Using custom loader: C:\mtkclient-2.1.4.1\mtkclient\Loader\MTK_DA_V5.bin
+DAconfig - Using custom loader: C:\mtkclient-2.1.4.1\mtkclient\Loader\MTK_DA_V5.bin
+DAconfig - Using custom loader: C:\mtkclient-2.1.4.1\mtkclient\Loader\MTK_DA_V6.bin
+DAconfig - Using custom loader: C:\mtkclient-2.1.4.1\mtkclient\Loader\MTK_AllInOne_DA_mt6590.bin
+test_actual_daconfig_files_no_transport (test_gx_agents.Agents.test_actual_daconfig_files_no_transport) ... ok
+test_ambiguity_by_data_does_not_guess_even_with_tested_label (test_gx_agents.Agents.test_ambiguity_by_data_does_not_guess_even_with_tested_label) ... ok
+test_automatic_service_worker_blocks_wrong_chip_and_enforces_oem (test_gx_agents.Agents.test_automatic_service_worker_blocks_wrong_chip_and_enforces_oem) ... ok
+test_catalog_update_requires_explicit_choice (test_gx_agents.Agents.test_catalog_update_requires_explicit_choice) ... ok
+test_custom_path_only_used_for_manual_and_auth_pinned (test_gx_agents.Agents.test_custom_path_only_used_for_manual_and_auth_pinned) ... ok
+test_device_mismatch_is_stopped_before_auth (test_gx_agents.Agents.test_device_mismatch_is_stopped_before_auth) ... ok
+test_identification_only_handshake_and_hwcode (test_gx_agents.Agents.test_identification_only_handshake_and_hwcode) ... ok
+test_known_scatter_and_emi_model (test_gx_agents.Agents.test_known_scatter_and_emi_model) ... ok
+test_no_model_guess_from_same_chip_or_partial_name (test_gx_agents.Agents.test_no_model_guess_from_same_chip_or_partial_name) ... ok
+test_prepared_with_or_without_hint (test_gx_agents.Agents.test_prepared_with_or_without_hint) ... ok
+test_shared_local_package_requires_current_membership (test_gx_agents.Agents.test_shared_local_package_requires_current_membership) ... ok
+test_signed_inventory_and_alias_coverage (test_gx_agents.Agents.test_signed_inventory_and_alias_coverage) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.668s
+
+OK

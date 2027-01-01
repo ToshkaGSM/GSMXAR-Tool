@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "earth_ru_global",
+  "date": "2023-12-05",
+  "link": "https://cdnorg.d.miui.com/V14.0.3.0.TCVRUXM/miui_EARTHRUGlobal_V14.0.3.0.TCVRUXM_6e13ad9579_13.0.zip",
+  "md5": "6e13ad95791c3bdb4ea3c038c0c06454",
+  "method": "Recovery",
+  "name": "Redmi 12C / POCO C55 Russia",
+  "size": "3.5 GB",
+  "version": "V14.0.3.0.TCVRUXM",
+  "actual_size": 3585237923,
+  "received": 434445,
+  "partitions": 19,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 315392,
+      "sha256": "957b6eb0d13fb61800a285bb7eb48d4f078c3bfd4e37db0b6313cf816ff370b2",
+      "kind": "other"
+    }
+  ]
+}

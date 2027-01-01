@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "renoir_global",
+  "date": "2024-01-04",
+  "link": "https://cdnorg.d.miui.com/V14.0.7.0.TKIMIXM/miui_RENOIRGlobal_V14.0.7.0.TKIMIXM_cac144253c_13.0.zip",
+  "md5": "cac144253c6769c029a167e0632b9359",
+  "method": "Recovery",
+  "name": "Mi 11 Lite 5G Global",
+  "size": "4.8 GB",
+  "version": "V14.0.7.0.TKIMIXM",
+  "actual_size": 4790236438,
+  "received": 329711,
+  "partitions": 28,
+  "files": []
+}

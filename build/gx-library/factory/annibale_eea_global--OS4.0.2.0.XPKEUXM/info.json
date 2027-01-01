@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "annibale_eea_global",
+  "date": "2026-11-20",
+  "link": "https://cdnorg.d.miui.com/OS4.0.2.0.XPKEUXM/annibale_eea_global-ota_full-OS4.0.2.0.XPKEUXM-user-17.0-1fd5aabf11.zip",
+  "md5": "1fd5aabf11618cb9fd67067c8ec78961",
+  "method": "Recovery",
+  "name": "Redmi K90 / POCO F8 Pro EEA",
+  "size": "8.4 GB",
+  "version": "OS4.0.2.0.XPKEUXM",
+  "actual_size": 8367611089,
+  "received": 454976,
+  "partitions": 48,
+  "files": []
+}

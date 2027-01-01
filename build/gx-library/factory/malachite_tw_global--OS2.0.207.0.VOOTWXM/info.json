@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "malachite_tw_global",
+  "date": "2025-12-04",
+  "link": "https://cdnorg.d.miui.com/OS2.0.207.0.VOOTWXM/malachite_tw_global-ota_full-OS2.0.207.0.VOOTWXM-user-15.0-16c6c22557.zip",
+  "md5": "16c6c22557d99b4fcc9a95e99f5e4660",
+  "method": "Recovery",
+  "name": "Redmi Note 14 Pro 5G / POCO X7 Taiwan",
+  "size": "6.0 GB",
+  "version": "OS2.0.207.0.VOOTWXM",
+  "actual_size": 5973944037,
+  "received": 693208,
+  "partitions": 36,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 847872,
+      "sha256": "2f353773bec02d573cda96ccd1a5a77b0dd919c9ac32ff703cea77c7664b82f8",
+      "kind": "no-emi"
+    }
+  ]
+}

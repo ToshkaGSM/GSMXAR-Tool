@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "tanzanite_global",
+  "date": "2026-12-15",
+  "link": "https://cdnorg.d.miui.com/OS4.0.1.0.XOGMIXM/tanzanite_global-ota_full-OS4.0.1.0.XOGMIXM-user-17.0-c605ff6805.zip",
+  "md5": "c605ff68058045146df0ef504ff39a51",
+  "method": "Recovery",
+  "name": "Redmi Note 14 4G Global",
+  "size": "5.9 GB",
+  "version": "OS4.0.1.0.XOGMIXM",
+  "actual_size": 5909031580,
+  "received": 551491,
+  "partitions": 26,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 376832,
+      "sha256": "5c94464fdb54a52855fe79815759dd2070176777bc37b1e60f1d4ca5ede63041",
+      "kind": "no-emi"
+    }
+  ]
+}

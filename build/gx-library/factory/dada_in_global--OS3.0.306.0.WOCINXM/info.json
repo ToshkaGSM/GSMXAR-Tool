@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "dada_in_global",
+  "date": "2026-12-03",
+  "link": "https://cdnorg.d.miui.com/OS3.0.306.0.WOCINXM/dada_in_global-ota_full-OS3.0.306.0.WOCINXM-user-16.0-3845c95e68.zip",
+  "md5": "3845c95e68c8b149f918be2a3536a51a",
+  "method": "Recovery",
+  "name": "Xiaomi 15 India",
+  "size": "8.1 GB",
+  "version": "OS3.0.306.0.WOCINXM",
+  "actual_size": 8141150583,
+  "received": 443031,
+  "partitions": 47,
+  "files": []
+}

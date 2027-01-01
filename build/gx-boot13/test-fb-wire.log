@@ -1,0 +1,6 @@
+test_native_client_read_only (test_gx_fastboot_wire.NativeClient.test_native_client_read_only) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.207s
+
+OK

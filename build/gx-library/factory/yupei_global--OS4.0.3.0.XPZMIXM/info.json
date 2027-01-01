@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "yupei_global",
+  "date": "2026-12-18",
+  "link": "https://cdnorg.d.miui.com/OS4.0.3.0.XPZMIXM/yupei_global-ota_full-OS4.0.3.0.XPZMIXM-user-17.0-980a4a1b5c.zip",
+  "md5": "980a4a1b5cea7a1ebd00c7935eac5675",
+  "method": "Recovery",
+  "name": "Xiaomi Pad 8 / Xiaomi Pad 9 Global",
+  "size": "8.8 GB",
+  "version": "OS4.0.3.0.XPZMIXM",
+  "actual_size": 8825587838,
+  "received": 460561,
+  "partitions": 45,
+  "files": []
+}

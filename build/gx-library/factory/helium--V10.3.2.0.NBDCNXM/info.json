@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "helium",
+  "date": "2019-06-18",
+  "link": "https://cdnorg.d.miui.com/V10.3.2.0.NBDCNXM/miui_MIMAX652_V10.3.2.0.NBDCNXM_32b621a37f_7.0.zip",
+  "md5": "32b621a37f70a2c7ffddefbec95d887f",
+  "method": "Recovery",
+  "name": "Mi Max Prime China",
+  "size": "1.5 GB",
+  "version": "V10.3.2.0.NBDCNXM",
+  "actual_size": 1499208058,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "picasso_48m",
+  "date": "2022-10-19",
+  "link": "https://cdnorg.d.miui.com/V13.0.4.0.SGICMXM/miui_PICASSO48M_V13.0.4.0.SGICMXM_df3b9b40cb_12.0.zip",
+  "md5": "df3b9b40cba06e9dbbc515157780c64d",
+  "method": "Recovery",
+  "name": "Redmi K30i 5G China",
+  "size": "4.6 GB",
+  "version": "V13.0.4.0.SGICMXM",
+  "actual_size": 4600069346,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

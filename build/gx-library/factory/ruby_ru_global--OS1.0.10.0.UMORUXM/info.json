@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "ruby_ru_global",
+  "date": "2024-11-15",
+  "link": "https://cdnorg.d.miui.com/OS1.0.10.0.UMORUXM/miui_RUBYRUGlobal_OS1.0.10.0.UMORUXM_13391910b4_14.0.zip",
+  "md5": "13391910b4e3118464c883ffe2916aeb",
+  "method": "Recovery",
+  "name": "Redmi Note 12 Pro / Pro+ 5G Russia",
+  "size": "4.8 GB",
+  "version": "OS1.0.10.0.UMORUXM",
+  "actual_size": 4796839057,
+  "received": 561944,
+  "partitions": 26,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 475136,
+      "sha256": "edd42a77d9088c3f382b4742184866fcf71163ef62c65877f4d300d0a92cf403",
+      "kind": "gfh"
+    }
+  ]
+}

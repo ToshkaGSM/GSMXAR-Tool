@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "tornado_eea_global",
+  "date": "2026-11-18",
+  "link": "https://cdnorg.d.miui.com/OS3.0.307.0.WPOEUXM/tornado_eea_global-ota_full-OS3.0.307.0.WPOEUXM-user-16.0-0e67085153.zip",
+  "md5": "0e67085153a785bed15f9e60cf8b3ba1",
+  "method": "Recovery",
+  "name": "Redmi 15C 5G / 15R 5G EEA",
+  "size": "5.7 GB",
+  "version": "OS3.0.307.0.WPOEUXM",
+  "actual_size": 5718911636,
+  "received": 547054,
+  "partitions": 32,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 393216,
+      "sha256": "b774192673fc03aadf5ca9db36b121882e517198426b6983ce72babff3d149b7",
+      "kind": "gfh"
+    }
+  ]
+}

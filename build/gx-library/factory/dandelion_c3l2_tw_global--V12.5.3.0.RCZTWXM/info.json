@@ -1,0 +1,40 @@
+{
+  "branch": "Stable",
+  "codename": "dandelion_c3l2_tw_global",
+  "date": "2022-10-14",
+  "link": "https://cdnorg.d.miui.com/V12.5.3.0.RCZTWXM/miui_DANDELIONC3L2TWGlobal_V12.5.3.0.RCZTWXM_32271569b1_11.0.zip",
+  "md5": "32271569b11e8cbf25741a3c113c4580",
+  "method": "Recovery",
+  "name": "Redmi 10A Taiwan",
+  "size": "1.9 GB",
+  "version": "V12.5.3.0.RCZTWXM",
+  "actual_size": 1922975354,
+  "received": 592706,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 238384,
+      "sha256": "3ac81f8b2fc5979c755957fd1dd5214b724a46851930ca67339bff74ca630089",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw.img",
+      "origin": "zip-crc",
+      "length": 236336,
+      "sha256": "d9b342507e62efa1c201230c5cfe967d4298696838be20a32fd72e4b3f443024",
+      "kind": "gfh"
+    },
+    {
+      "name": "preloader_ufs.img",
+      "member": "preloader_ufs.img",
+      "origin": "zip-crc",
+      "length": 238384,
+      "sha256": "3ac81f8b2fc5979c755957fd1dd5214b724a46851930ca67339bff74ca630089",
+      "kind": "other"
+    }
+  ]
+}

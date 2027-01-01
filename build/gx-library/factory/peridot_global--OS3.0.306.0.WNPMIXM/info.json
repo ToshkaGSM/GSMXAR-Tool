@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "peridot_global",
+  "date": "2026-12-09",
+  "link": "https://cdnorg.d.miui.com/OS3.0.306.0.WNPMIXM/peridot_global-ota_full-OS3.0.306.0.WNPMIXM-user-16.0-066d288584.zip",
+  "md5": "066d288584faae26e43e41d2aaf04a12",
+  "method": "Recovery",
+  "name": "POCO F6 Global",
+  "size": "6.4 GB",
+  "version": "OS3.0.306.0.WNPMIXM",
+  "actual_size": 6390823255,
+  "received": 385143,
+  "partitions": 39,
+  "files": []
+}

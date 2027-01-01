@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "lake_id_global",
+  "date": "2026-10-10",
+  "link": "https://cdnorg.d.miui.com/OS3.0.302.0.WGTIDXM/lake_id_global-ota_full-OS3.0.302.0.WGTIDXM-user-16.0-392cdc5d98.zip",
+  "md5": "392cdc5d98fd9888d7ba462a4c77c555",
+  "method": "Recovery",
+  "name": "Redmi 14C/17C/A3 Pro / POCO C75 Indonesia",
+  "size": "4.8 GB",
+  "version": "OS3.0.302.0.WGTIDXM",
+  "actual_size": 4813438097,
+  "received": 498218,
+  "partitions": 24,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 335872,
+      "sha256": "26d2c619e9bbd7011a1b71a6ce183bf4ee5ed67a30aedc0627595212442e49e0",
+      "kind": "other"
+    }
+  ]
+}

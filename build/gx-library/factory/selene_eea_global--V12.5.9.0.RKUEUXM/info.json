@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "selene_eea_global",
+  "date": "2021-10-22",
+  "link": "https://cdnorg.d.miui.com/V12.5.9.0.RKUEUXM/miui_SELENEEEAGlobal_V12.5.9.0.RKUEUXM_2cb0d4e625_11.0.zip",
+  "md5": "2cb0d4e625a9538b3387cfbf830e5569",
+  "method": "Recovery",
+  "name": "Redmi 10 EEA",
+  "size": "2.4 GB",
+  "version": "V12.5.9.0.RKUEUXM",
+  "actual_size": 2412708148,
+  "received": 446375,
+  "partitions": 16,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 303104,
+      "sha256": "444380c5d42c2784cf2432a38ffa589d13c64791169f80ab90f59d0677550378",
+      "kind": "other"
+    }
+  ]
+}

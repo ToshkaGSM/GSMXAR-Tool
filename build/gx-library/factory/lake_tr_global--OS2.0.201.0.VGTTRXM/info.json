@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "lake_tr_global",
+  "date": "2025-11-04",
+  "link": "https://cdnorg.d.miui.com/OS2.0.201.0.VGTTRXM/lake_tr_global-ota_full-OS2.0.201.0.VGTTRXM-user-15.0-efe8821203.zip",
+  "md5": "efe8821203f81a3aeedf17e48baf3791",
+  "method": "Recovery",
+  "name": "Redmi 14C / POCO C75 / Redmi A3 Pro Turkey",
+  "size": "4.6 GB",
+  "version": "OS2.0.201.0.VGTTRXM",
+  "actual_size": 4572180257,
+  "received": 489712,
+  "partitions": 24,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 339968,
+      "sha256": "c89008d17ce51b6e420479f2e60303ee3942dd3a8b2f9a1eddb161f203cfd528",
+      "kind": "other"
+    }
+  ]
+}

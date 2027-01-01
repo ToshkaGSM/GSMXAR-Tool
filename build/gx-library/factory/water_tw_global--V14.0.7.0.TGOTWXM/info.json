@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "water_tw_global",
+  "date": "2024-11-22",
+  "link": "https://cdnorg.d.miui.com/V14.0.7.0.TGOTWXM/miui_WATERTWGlobal_V14.0.7.0.TGOTWXM_5493b029a6_13.0.zip",
+  "md5": "5493b029a65a92313332cff50ce95a1e",
+  "method": "Recovery",
+  "name": "Redmi A2 / A2+ / POCO C51 Taiwan",
+  "size": "1.5 GB",
+  "version": "V14.0.7.0.TGOTWXM",
+  "actual_size": 1466688684,
+  "received": 354086,
+  "partitions": 16,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 249856,
+      "sha256": "39160bcf51819d7c031fc21df3d30cf20ba1c7a39f49b73fee2029d4720b7faa",
+      "kind": "other"
+    }
+  ]
+}

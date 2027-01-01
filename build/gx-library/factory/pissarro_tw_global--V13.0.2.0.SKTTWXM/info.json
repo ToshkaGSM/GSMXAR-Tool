@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "pissarro_tw_global",
+  "date": "2022-10-09",
+  "link": "https://cdnorg.d.miui.com/V13.0.2.0.SKTTWXM/miui_PISSARROTWGlobal_V13.0.2.0.SKTTWXM_d581b05452_12.0.zip",
+  "md5": "d581b05452f98b0701d4fdeb90ac031b",
+  "method": "Recovery",
+  "name": "Redmi Note 11 Pro+ 5G Taiwan",
+  "size": "3.4 GB",
+  "version": "V13.0.2.0.SKTTWXM",
+  "actual_size": 3398865489,
+  "received": 581195,
+  "partitions": 24,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 462848,
+      "sha256": "2a129a4379f54dafe3e149c2aa5021361c638d30620a00b1e6f7f81ef88f8668",
+      "kind": "gfh"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "flare_tw_global",
+  "date": "2026-10-26",
+  "link": "https://cdnorg.d.miui.com/OS3.0.303.0.WHXTWXM/flare_tw_global-ota_full-OS3.0.303.0.WHXTWXM-user-16.0-1af7e0b738.zip",
+  "md5": "1af7e0b738bfbd36cb988782be3e8ca5",
+  "method": "Recovery",
+  "name": "Redmi Pad SE 8.7 5G Taiwan",
+  "size": "4.6 GB",
+  "version": "OS3.0.303.0.WHXTWXM",
+  "actual_size": 4626702860,
+  "received": 492714,
+  "partitions": 23,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 335872,
+      "sha256": "3f3575e8abe5d0f30354a53eac31da6da76712496522f71d3cfae3b77f8a45c3",
+      "kind": "other"
+    }
+  ]
+}

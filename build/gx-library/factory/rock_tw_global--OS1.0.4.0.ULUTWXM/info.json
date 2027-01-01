@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "rock_tw_global",
+  "date": "2024-05-14",
+  "link": "https://cdnorg.d.miui.com/OS1.0.4.0.ULUTWXM/miui_ROCKTWGlobal_OS1.0.4.0.ULUTWXM_118b3cff38_14.0.zip",
+  "md5": "118b3cff387a2e95b795e083e2a73933",
+  "method": "Recovery",
+  "name": "POCO M5 Taiwan",
+  "size": "3.9 GB",
+  "version": "OS1.0.4.0.ULUTWXM",
+  "actual_size": 3815094514,
+  "received": 568272,
+  "partitions": 23,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 385024,
+      "sha256": "56914021f514a16eb044c09cc002a52205e303aa1a148a915b65a1071a2ba448",
+      "kind": "gfh"
+    }
+  ]
+}

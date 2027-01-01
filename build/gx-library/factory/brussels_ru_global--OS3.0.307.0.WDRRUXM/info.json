@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "brussels_ru_global",
+  "date": "2026-11-30",
+  "link": "https://cdnorg.d.miui.com/OS3.0.307.0.WDRRUXM/brussels_ru_global-ota_full-OS3.0.307.0.WDRRUXM-user-16.0-5b17326c16.zip",
+  "md5": "5b17326c16ac68cd63a15d0058a9311f",
+  "method": "Recovery",
+  "name": "Redmi Note 17 Pro Max 5G Russia",
+  "size": "5.9 GB",
+  "version": "OS3.0.307.0.WDRRUXM",
+  "actual_size": 5866585797,
+  "received": 373296,
+  "partitions": 50,
+  "files": []
+}

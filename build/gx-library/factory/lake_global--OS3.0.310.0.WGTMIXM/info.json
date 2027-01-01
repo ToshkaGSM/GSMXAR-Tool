@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "lake_global",
+  "date": "2026-12-14",
+  "link": "https://cdnorg.d.miui.com/OS3.0.310.0.WGTMIXM/lake_global-ota_full-OS3.0.310.0.WGTMIXM-user-16.0-a81cb55562.zip",
+  "md5": "a81cb55562209579ed620e08a51df86d",
+  "method": "Recovery",
+  "name": "Redmi 14C/17C/A3 Pro / POCO C75 Global",
+  "size": "4.9 GB",
+  "version": "OS3.0.310.0.WGTMIXM",
+  "actual_size": 4926361222,
+  "received": 501769,
+  "partitions": 24,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 335872,
+      "sha256": "089224182728815d8317b82a5d556f944ea7a3c303ecf587c85dca60334bd566",
+      "kind": "other"
+    }
+  ]
+}

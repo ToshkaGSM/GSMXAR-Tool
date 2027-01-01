@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "earth_tr_global",
+  "date": "2025-07-02",
+  "link": "https://cdnorg.d.miui.com/OS1.0.9.0.UCVTRXM/miui_EARTHTRGlobal_OS1.0.9.0.UCVTRXM_068b58ce77_14.0.zip",
+  "md5": "068b58ce778bd2182c9e0446c5c07d00",
+  "method": "Recovery",
+  "name": "Redmi 12C / POCO C55 Turkey",
+  "size": "4.2 GB",
+  "version": "OS1.0.9.0.UCVTRXM",
+  "actual_size": 4166451883,
+  "received": 455038,
+  "partitions": 19,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 315392,
+      "sha256": "dde1bf3982495725ef9d8b2b2b7fbecbce2109fa43af9c89e7bfaf4e655f8bc4",
+      "kind": "other"
+    }
+  ]
+}

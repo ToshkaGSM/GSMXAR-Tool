@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "beryl",
+  "date": "2024-11-27",
+  "link": "https://cdnorg.d.miui.com/OS1.0.4.0.UOQCNXM/miui_BERYL_OS1.0.4.0.UOQCNXM_b2a9397244_14.0.zip",
+  "md5": "b2a93972441e832284f5f7d4b226b4a6",
+  "method": "Recovery",
+  "name": "Redmi Note 14 5G China",
+  "size": "5.3 GB",
+  "version": "OS1.0.4.0.UOQCNXM",
+  "actual_size": 5250379826,
+  "received": 562467,
+  "partitions": 28,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 479232,
+      "sha256": "aead8902234740ad81b309b877f3ba55cd636414bc8bcd030f314d3123acd226",
+      "kind": "gfh"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "vili_id_global",
+  "date": "2025-09-25",
+  "link": "https://cdnorg.d.miui.com/OS1.0.20.0.UKDIDXM/miui_VILIIDGlobal_OS1.0.20.0.UKDIDXM_6c7091f942_14.0.zip",
+  "md5": "6c7091f942656805cbfe93d1ee868865",
+  "method": "Recovery",
+  "name": "Xiaomi 11T Pro Indonesia",
+  "size": "5.2 GB",
+  "version": "OS1.0.20.0.UKDIDXM",
+  "actual_size": 5167489955,
+  "received": 345126,
+  "partitions": 28,
+  "files": []
+}

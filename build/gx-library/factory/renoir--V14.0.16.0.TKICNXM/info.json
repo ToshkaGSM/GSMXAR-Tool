@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "renoir",
+  "date": "2025-12-22",
+  "link": "https://cdnorg.d.miui.com/V14.0.16.0.TKICNXM/miui_RENOIR_V14.0.16.0.TKICNXM_4417dae462_13.0.zip",
+  "md5": "4417dae462c51ee1933dba7ae0217f55",
+  "method": "Recovery",
+  "name": "Mi 11 Lite 5G China",
+  "size": "5.5 GB",
+  "version": "V14.0.16.0.TKICNXM",
+  "actual_size": 5493482069,
+  "received": 344641,
+  "partitions": 28,
+  "files": []
+}

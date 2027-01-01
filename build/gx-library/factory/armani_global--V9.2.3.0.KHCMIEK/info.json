@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "armani_global",
+  "date": "2018-09-07",
+  "link": "https://cdnorg.d.miui.com/V9.2.3.0.KHCMIEK/miui_HM1SWCGlobal_V9.2.3.0.KHCMIEK_fb8976a498_4.4.zip",
+  "md5": "fb8976a498875c6ebb958417780b9dfc",
+  "method": "Recovery",
+  "name": "Redmi 1S Global",
+  "size": "527.9 MB",
+  "version": "V9.2.3.0.KHCMIEK",
+  "actual_size": 503428697,
+  "received": 317261,
+  "partitions": 0,
+  "files": []
+}

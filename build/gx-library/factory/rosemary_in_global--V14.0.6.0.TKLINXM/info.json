@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "rosemary_in_global",
+  "date": "2023-12-05",
+  "link": "https://cdnorg.d.miui.com/V14.0.6.0.TKLINXM/miui_ROSEMARYINGlobal_V14.0.6.0.TKLINXM_68098731a4_13.0.zip",
+  "md5": "68098731a4b434bf4d0e2ca8698b210d",
+  "method": "Recovery",
+  "name": "Redmi Note 10S / Redmi Note 11 SE India",
+  "size": "3.5 GB",
+  "version": "V14.0.6.0.TKLINXM",
+  "actual_size": 3545159369,
+  "received": 547679,
+  "partitions": 22,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 348160,
+      "sha256": "1234e2a0334a028c607c155cfdb7e4cae4ad7997e24fe5bae86cb5e441adb855",
+      "kind": "gfh"
+    }
+  ]
+}

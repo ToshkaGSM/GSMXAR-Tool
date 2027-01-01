@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "joyeuse_tw_global",
+  "date": "2023-09-27",
+  "link": "https://cdnorg.d.miui.com/V14.0.4.0.SJZTWXM/miui_JOYEUSETWGlobal_V14.0.4.0.SJZTWXM_ecaaaab93d_12.0.zip",
+  "md5": "ecaaaab93df1661e554df421035eeb1a",
+  "method": "Recovery",
+  "name": "Redmi Note 9 Pro Taiwan",
+  "size": "2.8 GB",
+  "version": "V14.0.4.0.SJZTWXM",
+  "actual_size": 2832822651,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

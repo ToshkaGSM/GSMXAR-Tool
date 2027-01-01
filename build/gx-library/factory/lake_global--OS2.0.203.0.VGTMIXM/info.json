@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "lake_global",
+  "date": "2025-10-28",
+  "link": "https://cdnorg.d.miui.com/OS2.0.203.0.VGTMIXM/lake_global-ota_full-OS2.0.203.0.VGTMIXM-user-15.0-b4af488383.zip",
+  "md5": "b4af488383e04df8fa208b051d144307",
+  "method": "Recovery",
+  "name": "Redmi 14C / POCO C75 / Redmi A3 Pro Global",
+  "size": "4.6 GB",
+  "version": "OS2.0.203.0.VGTMIXM",
+  "actual_size": 4650364414,
+  "received": 491895,
+  "partitions": 24,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 339968,
+      "sha256": "9aeafd420e6f4a4e3671768563e29bde960a0e656ae451181139ef9c56b0c555",
+      "kind": "other"
+    }
+  ]
+}

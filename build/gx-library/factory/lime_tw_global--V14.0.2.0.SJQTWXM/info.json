@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "lime_tw_global",
+  "date": "2023-05-06",
+  "link": "https://cdnorg.d.miui.com/V14.0.2.0.SJQTWXM/miui_LIMETWGlobal_V14.0.2.0.SJQTWXM_d445114332_12.0.zip",
+  "md5": "d445114332373b93b96ce70daffbb3e7",
+  "method": "Recovery",
+  "name": "Redmi 9T Taiwan",
+  "size": "3.2 GB",
+  "version": "V14.0.2.0.SJQTWXM",
+  "actual_size": 3173516737,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

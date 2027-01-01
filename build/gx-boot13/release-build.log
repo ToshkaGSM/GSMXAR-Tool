@@ -1,0 +1,103 @@
+155 INFO: PyInstaller: 6.22.3, contrib hooks: 2026.8
+155 INFO: Python: 3.13.0
+185 INFO: Platform: Windows-11-10.0.26100-SP0
+185 INFO: Python environment: C:\Program Files\Python313
+620 INFO: Module search paths (PYTHONPATH):
+['C:\\mtkclient-2.1.4.1\\build\\v3-ship\\src',
+ 'C:\\mtkclient-2.1.4.1',
+ 'C:\\Program Files\\Python313\\python313.zip',
+ 'C:\\Program Files\\Python313\\DLLs',
+ 'C:\\Program Files\\Python313\\Lib',
+ 'C:\\Program Files\\Python313',
+ 'C:\\Users\\ToshkaGenne\\AppData\\Roaming\\Python\\Python313\\site-packages',
+ 'C:\\Program Files\\Python313\\Lib\\site-packages',
+ 'C:\\mtkclient-2.1.4.1\\build\\v3-ship\\src']
+1004 INFO: Appending 'binaries' from .spec
+1005 INFO: Appending 'datas' from .spec
+1007 INFO: checking Analysis
+1007 INFO: Building Analysis because Analysis-00.toc is non existent
+1007 INFO: Looking for Python shared library...
+1007 INFO: Using Python shared library: C:\Program Files\Python313\python313.dll
+1007 INFO: Running Analysis Analysis-00.toc
+1007 INFO: Target bytecode optimization level: 0
+1007 INFO: Initializing module dependency graph...
+1008 INFO: Initializing module graph hook caches...
+1020 INFO: Analyzing modules for base_library.zip ...
+1787 INFO: Processing standard module hook 'hook-heapq.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+2083 INFO: Processing standard module hook 'hook-encodings.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+2452 INFO: Processing standard module hook 'hook-math.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+3488 INFO: Processing standard module hook 'hook-pickle.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+4746 INFO: Caching module dependency graph...
+4790 INFO: Analyzing C:\mtkclient-2.1.4.1\build\v3-ship\src\mtk_pro_tool.py
+4950 INFO: Processing standard module hook 'hook-multiprocessing.util.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+5205 INFO: Processing standard module hook 'hook-xml.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+5535 INFO: Processing standard module hook 'hook-_ctypes.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+5876 INFO: Processing standard module hook 'hook-platform.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+5882 INFO: Processing standard module hook 'hook-cryptography.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+6836 INFO: hook-cryptography: cryptography does not seem to be using dynamically linked OpenSSL.
+6973 INFO: Processing standard module hook 'hook-xml.etree.cElementTree.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+7049 INFO: Processing standard module hook 'hook-xml.dom.domreg.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+7635 INFO: Processing standard module hook 'hook-sysconfig.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+7725 INFO: Processing standard module hook 'hook-webbrowser.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+8106 INFO: Processing standard module hook 'hook-Cryptodome.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+8518 INFO: Processing standard module hook 'hook-pycparser.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+8657 INFO: Processing pre-safe-import-module hook 'hook-distutils.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+8659 INFO: SetuptoolsInfo: initializing cached setuptools info...
+10081 INFO: Processing standard module hook 'hook-usb.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+10374 INFO: Processing standard module hook 'hook-capstone.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+10379 INFO: Processing pre-safe-import-module hook 'hook-importlib_resources.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+10992 INFO: Processing standard module hook 'hook-PyQt6.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+11186 INFO: Processing standard module hook 'hook-PyQt6.QtNetwork.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+13009 INFO: Processing standard module hook 'hook-PyQt6.QtCore.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+15848 INFO: Processing standard module hook 'hook-PyQt6.QtWidgets.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+18287 INFO: Processing standard module hook 'hook-PyQt6.QtGui.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+33786 INFO: Processing standard module hook 'hook-PyQt6.QtSvg.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+35143 INFO: Processing pre-safe-import-module hook 'hook-importlib_metadata.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+35144 INFO: Setuptools: 'importlib_metadata' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.importlib_metadata'!
+35266 INFO: Processing standard module hook 'hook-bcrypt.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+35291 INFO: Processing module hooks (post-graph stage)...
+35291 WARNING: Hidden import "pycparser.lextab" not found!
+35291 WARNING: Hidden import "pycparser.yacctab" not found!
+35298 INFO: Performing binary vs. data reclassification (226 entries)
+35400 INFO: Looking for ctypes DLLs
+35459 WARNING: Ignoring /System/Library/Frameworks/IOKit.framework/IOKit imported from C:\Program Files\Python313\Lib\site-packages\serial\tools\list_ports_osx.py - only basenames are supported with ctypes imports!
+35459 WARNING: Ignoring /System/Library/Frameworks/CoreFoundation.framework/CoreFoundation imported from C:\Program Files\Python313\Lib\site-packages\serial\tools\list_ports_osx.py - only basenames are supported with ctypes imports!
+35495 INFO: Analyzing run-time hooks ...
+35496 INFO: Including run-time hook 'pyi_rth_inspect.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+35499 INFO: Including run-time hook 'pyi_rth_pyqt6.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+35500 INFO: Processing pre-find-module-path hook 'hook-_pyi_rth_utils.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks\\pre_find_module_path'
+35502 INFO: Processing standard module hook 'hook-_pyi_rth_utils.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+35504 INFO: Including run-time hook 'pyi_rth_pkgutil.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+35506 INFO: Including run-time hook 'pyi_rth_cryptography_openssl.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\rthooks'
+35507 INFO: Including run-time hook 'pyi_rth_usb.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\rthooks'
+35509 INFO: Including run-time hook 'pyi_rth_multiprocessing.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+35520 INFO: Creating base_library.zip...
+35536 INFO: Looking for dynamic libraries
+35854 INFO: Extra DLL search directories (AddDllDirectory): ['C:\\Program Files\\Python313\\Lib\\site-packages\\PyQt6\\Qt6\\bin']
+35855 INFO: Extra DLL search directories (PATH): ['C:\\Program Files\\Python313\\Lib\\site-packages\\PyQt6\\Qt6\\bin']
+36787 WARNING: Library not found: could not resolve 'WDFLDR.SYS', dependency of 'C:\\mtkclient-2.1.4.1\\build\\v3-drivers\\umidigi\\Driver_R4.20.1601\\DriversForWin10\\Drivers\\amd64\\sprdvcom.sys'.
+36787 WARNING: Library not found: could not resolve 'WDFLDR.SYS', dependency of 'C:\\mtkclient-2.1.4.1\\build\\v3-drivers\\umidigi\\Driver_R4.20.1601\\DriversForWin10\\Drivers\\i386\\sprdvcom.sys'.
+36799 INFO: Warnings written to C:\mtkclient-2.1.4.1\build\GSMXAR-1.3\GSMXARTool\warn-GSMXARTool.txt
+36832 INFO: Graph cross-reference written to C:\mtkclient-2.1.4.1\build\GSMXAR-1.3\GSMXARTool\xref-GSMXARTool.html
+36870 INFO: checking PYZ
+36870 INFO: Building PYZ because PYZ-00.toc is non existent
+36870 INFO: Building PYZ (ZlibArchive) C:\mtkclient-2.1.4.1\build\GSMXAR-1.3\GSMXARTool\PYZ-00.pyz
+37231 INFO: Building PYZ (ZlibArchive) C:\mtkclient-2.1.4.1\build\GSMXAR-1.3\GSMXARTool\PYZ-00.pyz completed successfully.
+37248 INFO: checking PKG
+37248 INFO: Building PKG because PKG-00.toc is non existent
+37248 INFO: Building PKG (CArchive) GSMXARTool.pkg
+50154 INFO: Building PKG (CArchive) GSMXARTool.pkg completed successfully.
+50159 INFO: Bootloader C:\Program Files\Python313\Lib\site-packages\PyInstaller\bootloader\Windows-64bit-intel\runw.exe
+50159 INFO: checking EXE
+50159 INFO: Building EXE because EXE-00.toc is non existent
+50159 INFO: Building EXE from EXE-00.toc
+50159 INFO: Copying bootloader EXE to C:\mtkclient-2.1.4.1\dist\GSMXAR-1.3\GSMXARTool.exe
+50195 INFO: Copying icon to EXE
+50224 INFO: Copying version information to EXE
+50253 INFO: Copying 0 resources to EXE
+50253 INFO: Embedding manifest in EXE
+50282 INFO: Appending PKG archive to EXE
+50332 INFO: Fixing EXE headers
+50684 INFO: Building EXE from EXE-00.toc completed successfully.
+50690 INFO: Build complete! The results are available in: C:\mtkclient-2.1.4.1\dist\GSMXAR-1.3
+Prepared 32 stock transport modules and 68 client modules

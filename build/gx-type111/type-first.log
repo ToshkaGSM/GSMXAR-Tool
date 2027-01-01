@@ -1,0 +1,9 @@
+test_elided_value_survives_font_change (test_gx_typography.Typography.test_elided_value_survives_font_change) ... ok
+test_platform_override_is_preserved (test_gx_typography.Typography.test_platform_override_is_preserved) ... ok
+test_text_faces_and_weights (test_gx_typography.Typography.test_text_faces_and_weights) ... ok
+test_windows_grayscale_edges (test_gx_typography.Typography.test_windows_grayscale_edges) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 2.179s
+
+OK

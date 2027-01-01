@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "sheng_eea_global",
+  "date": "2026-10-13",
+  "link": "https://cdnorg.d.miui.com/OS3.0.303.0.WNXEUXM/sheng_eea_global-ota_full-OS3.0.303.0.WNXEUXM-user-16.0-a57ed8546c.zip",
+  "md5": "a57ed8546c426a64eb5d431fc8a5a224",
+  "method": "Recovery",
+  "name": "Xiaomi Pad 6S Pro 12.4 EEA",
+  "size": "6.3 GB",
+  "version": "OS3.0.303.0.WNXEUXM",
+  "actual_size": 6344777540,
+  "received": 382162,
+  "partitions": 36,
+  "files": []
+}

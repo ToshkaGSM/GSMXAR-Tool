@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "renoir_eea_global",
+  "date": "2023-12-26",
+  "link": "https://cdnorg.d.miui.com/V14.0.9.0.TKIEUXM/miui_RENOIREEAGlobal_V14.0.9.0.TKIEUXM_59de628db6_13.0.zip",
+  "md5": "59de628db60fe3ed3d1f69924c9d9cc6",
+  "method": "Recovery",
+  "name": "Mi 11 Lite 5G EEA",
+  "size": "4.7 GB",
+  "version": "V14.0.9.0.TKIEUXM",
+  "actual_size": 4723236984,
+  "received": 327088,
+  "partitions": 28,
+  "files": []
+}

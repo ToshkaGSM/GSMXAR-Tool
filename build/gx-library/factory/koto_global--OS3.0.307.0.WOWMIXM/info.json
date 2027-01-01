@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "koto_global",
+  "date": "2026-12-23",
+  "link": "https://cdnorg.d.miui.com/OS3.0.307.0.WOWMIXM/koto_global-ota_full-OS3.0.307.0.WOWMIXM-user-16.0-263974de6a.zip",
+  "md5": "263974de6a670b67a1a9f633185e2c1c",
+  "method": "Recovery",
+  "name": "Redmi Pad 2 4G Global",
+  "size": "5.5 GB",
+  "version": "OS3.0.307.0.WOWMIXM",
+  "actual_size": 5535331209,
+  "received": 541887,
+  "partitions": 27,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 372736,
+      "sha256": "69f8dcbc608783da2f3eba0b75224478753ddf2da6d771f8af8f4b74ac604a46",
+      "kind": "no-emi"
+    }
+  ]
+}

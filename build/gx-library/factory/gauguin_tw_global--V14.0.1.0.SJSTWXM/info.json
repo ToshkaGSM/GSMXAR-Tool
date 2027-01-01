@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "gauguin_tw_global",
+  "date": "2023-05-08",
+  "link": "https://cdnorg.d.miui.com/V14.0.1.0.SJSTWXM/miui_GAUGUINTWGlobal_V14.0.1.0.SJSTWXM_2721579b50_12.0.zip",
+  "md5": "2721579b506b1f2e7b6557e1d85ff713",
+  "method": "Recovery",
+  "name": "Mi 10T Lite Taiwan",
+  "size": "3.2 GB",
+  "version": "V14.0.1.0.SJSTWXM",
+  "actual_size": 3185025517,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

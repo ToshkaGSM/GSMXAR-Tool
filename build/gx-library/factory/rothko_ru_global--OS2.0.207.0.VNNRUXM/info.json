@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "rothko_ru_global",
+  "date": "2025-11-17",
+  "link": "https://cdnorg.d.miui.com/OS2.0.207.0.VNNRUXM/rothko_ru_global-ota_full-OS2.0.207.0.VNNRUXM-user-15.0-3cd40bb164.zip",
+  "md5": "3cd40bb164af05a508a2ab17bf63ef2c",
+  "method": "Recovery",
+  "name": "Xiaomi 14T Pro Russia",
+  "size": "6.2 GB",
+  "version": "OS2.0.207.0.VNNRUXM",
+  "actual_size": 6216521518,
+  "received": 706331,
+  "partitions": 38,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 909312,
+      "sha256": "c045e1071508d1108fd934d4c554b7cf9e7ceb263c3c7eb8f033b6f5e5eff11a",
+      "kind": "no-emi"
+    }
+  ]
+}

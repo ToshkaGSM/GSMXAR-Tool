@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "chiron_global",
+  "date": "2020-10-10",
+  "link": "https://cdnorg.d.miui.com/V12.0.1.0.PDEMIXM/miui_MIMIX2Global_V12.0.1.0.PDEMIXM_64006b3102_9.0.zip",
+  "md5": "64006b310246f244c378913a44db8184",
+  "method": "Recovery",
+  "name": "Mi MIX 2 Global",
+  "size": "2.0 GB",
+  "version": "V12.0.1.0.PDEMIXM",
+  "actual_size": 2052056696,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

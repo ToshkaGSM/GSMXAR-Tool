@@ -1,0 +1,32 @@
+{
+  "branch": "Stable",
+  "codename": "dandelion_ru_global",
+  "date": "2020-12-02",
+  "link": "https://cdnorg.d.miui.com/V12.0.6.0.QCDRUXM/miui_DANDELIONRUGlobal_V12.0.6.0.QCDRUXM_1fba33bc25_10.0.zip",
+  "md5": "1fba33bc25d094eec5971563deec9e32",
+  "method": "Recovery",
+  "name": "Redmi 9A Russia",
+  "size": "1.7 GB",
+  "version": "V12.0.6.0.QCDRUXM",
+  "actual_size": 1699972427,
+  "received": 444307,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader.img",
+      "origin": "zip-crc",
+      "length": 245116,
+      "sha256": "5551422eb5381d501dbcd333be361209b7232ef65498831d04a95b4f42d51a46",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 245116,
+      "sha256": "9f39adbd0331960387081be06fc5530b63c940c829f161c7bd6df4c21245bfbd",
+      "kind": "other"
+    }
+  ]
+}

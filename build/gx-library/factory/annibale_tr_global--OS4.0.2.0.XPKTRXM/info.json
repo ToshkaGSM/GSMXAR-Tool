@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "annibale_tr_global",
+  "date": "2026-11-26",
+  "link": "https://cdnorg.d.miui.com/OS4.0.2.0.XPKTRXM/annibale_tr_global-ota_full-OS4.0.2.0.XPKTRXM-user-17.0-3c2e55be8f.zip",
+  "md5": "3c2e55be8fbbca18d728ba46ffe04df3",
+  "method": "Recovery",
+  "name": "Redmi K90 / POCO F8 Pro Turkey",
+  "size": "8.3 GB",
+  "version": "OS4.0.2.0.XPKTRXM",
+  "actual_size": 8333111688,
+  "received": 453669,
+  "partitions": 48,
+  "files": []
+}

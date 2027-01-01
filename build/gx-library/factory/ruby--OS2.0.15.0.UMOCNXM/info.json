@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "ruby",
+  "date": "2025-12-03",
+  "link": "https://cdnorg.d.miui.com/OS2.0.15.0.UMOCNXM/ruby-ota_full-OS2.0.15.0.UMOCNXM-user-14.0-d11d199c86.zip",
+  "md5": "d11d199c86b71c5c09c07d91544ddfdc",
+  "method": "Recovery",
+  "name": "Redmi Note 12 Pro / Pro+ / Discovery 5G China",
+  "size": "5.8 GB",
+  "version": "OS2.0.15.0.UMOCNXM",
+  "actual_size": 5755918109,
+  "received": 584327,
+  "partitions": 26,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 475136,
+      "sha256": "35e16652ca3a59b5bdc86590b82988012f18f6e2f9846ba54bd48633547e8d81",
+      "kind": "gfh"
+    }
+  ]
+}

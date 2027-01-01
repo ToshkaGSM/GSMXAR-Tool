@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "arctic_ru_global",
+  "date": "2026-10-19",
+  "link": "https://cdnorg.d.miui.com/OS3.0.8.0.WBVRUXM/arctic_ru_global-ota_full-OS3.0.8.0.WBVRUXM-user-16.0-a79f55b647.zip",
+  "md5": "a79f55b6474186db0cdc6dda1c0f584b",
+  "method": "Recovery",
+  "name": "Redmi A7 Pro / POCO C81 / C81 Pro Russia",
+  "size": "5.3 GB",
+  "version": "OS3.0.8.0.WBVRUXM",
+  "actual_size": 5229632337,
+  "received": 343609,
+  "partitions": 34,
+  "files": []
+}

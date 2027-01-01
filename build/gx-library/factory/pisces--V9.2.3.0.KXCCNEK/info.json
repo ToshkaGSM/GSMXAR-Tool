@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "pisces",
+  "date": "2018-09-07",
+  "link": "https://cdnorg.d.miui.com/V9.2.3.0.KXCCNEK/miui_MI3TD_V9.2.3.0.KXCCNEK_9c5866e4fa_4.4.zip",
+  "md5": "9c5866e4fa2557c586b6527453c6afd2",
+  "method": "Recovery",
+  "name": "Mi 3 TD China",
+  "size": "478.3 MB",
+  "version": "V9.2.3.0.KXCCNEK",
+  "actual_size": 456080300,
+  "received": 276426,
+  "partitions": 0,
+  "files": []
+}

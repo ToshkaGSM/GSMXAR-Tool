@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "markw_global",
+  "date": "2019-05-20",
+  "link": "https://cdnorg.d.miui.com/V10.2.2.0.MBEMIXM/miui_HM4ProGlobal_V10.2.2.0.MBEMIXM_b43768684c_6.0.zip",
+  "md5": "b43768684c5ef23c5af6fff28660e9d0",
+  "method": "Recovery",
+  "name": "Redmi 4 Prime Global",
+  "size": "1.5 GB",
+  "version": "V10.2.2.0.MBEMIXM",
+  "actual_size": 1401527391,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

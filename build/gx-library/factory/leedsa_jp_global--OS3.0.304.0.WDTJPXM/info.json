@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "leedsa_jp_global",
+  "date": "2026-10-08",
+  "link": "https://cdnorg.d.miui.com/OS3.0.304.0.WDTJPXM/leedsa_jp_global-ota_full-OS3.0.304.0.WDTJPXM-user-16.0-80186191df.zip",
+  "md5": "80186191dfb04749d539ba23fcc59c11",
+  "method": "Recovery",
+  "name": "Redmi 17 Japan",
+  "size": "5.2 GB",
+  "version": "OS3.0.304.0.WDTJPXM",
+  "actual_size": 5105667080,
+  "received": 505639,
+  "partitions": 25,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 344064,
+      "sha256": "0bc8e68c4e8676b741413247b2b0c9ac2e0dcab8ac2900ced61769d4a874fd3f",
+      "kind": "other"
+    }
+  ]
+}

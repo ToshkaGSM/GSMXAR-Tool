@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "taiko_tw_global",
+  "date": "2025-11-12",
+  "link": "https://cdnorg.d.miui.com/OS2.0.207.0.VOVTWXM/taiko_tw_global-ota_full-OS2.0.207.0.VOVTWXM-user-15.0-439c0617f5.zip",
+  "md5": "439c0617f55e6fff3bf6c08428c59801",
+  "method": "Recovery",
+  "name": "Redmi Pad 2 Taiwan",
+  "size": "4.4 GB",
+  "version": "OS2.0.207.0.VOVTWXM",
+  "actual_size": 4371397330,
+  "received": 569368,
+  "partitions": 26,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 376832,
+      "sha256": "57d04506af72ab16aba2162c2262c3374b5085e70c1080e10514e96424444d93",
+      "kind": "gfh"
+    }
+  ]
+}

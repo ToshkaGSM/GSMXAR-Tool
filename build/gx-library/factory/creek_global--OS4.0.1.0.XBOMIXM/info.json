@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "creek_global",
+  "date": "2026-12-23",
+  "link": "https://cdnorg.d.miui.com/OS4.0.1.0.XBOMIXM/creek_global-ota_full-OS4.0.1.0.XBOMIXM-user-17.0-a2f6f755fe.zip",
+  "md5": "a2f6f755fef9c8ae6c259dc788ade24a",
+  "method": "Recovery",
+  "name": "Redmi 15 / POCO M7 Global",
+  "size": "5.7 GB",
+  "version": "OS4.0.1.0.XBOMIXM",
+  "actual_size": 5678469743,
+  "received": 359944,
+  "partitions": 31,
+  "files": []
+}

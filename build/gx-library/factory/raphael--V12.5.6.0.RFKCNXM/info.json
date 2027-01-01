@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "raphael",
+  "date": "2021-11-09",
+  "link": "https://cdnorg.d.miui.com/V12.5.6.0.RFKCNXM/miui_RAPHAEL_V12.5.6.0.RFKCNXM_f5fe3b4a6f_11.0.zip",
+  "md5": "f5fe3b4a6f5cc947e08cc5af6db81b0d",
+  "method": "Recovery",
+  "name": "Redmi K20 Pro China",
+  "size": "2.9 GB",
+  "version": "V12.5.6.0.RFKCNXM",
+  "actual_size": 2867806132,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "spring_in_global",
+  "date": "2026-11-14",
+  "link": "https://cdnorg.d.miui.com/OS3.0.305.0.WOUINXM/spring_in_global-ota_full-OS3.0.305.0.WOUINXM-user-16.0-371d0abb18.zip",
+  "md5": "371d0abb18d3a9885bc2b53f4c8b4e11",
+  "method": "Recovery",
+  "name": "Redmi 15 5G / POCO M7 Plus 5G India",
+  "size": "4.8 GB",
+  "version": "OS3.0.305.0.WOUINXM",
+  "actual_size": 4779376617,
+  "received": 330870,
+  "partitions": 32,
+  "files": []
+}

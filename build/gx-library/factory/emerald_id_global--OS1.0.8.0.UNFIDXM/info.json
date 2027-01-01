@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "emerald_id_global",
+  "date": "2024-12-02",
+  "link": "https://cdnorg.d.miui.com/OS1.0.8.0.UNFIDXM/miui_EMERALDIDGlobal_OS1.0.8.0.UNFIDXM_fc405b153f_14.0.zip",
+  "md5": "fc405b153fb0920989cc70cef730a07e",
+  "method": "Recovery",
+  "name": "Redmi Note 13 Pro 4G / POCO M6 Pro Indonesia",
+  "size": "4.7 GB",
+  "version": "OS1.0.8.0.UNFIDXM",
+  "actual_size": 4693365263,
+  "received": 496914,
+  "partitions": 25,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 360448,
+      "sha256": "86b946216d54edd211e740911df2a2580bc398458eb3eca5408d3b71d11d3a11",
+      "kind": "gfh"
+    }
+  ]
+}

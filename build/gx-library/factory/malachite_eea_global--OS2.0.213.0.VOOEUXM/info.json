@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "malachite_eea_global",
+  "date": "2025-12-04",
+  "link": "https://cdnorg.d.miui.com/OS2.0.213.0.VOOEUXM/malachite_eea_global-ota_full-OS2.0.213.0.VOOEUXM-user-15.0-175ee609cb.zip",
+  "md5": "175ee609cb643a9aa509924976d06e31",
+  "method": "Recovery",
+  "name": "Redmi Note 14 Pro 5G / POCO X7 EEA",
+  "size": "6.2 GB",
+  "version": "OS2.0.213.0.VOOEUXM",
+  "actual_size": 6214875211,
+  "received": 702144,
+  "partitions": 36,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 847872,
+      "sha256": "e2d8d0d2bde48fce7d3d395db4190f44a9d83e6e6864a1f0bfaa4ad1c1966d4e",
+      "kind": "no-emi"
+    }
+  ]
+}

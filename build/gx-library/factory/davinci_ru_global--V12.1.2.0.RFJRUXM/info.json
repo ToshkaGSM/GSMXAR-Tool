@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "davinci_ru_global",
+  "date": "2021-09-03",
+  "link": "https://cdnorg.d.miui.com/V12.1.2.0.RFJRUXM/miui_DAVINCIRUGlobal_V12.1.2.0.RFJRUXM_a69a4cd4e6_11.0.zip",
+  "md5": "a69a4cd4e6a3573e9f13da8981be462e",
+  "method": "Recovery",
+  "name": "Mi 9T Russia",
+  "size": "2.6 GB",
+  "version": "V12.1.2.0.RFJRUXM",
+  "actual_size": 2557949132,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

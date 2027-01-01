@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "lime_ru_global",
+  "date": "2023-05-12",
+  "link": "https://cdnorg.d.miui.com/V14.0.2.0.SJQRUXM/miui_LIMERUGlobal_V14.0.2.0.SJQRUXM_59c28ef472_12.0.zip",
+  "md5": "59c28ef472585ba8ed9657935dcfac25",
+  "method": "Recovery",
+  "name": "Redmi 9T Russia",
+  "size": "3.3 GB",
+  "version": "V14.0.2.0.SJQRUXM",
+  "actual_size": 3277982121,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

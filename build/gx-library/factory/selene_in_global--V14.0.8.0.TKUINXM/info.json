@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "selene_in_global",
+  "date": "2024-05-09",
+  "link": "https://cdnorg.d.miui.com/V14.0.8.0.TKUINXM/miui_SELENEINGlobal_V14.0.8.0.TKUINXM_463cea2998_13.0.zip",
+  "md5": "463cea29982220255b61cdbf39ceae4c",
+  "method": "Recovery",
+  "name": "Redmi 10 Prime / Redmi 10 2022 India",
+  "size": "3.5 GB",
+  "version": "V14.0.8.0.TKUINXM",
+  "actual_size": 3552344080,
+  "received": 516493,
+  "partitions": 18,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 307200,
+      "sha256": "0786ad1c1a81fecca06e3949041028fea6064e459156a6b60ede32742842637a",
+      "kind": "other"
+    }
+  ]
+}

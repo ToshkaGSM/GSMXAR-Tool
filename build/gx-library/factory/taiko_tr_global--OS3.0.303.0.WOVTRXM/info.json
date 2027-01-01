@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "taiko_tr_global",
+  "date": "2026-10-28",
+  "link": "https://cdnorg.d.miui.com/OS3.0.303.0.WOVTRXM/taiko_tr_global-ota_full-OS3.0.303.0.WOVTRXM-user-16.0-6b53a9c060.zip",
+  "md5": "6b53a9c060639bc4683ef411451e3038",
+  "method": "Recovery",
+  "name": "Redmi Pad 2 Turkey",
+  "size": "5.5 GB",
+  "version": "OS3.0.303.0.WOVTRXM",
+  "actual_size": 5445677874,
+  "received": 537099,
+  "partitions": 27,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 372736,
+      "sha256": "bbfea138e3bdd1a3ebab2a9b1d0540f9da5d124d3191104a3b2a8b30bbfc70f5",
+      "kind": "no-emi"
+    }
+  ]
+}

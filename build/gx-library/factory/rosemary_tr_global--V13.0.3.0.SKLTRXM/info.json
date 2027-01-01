@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "rosemary_tr_global",
+  "date": "2022-11-28",
+  "link": "https://cdnorg.d.miui.com/V13.0.3.0.SKLTRXM/miui_ROSEMARYTRGlobal_V13.0.3.0.SKLTRXM_aaffd778af_12.0.zip",
+  "md5": "aaffd778af28f9a1308cb001e52fb595",
+  "method": "Recovery",
+  "name": "Redmi Note 10S Turkey",
+  "size": "3.3 GB",
+  "version": "V13.0.3.0.SKLTRXM",
+  "actual_size": 3321975384,
+  "received": 520558,
+  "partitions": 20,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 348160,
+      "sha256": "e2d708dc510c057f48bcbcecb8d26ec7db83813ec1dc258bda9a51c685be47bd",
+      "kind": "gfh"
+    }
+  ]
+}

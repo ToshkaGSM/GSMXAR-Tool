@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "dew_global",
+  "date": "2026-12-17",
+  "link": "https://cdnorg.d.miui.com/OS4.0.9.0.XBNMIXM/dew_global-ota_full-OS4.0.9.0.XBNMIXM-user-17.0-2c53a02328.zip",
+  "md5": "2c53a02328198e3c90f7ceb1554e2121",
+  "method": "Recovery",
+  "name": "Redmi 15C / POCO C85 Global",
+  "size": "5.5 GB",
+  "version": "OS4.0.9.0.XBNMIXM",
+  "actual_size": 5500456977,
+  "received": 521251,
+  "partitions": 25,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 344064,
+      "sha256": "08b95f4293afa60b4323c51a0bfb6e503b889c18bc3b8f49f1e22dd01d48c72f",
+      "kind": "other"
+    }
+  ]
+}

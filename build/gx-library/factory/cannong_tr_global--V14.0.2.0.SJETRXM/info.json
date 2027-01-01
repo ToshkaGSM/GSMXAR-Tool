@@ -1,0 +1,40 @@
+{
+  "branch": "Stable",
+  "codename": "cannong_tr_global",
+  "date": "2023-05-17",
+  "link": "https://cdnorg.d.miui.com/V14.0.2.0.SJETRXM/miui_CANNONGTRGlobal_V14.0.2.0.SJETRXM_5a28c3b8b2_12.0.zip",
+  "md5": "5a28c3b8b2b2bfa1a4517982deb02167",
+  "method": "Recovery",
+  "name": "Redmi Note 9T Turkey",
+  "size": "3.2 GB",
+  "version": "V14.0.2.0.SJETRXM",
+  "actual_size": 3259362085,
+  "received": 840054,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 392064,
+      "sha256": "b0ce330ce25efe846146de7507677fceae96d48fc04b348478d64c602abaa7a4",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw.img",
+      "origin": "zip-crc",
+      "length": 387968,
+      "sha256": "c684a35286dcae22026a6f2ab1b893693a5ee5663fa06e1ebb73681f9b0e4ddf",
+      "kind": "gfh"
+    },
+    {
+      "name": "preloader_ufs.img",
+      "member": "preloader_ufs.img",
+      "origin": "zip-crc",
+      "length": 392064,
+      "sha256": "b0ce330ce25efe846146de7507677fceae96d48fc04b348478d64c602abaa7a4",
+      "kind": "other"
+    }
+  ]
+}

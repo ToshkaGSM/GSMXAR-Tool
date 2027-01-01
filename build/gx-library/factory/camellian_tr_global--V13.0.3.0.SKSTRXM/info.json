@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "camellian_tr_global",
+  "date": "2022-12-01",
+  "link": "https://cdnorg.d.miui.com/V13.0.3.0.SKSTRXM/miui_CAMELLIANTRGlobal_V13.0.3.0.SKSTRXM_6b33e1cb46_12.0.zip",
+  "md5": "6b33e1cb465adba719ad843aa9ecc162",
+  "method": "Recovery",
+  "name": "Redmi Note 10 5G Turkey",
+  "size": "3.2 GB",
+  "version": "V13.0.3.0.SKSTRXM",
+  "actual_size": 3178798089,
+  "received": 530757,
+  "partitions": 19,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 401408,
+      "sha256": "8b6afcbbf3e1b331e2c40521b412f8adaf5260607f0cd6c7248c864e4f3187a7",
+      "kind": "gfh"
+    }
+  ]
+}

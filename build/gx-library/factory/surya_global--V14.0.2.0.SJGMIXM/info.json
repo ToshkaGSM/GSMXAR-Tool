@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "surya_global",
+  "date": "2023-07-25",
+  "link": "https://cdnorg.d.miui.com/V14.0.2.0.SJGMIXM/miui_SURYAGlobal_V14.0.2.0.SJGMIXM_9aaad01ef3_12.0.zip",
+  "md5": "9aaad01ef31ebf6817b2668ce5128fc8",
+  "method": "Recovery",
+  "name": "POCO X3 NFC Global",
+  "size": "2.9 GB",
+  "version": "V14.0.2.0.SJGMIXM",
+  "actual_size": 2874899214,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

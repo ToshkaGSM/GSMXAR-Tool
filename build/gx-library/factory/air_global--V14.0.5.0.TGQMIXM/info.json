@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "air_global",
+  "date": "2024-09-27",
+  "link": "https://cdnorg.d.miui.com/V14.0.5.0.TGQMIXM/miui_AIRGlobal_V14.0.5.0.TGQMIXM_66dd2330fd_13.0.zip",
+  "md5": "66dd2330fdd2fe7d2ac57cde6ea0c8dc",
+  "method": "Recovery",
+  "name": "Redmi 13R 5G / 13C 5G Global",
+  "size": "4.5 GB",
+  "version": "V14.0.5.0.TGQMIXM",
+  "actual_size": 4540947457,
+  "received": 492087,
+  "partitions": 32,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 372736,
+      "sha256": "42b42ae14f96ce099073651ffe49c375ac61e8282d91cc442fd4e6e2d72bc063",
+      "kind": "gfh"
+    }
+  ]
+}

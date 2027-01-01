@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "marble",
+  "date": "2026-05-18",
+  "link": "https://cdnorg.d.miui.com/OS3.0.5.0.VMRCNXM/marble-ota_full-OS3.0.5.0.VMRCNXM-user-15.0-727afd7728.zip",
+  "md5": "727afd77281100c5295e5f3c71316af0",
+  "method": "Recovery",
+  "name": "Redmi Note 12 Turbo China",
+  "size": "6.4 GB",
+  "version": "OS3.0.5.0.VMRCNXM",
+  "actual_size": 6426828273,
+  "received": 385658,
+  "partitions": 33,
+  "files": []
+}

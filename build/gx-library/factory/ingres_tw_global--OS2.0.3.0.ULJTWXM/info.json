@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "ingres_tw_global",
+  "date": "2026-01-20",
+  "link": "https://cdnorg.d.miui.com/OS2.0.3.0.ULJTWXM/ingres_tw_global-ota_full-OS2.0.3.0.ULJTWXM-user-14.0-a1345178b8.zip",
+  "md5": "a1345178b8fe1979125a410829271a53",
+  "method": "Recovery",
+  "name": "POCO F4 GT Taiwan",
+  "size": "5.2 GB",
+  "version": "OS2.0.3.0.ULJTWXM",
+  "actual_size": 5137646757,
+  "received": 347147,
+  "partitions": 33,
+  "files": []
+}

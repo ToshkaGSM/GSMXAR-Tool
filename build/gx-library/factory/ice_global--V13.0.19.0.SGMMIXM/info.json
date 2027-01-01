@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "ice_global",
+  "date": "2023-10-16",
+  "link": "https://cdnorg.d.miui.com/V13.0.19.0.SGMMIXM/miui_ICEGlobal_V13.0.19.0.SGMMIXM_2886aab6f3_12.0.zip",
+  "md5": "2886aab6f34831a39a1890e794bb0dc3",
+  "method": "Recovery",
+  "name": "Redmi A1 / POCO C50 Global",
+  "size": "1.6 GB",
+  "version": "V13.0.19.0.SGMMIXM",
+  "actual_size": 1564427053,
+  "received": 329923,
+  "partitions": 15,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 249856,
+      "sha256": "4910fe4201f0edb74a6adb548d4e26de78e42e0bcbc17bad9a5dc006875004e1",
+      "kind": "other"
+    }
+  ]
+}

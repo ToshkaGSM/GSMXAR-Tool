@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "fleur_eea_global",
+  "date": "2024-12-17",
+  "link": "https://cdnorg.d.miui.com/OS1.0.11.0.TKEEUXM/miui_FLEUREEAGlobal_OS1.0.11.0.TKEEUXM_e853850afb_13.0.zip",
+  "md5": "e853850afbbb3e9304aa8a61c7699e87",
+  "method": "Recovery",
+  "name": "Redmi Note 11S 4G / POCO M4 Pro 4G EEA",
+  "size": "3.8 GB",
+  "version": "OS1.0.11.0.TKEEUXM",
+  "actual_size": 3714660742,
+  "received": 552850,
+  "partitions": 20,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 364544,
+      "sha256": "983bf99038dd188c37956fe8a717c56970ae2cfc49480e5cb1581ba50f2be051",
+      "kind": "gfh"
+    }
+  ]
+}

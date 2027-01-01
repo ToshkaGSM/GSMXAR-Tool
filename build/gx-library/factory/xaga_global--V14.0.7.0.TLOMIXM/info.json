@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "xaga_global",
+  "date": "2023-12-12",
+  "link": "https://cdnorg.d.miui.com/V14.0.7.0.TLOMIXM/miui_XAGAGlobal_V14.0.7.0.TLOMIXM_f860dc3e84_13.0.zip",
+  "md5": "f860dc3e84dc0ff8b6bbd93890ffa5c9",
+  "method": "Recovery",
+  "name": "Redmi Note 11T Pro / POCO X4 GT / Pro Global",
+  "size": "5.2 GB",
+  "version": "V14.0.7.0.TLOMIXM",
+  "actual_size": 5144877166,
+  "received": 568485,
+  "partitions": 33,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 483328,
+      "sha256": "bc7442ed86d45443c720c7c69a24dc6d3b8603c19aaa704d339b204c6ffc483f",
+      "kind": "gfh"
+    }
+  ]
+}

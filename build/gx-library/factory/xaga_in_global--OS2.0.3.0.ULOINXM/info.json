@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "xaga_in_global",
+  "date": "2025-06-24",
+  "link": "https://cdnorg.d.miui.com/OS2.0.3.0.ULOINXM/xaga_in_global-ota_full-OS2.0.3.0.ULOINXM-user-14.0-7a33ff9654.zip",
+  "md5": "7a33ff965407f381a7b99fe18830ec7b",
+  "method": "Recovery",
+  "name": "Redmi K50i / Pro India",
+  "size": "5.5 GB",
+  "version": "OS2.0.3.0.ULOINXM",
+  "actual_size": 5458691956,
+  "received": 583607,
+  "partitions": 33,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 487424,
+      "sha256": "0db4a33c163e60637ee3ed526bb7e973f616c4cd7cd7a128023f365ed4974b05",
+      "kind": "gfh"
+    }
+  ]
+}

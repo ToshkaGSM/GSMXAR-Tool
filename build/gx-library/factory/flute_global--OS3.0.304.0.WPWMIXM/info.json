@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "flute_global",
+  "date": "2026-11-10",
+  "link": "https://cdnorg.d.miui.com/OS3.0.304.0.WPWMIXM/flute_global-ota_full-OS3.0.304.0.WPWMIXM-user-16.0-e28bdd3f8b.zip",
+  "md5": "e28bdd3f8b53151fe16494047645ef3f",
+  "method": "Recovery",
+  "name": "Redmi Pad 2 Pro / POCO Pad M1 Global",
+  "size": "5.2 GB",
+  "version": "OS3.0.304.0.WPWMIXM",
+  "actual_size": 5123195284,
+  "received": 337707,
+  "partitions": 37,
+  "files": []
+}

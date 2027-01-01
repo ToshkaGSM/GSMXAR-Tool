@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "camellian_id_global",
+  "date": "2021-11-21",
+  "link": "https://cdnorg.d.miui.com/V12.5.1.0.RKSIDXM/miui_CAMELLIANIDGlobal_V12.5.1.0.RKSIDXM_d9f81518ae_11.0.zip",
+  "md5": "d9f81518aea32be61214ef8cd46327a6",
+  "method": "Recovery",
+  "name": "Redmi Note 10 5G Indonesia",
+  "size": "2.5 GB",
+  "version": "V12.5.1.0.RKSIDXM",
+  "actual_size": 2438944743,
+  "received": 479730,
+  "partitions": 19,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 389120,
+      "sha256": "adfbd7c62fa0570140fce05d2dcc7e26f400cbfeca5571f5fefe8b5c8b72d64b",
+      "kind": "gfh"
+    }
+  ]
+}

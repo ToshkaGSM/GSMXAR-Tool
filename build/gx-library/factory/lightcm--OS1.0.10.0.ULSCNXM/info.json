@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "lightcm",
+  "date": "2024-09-29",
+  "link": "https://cdnorg.d.miui.com/OS1.0.10.0.ULSCNXM/miui_LIGHTCM_OS1.0.10.0.ULSCNXM_2480e0b8a0_14.0.zip",
+  "md5": "2480e0b8a02b7d2b0f92ab935aa58695",
+  "method": "Recovery",
+  "name": "Redmi Note 11R China",
+  "size": "4.4 GB",
+  "version": "OS1.0.10.0.ULSCNXM",
+  "actual_size": 4375276843,
+  "received": 574698,
+  "partitions": 22,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 405504,
+      "sha256": "ae1408991910ecb71208bd8970ca64de1f1af37ae55f109bdfd93f7feb739057",
+      "kind": "gfh"
+    }
+  ]
+}

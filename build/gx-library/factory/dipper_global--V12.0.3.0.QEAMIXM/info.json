@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "dipper_global",
+  "date": "2021-12-21",
+  "link": "https://cdnorg.d.miui.com/V12.0.3.0.QEAMIXM/miui_MI8Global_V12.0.3.0.QEAMIXM_7619340f8c_10.0.zip",
+  "md5": "7619340f8c832445dd5fc6fdf0157274",
+  "method": "Recovery",
+  "name": "Mi 8 Global",
+  "size": "2.1 GB",
+  "version": "V12.0.3.0.QEAMIXM",
+  "actual_size": 2109836261,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

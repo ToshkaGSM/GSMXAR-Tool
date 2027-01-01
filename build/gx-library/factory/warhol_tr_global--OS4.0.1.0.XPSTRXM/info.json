@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "warhol_tr_global",
+  "date": "2026-12-02",
+  "link": "https://cdnorg.d.miui.com/OS4.0.1.0.XPSTRXM/warhol_tr_global-ota_full-OS4.0.1.0.XPSTRXM-user-17.0-db33d327dd.zip",
+  "md5": "db33d327dddcbefc2b76bee183a447cd",
+  "method": "Recovery",
+  "name": "Xiaomi 17T Pro Turkey",
+  "size": "8.2 GB",
+  "version": "OS4.0.1.0.XPSTRXM",
+  "actual_size": 8223983529,
+  "received": 850492,
+  "partitions": 40,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 1191936,
+      "sha256": "c89ee4ea0524e8801927ef9f675c8770c7ecac311dbed7f775d1fb855ca52a00",
+      "kind": "no-emi"
+    }
+  ]
+}

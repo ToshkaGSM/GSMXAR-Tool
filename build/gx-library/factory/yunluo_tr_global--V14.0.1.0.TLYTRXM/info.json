@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "yunluo_tr_global",
+  "date": "2023-05-06",
+  "link": "https://cdnorg.d.miui.com/V14.0.1.0.TLYTRXM/miui_YUNLUOTRGlobal_V14.0.1.0.TLYTRXM_26edb848b4_13.0.zip",
+  "md5": "26edb848b44a4254063ac1fa3091f1fb",
+  "method": "Recovery",
+  "name": "Redmi Pad Turkey",
+  "size": "3.9 GB",
+  "version": "V14.0.1.0.TLYTRXM",
+  "actual_size": 3881076720,
+  "received": 469885,
+  "partitions": 24,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 360448,
+      "sha256": "5a42c779f301865a853be655e05f1cc6116644aa7effc763dc23a5f2ba23708b",
+      "kind": "gfh"
+    }
+  ]
+}

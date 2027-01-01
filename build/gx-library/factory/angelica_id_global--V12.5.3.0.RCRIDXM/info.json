@@ -1,0 +1,40 @@
+{
+  "branch": "Stable",
+  "codename": "angelica_id_global",
+  "date": "2022-08-30",
+  "link": "https://cdnorg.d.miui.com/V12.5.3.0.RCRIDXM/miui_ANGELICAIDGlobal_V12.5.3.0.RCRIDXM_f393b1e84d_11.0.zip",
+  "md5": "f393b1e84d96c354a555b06e43ef2904",
+  "method": "Recovery",
+  "name": "Redmi 9C Indonesia",
+  "size": "2.0 GB",
+  "version": "V12.5.3.0.RCRIDXM",
+  "actual_size": 2015734526,
+  "received": 589920,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 237020,
+      "sha256": "7697ca7f24bf39e808a128ee4d7eeaebf1560dd282c6842a4cece54122a92713",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw.img",
+      "origin": "zip-crc",
+      "length": 234972,
+      "sha256": "dfb0ab5a1e3287f289b84b156b74494b5f279048a75de0ceee01b153dc400e27",
+      "kind": "gfh"
+    },
+    {
+      "name": "preloader_ufs.img",
+      "member": "preloader_ufs.img",
+      "origin": "zip-crc",
+      "length": 237020,
+      "sha256": "7697ca7f24bf39e808a128ee4d7eeaebf1560dd282c6842a4cece54122a92713",
+      "kind": "other"
+    }
+  ]
+}

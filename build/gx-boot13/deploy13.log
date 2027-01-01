@@ -1,0 +1,45 @@
+Local delivery checks passed
+Verified SSH host and session
+Verified 4 services, aliases, executable, channel, catalog, version 1.2
+Free disk 922.6 GiB
+Private upload gx_revision.py 8702
+Private upload gx_site.py 6273
+Private upload v3_server_check.py 3887
+Private upload v3_promote.py 4004
+Private upload release.json 2302
+Private upload files/a1251eb7e78e 90415169
+Sent 20.0 MiB
+Sent 40.0 MiB
+Sent 60.0 MiB
+Sent 80.0 MiB
+All 6 artifacts verified in private folder
+Ready 4.3.0 {'sha256': 'a1251eb7e78e4b9fb70a27b3dbfe8cd73cf1611b4835eed208e53ddfeccace3e', 'size': 90415169}
+Ready 4.3.0 {'sha256': 'a1251eb7e78e4b9fb70a27b3dbfe8cd73cf1611b4835eed208e53ddfeccace3e', 'size': 90415169}
+Activated release 4.3.0 (79, 4)
+Verified release 4.3.0
+Verified catalog 79
+Resume + SHA-256 a1251eb7e78e 90415169
+Resume + SHA-256 aef234190ccb 22483280
+Resume + SHA-256 c4052322b6a4 13529076
+Resume + SHA-256 49a1413765ed 7612280
+Revocation and expiration OK (79, 4)
+Rollback after interrupted alias update True
+Published ('fi_2d18c49c', 'GSMXAR Tool 1.3.exe', '86.2 MB', 'https://gsmxar.online/api/uploads/GSMXARTool.exe') a1251eb7e78e4b9fb70a27b3dbfe8cd73cf1611b4835eed208e53ddfeccace3e
+Rollback after interrupted alias update False
+Restored ('fi_2d18c49c', 'GSMXAR Tool 1.2.exe', '86.2 MB', 'https://gsmxar.online/api/uploads/GSMXARTool.exe') d2a12ff18fab46da3aaddbe34e28bf85ccebacdccdacdf8449698d543032fb8c
+PASSED private update and restore 4.3.0
+Verified 4 services, aliases, executable, channel, catalog, version 1.2
+Rehearsal passed. Activating 1.3
+Ready 4.3.0 {'sha256': 'a1251eb7e78e4b9fb70a27b3dbfe8cd73cf1611b4835eed208e53ddfeccace3e', 'size': 90415169}
+Verified release 4.3.0
+Verified catalog 79
+Resume + SHA-256 a1251eb7e78e 90415169
+Resume + SHA-256 aef234190ccb 22483280
+Resume + SHA-256 c4052322b6a4 13529076
+Resume + SHA-256 49a1413765ed 7612280
+Revocation and expiration OK (79, 4)
+Activated release 4.3.0 (79, 4)
+Published ('fi_2d18c49c', 'GSMXAR Tool 1.3.exe', '86.2 MB', 'https://gsmxar.online/api/uploads/GSMXARTool.exe') a1251eb7e78e4b9fb70a27b3dbfe8cd73cf1611b4835eed208e53ddfeccace3e
+GSMXAR 1.3 LIVE (79, 4)
+Verified 4 services, aliases, executable, channel, catalog, version 1.3 + 1.2 backups
+Release 1.3 verified. Previous 1.2 retained.

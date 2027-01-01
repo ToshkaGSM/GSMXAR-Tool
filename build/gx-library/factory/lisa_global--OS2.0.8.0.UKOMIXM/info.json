@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "lisa_global",
+  "date": "2025-08-22",
+  "link": "https://cdnorg.d.miui.com/OS2.0.8.0.UKOMIXM/lisa_global-ota_full-OS2.0.8.0.UKOMIXM-user-14.0-5b7c32625a.zip",
+  "md5": "5b7c32625a8231ee1cd03243051babc8",
+  "method": "Recovery",
+  "name": "Xiaomi 11 Lite 5G NE Global",
+  "size": "5.3 GB",
+  "version": "OS2.0.8.0.UKOMIXM",
+  "actual_size": 5243821782,
+  "received": 345614,
+  "partitions": 28,
+  "files": []
+}

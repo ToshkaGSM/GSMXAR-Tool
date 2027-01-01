@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "duchamp_id_global",
+  "date": "2024-11-14",
+  "link": "https://cdnorg.d.miui.com/OS1.0.9.0.UNLIDXM/miui_DUCHAMPIDGlobal_OS1.0.9.0.UNLIDXM_80bea8031a_14.0.zip",
+  "md5": "80bea8031a6af881c904f793c14e59f7",
+  "method": "Recovery",
+  "name": "POCO X6 Pro 5G Indonesia",
+  "size": "5.5 GB",
+  "version": "OS1.0.9.0.UNLIDXM",
+  "actual_size": 5429982075,
+  "received": 631700,
+  "partitions": 38,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 749568,
+      "sha256": "a1718aa0de6842d3f83223de184d97df73f1402e498ca7100b6e61ccfa14b86e",
+      "kind": "no-emi"
+    }
+  ]
+}

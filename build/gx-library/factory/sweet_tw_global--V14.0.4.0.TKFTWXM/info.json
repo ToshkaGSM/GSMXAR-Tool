@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "sweet_tw_global",
+  "date": "2023-11-27",
+  "link": "https://cdnorg.d.miui.com/V14.0.4.0.TKFTWXM/miui_SWEETTWGlobal_V14.0.4.0.TKFTWXM_dc65b5ca7d_13.0.zip",
+  "md5": "dc65b5ca7dc7ca93a3d94647463a819b",
+  "method": "Recovery",
+  "name": "Redmi Note 10 Pro Taiwan",
+  "size": "3.9 GB",
+  "version": "V14.0.4.0.TKFTWXM",
+  "actual_size": 3896909577,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

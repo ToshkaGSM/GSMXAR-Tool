@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "air_tw_global",
+  "date": "2026-07-10",
+  "link": "https://cdnorg.d.miui.com/OS2.0.205.0.VGQTWXM/air_tw_global-ota_full-OS2.0.205.0.VGQTWXM-user-15.0-1ef2be9e65.zip",
+  "md5": "1ef2be9e65f101171a7554acea8fb587",
+  "method": "Recovery",
+  "name": "Redmi 13R 5G / 13C 5G Taiwan",
+  "size": "4.6 GB",
+  "version": "OS2.0.205.0.VGQTWXM",
+  "actual_size": 4653797350,
+  "received": 496251,
+  "partitions": 32,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 372736,
+      "sha256": "3810fa797a658176a748624aafcb2f31f84d9f6f676caaf1c1751a3617c44043",
+      "kind": "gfh"
+    }
+  ]
+}

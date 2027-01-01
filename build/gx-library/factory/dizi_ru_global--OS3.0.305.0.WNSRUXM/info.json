@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "dizi_ru_global",
+  "date": "2026-11-06",
+  "link": "https://cdnorg.d.miui.com/OS3.0.305.0.WNSRUXM/dizi_ru_global-ota_full-OS3.0.305.0.WNSRUXM-user-16.0-c1e3ea7372.zip",
+  "md5": "c1e3ea7372b07d44d1868e4bb674e653",
+  "method": "Recovery",
+  "name": "Redmi Pad Pro / POCO Pad Russia",
+  "size": "5.0 GB",
+  "version": "OS3.0.305.0.WNSRUXM",
+  "actual_size": 4995939358,
+  "received": 336685,
+  "partitions": 35,
+  "files": []
+}

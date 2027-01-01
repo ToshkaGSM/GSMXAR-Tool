@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "warhol_ru_global",
+  "date": "2026-12-02",
+  "link": "https://cdnorg.d.miui.com/OS4.0.1.0.XPSRUXM/warhol_ru_global-ota_full-OS4.0.1.0.XPSRUXM-user-17.0-4376b2ab32.zip",
+  "md5": "4376b2ab32a83becf6bdd37b9979ecfa",
+  "method": "Recovery",
+  "name": "Xiaomi 17T Pro Russia",
+  "size": "8.1 GB",
+  "version": "OS4.0.1.0.XPSRUXM",
+  "actual_size": 8104835165,
+  "received": 845706,
+  "partitions": 40,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 1191936,
+      "sha256": "c89ee4ea0524e8801927ef9f675c8770c7ecac311dbed7f775d1fb855ca52a00",
+      "kind": "no-emi"
+    }
+  ]
+}

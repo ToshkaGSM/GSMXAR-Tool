@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "gauguin_global",
+  "date": "2023-05-09",
+  "link": "https://cdnorg.d.miui.com/V14.0.2.0.SJSMIXM/miui_GAUGUINGlobal_V14.0.2.0.SJSMIXM_010cec52ab_12.0.zip",
+  "md5": "010cec52ab783af324b159c1a0b4e421",
+  "method": "Recovery",
+  "name": "Mi 10T Lite Global",
+  "size": "3.3 GB",
+  "version": "V14.0.2.0.SJSMIXM",
+  "actual_size": 3358333177,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

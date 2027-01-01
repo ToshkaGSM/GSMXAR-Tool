@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "nezha_eea_global",
+  "date": "2026-12-10",
+  "link": "https://cdnorg.d.miui.com/OS4.0.4.0.XPAEUXM/nezha_eea_global-ota_full-OS4.0.4.0.XPAEUXM-user-17.0-9547f6b4f3.zip",
+  "md5": "9547f6b4f369f70279e995ed3c867869",
+  "method": "Recovery",
+  "name": "Xiaomi 17 Ultra EEA",
+  "size": "9.9 GB",
+  "version": "OS4.0.4.0.XPAEUXM",
+  "actual_size": 9884463317,
+  "received": 508194,
+  "partitions": 59,
+  "files": []
+}

@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "xun_ru_global",
+  "date": "2026-07-02",
+  "link": "https://cdnorg.d.miui.com/OS2.0.206.0.VMURUXM/xun_ru_global-ota_full-OS2.0.206.0.VMURUXM-user-15.0-1fb8254294.zip",
+  "md5": "1fb825429401cfc8802580a3fd0f7048",
+  "method": "Recovery",
+  "name": "Redmi Pad SE Russia",
+  "size": "4.6 GB",
+  "version": "OS2.0.206.0.VMURUXM",
+  "actual_size": 4643717357,
+  "received": 323352,
+  "partitions": 30,
+  "files": []
+}

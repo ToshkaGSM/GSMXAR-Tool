@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "munch_tw_global",
+  "date": "2026-06-12",
+  "link": "https://cdnorg.d.miui.com/OS1.0.9.0.ULMTWXM/miui_MUNCHTWGlobal_OS1.0.9.0.ULMTWXM_55e8d3976e_14.0.zip",
+  "md5": "55e8d3976e346758213b4984a521ec83",
+  "method": "Recovery",
+  "name": "POCO F4 Taiwan",
+  "size": "4.5 GB",
+  "version": "OS1.0.9.0.ULMTWXM",
+  "actual_size": 4502896480,
+  "received": 321119,
+  "partitions": 28,
+  "files": []
+}

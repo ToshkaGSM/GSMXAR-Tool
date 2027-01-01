@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "flute_ru_global",
+  "date": "2026-09-01",
+  "link": "https://cdnorg.d.miui.com/OS3.0.302.0.WPWRUXM/flute_ru_global-ota_full-OS3.0.302.0.WPWRUXM-user-16.0-9f2affa51a.zip",
+  "md5": "9f2affa51a97fad40a03915fc88c35bf",
+  "method": "Recovery",
+  "name": "Redmi Pad 2 Pro / POCO Pad M1 Russia",
+  "size": "5.0 GB",
+  "version": "OS3.0.302.0.WPWRUXM",
+  "actual_size": 5029139531,
+  "received": 333893,
+  "partitions": 37,
+  "files": []
+}

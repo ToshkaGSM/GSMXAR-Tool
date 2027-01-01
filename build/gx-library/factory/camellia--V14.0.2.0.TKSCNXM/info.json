@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "camellia",
+  "date": "2023-03-17",
+  "link": "https://cdnorg.d.miui.com/V14.0.2.0.TKSCNXM/miui_CAMELLIA_V14.0.2.0.TKSCNXM_3b9393dc62_13.0.zip",
+  "md5": "3b9393dc6292dddd25f146e8b02bd7ec",
+  "method": "Recovery",
+  "name": "Redmi Note 10 5G / Redmi Note 11SE China",
+  "size": "4.5 GB",
+  "version": "V14.0.2.0.TKSCNXM",
+  "actual_size": 4497014336,
+  "received": 580811,
+  "partitions": 21,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 401408,
+      "sha256": "7afd27eb11a298c8d3c7dca86be04b7f02561e52b22091727d4b4aadf10aef9d",
+      "kind": "gfh"
+    }
+  ]
+}

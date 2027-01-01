@@ -1,0 +1,40 @@
+{
+  "branch": "Stable",
+  "codename": "merlin_in_global",
+  "date": "2022-07-04",
+  "link": "https://cdnorg.d.miui.com/V12.5.6.0.RJOINXM/miui_MERLININGlobal_V12.5.6.0.RJOINXM_4887459d1c_11.0.zip",
+  "md5": "4887459d1cf1f6e06e98fb04dc18f140",
+  "method": "Recovery",
+  "name": "Redmi Note 9 India",
+  "size": "2.4 GB",
+  "version": "V12.5.6.0.RJOINXM",
+  "actual_size": 2377976066,
+  "received": 671710,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 282800,
+      "sha256": "0cceaec9e0124efe4ceba10256047f6c1ae3986c0fc4e12b3f326a7737aa913f",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw.img",
+      "origin": "zip-crc",
+      "length": 280752,
+      "sha256": "ce247df8fbbf3c89c21215c8aa69ca6d02654dc618af250763fae8df9e183b26",
+      "kind": "gfh"
+    },
+    {
+      "name": "preloader_ufs.img",
+      "member": "preloader_ufs.img",
+      "origin": "zip-crc",
+      "length": 282800,
+      "sha256": "0cceaec9e0124efe4ceba10256047f6c1ae3986c0fc4e12b3f326a7737aa913f",
+      "kind": "other"
+    }
+  ]
+}

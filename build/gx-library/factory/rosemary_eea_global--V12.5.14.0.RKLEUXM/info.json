@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "rosemary_eea_global",
+  "date": "2021-12-13",
+  "link": "https://cdnorg.d.miui.com/V12.5.14.0.RKLEUXM/miui_ROSEMARYEEAGlobal_V12.5.14.0.RKLEUXM_d2febe30c5_11.0.zip",
+  "md5": "d2febe30c52b433edf53e96c8b0bf182",
+  "method": "Recovery",
+  "name": "Redmi Note 10S EEA",
+  "size": "2.7 GB",
+  "version": "V12.5.14.0.RKLEUXM",
+  "actual_size": 2734990274,
+  "received": 480528,
+  "partitions": 20,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 327680,
+      "sha256": "9b346ea0fb8d2839d8c8261b44ac98de6b0f56cf45ef1e0ecea0262e2fafc276",
+      "kind": "gfh"
+    }
+  ]
+}

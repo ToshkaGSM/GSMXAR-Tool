@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "tapas_in_global",
+  "date": "2026-11-12",
+  "link": "https://cdnorg.d.miui.com/OS2.0.206.0.VMTINXM/tapas_in_global-ota_full-OS2.0.206.0.VMTINXM-user-15.0-86043c94f8.zip",
+  "md5": "86043c94f8c2f51faafb790d6bc8fb00",
+  "method": "Recovery",
+  "name": "Redmi Note 12 4G India",
+  "size": "4.6 GB",
+  "version": "OS2.0.206.0.VMTINXM",
+  "actual_size": 4635609710,
+  "received": 325638,
+  "partitions": 30,
+  "files": []
+}

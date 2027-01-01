@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "kunzite",
+  "date": "2026-11-27",
+  "link": "https://cdnorg.d.miui.com/OS4.0.2.0.XPQCNXM/kunzite-ota_full-OS4.0.2.0.XPQCNXM-user-17.0-296e040824.zip",
+  "md5": "296e040824d2a7d1659963d94a6e9589",
+  "method": "Recovery",
+  "name": "Redmi Note 15 5G China",
+  "size": "6.3 GB",
+  "version": "OS4.0.2.0.XPQCNXM",
+  "actual_size": 6277349064,
+  "received": 375676,
+  "partitions": 40,
+  "files": []
+}

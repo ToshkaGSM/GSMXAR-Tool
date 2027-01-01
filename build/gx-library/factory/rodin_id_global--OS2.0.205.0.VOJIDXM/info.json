@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "rodin_id_global",
+  "date": "2025-11-17",
+  "link": "https://cdnorg.d.miui.com/OS2.0.205.0.VOJIDXM/rodin_id_global-ota_full-OS2.0.205.0.VOJIDXM-user-15.0-9687004ae0.zip",
+  "md5": "9687004ae0997b1851866a5bac629d14",
+  "method": "Recovery",
+  "name": "POCO X7 Pro Indonesia",
+  "size": "6.1 GB",
+  "version": "OS2.0.205.0.VOJIDXM",
+  "actual_size": 6072045426,
+  "received": 708350,
+  "partitions": 40,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 925696,
+      "sha256": "f0fe988a96b61d2a19a19a9c4228755189c7d406c56d7faaeae0b3d7791ef57c",
+      "kind": "no-emi"
+    }
+  ]
+}

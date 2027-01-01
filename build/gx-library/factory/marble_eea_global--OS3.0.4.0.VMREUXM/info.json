@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "marble_eea_global",
+  "date": "2026-05-28",
+  "link": "https://cdnorg.d.miui.com/OS3.0.4.0.VMREUXM/marble_eea_global-ota_full-OS3.0.4.0.VMREUXM-user-15.0-16bec2f9e5.zip",
+  "md5": "16bec2f9e53f29aa231692ec3fd1732c",
+  "method": "Recovery",
+  "name": "POCO F5 EEA",
+  "size": "5.8 GB",
+  "version": "OS3.0.4.0.VMREUXM",
+  "actual_size": 5745112455,
+  "received": 370088,
+  "partitions": 33,
+  "files": []
+}

@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "sapphiren_tr_global",
+  "date": "2026-11-05",
+  "link": "https://cdnorg.d.miui.com/OS2.0.212.0.VNHTRXM/sapphiren_tr_global-ota_full-OS2.0.212.0.VNHTRXM-user-15.0-237dee07db.zip",
+  "md5": "237dee07db162ec6a53a2437f3f220bd",
+  "method": "Recovery",
+  "name": "Redmi Note 13 NFC Turkey",
+  "size": "4.8 GB",
+  "version": "OS2.0.212.0.VNHTRXM",
+  "actual_size": 4838407141,
+  "received": 328417,
+  "partitions": 31,
+  "files": []
+}

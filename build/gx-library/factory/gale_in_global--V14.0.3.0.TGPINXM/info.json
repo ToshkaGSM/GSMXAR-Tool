@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "gale_in_global",
+  "date": "2023-12-12",
+  "link": "https://cdnorg.d.miui.com/V14.0.3.0.TGPINXM/miui_GALEINGlobal_V14.0.3.0.TGPINXM_944e0a3bf2_13.0.zip",
+  "md5": "944e0a3bf254798e67b24700c0da19dd",
+  "method": "Recovery",
+  "name": "Redmi 13C / POCO C65 India",
+  "size": "3.9 GB",
+  "version": "V14.0.3.0.TGPINXM",
+  "actual_size": 3816272565,
+  "received": 454686,
+  "partitions": 18,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 335872,
+      "sha256": "2dc0cdf37209081a94a8a38390535fdff692b098fc87134bf5e55b2f17529b5b",
+      "kind": "other"
+    }
+  ]
+}

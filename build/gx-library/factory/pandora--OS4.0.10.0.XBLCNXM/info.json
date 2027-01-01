@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "pandora",
+  "date": "2026-12-10",
+  "link": "https://cdnorg.d.miui.com/OS4.0.10.0.XBLCNXM/pandora-ota_full-OS4.0.10.0.XBLCNXM-user-17.0-2d898abc2b.zip",
+  "md5": "2d898abc2b14da331adde18a32070540",
+  "method": "Recovery",
+  "name": "Xiaomi 17 Pro China",
+  "size": "9.3 GB",
+  "version": "OS4.0.10.0.XBLCNXM",
+  "actual_size": 9329250095,
+  "received": 479578,
+  "partitions": 58,
+  "files": []
+}

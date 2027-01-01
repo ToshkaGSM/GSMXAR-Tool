@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "rothko_tr_global",
+  "date": "2024-11-29",
+  "link": "https://cdnorg.d.miui.com/OS1.0.3.0.UNNTRXM/miui_ROTHKOTRGlobal_OS1.0.3.0.UNNTRXM_bbcb043d6c_14.0.zip",
+  "md5": "bbcb043d6c9aa69dfd5a20b88496e4e3",
+  "method": "Recovery",
+  "name": "Xiaomi 14T Pro Turkey",
+  "size": "5.8 GB",
+  "version": "OS1.0.3.0.UNNTRXM",
+  "actual_size": 5822753304,
+  "received": 690337,
+  "partitions": 38,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 905216,
+      "sha256": "379c726b9f6b1bcfd38ca47258c6b7d5a329ce60227760b0b454216c2bda741e",
+      "kind": "no-emi"
+    }
+  ]
+}

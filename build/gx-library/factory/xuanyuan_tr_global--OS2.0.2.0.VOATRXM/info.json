@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "xuanyuan_tr_global",
+  "date": "2025-03-02",
+  "link": "https://cdnorg.d.miui.com/OS2.0.2.0.VOATRXM/xuanyuan_tr_global-ota_full-OS2.0.2.0.VOATRXM-user-15.0-fe2bce7b11.zip",
+  "md5": "fe2bce7b11644284d390745103d23d05",
+  "method": "Recovery",
+  "name": "Xiaomi 15 Ultra Turkey",
+  "size": "8.3 GB",
+  "version": "OS2.0.2.0.VOATRXM",
+  "actual_size": 8231893137,
+  "received": 441530,
+  "partitions": 47,
+  "files": []
+}

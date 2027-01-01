@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "nuwa_ru_global",
+  "date": "2026-12-03",
+  "link": "https://cdnorg.d.miui.com/OS3.0.305.0.WMBRUXM/nuwa_ru_global-ota_full-OS3.0.305.0.WMBRUXM-user-16.0-0629b2e668.zip",
+  "md5": "0629b2e668841459ec13a29c9f63ecc9",
+  "method": "Recovery",
+  "name": "Xiaomi 13 Pro Russia",
+  "size": "6.5 GB",
+  "version": "OS3.0.305.0.WMBRUXM",
+  "actual_size": 6510840580,
+  "received": 394985,
+  "partitions": 36,
+  "files": []
+}

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "camellia",
+  "date": "2021-11-24",
+  "link": "https://cdnorg.d.miui.com/V12.5.3.0.RKSCNXM/miui_CAMELLIA_V12.5.3.0.RKSCNXM_4be1dbd511_11.0.zip",
+  "md5": "4be1dbd511ff80549d1734322b7e82d9",
+  "method": "Recovery",
+  "name": "Redmi Note 10 5G China",
+  "size": "2.9 GB",
+  "version": "V12.5.3.0.RKSCNXM",
+  "actual_size": 2936403946,
+  "received": 486343,
+  "partitions": 19,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 389120,
+      "sha256": "8b5b4a9eca5025bf3a0a644d44fe02d4f676ff7a6967b8b5d96b567195512137",
+      "kind": "gfh"
+    }
+  ]
+}

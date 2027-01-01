@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "lotus_ru_global",
+  "date": "2021-01-20",
+  "link": "https://cdnorg.d.miui.com/V11.0.11.0.OFIRUXM/miui_MIPLAYRUGlobal_V11.0.11.0.OFIRUXM_1d18a4a977_8.1.zip",
+  "md5": "1d18a4a977820ed9d3994e6f4b206e94",
+  "method": "Recovery",
+  "name": "Mi Play Russia",
+  "size": "1.7 GB",
+  "version": "V11.0.11.0.OFIRUXM",
+  "actual_size": 1672464276,
+  "received": 281864,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader.img",
+      "origin": "zip-crc",
+      "length": 235008,
+      "sha256": "b1138ded27026224bf15ed430b503c0b9c86d3f92d21e9c74596daead411306b",
+      "kind": "full"
+    }
+  ]
+}

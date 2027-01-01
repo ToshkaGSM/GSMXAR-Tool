@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "degas_global",
+  "date": "2025-11-19",
+  "link": "https://cdnorg.d.miui.com/OS2.0.206.0.VNEMIXM/degas_global-ota_full-OS2.0.206.0.VNEMIXM-user-15.0-9b394b0dab.zip",
+  "md5": "9b394b0dabec4bcd7fd5a33b30c1aa59",
+  "method": "Recovery",
+  "name": "Xiaomi 14T Global",
+  "size": "6.2 GB",
+  "version": "OS2.0.206.0.VNEMIXM",
+  "actual_size": 6223168978,
+  "received": 662537,
+  "partitions": 39,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 753664,
+      "sha256": "dfabb5e477b3680a39abcec7ed886955dcc608f69e477d08e42130b4f5a88e6b",
+      "kind": "no-emi"
+    }
+  ]
+}

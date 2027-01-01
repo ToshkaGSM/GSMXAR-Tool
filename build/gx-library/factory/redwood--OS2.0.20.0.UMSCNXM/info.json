@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "redwood",
+  "date": "2025-11-07",
+  "link": "https://cdnorg.d.miui.com/OS2.0.20.0.UMSCNXM/redwood-ota_full-OS2.0.20.0.UMSCNXM-user-14.0-3abcd51591.zip",
+  "md5": "3abcd51591681b0a60a819d9934c403b",
+  "method": "Recovery",
+  "name": "Redmi Note 12 Pro Speed China",
+  "size": "5.9 GB",
+  "version": "OS2.0.20.0.UMSCNXM",
+  "actual_size": 5887896401,
+  "received": 357096,
+  "partitions": 28,
+  "files": []
+}

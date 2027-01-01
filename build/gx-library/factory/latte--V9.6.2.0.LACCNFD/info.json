@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "latte",
+  "date": "2018-09-07",
+  "link": "https://cdnorg.d.miui.com/V9.6.2.0.LACCNFD/miui_MIPAD2_V9.6.2.0.LACCNFD_a0dd7469a1_5.1.zip",
+  "md5": "a0dd7469a18adc9da76535f2f4c89337",
+  "method": "Recovery",
+  "name": "MiPad 2 China",
+  "size": "902.5 MB",
+  "version": "V9.6.2.0.LACCNFD",
+  "actual_size": 860717848,
+  "received": 386762,
+  "partitions": 0,
+  "files": []
+}

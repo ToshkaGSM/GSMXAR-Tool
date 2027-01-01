@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "ice_id_global",
+  "date": "2024-09-13",
+  "link": "https://cdnorg.d.miui.com/V13.0.14.0.SGMIDXM/miui_ICEIDGlobal_V13.0.14.0.SGMIDXM_a0f74c9874_12.0.zip",
+  "md5": "a0f74c987474f80120ffb51effe86a7a",
+  "method": "Recovery",
+  "name": "Redmi A1 / POCO C50 Indonesia",
+  "size": "1.5 GB",
+  "version": "V13.0.14.0.SGMIDXM",
+  "actual_size": 1520333147,
+  "received": 328559,
+  "partitions": 15,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 249856,
+      "sha256": "192384026aac03906376a94b60efca3cc719a27fd9d65a00db2bcbc05daf7465",
+      "kind": "other"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "plato_id_global",
+  "date": "2026-10-15",
+  "link": "https://cdnorg.d.miui.com/OS2.0.212.0.VLQIDXM/plato_id_global-ota_full-OS2.0.212.0.VLQIDXM-user-15.0-bcbc51fece.zip",
+  "md5": "bcbc51fece927554a841d6d984005718",
+  "method": "Recovery",
+  "name": "Xiaomi 12T Indonesia",
+  "size": "5.8 GB",
+  "version": "OS2.0.212.0.VLQIDXM",
+  "actual_size": 5806320686,
+  "received": 593213,
+  "partitions": 33,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 487424,
+      "sha256": "c02c730025f6aa115c27c490f95fc699fafe122a565a797a2c6f8bd2588f933a",
+      "kind": "gfh"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "chagall",
+  "date": "2026-12-18",
+  "link": "https://cdnorg.d.miui.com/OS4.0.7.0.XPTCNXM/chagall-ota_full-OS4.0.7.0.XPTCNXM-user-17.0-765040b126.zip",
+  "md5": "765040b126a1996db02403864cf7c55b",
+  "method": "Recovery",
+  "name": "Xiaomi 17T China",
+  "size": "8.8 GB",
+  "version": "OS4.0.7.0.XPTCNXM",
+  "actual_size": 8765308264,
+  "received": 800103,
+  "partitions": 40,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 954368,
+      "sha256": "5ebe0b6ae38c956ddfeac68250d7889ff9038ccac0531d109d50f5b28c624345",
+      "kind": "no-emi"
+    }
+  ]
+}

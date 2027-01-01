@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "haydn",
+  "date": "2025-10-28",
+  "link": "https://cdnorg.d.miui.com/OS1.0.15.0.UKKCNXM/miui_HAYDN_OS1.0.15.0.UKKCNXM_4b3e599ff6_14.0.zip",
+  "md5": "4b3e599ff668b743d01382fcbacacce6",
+  "method": "Recovery",
+  "name": "Redmi K40 Pro / Pro+ China",
+  "size": "5.6 GB",
+  "version": "OS1.0.15.0.UKKCNXM",
+  "actual_size": 5606771924,
+  "received": 348971,
+  "partitions": 28,
+  "files": []
+}

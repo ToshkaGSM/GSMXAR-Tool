@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "fire_ru_global",
+  "date": "2026-10-16",
+  "link": "https://cdnorg.d.miui.com/OS2.0.205.0.VMXRUXM/fire_ru_global-ota_full-OS2.0.205.0.VMXRUXM-user-15.0-aa007f016d.zip",
+  "md5": "aa007f016d85914d3935c41501cd501c",
+  "method": "Recovery",
+  "name": "Redmi 12 Russia",
+  "size": "4.5 GB",
+  "version": "OS2.0.205.0.VMXRUXM",
+  "actual_size": 4519916742,
+  "received": 478898,
+  "partitions": 22,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 323584,
+      "sha256": "8a16435fc4cba7f59aa3019db15e178066e9acac826be92870c75b7313ddc242",
+      "kind": "other"
+    }
+  ]
+}

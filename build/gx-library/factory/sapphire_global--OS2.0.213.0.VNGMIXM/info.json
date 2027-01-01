@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "sapphire_global",
+  "date": "2026-09-16",
+  "link": "https://cdnorg.d.miui.com/OS2.0.213.0.VNGMIXM/sapphire_global-ota_full-OS2.0.213.0.VNGMIXM-user-15.0-7fd9090b2d.zip",
+  "md5": "7fd9090b2da7fa2b3a697a3e6bdbed0f",
+  "method": "Recovery",
+  "name": "Redmi Note 13 Global",
+  "size": "4.9 GB",
+  "version": "OS2.0.213.0.VNGMIXM",
+  "actual_size": 4929092161,
+  "received": 331167,
+  "partitions": 31,
+  "files": []
+}

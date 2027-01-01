@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "meri",
+  "date": "2019-12-10",
+  "link": "https://cdnorg.d.miui.com/V11.0.3.0.NCJCNXM/miui_MI5C_V11.0.3.0.NCJCNXM_98c238d066_7.1.zip",
+  "md5": "98c238d06606c380bedfb266c008d36f",
+  "method": "Recovery",
+  "name": "Mi 5C China",
+  "size": "1.5 GB",
+  "version": "V11.0.3.0.NCJCNXM",
+  "actual_size": 1371595597,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

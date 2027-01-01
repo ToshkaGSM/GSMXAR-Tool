@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "aristotle_eea_global",
+  "date": "2023-09-26",
+  "link": "https://cdnorg.d.miui.com/V14.0.10.0.TMFEUXM/miui_ARISTOTLEEEAGlobal_V14.0.10.0.TMFEUXM_eb6ba4ab46_13.0.zip",
+  "md5": "eb6ba4ab46db24aef706fa7b59c38d8a",
+  "method": "Recovery",
+  "name": "Xiaomi 13T EEA",
+  "size": "5.4 GB",
+  "version": "V14.0.10.0.TMFEUXM",
+  "actual_size": 5421428063,
+  "received": 578010,
+  "partitions": 33,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 487424,
+      "sha256": "23ad9782986fef39ae39cb3a5bb2a09436ffd5b6b6dbb253940791a67745cd28",
+      "kind": "gfh"
+    }
+  ]
+}

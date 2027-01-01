@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "elish",
+  "date": "2024-05-17",
+  "link": "https://cdnorg.d.miui.com/OS1.0.2.0.TKYCNXM/miui_ELISH_OS1.0.2.0.TKYCNXM_da8102b61e_13.0.zip",
+  "md5": "da8102b61e42ab143a0294ecfba4ff9d",
+  "method": "Recovery",
+  "name": "Xiaomi Pad 5 Pro Wi-Fi China",
+  "size": "4.5 GB",
+  "version": "OS1.0.2.0.TKYCNXM",
+  "actual_size": 4464617935,
+  "received": 380745,
+  "partitions": 28,
+  "files": []
+}

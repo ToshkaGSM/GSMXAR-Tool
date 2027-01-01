@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "songyuan_tw_global",
+  "date": "2026-12-24",
+  "link": "https://cdnorg.d.miui.com/OS4.0.1.0.XGNTWXM/songyuan_tw_global-ota_full-OS4.0.1.0.XGNTWXM-user-17.0-2940c60dc7.zip",
+  "md5": "2940c60dc7a1247a8b1a93f9ea8312be",
+  "method": "Recovery",
+  "name": "POCO F9 Ultra Taiwan",
+  "size": "9.0 GB",
+  "version": "OS4.0.1.0.XGNTWXM",
+  "actual_size": 9021522056,
+  "received": 477399,
+  "partitions": 59,
+  "files": []
+}

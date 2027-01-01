@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "taiko",
+  "date": "2026-12-21",
+  "link": "https://cdnorg.d.miui.com/OS4.0.1.0.XOVCNXM/taiko-ota_full-OS4.0.1.0.XOVCNXM-user-17.0-e01c7353b6.zip",
+  "md5": "e01c7353b673604c998592b14f27d34c",
+  "method": "Recovery",
+  "name": "Redmi Pad 2 China",
+  "size": "6.3 GB",
+  "version": "OS4.0.1.0.XOVCNXM",
+  "actual_size": 6317882594,
+  "received": 557301,
+  "partitions": 27,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 372736,
+      "sha256": "5b84a7a61bdd90fe87ed8d62206b8d171ade63d9e91d19e901a1dc19b0cf5dc1",
+      "kind": "no-emi"
+    }
+  ]
+}

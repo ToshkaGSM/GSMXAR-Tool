@@ -1,0 +1,11 @@
+Collecting zxing-cpp
+  Downloading zxing_cpp-3.2.2-cp312-abi3-win_amd64.whl.metadata (3.0 kB)
+Collecting Pillow
+  Downloading pillow-13.0.0-cp313-cp313-win_amd64.whl.metadata (9.3 kB)
+Downloading zxing_cpp-3.2.2-cp312-abi3-win_amd64.whl (1.2 MB)
+   ---------------------------------------- 1.2/1.2 MB 5.0 MB/s  0:00:00
+Downloading pillow-13.0.0-cp313-cp313-win_amd64.whl (7.3 MB)
+   ---------------------------------------- 7.3/7.3 MB 847.8 kB/s  0:00:08
+Installing collected packages: zxing-cpp, Pillow
+
+Successfully installed Pillow-13.0.0 zxing-cpp-3.2.2

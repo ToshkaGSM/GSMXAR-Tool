@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "taiko_global",
+  "date": "2025-11-19",
+  "link": "https://cdnorg.d.miui.com/OS2.0.206.0.VOVMIXM/taiko_global-ota_full-OS2.0.206.0.VOVMIXM-user-15.0-24772cc557.zip",
+  "md5": "24772cc557b7f7d9231cdf26298c4948",
+  "method": "Recovery",
+  "name": "Redmi Pad 2 Global",
+  "size": "4.4 GB",
+  "version": "OS2.0.206.0.VOVMIXM",
+  "actual_size": 4448305334,
+  "received": 571820,
+  "partitions": 26,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 376832,
+      "sha256": "acb2ce252d445a212d5bbc057733dd2d2f1593b1b904be44221763769d4dbd06",
+      "kind": "gfh"
+    }
+  ]
+}

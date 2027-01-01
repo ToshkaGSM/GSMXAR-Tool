@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "gale_id_global",
+  "date": "2026-10-23",
+  "link": "https://cdnorg.d.miui.com/OS2.0.209.0.VGPIDXM/gale_id_global-ota_full-OS2.0.209.0.VGPIDXM-user-15.0-a2db8db2ad.zip",
+  "md5": "a2db8db2ad8ded86e1175f3fa471ba62",
+  "method": "Recovery",
+  "name": "Redmi 13C / POCO C65 Indonesia",
+  "size": "4.5 GB",
+  "version": "OS2.0.209.0.VGPIDXM",
+  "actual_size": 4558844971,
+  "received": 488048,
+  "partitions": 21,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 335872,
+      "sha256": "58f3334c5be1c497ef1bdee55a4ff59f73584bc27483116dd3c0c978aa6a7f45",
+      "kind": "other"
+    }
+  ]
+}

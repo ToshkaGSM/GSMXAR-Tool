@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "ysl_global",
+  "date": "2020-09-29",
+  "link": "https://cdnorg.d.miui.com/V12.0.2.0.PEFMIXM/miui_HMS2Global_V12.0.2.0.PEFMIXM_668a87d737_9.0.zip",
+  "md5": "668a87d737459986c85267319e3ff6fb",
+  "method": "Recovery",
+  "name": "Redmi S2/Y2 Global",
+  "size": "1.7 GB",
+  "version": "V12.0.2.0.PEFMIXM",
+  "actual_size": 1728787115,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

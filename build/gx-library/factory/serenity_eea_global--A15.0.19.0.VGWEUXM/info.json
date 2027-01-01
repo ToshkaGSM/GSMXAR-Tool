@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "serenity_eea_global",
+  "date": "2026-11-10",
+  "link": "https://cdnorg.d.miui.com/A15.0.19.0.VGWEUXM/miui_SERENITYEEAGlobal_A15.0.19.0.VGWEUXM_e2ed4b7b28_15.0.zip",
+  "md5": "e2ed4b7b283dc9ccbc5ffb14588d92c3",
+  "method": "Recovery",
+  "name": "Redmi A5 / A7 / POCO C71 / C81x EEA",
+  "size": "3.2 GB",
+  "version": "A15.0.19.0.VGWEUXM",
+  "actual_size": 3176282638,
+  "received": 270299,
+  "partitions": 32,
+  "files": []
+}

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "light_tr_global",
+  "date": "2024-03-25",
+  "link": "https://cdnorg.d.miui.com/OS1.0.1.0.ULSTRXM/miui_LIGHTTRGlobal_OS1.0.1.0.ULSTRXM_9e9ec40fed_14.0.zip",
+  "md5": "9e9ec40fed6b2c15e9e730a7f819bf1f",
+  "method": "Recovery",
+  "name": "Redmi 10 5G / POCO M4 5G Turkey",
+  "size": "3.9 GB",
+  "version": "OS1.0.1.0.ULSTRXM",
+  "actual_size": 3832033637,
+  "received": 585619,
+  "partitions": 22,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 405504,
+      "sha256": "3349a479f4c69f81a51c073011c30626103ec8cf5c6b5918522dfb3566bd383e",
+      "kind": "gfh"
+    }
+  ]
+}

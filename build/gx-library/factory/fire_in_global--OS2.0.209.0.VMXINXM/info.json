@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "fire_in_global",
+  "date": "2026-09-23",
+  "link": "https://cdnorg.d.miui.com/OS2.0.209.0.VMXINXM/fire_in_global-ota_full-OS2.0.209.0.VMXINXM-user-15.0-8cb9e3c0c8.zip",
+  "md5": "8cb9e3c0c8f535b74dc6cfd7dee98dd5",
+  "method": "Recovery",
+  "name": "Redmi 12 India",
+  "size": "4.4 GB",
+  "version": "OS2.0.209.0.VMXINXM",
+  "actual_size": 4399797002,
+  "received": 475361,
+  "partitions": 22,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 323584,
+      "sha256": "8c4a1216d4140f6e608afc1723225b4fa84eb8973591904731ac6894c0490a1d",
+      "kind": "other"
+    }
+  ]
+}

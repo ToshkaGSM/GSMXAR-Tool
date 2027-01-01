@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "grus_eea_global",
+  "date": "2021-06-04",
+  "link": "https://cdnorg.d.miui.com/V12.5.1.0.RFBEUXM/miui_GRUSEEAGlobal_V12.5.1.0.RFBEUXM_0c905c26ed_11.0.zip",
+  "md5": "0c905c26edf7722bbe5cdaa2793b8311",
+  "method": "Recovery",
+  "name": "Mi 9 SE EEA",
+  "size": "2.6 GB",
+  "version": "V12.5.1.0.RFBEUXM",
+  "actual_size": 2531035989,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "malachite_in_global",
+  "date": "2024-12-09",
+  "link": "https://cdnorg.d.miui.com/OS1.0.2.0.UOOINXM/miui_MALACHITEINGlobal_OS1.0.2.0.UOOINXM_3f541e2f7e_14.0.zip",
+  "md5": "3f541e2f7e0362b9641b906032423806",
+  "method": "Recovery",
+  "name": "Redmi Note 14 Pro 5G / POCO X7 India",
+  "size": "5.4 GB",
+  "version": "OS1.0.2.0.UOOINXM",
+  "actual_size": 5385535321,
+  "received": 671234,
+  "partitions": 36,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 847872,
+      "sha256": "588f0ede898be127f875b35b2e5d7db54597517077e7b3d09b37f81745eb9396",
+      "kind": "no-emi"
+    }
+  ]
+}

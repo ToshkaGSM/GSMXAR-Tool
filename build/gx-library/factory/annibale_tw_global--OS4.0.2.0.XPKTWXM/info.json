@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "annibale_tw_global",
+  "date": "2026-11-23",
+  "link": "https://cdnorg.d.miui.com/OS4.0.2.0.XPKTWXM/annibale_tw_global-ota_full-OS4.0.2.0.XPKTWXM-user-17.0-674a5e9882.zip",
+  "md5": "674a5e9882d12660fa21afa8964be072",
+  "method": "Recovery",
+  "name": "Redmi K90 / POCO F8 Pro Taiwan",
+  "size": "8.2 GB",
+  "version": "OS4.0.2.0.XPKTWXM",
+  "actual_size": 8200603967,
+  "received": 448648,
+  "partitions": 48,
+  "files": []
+}

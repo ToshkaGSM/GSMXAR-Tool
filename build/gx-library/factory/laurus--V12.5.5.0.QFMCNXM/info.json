@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "laurus",
+  "date": "2021-11-26",
+  "link": "https://cdnorg.d.miui.com/V12.5.5.0.QFMCNXM/miui_LAURUS_V12.5.5.0.QFMCNXM_eb006da5b1_10.0.zip",
+  "md5": "eb006da5b1079df2d69d6a09c950cc14",
+  "method": "Recovery",
+  "name": "Mi CC 9e China",
+  "size": "2.9 GB",
+  "version": "V12.5.5.0.QFMCNXM",
+  "actual_size": 2896821986,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

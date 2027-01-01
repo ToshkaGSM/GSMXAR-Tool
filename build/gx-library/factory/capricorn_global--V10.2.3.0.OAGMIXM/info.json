@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "capricorn_global",
+  "date": "2019-05-10",
+  "link": "https://cdnorg.d.miui.com/V10.2.3.0.OAGMIXM/miui_MI5SGlobal_V10.2.3.0.OAGMIXM_638b1fbbd3_8.0.zip",
+  "md5": "638b1fbbd3e444f6a5aa9e9f33316349",
+  "method": "Recovery",
+  "name": "Mi 5s Global",
+  "size": "1.6 GB",
+  "version": "V10.2.3.0.OAGMIXM",
+  "actual_size": 1493245626,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

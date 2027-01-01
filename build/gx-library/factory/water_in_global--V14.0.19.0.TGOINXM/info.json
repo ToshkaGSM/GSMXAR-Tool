@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "water_in_global",
+  "date": "2024-11-22",
+  "link": "https://cdnorg.d.miui.com/V14.0.19.0.TGOINXM/miui_WATERINGlobal_V14.0.19.0.TGOINXM_2ee7341820_13.0.zip",
+  "md5": "2ee7341820b6c7e32b90792570fc78bb",
+  "method": "Recovery",
+  "name": "Redmi A2 / A2+ / POCO C51 India",
+  "size": "1.5 GB",
+  "version": "V14.0.19.0.TGOINXM",
+  "actual_size": 1475651199,
+  "received": 355168,
+  "partitions": 16,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 249856,
+      "sha256": "237320cc2d4980779a8ca72f7ac65c4e6e397f2fe0140ec3edb0432ec950f897",
+      "kind": "other"
+    }
+  ]
+}

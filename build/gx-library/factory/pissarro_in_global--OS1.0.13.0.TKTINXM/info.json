@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "pissarro_in_global",
+  "date": "2026-06-26",
+  "link": "https://cdnorg.d.miui.com/OS1.0.13.0.TKTINXM/miui_PISSARROINGlobal_OS1.0.13.0.TKTINXM_904cd09a5e_13.0.zip",
+  "md5": "904cd09a5e63e71bf40e2298125f6dcb",
+  "method": "Recovery",
+  "name": "Xiaomi 11i / Hypercharge India",
+  "size": "3.8 GB",
+  "version": "OS1.0.13.0.TKTINXM",
+  "actual_size": 3745174160,
+  "received": 617162,
+  "partitions": 25,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 466944,
+      "sha256": "e98853781d7f31d2df300ab66a54a9c1f9629dcb3eaab37ff4a68450f0931cdd",
+      "kind": "gfh"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "davinci_eea_global",
+  "date": "2021-09-16",
+  "link": "https://cdnorg.d.miui.com/V12.1.1.0.RFJEUXM/miui_DAVINCIEEAGlobal_V12.1.1.0.RFJEUXM_2acd940e23_11.0.zip",
+  "md5": "2acd940e2320c5424b071ab085bb4bc8",
+  "method": "Recovery",
+  "name": "Mi 9T EEA",
+  "size": "2.6 GB",
+  "version": "V12.1.1.0.RFJEUXM",
+  "actual_size": 2551684527,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

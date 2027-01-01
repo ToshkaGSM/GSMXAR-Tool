@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "umi",
+  "date": "2025-11-10",
+  "link": "https://cdnorg.d.miui.com/OS1.0.7.0.TJBCNXM/miui_UMI_OS1.0.7.0.TJBCNXM_2cc115c0ee_13.0.zip",
+  "md5": "null",
+  "method": "Recovery",
+  "name": "Mi 10 China",
+  "size": "4.4 GB",
+  "version": "OS1.0.7.0.TJBCNXM",
+  "actual_size": 4420307317,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

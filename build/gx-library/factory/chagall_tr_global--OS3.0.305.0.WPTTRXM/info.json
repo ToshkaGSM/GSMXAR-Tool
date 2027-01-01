@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "chagall_tr_global",
+  "date": "2026-11-18",
+  "link": "https://cdnorg.d.miui.com/OS3.0.305.0.WPTTRXM/chagall_tr_global-ota_full-OS3.0.305.0.WPTTRXM-user-16.0-1de68cca30.zip",
+  "md5": "1de68cca305cb00eccd7928243a6f170",
+  "method": "Recovery",
+  "name": "Xiaomi 17T Turkey",
+  "size": "7.5 GB",
+  "version": "OS3.0.305.0.WPTTRXM",
+  "actual_size": 7463008247,
+  "received": 760706,
+  "partitions": 39,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 954368,
+      "sha256": "04e84cc6bf44663450f2c52098c04599934f400cef2852aec0790284df7bd8de",
+      "kind": "no-emi"
+    }
+  ]
+}

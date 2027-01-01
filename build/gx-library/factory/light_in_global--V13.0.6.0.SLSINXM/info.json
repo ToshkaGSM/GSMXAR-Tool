@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "light_in_global",
+  "date": "2022-12-05",
+  "link": "https://cdnorg.d.miui.com/V13.0.6.0.SLSINXM/miui_LIGHTINGlobal_V13.0.6.0.SLSINXM_f82665b25d_12.0.zip",
+  "md5": "f82665b25df89add81adb540b560442f",
+  "method": "Recovery",
+  "name": "Redmi 11 Prime 5G / POCO M4 5G India",
+  "size": "3.1 GB",
+  "version": "V13.0.6.0.SLSINXM",
+  "actual_size": 3149592144,
+  "received": 533886,
+  "partitions": 20,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 401408,
+      "sha256": "12d815bd6bd6552fbc568f28375bf0e954ebf13b403931544c04b31b5f9030cb",
+      "kind": "gfh"
+    }
+  ]
+}

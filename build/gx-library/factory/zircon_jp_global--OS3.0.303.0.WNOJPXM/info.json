@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "zircon_jp_global",
+  "date": "2026-07-24",
+  "link": "https://cdnorg.d.miui.com/OS3.0.303.0.WNOJPXM/zircon_jp_global-ota_full-OS3.0.303.0.WNOJPXM-user-16.0-88daebe1d7.zip",
+  "md5": "88daebe1d79763bad42e2a7bd813526d",
+  "method": "Recovery",
+  "name": "Redmi Note 13 Pro+ 5G Japan",
+  "size": "6.5 GB",
+  "version": "OS3.0.303.0.WNOJPXM",
+  "actual_size": 6497279887,
+  "received": 634785,
+  "partitions": 38,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 626688,
+      "sha256": "a18a05def77c0a4725fd6cd7923dd26ec3131bcc6caec0a18a897170d8afa229",
+      "kind": "gfh"
+    }
+  ]
+}

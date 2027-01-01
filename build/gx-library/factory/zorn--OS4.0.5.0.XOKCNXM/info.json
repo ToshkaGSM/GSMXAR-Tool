@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "zorn",
+  "date": "2026-11-30",
+  "link": "https://cdnorg.d.miui.com/OS4.0.5.0.XOKCNXM/zorn-ota_full-OS4.0.5.0.XOKCNXM-user-17.0-ecda0c34a8.zip",
+  "md5": "ecda0c34a81430d017c71c26dafea222",
+  "method": "Recovery",
+  "name": "Redmi K80 China",
+  "size": "7.8 GB",
+  "version": "OS4.0.5.0.XOKCNXM",
+  "actual_size": 7802308599,
+  "received": 429194,
+  "partitions": 41,
+  "files": []
+}

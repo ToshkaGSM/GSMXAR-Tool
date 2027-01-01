@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "renoir_ru_global",
+  "date": "2024-01-04",
+  "link": "https://cdnorg.d.miui.com/V14.0.6.0.TKIRUXM/miui_RENOIRRUGlobal_V14.0.6.0.TKIRUXM_ebfcba4f27_13.0.zip",
+  "md5": "ebfcba4f27260737e7b4afafbb8695b3",
+  "method": "Recovery",
+  "name": "Mi 11 Lite 5G Russia",
+  "size": "4.6 GB",
+  "version": "V14.0.6.0.TKIRUXM",
+  "actual_size": 4650411928,
+  "received": 324414,
+  "partitions": 28,
+  "files": []
+}

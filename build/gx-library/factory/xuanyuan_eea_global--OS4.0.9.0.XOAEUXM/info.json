@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "xuanyuan_eea_global",
+  "date": "2026-12-25",
+  "link": "https://cdnorg.d.miui.com/OS4.0.9.0.XOAEUXM/xuanyuan_eea_global-ota_full-OS4.0.9.0.XOAEUXM-user-17.0-3780afd8b5.zip",
+  "md5": "3780afd8b55e2fa2b221c5b7da09c662",
+  "method": "Recovery",
+  "name": "Xiaomi 15 Ultra EEA",
+  "size": "9.6 GB",
+  "version": "OS4.0.9.0.XOAEUXM",
+  "actual_size": 9641604379,
+  "received": 493237,
+  "partitions": 48,
+  "files": []
+}

@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "peridot_ru_global",
+  "date": "2026-12-09",
+  "link": "https://cdnorg.d.miui.com/OS3.0.307.0.WNPRUXM/peridot_ru_global-ota_full-OS3.0.307.0.WNPRUXM-user-16.0-4c709abde8.zip",
+  "md5": "4c709abde8957e199b7b974d69dfe8dd",
+  "method": "Recovery",
+  "name": "POCO F6 Russia",
+  "size": "6.2 GB",
+  "version": "OS3.0.307.0.WNPRUXM",
+  "actual_size": 6242955870,
+  "received": 379388,
+  "partitions": 39,
+  "files": []
+}

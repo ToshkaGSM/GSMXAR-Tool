@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "kunzite_id_global",
+  "date": "2026-10-16",
+  "link": "https://cdnorg.d.miui.com/OS3.0.303.0.WPQIDXM/kunzite_id_global-ota_full-OS3.0.303.0.WPQIDXM-user-16.0-dcb97a3310.zip",
+  "md5": "dcb97a3310586b34ced69bedee6401eb",
+  "method": "Recovery",
+  "name": "Redmi Note 15 5G / POCO M8 5G Indonesia",
+  "size": "5.2 GB",
+  "version": "OS3.0.303.0.WPQIDXM",
+  "actual_size": 5145262182,
+  "received": 343918,
+  "partitions": 39,
+  "files": []
+}

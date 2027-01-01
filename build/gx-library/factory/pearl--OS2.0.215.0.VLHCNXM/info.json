@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "pearl",
+  "date": "2025-12-11",
+  "link": "https://cdnorg.d.miui.com/OS2.0.215.0.VLHCNXM/pearl-ota_full-OS2.0.215.0.VLHCNXM-user-15.0-8246bfc336.zip",
+  "md5": "8246bfc336ed2e44ed195f994afe9c26",
+  "method": "Recovery",
+  "name": "Redmi Note 12T Pro China",
+  "size": "6.3 GB",
+  "version": "OS2.0.215.0.VLHCNXM",
+  "actual_size": 6339140033,
+  "received": 604881,
+  "partitions": 33,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 487424,
+      "sha256": "277d464086cfce9eae3b0ac36013116f2e0c0339aa685a8cc1ed5ac2e80ea58a",
+      "kind": "gfh"
+    }
+  ]
+}

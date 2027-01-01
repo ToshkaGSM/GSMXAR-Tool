@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "cepheus_global",
+  "date": "2021-06-17",
+  "link": "https://cdnorg.d.miui.com/V12.5.1.0.RFAMIXM/miui_CEPHEUSGlobal_V12.5.1.0.RFAMIXM_54d23f235e_11.0.zip",
+  "md5": "54d23f235e3c9f605f37dcde3b69407c",
+  "method": "Recovery",
+  "name": "Mi 9 Global",
+  "size": "2.6 GB",
+  "version": "V12.5.1.0.RFAMIXM",
+  "actual_size": 2565214234,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

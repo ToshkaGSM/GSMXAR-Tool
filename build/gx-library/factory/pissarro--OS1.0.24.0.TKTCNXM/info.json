@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "pissarro",
+  "date": "2026-03-18",
+  "link": "https://cdnorg.d.miui.com/OS1.0.24.0.TKTCNXM/miui_PISSARRO_OS1.0.24.0.TKTCNXM_77f85b2180_13.0.zip",
+  "md5": "77f85b2180f45ef51d321a018c4bbeec",
+  "method": "Recovery",
+  "name": "Redmi Note 11 Pro / Pro+ China",
+  "size": "4.1 GB",
+  "version": "OS1.0.24.0.TKTCNXM",
+  "actual_size": 4133236166,
+  "received": 608488,
+  "partitions": 25,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 466944,
+      "sha256": "7c2cd659b5a7154aa443e6a63fd865a44f5ce1e8dc6f6301be7a50da2b9c25e5",
+      "kind": "gfh"
+    }
+  ]
+}

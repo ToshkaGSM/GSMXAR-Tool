@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "serenity_id_global",
+  "date": "2026-12-03",
+  "link": "https://cdnorg.d.miui.com/A15.0.14.0.VGWIDXM/miui_SERENITYIDGlobal_A15.0.14.0.VGWIDXM_4b7d40e29a_15.0.zip",
+  "md5": "4b7d40e29a25f4fccfff3f293920b87e",
+  "method": "Recovery",
+  "name": "Redmi A5 / A7 / POCO C71 / C81x Indonesia",
+  "size": "3.2 GB",
+  "version": "A15.0.14.0.VGWIDXM",
+  "actual_size": 3151065834,
+  "received": 269332,
+  "partitions": 32,
+  "files": []
+}

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "xaga",
+  "date": "2022-12-01",
+  "link": "https://cdnorg.d.miui.com/V13.2.3.0.TLOCNXM/miui_XAGA_V13.2.3.0.TLOCNXM_8d01537ae1_13.0.zip",
+  "md5": "8d01537ae19127811980d53a64b70ef4",
+  "method": "Recovery",
+  "name": "Redmi Note 11T Pro / Pro+ China",
+  "size": "5.9 GB",
+  "version": "V13.2.3.0.TLOCNXM",
+  "actual_size": 5876156126,
+  "received": 582894,
+  "partitions": 33,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 479232,
+      "sha256": "430a456b0bd098a927822c262151b4db45c0ca57fd94fb706b332391f5ba4ff3",
+      "kind": "gfh"
+    }
+  ]
+}

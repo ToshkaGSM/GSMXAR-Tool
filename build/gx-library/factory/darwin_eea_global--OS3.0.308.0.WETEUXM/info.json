@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "darwin_eea_global",
+  "date": "2026-12-05",
+  "link": "https://cdnorg.d.miui.com/OS3.0.308.0.WETEUXM/darwin_eea_global-ota_full-OS3.0.308.0.WETEUXM-user-16.0-0a832fb2d4.zip",
+  "md5": "0a832fb2d4f56f1b142ca6a7d8d206e8",
+  "method": "Recovery",
+  "name": "POCO X8s EEA",
+  "size": "7.6 GB",
+  "version": "OS3.0.308.0.WETEUXM",
+  "actual_size": 7641068435,
+  "received": 426984,
+  "partitions": 45,
+  "files": []
+}

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "xaga_tw_global",
+  "date": "2022-09-27",
+  "link": "https://cdnorg.d.miui.com/V13.0.5.0.SLOTWXM/miui_XAGATWGlobal_V13.0.5.0.SLOTWXM_d61107521f_12.0.zip",
+  "md5": "d61107521f747dc67abc803290946288",
+  "method": "Recovery",
+  "name": "Redmi Note 11T Pro / POCO X4 GT / Pro Taiwan",
+  "size": "4.4 GB",
+  "version": "V13.0.5.0.SLOTWXM",
+  "actual_size": 4395611700,
+  "received": 534828,
+  "partitions": 29,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 471040,
+      "sha256": "48a6bf2944cc22613f214bdd58d6b60946990159465d206c926d009f1c280613",
+      "kind": "gfh"
+    }
+  ]
+}

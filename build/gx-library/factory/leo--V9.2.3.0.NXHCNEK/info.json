@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "leo",
+  "date": "2018-09-07",
+  "link": "https://cdnorg.d.miui.com/V9.2.3.0.NXHCNEK/miui_MINotePro_V9.2.3.0.NXHCNEK_1deef92a66_7.0.zip",
+  "md5": "1deef92a667bb6303fb094c4c4a56fe9",
+  "method": "Recovery",
+  "name": "Mi Note Pro China",
+  "size": "922.3 MB",
+  "version": "V9.2.3.0.NXHCNEK",
+  "actual_size": 879625343,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

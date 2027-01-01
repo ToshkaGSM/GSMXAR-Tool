@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "spark_global",
+  "date": "2024-11-07",
+  "link": "https://cdnorg.d.miui.com/OS1.0.6.0.UHYMIXM/miui_SPARKGlobal_OS1.0.6.0.UHYMIXM_ccf7c0404c_14.0.zip",
+  "md5": "ccf7c0404c460caa3b3b2572fc7250ea",
+  "method": "Recovery",
+  "name": "Redmi Pad SE 8.7 4G Global",
+  "size": "4.1 GB",
+  "version": "OS1.0.6.0.UHYMIXM",
+  "actual_size": 4108236020,
+  "received": 466665,
+  "partitions": 20,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 331776,
+      "sha256": "c716687c15e8d1651e24a05b8e56abb640b8ae6ec392a2022d29a9ad8f29f16e",
+      "kind": "other"
+    }
+  ]
+}

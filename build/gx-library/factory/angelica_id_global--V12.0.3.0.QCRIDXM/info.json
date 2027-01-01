@@ -1,0 +1,32 @@
+{
+  "branch": "Stable",
+  "codename": "angelica_id_global",
+  "date": "2020-10-28",
+  "link": "https://cdnorg.d.miui.com/V12.0.3.0.QCRIDXM/miui_ANGELICAIDGlobal_V12.0.3.0.QCRIDXM_f2e88ec547_10.0.zip",
+  "md5": "f2e88ec547c7f1f2a8f219b6439574fc",
+  "method": "Recovery",
+  "name": "Redmi 9C Indonesia",
+  "size": "1.7 GB",
+  "version": "V12.0.3.0.QCRIDXM",
+  "actual_size": 1701380988,
+  "received": 444334,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader.img",
+      "origin": "zip-crc",
+      "length": 245100,
+      "sha256": "0c1d67b04988800f2da1b7df29bd7b3b853a1e776e837c17f19e9f73ecc497dd",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 245100,
+      "sha256": "9813f25ebd6c17255989a1f5d5aa9dfc0c914410e3e0f6304904e2281894904d",
+      "kind": "other"
+    }
+  ]
+}

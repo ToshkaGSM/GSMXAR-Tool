@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "emerald_eea_global",
+  "date": "2025-12-09",
+  "link": "https://cdnorg.d.miui.com/OS2.0.210.0.VNFEUXM/emerald_eea_global-ota_full-OS2.0.210.0.VNFEUXM-user-15.0-60b7e39377.zip",
+  "md5": "60b7e39377a4a1f516b980ed83251f9e",
+  "method": "Recovery",
+  "name": "Redmi Note 13 Pro 4G / POCO M6 Pro EEA",
+  "size": "4.9 GB",
+  "version": "OS2.0.210.0.VNFEUXM",
+  "actual_size": 4979788828,
+  "received": 506699,
+  "partitions": 25,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 360448,
+      "sha256": "6835b704313c63b8dd1547a1dd163f0a92f360182ad69a72e91c2f9c5090b86b",
+      "kind": "gfh"
+    }
+  ]
+}

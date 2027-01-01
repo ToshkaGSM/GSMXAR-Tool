@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "renoir_jp_global",
+  "date": "2024-01-26",
+  "link": "https://cdnorg.d.miui.com/V14.0.4.0.TKIJPXM/miui_RENOIRJPGlobal_V14.0.4.0.TKIJPXM_215c17b9d1_13.0.zip",
+  "md5": "215c17b9d1956e77362dafb5982d7bb9",
+  "method": "Recovery",
+  "name": "Mi 11 Lite 5G Japan",
+  "size": "4.7 GB",
+  "version": "V14.0.4.0.TKIJPXM",
+  "actual_size": 4695236423,
+  "received": 325501,
+  "partitions": 28,
+  "files": []
+}

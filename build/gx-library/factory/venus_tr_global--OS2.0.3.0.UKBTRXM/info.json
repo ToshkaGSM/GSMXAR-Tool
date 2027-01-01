@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "venus_tr_global",
+  "date": "2026-01-14",
+  "link": "https://cdnorg.d.miui.com/OS2.0.3.0.UKBTRXM/venus_tr_global-ota_full-OS2.0.3.0.UKBTRXM-user-14.0-3d1f528fca.zip",
+  "md5": "3d1f528fca9fb239312bf173f6dddea1",
+  "method": "Recovery",
+  "name": "Mi 11 Turkey",
+  "size": "5.3 GB",
+  "version": "OS2.0.3.0.UKBTRXM",
+  "actual_size": 5278818172,
+  "received": 347154,
+  "partitions": 28,
+  "files": []
+}

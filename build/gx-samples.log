@@ -1,0 +1,70 @@
+MT6768 merlin 50 ('recovery', 'vbmeta', 'vbmeta_system', 'vbmeta_vendor', 'logo', 'md1img', 'spmfw', 'scp1', 'scp2', 'sspm_1', 'sspm_2', 'lk', 'lk2', 'boot', 'dtbo', 'tee1', 'tee2', 'exaid', 'cust', 'super', 'cache', 'userdata', 'preloader')
+simulated OK 772 5.7 ГБ fec829c211bb5aeb10596fe0caa0c83dbe3d517f31ad32da14dea883daf887ba Подтверждено 23 из 23.
+simulated userdata 670 5.0 ГБ de52eaa532f17d25b0fc579ceba5eb3a194973badc63e4b199cd2978d85ef1dd Подтверждено 21 из 23. Нет подтверждения для userdata.
+USBError(5, 'Input/Output Error')
+s9863a2h10 S9801-9863A-MDF-NO-S30_20200608 34 36e08d6412a979e8e09a670ab1034170444a34e5396b4604f47e2a6f43475b6e
+
+
+@SPRD PLAN boot 36700160 36700160
+
+
+
+@SPRD PLAN recovery 41943040 41943040
+
+
+
+@SPRD PLAN cache 149999616 157286400
+
+
+
+@SPRD PLAN vbmeta 1048576 1048576
+
+
+
+@SPRD PLAN gnssmodem 323388 1048576
+
+
+
+@SPRD PLAN l_modem 26214400 26214400
+
+
+
+@SPRD PLAN logo 2304578 3145728
+
+
+
+@SPRD PLAN l_ldsp 20971520 20971520
+
+
+
+@SPRD PLAN l_gdsp 10485760 10485760
+
+
+
+@SPRD PLAN dtb 8388608 8388608
+
+
+
+@SPRD PLAN vendor 419430400 419430400
+
+
+
+@SPRD PLAN product 104857600 104857600
+
+
+
+@SPRD PLAN dtbo 8388608 8388608
+
+
+
+@SPRD PLAN system 3145728000 3145728000
+
+
+
+@SPRD PLAN wcnmodem 1972736 10485760
+
+
+
+@SPRD CHECKED 15
+
+

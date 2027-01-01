@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "helium_global",
+  "date": "2019-05-13",
+  "link": "https://cdnorg.d.miui.com/V10.2.2.0.NBDMIXM/miui_MIMAX652Global_V10.2.2.0.NBDMIXM_f02278dd7c_7.0.zip",
+  "md5": "f02278dd7cda7fabf59a21c7f4015d6d",
+  "method": "Recovery",
+  "name": "Mi Max Prime Global",
+  "size": "1.6 GB",
+  "version": "V10.2.2.0.NBDMIXM",
+  "actual_size": 1498637393,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

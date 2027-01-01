@@ -1,0 +1,40 @@
+{
+  "branch": "Stable",
+  "codename": "cereus",
+  "date": "2020-04-01",
+  "link": "https://cdnorg.d.miui.com/V11.0.4.0.PCGCNXM/miui_HM6_V11.0.4.0.PCGCNXM_8ab510b0e5_9.0.zip",
+  "md5": "8ab510b0e5b5cb9ccde5c4aceee23f1d",
+  "method": "Recovery",
+  "name": "Redmi 6 China",
+  "size": "1.9 GB",
+  "version": "V11.0.4.0.PCGCNXM",
+  "actual_size": 1923384828,
+  "received": 588196,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader.img",
+      "origin": "zip-crc",
+      "length": 237056,
+      "sha256": "6066e32a8bcab23177b9ceb0c5d89c8e2c244a1ac49ce5e9d91f49d77db1432c",
+      "kind": "full"
+    },
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 236720,
+      "sha256": "5b8707e4d28aef6923bc6995319d8fbb90204dd390f9b679c390aa2b2f42c986",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_ufs.img",
+      "member": "preloader_ufs.img",
+      "origin": "zip-crc",
+      "length": 238768,
+      "sha256": "05834482f707069c0da2c071d4847bfc514024fc6a17aec383fa64804337f179",
+      "kind": "other"
+    }
+  ]
+}

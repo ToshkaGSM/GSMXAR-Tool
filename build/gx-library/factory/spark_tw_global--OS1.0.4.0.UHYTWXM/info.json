@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "spark_tw_global",
+  "date": "2024-12-12",
+  "link": "https://cdnorg.d.miui.com/OS1.0.4.0.UHYTWXM/miui_SPARKTWGlobal_OS1.0.4.0.UHYTWXM_f1b7e1f9b2_14.0.zip",
+  "md5": "f1b7e1f9b28ea3b64206cffc695874f2",
+  "method": "Recovery",
+  "name": "Redmi Pad SE 8.7 4G Taiwan",
+  "size": "4.0 GB",
+  "version": "OS1.0.4.0.UHYTWXM",
+  "actual_size": 3998304617,
+  "received": 462492,
+  "partitions": 20,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 331776,
+      "sha256": "1e9aaf1696739ee946766e91918ed10804bfb036a46953eb0e6125250805b8c3",
+      "kind": "other"
+    }
+  ]
+}

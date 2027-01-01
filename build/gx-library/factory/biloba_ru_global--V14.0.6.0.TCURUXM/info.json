@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "biloba_ru_global",
+  "date": "2024-04-03",
+  "link": "https://cdnorg.d.miui.com/V14.0.6.0.TCURUXM/miui_BILOBARUGlobal_V14.0.6.0.TCURUXM_61978b63bd_13.0.zip",
+  "md5": "61978b63bd01c942498a8a4f2f2a3cd3",
+  "method": "Recovery",
+  "name": "Redmi Note 8 (2021) Russia",
+  "size": "3.4 GB",
+  "version": "V14.0.6.0.TCURUXM",
+  "actual_size": 3459348107,
+  "received": 515376,
+  "partitions": 18,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 323584,
+      "sha256": "be744776c3a71d82c4c1667f4e28033525e0110d76789714492d20bfc90aa2d9",
+      "kind": "other"
+    }
+  ]
+}

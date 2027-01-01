@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "crux",
+  "date": "2022-04-11",
+  "link": "https://cdnorg.d.miui.com/V13.0.1.0.RFXCNXM/miui_CRUX_V13.0.1.0.RFXCNXM_69193b67c0_11.0.zip",
+  "md5": "69193b67c018ef8d3c645e57a24d285a",
+  "method": "Recovery",
+  "name": "Mi 9 Pro 5G China",
+  "size": "2.9 GB",
+  "version": "V13.0.1.0.RFXCNXM",
+  "actual_size": 2949636376,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

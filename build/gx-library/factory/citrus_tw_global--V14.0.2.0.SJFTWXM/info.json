@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "citrus_tw_global",
+  "date": "2023-05-06",
+  "link": "https://cdnorg.d.miui.com/V14.0.2.0.SJFTWXM/miui_CITRUSTWGlobal_V14.0.2.0.SJFTWXM_0adaf1b80e_12.0.zip",
+  "md5": "0adaf1b80e1cdc5072adbd49cb123823",
+  "method": "Recovery",
+  "name": "POCO M3 Taiwan",
+  "size": "3.1 GB",
+  "version": "V14.0.2.0.SJFTWXM",
+  "actual_size": 3124301432,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "tiare_in_global",
+  "date": "2021-02-24",
+  "link": "https://cdnorg.d.miui.com/V10.2.19.0.OCLINXM/miui_TIAREINGlobal_V10.2.19.0.OCLINXM_b46244298a_8.1.zip",
+  "md5": "b46244298a945be984623de399f96312",
+  "method": "Recovery",
+  "name": "Redmi Go India",
+  "size": "807.4 MB",
+  "version": "V10.2.19.0.OCLINXM",
+  "actual_size": 807139319,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

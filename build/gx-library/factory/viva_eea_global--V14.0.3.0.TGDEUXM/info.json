@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "viva_eea_global",
+  "date": "2023-10-08",
+  "link": "https://cdnorg.d.miui.com/V14.0.3.0.TGDEUXM/miui_VIVAEEAGlobal_V14.0.3.0.TGDEUXM_4ac479b3e9_13.0.zip",
+  "md5": "4ac479b3e94f53911d665caa3b62e397",
+  "method": "Recovery",
+  "name": "Redmi Note 11 Pro 4G EEA",
+  "size": "3.7 GB",
+  "version": "V14.0.3.0.TGDEUXM",
+  "actual_size": 3638755711,
+  "received": 552739,
+  "partitions": 21,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 360448,
+      "sha256": "18635db54de7b8a849260cdf98eed2bcd0e2350fae01d725d66dfefcb3dd30b7",
+      "kind": "gfh"
+    }
+  ]
+}

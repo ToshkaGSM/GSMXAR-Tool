@@ -1,0 +1,40 @@
+{
+  "branch": "Stable",
+  "codename": "begonia",
+  "date": "2021-10-26",
+  "link": "https://cdnorg.d.miui.com/V12.5.3.0.RGGCNXM/miui_BEGONIA_V12.5.3.0.RGGCNXM_07349f1737_11.0.zip",
+  "md5": "07349f173700c34b0f7a3a643f1dba4e",
+  "method": "Recovery",
+  "name": "Redmi Note 8 Pro China",
+  "size": "2.5 GB",
+  "version": "V12.5.3.0.RGGCNXM",
+  "actual_size": 2462889110,
+  "received": 735139,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 327016,
+      "sha256": "bae9dc7fcebc768dda871d5f23f366650386febb1c434be95ba4382e37c7ba78",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw.img",
+      "origin": "zip-crc",
+      "length": 322920,
+      "sha256": "9404bb10d82f48975c264c81c67889c4b5a8f0571f95fc0530eb1aea2ee2ebf3",
+      "kind": "gfh"
+    },
+    {
+      "name": "preloader_ufs.img",
+      "member": "preloader_ufs.img",
+      "origin": "zip-crc",
+      "length": 327016,
+      "sha256": "bae9dc7fcebc768dda871d5f23f366650386febb1c434be95ba4382e37c7ba78",
+      "kind": "other"
+    }
+  ]
+}

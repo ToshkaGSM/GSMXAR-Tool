@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "phoenix",
+  "date": "2022-10-09",
+  "link": "https://cdnorg.d.miui.com/V13.0.6.0.SGHCNXM/miui_PHOENIX_V13.0.6.0.SGHCNXM_0b193f263c_12.0.zip",
+  "md5": "0b193f263c63db3eeb48809ba8c2d705",
+  "method": "Recovery",
+  "name": "Redmi K30 4G China",
+  "size": "4.2 GB",
+  "version": "V13.0.6.0.SGHCNXM",
+  "actual_size": 4214019150,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

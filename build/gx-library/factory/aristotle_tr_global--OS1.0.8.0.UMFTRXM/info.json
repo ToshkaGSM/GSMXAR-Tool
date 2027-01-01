@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "aristotle_tr_global",
+  "date": "2024-12-06",
+  "link": "https://cdnorg.d.miui.com/OS1.0.8.0.UMFTRXM/miui_ARISTOTLETRGlobal_OS1.0.8.0.UMFTRXM_2100e5fea1_14.0.zip",
+  "md5": "2100e5fea19018a314e8fc8a2b0a15e0",
+  "method": "Recovery",
+  "name": "Xiaomi 13T Turkey",
+  "size": "5.6 GB",
+  "version": "OS1.0.8.0.UMFTRXM",
+  "actual_size": 5602386791,
+  "received": 585944,
+  "partitions": 33,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 487424,
+      "sha256": "90c7ecef1d08bb0a4c92898f3f6b8f36d4b4ab9b5ed3ac56c6a101de9d72b38d",
+      "kind": "gfh"
+    }
+  ]
+}

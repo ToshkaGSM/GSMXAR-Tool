@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "ginkgo",
+  "date": "2022-08-10",
+  "link": "https://cdnorg.d.miui.com/V12.5.5.0.RCOCNXM/miui_GINKGO_V12.5.5.0.RCOCNXM_e8efe0e9bf_11.0.zip",
+  "md5": "e8efe0e9bf1c20a463968c0be8b028dd",
+  "method": "Recovery",
+  "name": "Redmi Note 8 China",
+  "size": "3.0 GB",
+  "version": "V12.5.5.0.RCOCNXM",
+  "actual_size": 3021745263,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

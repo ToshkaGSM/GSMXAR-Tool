@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "ruby_id_global",
+  "date": "2025-11-15",
+  "link": "https://cdnorg.d.miui.com/OS2.0.8.0.UMOIDXM/ruby_id_global-ota_full-OS2.0.8.0.UMOIDXM-user-14.0-d500593a37.zip",
+  "md5": "d500593a375623e9a1fc068a6b484a15",
+  "method": "Recovery",
+  "name": "Redmi Note 12 Pro / Pro+ 5G Indonesia",
+  "size": "5.0 GB",
+  "version": "OS2.0.8.0.UMOIDXM",
+  "actual_size": 5020930879,
+  "received": 569320,
+  "partitions": 26,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 475136,
+      "sha256": "fae18afba5d447a3269ec9cb53a04ade0518f8febc0b27179b291f86611526b9",
+      "kind": "gfh"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "ruby_in_global",
+  "date": "2023-09-13",
+  "link": "https://cdnorg.d.miui.com/V14.0.4.0.TMOINXM/miui_RUBYINGlobal_V14.0.4.0.TMOINXM_fc2af2b961_13.0.zip",
+  "md5": "fc2af2b96163853e9056597af73c6a12",
+  "method": "Recovery",
+  "name": "Redmi Note 12 Pro / Pro+ 5G India",
+  "size": "4.3 GB",
+  "version": "V14.0.4.0.TMOINXM",
+  "actual_size": 4332252498,
+  "received": 545077,
+  "partitions": 26,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 475136,
+      "sha256": "d97e3e6e8ee70a7549ef3ab25a4087c0571e0bedd967da5ca484845543aa38ed",
+      "kind": "gfh"
+    }
+  ]
+}

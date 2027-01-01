@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "moon_id_global",
+  "date": "2026-12-01",
+  "link": "https://cdnorg.d.miui.com/OS3.0.304.0.WNTIDXM/moon_id_global-ota_full-OS3.0.304.0.WNTIDXM-user-16.0-4c8ee890de.zip",
+  "md5": "4c8ee890deee36df2fff57fc4b0a8b21",
+  "method": "Recovery",
+  "name": "Redmi 13 / POCO M6 Indonesia",
+  "size": "4.9 GB",
+  "version": "OS3.0.304.0.WNTIDXM",
+  "actual_size": 4946226987,
+  "received": 502742,
+  "partitions": 23,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 335872,
+      "sha256": "192ba0dd4b1b1c6082fcce41da38b0693bfc4bdd753cd80b53f8a14e18e7e26c",
+      "kind": "gfh"
+    }
+  ]
+}

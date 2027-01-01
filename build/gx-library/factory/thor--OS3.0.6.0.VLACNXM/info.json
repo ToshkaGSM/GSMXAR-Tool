@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "thor",
+  "date": "2026-05-26",
+  "link": "https://cdnorg.d.miui.com/OS3.0.6.0.VLACNXM/thor-ota_full-OS3.0.6.0.VLACNXM-user-15.0-3d1fc60ad4.zip",
+  "md5": "3d1fc60ad4c31c1d5f2f1bd28fdd70f4",
+  "method": "Recovery",
+  "name": "Xiaomi 12S Ultra China",
+  "size": "6.5 GB",
+  "version": "OS3.0.6.0.VLACNXM",
+  "actual_size": 6515096375,
+  "received": 396984,
+  "partitions": 34,
+  "files": []
+}

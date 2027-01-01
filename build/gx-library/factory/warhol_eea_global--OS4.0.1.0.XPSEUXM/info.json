@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "warhol_eea_global",
+  "date": "2026-11-26",
+  "link": "https://cdnorg.d.miui.com/OS4.0.1.0.XPSEUXM/warhol_eea_global-ota_full-OS4.0.1.0.XPSEUXM-user-17.0-1fc57b9da1.zip",
+  "md5": "1fc57b9da11a5883bf5abec8cbf448bc",
+  "method": "Recovery",
+  "name": "Xiaomi 17T Pro EEA",
+  "size": "8.3 GB",
+  "version": "OS4.0.1.0.XPSEUXM",
+  "actual_size": 8327823122,
+  "received": 854804,
+  "partitions": 40,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 1191936,
+      "sha256": "df3ddcc64eb23bd09c3f3cf33f733bd67f0f6ff92cb4d710e09c54b39efef9bd",
+      "kind": "no-emi"
+    }
+  ]
+}

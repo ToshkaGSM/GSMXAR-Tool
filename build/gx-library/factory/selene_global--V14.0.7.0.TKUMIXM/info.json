@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "selene_global",
+  "date": "2024-05-09",
+  "link": "https://cdnorg.d.miui.com/V14.0.7.0.TKUMIXM/miui_SELENEGlobal_V14.0.7.0.TKUMIXM_76066530fb_13.0.zip",
+  "md5": "76066530fb3c0db0773a4b5a5b4135f1",
+  "method": "Recovery",
+  "name": "Redmi 10 / Redmi 10 2022 Global",
+  "size": "3.7 GB",
+  "version": "V14.0.7.0.TKUMIXM",
+  "actual_size": 3639704078,
+  "received": 520261,
+  "partitions": 18,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 307200,
+      "sha256": "37e463e33d0ec0ecbcf1fbbf770e886d1bf60d56f28451851053ab1d6c3b205b",
+      "kind": "other"
+    }
+  ]
+}

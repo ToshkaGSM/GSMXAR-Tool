@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "nezha_tw_global",
+  "date": "2026-12-14",
+  "link": "https://cdnorg.d.miui.com/OS4.0.2.0.XPATWXM/nezha_tw_global-ota_full-OS4.0.2.0.XPATWXM-user-17.0-b6b953b30f.zip",
+  "md5": "b6b953b30f34cbb46c24e9e0ed3dee32",
+  "method": "Recovery",
+  "name": "Xiaomi 17 Ultra Taiwan",
+  "size": "9.6 GB",
+  "version": "OS4.0.2.0.XPATWXM",
+  "actual_size": 9620277743,
+  "received": 498224,
+  "partitions": 59,
+  "files": []
+}

@@ -1,0 +1,40 @@
+{
+  "branch": "Stable",
+  "codename": "shiva_in_global",
+  "date": "2022-08-01",
+  "link": "https://cdnorg.d.miui.com/V12.5.7.0.RJRINXM/miui_SHIVAINGlobal_V12.5.7.0.RJRINXM_aec8165073_11.0.zip",
+  "md5": "aec8165073ed1122194bcfb30f21206e",
+  "method": "Recovery",
+  "name": "POCO M2 India",
+  "size": "2.4 GB",
+  "version": "V12.5.7.0.RJRINXM",
+  "actual_size": 2360885560,
+  "received": 671750,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 282504,
+      "sha256": "1cfa4ebb41dba8ce5f9e7f2987e229e0a72ccddb86effdb7e9faf02849068158",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw.img",
+      "origin": "zip-crc",
+      "length": 280456,
+      "sha256": "9d7edc65ce14fb820494dd66376e6c5cc96df15678a93c9de539c6aa977ac765",
+      "kind": "gfh"
+    },
+    {
+      "name": "preloader_ufs.img",
+      "member": "preloader_ufs.img",
+      "origin": "zip-crc",
+      "length": 282504,
+      "sha256": "1cfa4ebb41dba8ce5f9e7f2987e229e0a72ccddb86effdb7e9faf02849068158",
+      "kind": "other"
+    }
+  ]
+}

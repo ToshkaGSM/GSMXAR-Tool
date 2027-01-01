@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "fire_global",
+  "date": "2026-09-22",
+  "link": "https://cdnorg.d.miui.com/OS2.0.210.0.VMXMIXM/fire_global-ota_full-OS2.0.210.0.VMXMIXM-user-15.0-d93a260097.zip",
+  "md5": "d93a26009794c644bf2e501a3041af4c",
+  "method": "Recovery",
+  "name": "Redmi 12 Global",
+  "size": "4.6 GB",
+  "version": "OS2.0.210.0.VMXMIXM",
+  "actual_size": 4599482224,
+  "received": 482317,
+  "partitions": 22,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 323584,
+      "sha256": "2d27fded13daba0454467becb83acf921336ed45b531a0adb1ea6bffa77e476d",
+      "kind": "other"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "gale_global",
+  "date": "2023-12-05",
+  "link": "https://cdnorg.d.miui.com/V14.0.7.0.TGPMIXM/miui_GALEGlobal_V14.0.7.0.TGPMIXM_a162b65372_13.0.zip",
+  "md5": "a162b65372bff7eb518078309b8ef47e",
+  "method": "Recovery",
+  "name": "Redmi 13C / POCO C65 Global",
+  "size": "4.1 GB",
+  "version": "V14.0.7.0.TGPMIXM",
+  "actual_size": 4040287487,
+  "received": 461935,
+  "partitions": 18,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 335872,
+      "sha256": "9b2f582e4482be1004b40923b6caf00eb4c3feaa3486da0e992498817bf8d59c",
+      "kind": "other"
+    }
+  ]
+}

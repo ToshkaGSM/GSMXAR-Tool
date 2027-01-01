@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "lotus_global",
+  "date": "2020-10-22",
+  "link": "https://cdnorg.d.miui.com/V11.0.9.0.OFIMIXM/miui_MIPLAYGlobal_V11.0.9.0.OFIMIXM_ddbe04ab54_8.1.zip",
+  "md5": "ddbe04ab54d8bfb402f2aca1666f2b8e",
+  "method": "Recovery",
+  "name": "Mi Play Global",
+  "size": "1.7 GB",
+  "version": "V11.0.9.0.OFIMIXM",
+  "actual_size": 1677294305,
+  "received": 281863,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader.img",
+      "origin": "zip-crc",
+      "length": 235008,
+      "sha256": "a316ae1a531fad3c14e60c5d3f69d2f79f98dc5e59cffa337f1324879fd43255",
+      "kind": "full"
+    }
+  ]
+}

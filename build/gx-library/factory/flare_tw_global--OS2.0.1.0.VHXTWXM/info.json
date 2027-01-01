@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "flare_tw_global",
+  "date": "2025-03-27",
+  "link": "https://cdnorg.d.miui.com/OS2.0.1.0.VHXTWXM/flare_tw_global-ota_full-OS2.0.1.0.VHXTWXM-user-15.0-55dbd96f20.zip",
+  "md5": "55dbd96f200e057c428861519d187856",
+  "method": "Recovery",
+  "name": "Redmi Pad SE 8.7 5G Taiwan",
+  "size": "4.1 GB",
+  "version": "OS2.0.1.0.VHXTWXM",
+  "actual_size": 4102106698,
+  "received": 483182,
+  "partitions": 23,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 335872,
+      "sha256": "f125eb03abdfa7f6608f024d8157198f2ab78af6c6679f4e6c486230974a68ea",
+      "kind": "other"
+    }
+  ]
+}

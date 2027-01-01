@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "plato_global",
+  "date": "2022-11-07",
+  "link": "https://cdnorg.d.miui.com/V13.0.5.0.SLQMIXM/miui_PLATOGlobal_V13.0.5.0.SLQMIXM_72a42682ad_12.0.zip",
+  "md5": "72a42682ad7093e01702961e63ec96f3",
+  "method": "Recovery",
+  "name": "Xiaomi 12T Global",
+  "size": "4.6 GB",
+  "version": "V13.0.5.0.SLQMIXM",
+  "actual_size": 4584935347,
+  "received": 544361,
+  "partitions": 29,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 479232,
+      "sha256": "d9e78f525db5fe5c105e4ba1a011b03baba6a45e0ba783e3cafedf085be3cf1a",
+      "kind": "gfh"
+    }
+  ]
+}

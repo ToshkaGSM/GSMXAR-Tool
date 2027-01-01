@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "dash_ru_global",
+  "date": "2026-12-11",
+  "link": "https://cdnorg.d.miui.com/OS4.0.1.0.XPLRUXM/dash_ru_global-ota_full-OS4.0.1.0.XPLRUXM-user-17.0-8adf6105a3.zip",
+  "md5": "8adf6105a31924530878e04f768257ef",
+  "method": "Recovery",
+  "name": "POCO X8 Pro Max Russia",
+  "size": "7.6 GB",
+  "version": "OS4.0.1.0.XPLRUXM",
+  "actual_size": 7618963883,
+  "received": 796416,
+  "partitions": 40,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 1064960,
+      "sha256": "6c3f2db153e4a462df493fbc34c47e246ec1011b05a85adb7eab04afb21ff93c",
+      "kind": "no-emi"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "tanzanite_global",
+  "date": "2025-11-11",
+  "link": "https://cdnorg.d.miui.com/OS2.0.207.0.VOGMIXM/tanzanite_global-ota_full-OS2.0.207.0.VOGMIXM-user-15.0-aa06897edf.zip",
+  "md5": "aa06897edfd2cd1a57668da666ec7aa6",
+  "method": "Recovery",
+  "name": "Redmi Note 14 4G Global",
+  "size": "4.9 GB",
+  "version": "OS2.0.207.0.VOGMIXM",
+  "actual_size": 4984270818,
+  "received": 513615,
+  "partitions": 25,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 372736,
+      "sha256": "33311416cf9f1d00b5fc579d15da1dad905733866a7ffd723afe56f363b55afa",
+      "kind": "gfh"
+    }
+  ]
+}

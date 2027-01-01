@@ -1,0 +1,40 @@
+{
+  "branch": "Stable",
+  "codename": "dandelion_c3l2_id_global",
+  "date": "2024-05-08",
+  "link": "https://cdnorg.d.miui.com/V12.5.16.0.RCZIDXM/miui_DANDELIONC3L2IDGlobal_V12.5.16.0.RCZIDXM_1dfd31f45e_11.0.zip",
+  "md5": "1dfd31f45e4c615ea4bccf9dda814d41",
+  "method": "Recovery",
+  "name": "Redmi 10A Indonesia",
+  "size": "2.0 GB",
+  "version": "V12.5.16.0.RCZIDXM",
+  "actual_size": 2011509630,
+  "received": 594346,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 239440,
+      "sha256": "80b5d2915b93a386470b4875a99768023a28aa340278e2393f31a94fef960d42",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw.img",
+      "origin": "zip-crc",
+      "length": 237392,
+      "sha256": "efabdd7509a852ae08408bf45105baf9bcf7b2037ca9195c2892bd8e95814c2d",
+      "kind": "gfh"
+    },
+    {
+      "name": "preloader_ufs.img",
+      "member": "preloader_ufs.img",
+      "origin": "zip-crc",
+      "length": 239440,
+      "sha256": "80b5d2915b93a386470b4875a99768023a28aa340278e2393f31a94fef960d42",
+      "kind": "other"
+    }
+  ]
+}

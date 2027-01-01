@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "cancro_global",
+  "date": "2018-08-30",
+  "link": "https://cdnorg.d.miui.com/V9.5.7.0.MXDMIFA/miui_MI3WMI4WGlobal_V9.5.7.0.MXDMIFA_df826857ee_6.0.zip",
+  "md5": "df826857ee322e6404676ba3f20cf6fd",
+  "method": "Recovery",
+  "name": "Mi 3 / Mi 4 Global",
+  "size": "850.6 MB",
+  "version": "V9.5.7.0.MXDMIFA",
+  "actual_size": 811159937,
+  "received": 339084,
+  "partitions": 0,
+  "files": []
+}

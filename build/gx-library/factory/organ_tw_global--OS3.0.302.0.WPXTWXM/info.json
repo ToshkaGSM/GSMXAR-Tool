@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "organ_tw_global",
+  "date": "2026-08-21",
+  "link": "https://cdnorg.d.miui.com/OS3.0.302.0.WPXTWXM/organ_tw_global-ota_full-OS3.0.302.0.WPXTWXM-user-16.0-c507f3cfd4.zip",
+  "md5": "c507f3cfd436f65e38f7509e39c16158",
+  "method": "Recovery",
+  "name": "Redmi Pad 2 Pro 5G Taiwan",
+  "size": "5.0 GB",
+  "version": "OS3.0.302.0.WPXTWXM",
+  "actual_size": 4999378650,
+  "received": 336825,
+  "partitions": 37,
+  "files": []
+}

@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "violin",
+  "date": "2026-12-16",
+  "link": "https://cdnorg.d.miui.com/OS4.0.7.0.XOTCNXM/violin-ota_full-OS4.0.7.0.XOTCNXM-user-17.0-8957e27cab.zip",
+  "md5": "8957e27cabac3edc4995bc368d67e65e",
+  "method": "Recovery",
+  "name": "Xiaomi Pad 7S Pro 12.5 China",
+  "size": "8.8 GB",
+  "version": "OS4.0.7.0.XOTCNXM",
+  "actual_size": 8769640141,
+  "received": 438680,
+  "partitions": 39,
+  "files": []
+}

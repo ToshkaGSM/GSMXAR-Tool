@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "ruby_tr_global",
+  "date": "2023-04-07",
+  "link": "https://cdnorg.d.miui.com/V14.0.2.0.SMOTRXM/miui_RUBYTRGlobal_V14.0.2.0.SMOTRXM_6a8e3d4f6b_12.0.zip",
+  "md5": "6a8e3d4f6b473f7bc046bb07b25ed135",
+  "method": "Recovery",
+  "name": "Redmi Note 12 Pro / Pro+ 5G Turkey",
+  "size": "4.1 GB",
+  "version": "V14.0.2.0.SMOTRXM",
+  "actual_size": 4126320489,
+  "received": 535527,
+  "partitions": 24,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 475136,
+      "sha256": "73c7869e06cde68ef4c0346fb358f439f07a392de1a25c8b8af09a52cb1e5ca2",
+      "kind": "gfh"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "moon_eea_global",
+  "date": "2026-11-30",
+  "link": "https://cdnorg.d.miui.com/OS3.0.305.0.WNTEUXM/moon_eea_global-ota_full-OS3.0.305.0.WNTEUXM-user-16.0-b20279215a.zip",
+  "md5": "b20279215a5182c0b5f43ea7dda2fba3",
+  "method": "Recovery",
+  "name": "Redmi 13 / POCO M6 EEA",
+  "size": "5.1 GB",
+  "version": "OS3.0.305.0.WNTEUXM",
+  "actual_size": 5052166599,
+  "received": 506840,
+  "partitions": 23,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 335872,
+      "sha256": "27954076015f1c3f950a5ddedd9d4852a796a929b9e61d12fbfc26de8671fca2",
+      "kind": "gfh"
+    }
+  ]
+}

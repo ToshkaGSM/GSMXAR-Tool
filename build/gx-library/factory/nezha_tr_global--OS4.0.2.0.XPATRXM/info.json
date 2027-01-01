@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "nezha_tr_global",
+  "date": "2026-12-14",
+  "link": "https://cdnorg.d.miui.com/OS4.0.2.0.XPATRXM/nezha_tr_global-ota_full-OS4.0.2.0.XPATRXM-user-17.0-f16eecf5e7.zip",
+  "md5": "f16eecf5e706e240f58902d0d916dc96",
+  "method": "Recovery",
+  "name": "Xiaomi 17 Ultra Turkey",
+  "size": "9.8 GB",
+  "version": "OS4.0.2.0.XPATRXM",
+  "actual_size": 9772787767,
+  "received": 503813,
+  "partitions": 59,
+  "files": []
+}

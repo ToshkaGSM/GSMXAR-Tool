@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "riva",
+  "date": "2019-12-25",
+  "link": "https://cdnorg.d.miui.com/V11.0.6.0.OCKCNXM/miui_HM5A_V11.0.6.0.OCKCNXM_65b36755c0_8.1.zip",
+  "md5": "65b36755c04c5e29b1affee09537bfd2",
+  "method": "Recovery",
+  "name": "Redmi 5A China",
+  "size": "1.6 GB",
+  "version": "V11.0.6.0.OCKCNXM",
+  "actual_size": 1633286622,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

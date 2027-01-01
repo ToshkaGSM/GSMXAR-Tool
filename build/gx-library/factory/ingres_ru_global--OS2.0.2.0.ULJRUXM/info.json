@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "ingres_ru_global",
+  "date": "2025-05-07",
+  "link": "https://cdnorg.d.miui.com/OS2.0.2.0.ULJRUXM/ingres_ru_global-ota_full-OS2.0.2.0.ULJRUXM-user-14.0-804bfa04b1.zip",
+  "md5": "804bfa04b181df45f065210f213b4841",
+  "method": "Recovery",
+  "name": "POCO F4 GT Russia",
+  "size": "5.3 GB",
+  "version": "OS2.0.2.0.ULJRUXM",
+  "actual_size": 5296776576,
+  "received": 353295,
+  "partitions": 33,
+  "files": []
+}

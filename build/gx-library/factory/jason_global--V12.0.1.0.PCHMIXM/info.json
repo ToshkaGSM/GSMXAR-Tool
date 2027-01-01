@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "jason_global",
+  "date": "2020-09-21",
+  "link": "https://cdnorg.d.miui.com/V12.0.1.0.PCHMIXM/miui_MINote3Global_V12.0.1.0.PCHMIXM_198a40ef06_9.0.zip",
+  "md5": "198a40ef067a5dc052a2b489b96f1ca2",
+  "method": "Recovery",
+  "name": "Mi Note 3 Global",
+  "size": "2.0 GB",
+  "version": "V12.0.1.0.PCHMIXM",
+  "actual_size": 2046440148,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

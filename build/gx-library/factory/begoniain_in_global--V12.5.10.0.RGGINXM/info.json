@@ -1,0 +1,40 @@
+{
+  "branch": "Stable",
+  "codename": "begoniain_in_global",
+  "date": "2022-07-07",
+  "link": "https://cdnorg.d.miui.com/V12.5.10.0.RGGINXM/miui_BEGONIAININGlobal_V12.5.10.0.RGGINXM_4716f60949_11.0.zip",
+  "md5": "4716f609497d117e03e151aa69bffceb",
+  "method": "Recovery",
+  "name": "Redmi Note 8 Pro India",
+  "size": "2.4 GB",
+  "version": "V12.5.10.0.RGGINXM",
+  "actual_size": 2310593739,
+  "received": 735155,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 327032,
+      "sha256": "6f6fd2c2a788d4b241e64d225f621f315efaa4b40849884941dccbf339dc4c46",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw.img",
+      "origin": "zip-crc",
+      "length": 322936,
+      "sha256": "782650071a595ef0ecefc48da4a4ccf87a13219210c4fd5dd274f3bc6df7c0aa",
+      "kind": "gfh"
+    },
+    {
+      "name": "preloader_ufs.img",
+      "member": "preloader_ufs.img",
+      "origin": "zip-crc",
+      "length": 327032,
+      "sha256": "6f6fd2c2a788d4b241e64d225f621f315efaa4b40849884941dccbf339dc4c46",
+      "kind": "other"
+    }
+  ]
+}

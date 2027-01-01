@@ -1,0 +1,18 @@
+test_ability_must_be_explicit (test_gx_bootloader.BootloaderTests.test_ability_must_be_explicit) ... ok
+test_compare_raw_sparse_and_oversize (test_gx_bootloader.BootloaderTests.test_compare_raw_sparse_and_oversize) ... ok
+test_conditions_that_stop_unlock (test_gx_bootloader.BootloaderTests.test_conditions_that_stop_unlock) ... ok
+test_confirmed_unlock_and_verified_lock (test_gx_bootloader.BootloaderTests.test_confirmed_unlock_and_verified_lock) ... ok
+test_fastbootd_is_read_only (test_gx_bootloader.BootloaderTests.test_fastbootd_is_read_only) ... ok
+test_inventory_and_report (test_gx_bootloader.BootloaderTests.test_inventory_and_report) ... ok
+test_malformed_records (test_gx_bootloader.BootloaderTests.test_malformed_records) ... ok
+test_multiple_or_untrusted_transport (test_gx_bootloader.BootloaderTests.test_multiple_or_untrusted_transport) ... ok
+test_no_getvar_all_falls_back_to_short_queries (test_gx_bootloader.BootloaderTests.test_no_getvar_all_falls_back_to_short_queries) ... ok
+test_no_inference_from_secure_or_getvar_all (test_gx_bootloader.BootloaderTests.test_no_inference_from_secure_or_getvar_all) ... ok
+test_no_retry_and_no_false_success (test_gx_bootloader.BootloaderTests.test_no_retry_and_no_false_success) ... ok
+test_stale_id_chip_slot_version_or_permission_stops_before_send (test_gx_bootloader.BootloaderTests.test_stale_id_chip_slot_version_or_permission_stops_before_send) ... ok
+test_wrong_typing_or_backup_or_action_must_stop (test_gx_bootloader.BootloaderTests.test_wrong_typing_or_backup_or_action_must_stop) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.024s
+
+OK

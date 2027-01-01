@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "apollo",
+  "date": "2023-03-08",
+  "link": "https://cdnorg.d.miui.com/V14.0.5.0.SJDCNXM/miui_APOLLO_V14.0.5.0.SJDCNXM_e727f2446b_12.0.zip",
+  "md5": "e727f2446bf745321ecc27b6e671598f",
+  "method": "Recovery",
+  "name": "Redmi K30S Ultra China",
+  "size": "4.7 GB",
+  "version": "V14.0.5.0.SJDCNXM",
+  "actual_size": 4720952798,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

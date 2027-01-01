@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "gucci",
+  "date": "2018-09-07",
+  "link": "https://cdnorg.d.miui.com/V9.2.2.0.KHKCNEK/miui_HMNote1S_V9.2.2.0.KHKCNEK_5562fee1c4_4.4.zip",
+  "md5": "5562fee1c47d09b0630e257b149c1ff2",
+  "method": "Recovery",
+  "name": "Redmi Note 1S 4G China",
+  "size": "587.3 MB",
+  "version": "V9.2.2.0.KHKCNEK",
+  "actual_size": 560068402,
+  "received": 338548,
+  "partitions": 0,
+  "files": []
+}

@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "ingres_id_global",
+  "date": "2026-01-20",
+  "link": "https://cdnorg.d.miui.com/OS2.0.3.0.ULJIDXM/ingres_id_global-ota_full-OS2.0.3.0.ULJIDXM-user-14.0-4c53c72437.zip",
+  "md5": "4c53c72437f72c6d88ae5016b82cbfc1",
+  "method": "Recovery",
+  "name": "POCO F4 GT Indonesia",
+  "size": "5.3 GB",
+  "version": "OS2.0.3.0.ULJIDXM",
+  "actual_size": 5280433968,
+  "received": 352222,
+  "partitions": 33,
+  "files": []
+}

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "air",
+  "date": "2026-08-14",
+  "link": "https://cdnorg.d.miui.com/OS2.0.210.0.VGQCNXM/air-ota_full-OS2.0.210.0.VGQCNXM-user-15.0-44d4eb6359.zip",
+  "md5": "44d4eb63590268035031a4d7999a3dd2",
+  "method": "Recovery",
+  "name": "Redmi 13R 5G / 13C 5G China",
+  "size": "4.7 GB",
+  "version": "OS2.0.210.0.VGQCNXM",
+  "actual_size": 4720588631,
+  "received": 494121,
+  "partitions": 32,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 372736,
+      "sha256": "ad91d6153afcff76863a19f6767bb2e7a357c2c87aba9d753086820640e5c7e3",
+      "kind": "gfh"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "cas",
+  "date": "2024-06-12",
+  "link": "https://cdnorg.d.miui.com/OS1.0.4.0.TJJCNXM/miui_CAS_OS1.0.4.0.TJJCNXM_40f432b58e_13.0.zip",
+  "md5": "40f432b58ee32348ad1748f1c417c621",
+  "method": "Recovery",
+  "name": "Mi 10 Ultra China",
+  "size": "4.5 GB",
+  "version": "OS1.0.4.0.TJJCNXM",
+  "actual_size": 4512981686,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

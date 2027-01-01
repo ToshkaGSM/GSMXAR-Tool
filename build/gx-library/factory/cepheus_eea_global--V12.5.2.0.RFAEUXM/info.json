@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "cepheus_eea_global",
+  "date": "2021-11-26",
+  "link": "https://cdnorg.d.miui.com/V12.5.2.0.RFAEUXM/miui_CEPHEUSEEAGlobal_V12.5.2.0.RFAEUXM_54d7f7ae88_11.0.zip",
+  "md5": "54d7f7ae8800ab28f171f12168dee4e2",
+  "method": "Recovery",
+  "name": "Mi 9 EEA",
+  "size": "2.6 GB",
+  "version": "V12.5.2.0.RFAEUXM",
+  "actual_size": 2614808982,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

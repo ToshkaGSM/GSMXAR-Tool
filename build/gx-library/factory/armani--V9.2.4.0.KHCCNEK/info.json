@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "armani",
+  "date": "2018-09-07",
+  "link": "https://cdnorg.d.miui.com/V9.2.4.0.KHCCNEK/miui_HM1SWC_V9.2.4.0.KHCCNEK_f9860f14d5_4.4.zip",
+  "md5": "f9860f14d513eec6033223368f3f4ece",
+  "method": "Recovery",
+  "name": "Redmi 1S China",
+  "size": "505.7 MB",
+  "version": "V9.2.4.0.KHCCNEK",
+  "actual_size": 482270975,
+  "received": 314076,
+  "partitions": 0,
+  "files": []
+}

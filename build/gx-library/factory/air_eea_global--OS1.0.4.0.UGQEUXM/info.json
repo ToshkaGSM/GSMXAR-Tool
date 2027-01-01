@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "air_eea_global",
+  "date": "2024-10-18",
+  "link": "https://cdnorg.d.miui.com/OS1.0.4.0.UGQEUXM/miui_AIREEAGlobal_OS1.0.4.0.UGQEUXM_45d6085bdb_14.0.zip",
+  "md5": "45d6085bdb17b769edcfd49384f27fcf",
+  "method": "Recovery",
+  "name": "Redmi 13R 5G / 13C 5G EEA",
+  "size": "4.6 GB",
+  "version": "OS1.0.4.0.UGQEUXM",
+  "actual_size": 4590646609,
+  "received": 493255,
+  "partitions": 32,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 372736,
+      "sha256": "c19a460d64700aaf41f4d97875dda53c5d6c4146b35a3751472cb088d5739c9a",
+      "kind": "gfh"
+    }
+  ]
+}

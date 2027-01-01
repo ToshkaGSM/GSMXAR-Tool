@@ -1,0 +1,40 @@
+{
+  "branch": "Stable",
+  "codename": "merlin_tw_global",
+  "date": "2021-08-19",
+  "link": "https://cdnorg.d.miui.com/V12.5.1.0.RJOTWXM/miui_MERLINTWGlobal_V12.5.1.0.RJOTWXM_e1a1ecdbda_11.0.zip",
+  "md5": "e1a1ecdbda3bbe704252cbfbc4e2936f",
+  "method": "Recovery",
+  "name": "Redmi Note 9 Taiwan",
+  "size": "2.3 GB",
+  "version": "V12.5.1.0.RJOTWXM",
+  "actual_size": 2284773408,
+  "received": 671722,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 282800,
+      "sha256": "ae6375be39e2d27f2be3b4b928a528eb46b3d4296807d8b06d23902efaab2e4f",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw.img",
+      "origin": "zip-crc",
+      "length": 280752,
+      "sha256": "560126af6b3777c682fc05685208fbdc315d09a0853f490e65802b4f35685cf6",
+      "kind": "gfh"
+    },
+    {
+      "name": "preloader_ufs.img",
+      "member": "preloader_ufs.img",
+      "origin": "zip-crc",
+      "length": 282800,
+      "sha256": "ae6375be39e2d27f2be3b4b928a528eb46b3d4296807d8b06d23902efaab2e4f",
+      "kind": "other"
+    }
+  ]
+}

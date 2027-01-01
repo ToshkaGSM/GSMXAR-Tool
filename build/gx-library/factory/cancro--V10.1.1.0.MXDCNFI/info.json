@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "cancro",
+  "date": "2018-11-07",
+  "link": "https://cdnorg.d.miui.com/V10.1.1.0.MXDCNFI/miui_MI3WMI4W_V10.1.1.0.MXDCNFI_5adf2b8422_6.0.zip",
+  "md5": "5adf2b842203d35003f34c73eff6a99b",
+  "method": "Recovery",
+  "name": "Mi 3 / Mi 4 China",
+  "size": "791.2 MB",
+  "version": "V10.1.1.0.MXDCNFI",
+  "actual_size": 754494116,
+  "received": 342044,
+  "partitions": 0,
+  "files": []
+}

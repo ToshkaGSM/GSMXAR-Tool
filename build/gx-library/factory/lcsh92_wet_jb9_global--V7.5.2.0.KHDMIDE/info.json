@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "lcsh92_wet_jb9_global",
+  "date": "2018-08-03",
+  "link": "https://cdnorg.d.miui.com/V7.5.2.0.KHDMIDE/miui_HMNoteWGlobal_V7.5.2.0.KHDMIDE_a06c543425_4.4.zip",
+  "md5": "a06c5434251b4d9d28b87cda41dc7f64",
+  "method": "Recovery",
+  "name": "Redmi Note 3G Global",
+  "size": "722.7 MB",
+  "version": "V7.5.2.0.KHDMIDE",
+  "actual_size": 722716287,
+  "received": 389108,
+  "partitions": 0,
+  "files": []
+}

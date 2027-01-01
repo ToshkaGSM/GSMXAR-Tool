@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "degas_id_global",
+  "date": "2024-12-05",
+  "link": "https://cdnorg.d.miui.com/OS1.0.7.0.UNEIDXM/miui_DEGASIDGlobal_OS1.0.7.0.UNEIDXM_b425925cee_14.0.zip",
+  "md5": "b425925cee0748560136a84b2ff5af16",
+  "method": "Recovery",
+  "name": "Xiaomi 14T Indonesia",
+  "size": "5.8 GB",
+  "version": "OS1.0.7.0.UNEIDXM",
+  "actual_size": 5810944026,
+  "received": 646991,
+  "partitions": 39,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 753664,
+      "sha256": "71a7b8d94d35053faee7c6d2cd9163ee374ceea2b0bc3f677c994fbf54b18d6c",
+      "kind": "no-emi"
+    }
+  ]
+}

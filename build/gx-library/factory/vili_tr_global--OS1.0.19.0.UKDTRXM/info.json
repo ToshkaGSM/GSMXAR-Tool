@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "vili_tr_global",
+  "date": "2025-09-25",
+  "link": "https://cdnorg.d.miui.com/OS1.0.19.0.UKDTRXM/miui_VILITRGlobal_OS1.0.19.0.UKDTRXM_b71fb2bdf7_14.0.zip",
+  "md5": "b71fb2bdf71e02420144c6240f7015cb",
+  "method": "Recovery",
+  "name": "Xiaomi 11T Pro Turkey",
+  "size": "5.2 GB",
+  "version": "OS1.0.19.0.UKDTRXM",
+  "actual_size": 5182354678,
+  "received": 345405,
+  "partitions": 28,
+  "files": []
+}

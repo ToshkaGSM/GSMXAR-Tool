@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "nikel",
+  "date": "2019-05-22",
+  "link": "https://cdnorg.d.miui.com/V10.2.2.0.MBFCNXM/miui_HMNote4_V10.2.2.0.MBFCNXM_e09e80fca4_6.0.zip",
+  "md5": "e09e80fca4943563d3a33762289e4131",
+  "method": "Recovery",
+  "name": "Redmi Note 4 MTK China",
+  "size": "1.6 GB",
+  "version": "V10.2.2.0.MBFCNXM",
+  "actual_size": 1478847073,
+  "received": 251718,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader.img",
+      "origin": "zip-crc",
+      "length": 188168,
+      "sha256": "4ebcc9b81d8b08b46983c7b5247f1817be00062ff2a0af874a2842d2bb1572d9",
+      "kind": "gfh"
+    }
+  ]
+}

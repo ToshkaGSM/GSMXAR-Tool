@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "lime",
+  "date": "2023-03-07",
+  "link": "https://cdnorg.d.miui.com/V14.0.2.0.SJQCNXM/miui_LIME_V14.0.2.0.SJQCNXM_e71d631a73_12.0.zip",
+  "md5": "e71d631a73c3a678e783a3625c763823",
+  "method": "Recovery",
+  "name": "Redmi Note 9 4G China",
+  "size": "4.4 GB",
+  "version": "V14.0.2.0.SJQCNXM",
+  "actual_size": 4362391499,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

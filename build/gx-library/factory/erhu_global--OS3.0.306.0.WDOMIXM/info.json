@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "erhu_global",
+  "date": "2026-11-24",
+  "link": "https://cdnorg.d.miui.com/OS3.0.306.0.WDOMIXM/erhu_global-ota_full-OS3.0.306.0.WDOMIXM-user-16.0-e8b3e87acb.zip",
+  "md5": "e8b3e87acbbb477dc777de56e3b23222",
+  "method": "Recovery",
+  "name": "Redmi Pad 2 SE 4G Global",
+  "size": "5.0 GB",
+  "version": "OS3.0.306.0.WDOMIXM",
+  "actual_size": 5064144626,
+  "received": 336902,
+  "partitions": 31,
+  "files": []
+}

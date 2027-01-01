@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "camellian_tw_global",
+  "date": "2023-07-07",
+  "link": "https://cdnorg.d.miui.com/V14.0.3.0.TKSTWXM/miui_CAMELLIANTWGlobal_V14.0.3.0.TKSTWXM_d24a52ab42_13.0.zip",
+  "md5": "d24a52ab426de1274162806386086685",
+  "method": "Recovery",
+  "name": "Redmi Note 10 5G Taiwan",
+  "size": "3.7 GB",
+  "version": "V14.0.3.0.TKSTWXM",
+  "actual_size": 3685951446,
+  "received": 568208,
+  "partitions": 21,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 401408,
+      "sha256": "90a2b5ac10d4711df9529eb382da2377a2d0365e1e3543244a8bc2432ca155c3",
+      "kind": "gfh"
+    }
+  ]
+}

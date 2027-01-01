@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "klimt_tr_global",
+  "date": "2025-12-08",
+  "link": "https://cdnorg.d.miui.com/OS3.0.3.0.WOSTRXM/klimt_tr_global-ota_full-OS3.0.3.0.WOSTRXM-user-16.0-9846d99a3f.zip",
+  "md5": "9846d99a3f96de56efd61e1d4ac77acb",
+  "method": "Recovery",
+  "name": "Xiaomi 15T Pro Turkey",
+  "size": "7.2 GB",
+  "version": "OS3.0.3.0.WOSTRXM",
+  "actual_size": 7231695210,
+  "received": 773599,
+  "partitions": 38,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 1036288,
+      "sha256": "ca0614fe51e1cff36441e541c17793c7745124f9d0d9d897d5f88dc6d2fb037b",
+      "kind": "no-emi"
+    }
+  ]
+}

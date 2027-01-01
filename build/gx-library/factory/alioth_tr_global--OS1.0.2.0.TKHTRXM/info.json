@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "alioth_tr_global",
+  "date": "2024-05-21",
+  "link": "https://cdnorg.d.miui.com/OS1.0.2.0.TKHTRXM/miui_ALIOTHTRGlobal_OS1.0.2.0.TKHTRXM_400d468101_13.0.zip",
+  "md5": "400d46810139a26ef04c978a4afacffb",
+  "method": "Recovery",
+  "name": "POCO F3 Turkey",
+  "size": "4.0 GB",
+  "version": "OS1.0.2.0.TKHTRXM",
+  "actual_size": 3953985406,
+  "received": 396044,
+  "partitions": 28,
+  "files": []
+}

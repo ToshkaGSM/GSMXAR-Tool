@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "lake_eea_global",
+  "date": "2026-12-02",
+  "link": "https://cdnorg.d.miui.com/OS3.0.305.0.WGTEUXM/lake_eea_global-ota_full-OS3.0.305.0.WGTEUXM-user-16.0-550eae6f42.zip",
+  "md5": "550eae6f42e02dd2a811cb19b78b8903",
+  "method": "Recovery",
+  "name": "Redmi 14C/17C/A3 Pro / POCO C75 EEA",
+  "size": "4.9 GB",
+  "version": "OS3.0.305.0.WGTEUXM",
+  "actual_size": 4935475030,
+  "received": 502884,
+  "partitions": 24,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 335872,
+      "sha256": "477fdc84ebdd3bcf3f85b508bd63a4360ffb76960b20cbf57806b57bdebb7373",
+      "kind": "other"
+    }
+  ]
+}

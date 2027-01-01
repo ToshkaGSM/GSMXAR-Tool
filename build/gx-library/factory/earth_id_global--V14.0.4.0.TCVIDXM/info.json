@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "earth_id_global",
+  "date": "2023-12-14",
+  "link": "https://cdnorg.d.miui.com/V14.0.4.0.TCVIDXM/miui_EARTHIDGlobal_V14.0.4.0.TCVIDXM_8607cffad3_13.0.zip",
+  "md5": "8607cffad33b71e30d52f2f84cdc2349",
+  "method": "Recovery",
+  "name": "Redmi 12C / POCO C55 Indonesia",
+  "size": "3.5 GB",
+  "version": "V14.0.4.0.TCVIDXM",
+  "actual_size": 3588963311,
+  "received": 434556,
+  "partitions": 19,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 315392,
+      "sha256": "3e621b8f7196cab223690c77c2bc24cb067f5ae96b0bfdcf0f79809a729c1c01",
+      "kind": "other"
+    }
+  ]
+}

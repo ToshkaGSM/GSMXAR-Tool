@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "fire_tr_global",
+  "date": "2024-11-21",
+  "link": "https://cdnorg.d.miui.com/OS1.0.7.0.UMXTRXM/miui_FIRETRGlobal_OS1.0.7.0.UMXTRXM_c51bf855de_14.0.zip",
+  "md5": "c51bf855de37a2ed80458af6f9e7a3ee",
+  "method": "Recovery",
+  "name": "Redmi 12 Turkey",
+  "size": "4.3 GB",
+  "version": "OS1.0.7.0.UMXTRXM",
+  "actual_size": 4318027206,
+  "received": 462582,
+  "partitions": 19,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 315392,
+      "sha256": "0a90d7aa961e967d47d83e91bb31fc95b91ada224b0d8fc0a8f2e2a0168ce661",
+      "kind": "other"
+    }
+  ]
+}

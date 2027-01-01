@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "pudding",
+  "date": "2026-12-08",
+  "link": "https://cdnorg.d.miui.com/OS4.0.8.0.XPCCNXM/pudding-ota_full-OS4.0.8.0.XPCCNXM-user-17.0-bcf7cb3405.zip",
+  "md5": "bcf7cb3405d4e71641cd1638d499df11",
+  "method": "Recovery",
+  "name": "Xiaomi 17 China",
+  "size": "8.5 GB",
+  "version": "OS4.0.8.0.XPCCNXM",
+  "actual_size": 8525115530,
+  "received": 456701,
+  "partitions": 59,
+  "files": []
+}

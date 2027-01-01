@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "ruby_eea_global",
+  "date": "2025-11-20",
+  "link": "https://cdnorg.d.miui.com/OS2.0.10.0.UMOEUXM/ruby_eea_global-ota_full-OS2.0.10.0.UMOEUXM-user-14.0-c3c7da19f1.zip",
+  "md5": "c3c7da19f14ac3dc4e1723650583d616",
+  "method": "Recovery",
+  "name": "Redmi Note 12 Pro / Pro+ 5G EEA",
+  "size": "5.2 GB",
+  "version": "OS2.0.10.0.UMOEUXM",
+  "actual_size": 5149582415,
+  "received": 573997,
+  "partitions": 26,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 475136,
+      "sha256": "28f9fda8543486607e5cb00004e1ae95419d2af8c01f803906988f27a9e56a3f",
+      "kind": "gfh"
+    }
+  ]
+}

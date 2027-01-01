@@ -1,0 +1,40 @@
+{
+  "branch": "Stable",
+  "codename": "cannong_tw_global",
+  "date": "2023-05-17",
+  "link": "https://cdnorg.d.miui.com/V14.0.2.0.SJETWXM/miui_CANNONGTWGlobal_V14.0.2.0.SJETWXM_7dd370f970_12.0.zip",
+  "md5": "7dd370f9707a5f23feda166cba7c8d89",
+  "method": "Recovery",
+  "name": "Redmi Note 9T Taiwan",
+  "size": "3.2 GB",
+  "version": "V14.0.2.0.SJETWXM",
+  "actual_size": 3167752577,
+  "received": 840054,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 392064,
+      "sha256": "8aa5dc1a7e62f2c7dd0df44967d253d1912bce41914c4afef353703c563a2f8b",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw.img",
+      "origin": "zip-crc",
+      "length": 387968,
+      "sha256": "6593a243cce33086036d241c7fa3748ba59ecb3ce1156bacfb2e0feea90f72f8",
+      "kind": "gfh"
+    },
+    {
+      "name": "preloader_ufs.img",
+      "member": "preloader_ufs.img",
+      "origin": "zip-crc",
+      "length": 392064,
+      "sha256": "8aa5dc1a7e62f2c7dd0df44967d253d1912bce41914c4afef353703c563a2f8b",
+      "kind": "other"
+    }
+  ]
+}

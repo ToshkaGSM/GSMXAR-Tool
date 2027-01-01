@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "cepheus_ru_global",
+  "date": "2021-07-23",
+  "link": "https://cdnorg.d.miui.com/V12.5.2.0.RFARUXM/miui_CEPHEUSRUGlobal_V12.5.2.0.RFARUXM_b65674aa3c_11.0.zip",
+  "md5": "b65674aa3cf9951fc49816ae36dabaf0",
+  "method": "Recovery",
+  "name": "Mi 9 Russia",
+  "size": "2.6 GB",
+  "version": "V12.5.2.0.RFARUXM",
+  "actual_size": 2566191126,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

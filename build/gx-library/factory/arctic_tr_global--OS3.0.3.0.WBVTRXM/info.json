@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "arctic_tr_global",
+  "date": "2026-10-16",
+  "link": "https://cdnorg.d.miui.com/OS3.0.3.0.WBVTRXM/arctic_tr_global-ota_full-OS3.0.3.0.WBVTRXM-user-16.0-22531b2d4a.zip",
+  "md5": "22531b2d4afa80e44f8f62578295a439",
+  "method": "Recovery",
+  "name": "Redmi A7 Pro / POCO C81 / C81 Pro Turkey",
+  "size": "5.4 GB",
+  "version": "OS3.0.3.0.WBVTRXM",
+  "actual_size": 5324492243,
+  "received": 347487,
+  "partitions": 34,
+  "files": []
+}

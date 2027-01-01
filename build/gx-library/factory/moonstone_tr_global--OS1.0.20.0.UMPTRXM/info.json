@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "moonstone_tr_global",
+  "date": "2025-12-04",
+  "link": "https://cdnorg.d.miui.com/OS1.0.20.0.UMPTRXM/miui_MOONSTONETRGlobal_OS1.0.20.0.UMPTRXM_f8e5777660_14.0.zip",
+  "md5": "f8e5777660e1555d0c01760a7da3bf8d",
+  "method": "Recovery",
+  "name": "POCO X5 5G Turkey",
+  "size": "3.9 GB",
+  "version": "OS1.0.20.0.UMPTRXM",
+  "actual_size": 3822310496,
+  "received": 375189,
+  "partitions": 27,
+  "files": []
+}

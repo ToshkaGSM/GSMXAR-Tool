@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "amethyst_ru_global",
+  "date": "2026-10-10",
+  "link": "https://cdnorg.d.miui.com/OS3.0.303.0.WOPRUXM/amethyst_ru_global-ota_full-OS3.0.303.0.WOPRUXM-user-16.0-36e8fa56f0.zip",
+  "md5": "36e8fa56f051f898589f075acf2dc48f",
+  "method": "Recovery",
+  "name": "Redmi Note 14 Pro+ 5G Russia",
+  "size": "5.9 GB",
+  "version": "OS3.0.303.0.WOPRUXM",
+  "actual_size": 5934341064,
+  "received": 368407,
+  "partitions": 36,
+  "files": []
+}

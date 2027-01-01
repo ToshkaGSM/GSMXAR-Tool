@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "agate_ru_global",
+  "date": "2024-11-27",
+  "link": "https://cdnorg.d.miui.com/OS1.0.7.0.UKWRUXM/miui_AGATERUGlobal_OS1.0.7.0.UKWRUXM_ab778f1530_14.0.zip",
+  "md5": "ab778f15301120670b79332c86a76a20",
+  "method": "Recovery",
+  "name": "Xiaomi 11T Russia",
+  "size": "4.9 GB",
+  "version": "OS1.0.7.0.UKWRUXM",
+  "actual_size": 4920351134,
+  "received": 541441,
+  "partitions": 25,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 462848,
+      "sha256": "bd0e0340dc511165c27de8048e08a692b349deee680dfd75882b143f65c5397e",
+      "kind": "gfh"
+    }
+  ]
+}

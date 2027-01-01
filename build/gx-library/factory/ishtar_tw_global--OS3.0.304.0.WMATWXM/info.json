@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "ishtar_tw_global",
+  "date": "2026-10-29",
+  "link": "https://cdnorg.d.miui.com/OS3.0.304.0.WMATWXM/ishtar_tw_global-ota_full-OS3.0.304.0.WMATWXM-user-16.0-7b8367f687.zip",
+  "md5": "7b8367f68755d42df1babf323bd103b7",
+  "method": "Recovery",
+  "name": "Xiaomi 13 Ultra Taiwan",
+  "size": "6.9 GB",
+  "version": "OS3.0.304.0.WMATWXM",
+  "actual_size": 6823904860,
+  "received": 404461,
+  "partitions": 36,
+  "files": []
+}

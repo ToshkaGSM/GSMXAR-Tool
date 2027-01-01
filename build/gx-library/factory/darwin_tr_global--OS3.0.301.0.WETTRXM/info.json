@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "darwin_tr_global",
+  "date": "2026-10-30",
+  "link": "https://cdnorg.d.miui.com/OS3.0.301.0.WETTRXM/darwin_tr_global-ota_full-OS3.0.301.0.WETTRXM-user-16.0-196df9aed1.zip",
+  "md5": "196df9aed1530ea417dc81a3b4c079de",
+  "method": "Recovery",
+  "name": "POCO X8s Turkey",
+  "size": "7.6 GB",
+  "version": "OS3.0.301.0.WETTRXM",
+  "actual_size": 7599177866,
+  "received": 425392,
+  "partitions": 45,
+  "files": []
+}

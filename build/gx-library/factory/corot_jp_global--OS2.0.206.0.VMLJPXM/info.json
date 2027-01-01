@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "corot_jp_global",
+  "date": "2025-11-10",
+  "link": "https://cdnorg.d.miui.com/OS2.0.206.0.VMLJPXM/corot_jp_global-ota_full-OS2.0.206.0.VMLJPXM-user-15.0-ae2956c53c.zip",
+  "md5": "ae2956c53ccca85aa53a452e881a557e",
+  "method": "Recovery",
+  "name": "Xiaomi 13T Pro Japan",
+  "size": "6.1 GB",
+  "version": "OS2.0.206.0.VMLJPXM",
+  "actual_size": 6128630019,
+  "received": 628611,
+  "partitions": 36,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 659456,
+      "sha256": "51a1d898f15abfe1b6d29a1169c30eae449d5b2d2df641b233ca4b41e9bc6efc",
+      "kind": "gfh"
+    }
+  ]
+}

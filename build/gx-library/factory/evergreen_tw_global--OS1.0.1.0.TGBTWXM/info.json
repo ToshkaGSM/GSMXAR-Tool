@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "evergreen_tw_global",
+  "date": "2024-03-18",
+  "link": "https://cdnorg.d.miui.com/OS1.0.1.0.TGBTWXM/miui_EVERGREENTWGlobal_OS1.0.1.0.TGBTWXM_71148f3f61_13.0.zip",
+  "md5": "71148f3f61043f159d4eca0e1d12919f",
+  "method": "Recovery",
+  "name": "POCO M4 Pro 5G Taiwan",
+  "size": "3.8 GB",
+  "version": "OS1.0.1.0.TGBTWXM",
+  "actual_size": 3706757022,
+  "received": 578850,
+  "partitions": 22,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 413696,
+      "sha256": "95574ceeba3248eb4042a82610e9869ea99bb0fd4a4c02e71b7ba948e41b3baa",
+      "kind": "gfh"
+    }
+  ]
+}

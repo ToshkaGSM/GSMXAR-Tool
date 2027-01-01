@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "fire_tr_global",
+  "date": "2026-09-23",
+  "link": "https://cdnorg.d.miui.com/OS2.0.205.0.VMXTRXM/fire_tr_global-ota_full-OS2.0.205.0.VMXTRXM-user-15.0-78f4aa2fbf.zip",
+  "md5": "78f4aa2fbf188e2e309cf1fdcec01247",
+  "method": "Recovery",
+  "name": "Redmi 12 Turkey",
+  "size": "4.6 GB",
+  "version": "OS2.0.205.0.VMXTRXM",
+  "actual_size": 4602083159,
+  "received": 482377,
+  "partitions": 22,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 323584,
+      "sha256": "25bc3ac21ae37ec35a984290a0f31b2c19756b50077d953ca9b9d89028243cd9",
+      "kind": "other"
+    }
+  ]
+}

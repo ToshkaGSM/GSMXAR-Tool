@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "koto_eea_global",
+  "date": "2025-12-05",
+  "link": "https://cdnorg.d.miui.com/OS3.0.2.0.WOWEUXM/koto_eea_global-ota_full-OS3.0.2.0.WOWEUXM-user-16.0-965218b324.zip",
+  "md5": "965218b32463475ebc5d803c8878f906",
+  "method": "Recovery",
+  "name": "Redmi Pad 2 4G EEA",
+  "size": "5.5 GB",
+  "version": "OS3.0.2.0.WOWEUXM",
+  "actual_size": 5504877072,
+  "received": 541796,
+  "partitions": 27,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 372736,
+      "sha256": "f344993fe5f12f05948bd25327c75d6374e081f235f0f45a7f52f81aeba22dfd",
+      "kind": "no-emi"
+    }
+  ]
+}

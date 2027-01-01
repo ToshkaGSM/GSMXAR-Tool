@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "liuqin",
+  "date": "2026-05-25",
+  "link": "https://cdnorg.d.miui.com/OS3.0.7.0.VMYCNXM/liuqin-ota_full-OS3.0.7.0.VMYCNXM-user-15.0-7f569a5149.zip",
+  "md5": "7f569a5149a298c6304c74343e1e7a85",
+  "method": "Recovery",
+  "name": "Xiaomi Pad 6 Pro China",
+  "size": "6.4 GB",
+  "version": "OS3.0.7.0.VMYCNXM",
+  "actual_size": 6408358605,
+  "received": 388458,
+  "partitions": 34,
+  "files": []
+}

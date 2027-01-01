@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "fog_tr_global",
+  "date": "2025-04-01",
+  "link": "https://cdnorg.d.miui.com/V14.0.7.0.TGETRXM/miui_FOGTRGlobal_V14.0.7.0.TGETRXM_94f707106d_13.0.zip",
+  "md5": "94f707106d23ef2640c4b7e502514d1b",
+  "method": "Recovery",
+  "name": "Redmi 10C Turkey",
+  "size": "3.5 GB",
+  "version": "V14.0.7.0.TGETRXM",
+  "actual_size": 3560487541,
+  "received": 366655,
+  "partitions": 25,
+  "files": []
+}

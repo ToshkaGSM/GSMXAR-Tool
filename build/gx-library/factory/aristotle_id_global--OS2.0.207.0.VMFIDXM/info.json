@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "aristotle_id_global",
+  "date": "2025-12-04",
+  "link": "https://cdnorg.d.miui.com/OS2.0.207.0.VMFIDXM/aristotle_id_global-ota_full-OS2.0.207.0.VMFIDXM-user-15.0-6dcc12d976.zip",
+  "md5": "6dcc12d97669d61858edc62af231e563",
+  "method": "Recovery",
+  "name": "Xiaomi 13T Indonesia",
+  "size": "6.0 GB",
+  "version": "OS2.0.207.0.VMFIDXM",
+  "actual_size": 6038482258,
+  "received": 603007,
+  "partitions": 33,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 487424,
+      "sha256": "bf97c47627fd17e9f6521a151aa186679b1edfd107c9134dc923608be51181ef",
+      "kind": "gfh"
+    }
+  ]
+}

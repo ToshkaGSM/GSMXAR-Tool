@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "ginkgo_in_global",
+  "date": "2022-08-30",
+  "link": "https://cdnorg.d.miui.com/V12.5.2.0.RCOINXM/miui_GINKGOINGlobal_V12.5.2.0.RCOINXM_b8c1a9e6d5_11.0.zip",
+  "md5": "b8c1a9e6d5ae0a666fb0005a7ace15f6",
+  "method": "Recovery",
+  "name": "Redmi Note 8 India",
+  "size": "2.6 GB",
+  "version": "V12.5.2.0.RCOINXM",
+  "actual_size": 2548450948,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

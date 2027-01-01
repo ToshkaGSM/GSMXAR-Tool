@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "ice_ru_global",
+  "date": "2022-11-16",
+  "link": "https://cdnorg.d.miui.com/V13.0.5.0.SGMRUXM/miui_ICERUGlobal_V13.0.5.0.SGMRUXM_346fee2bb4_12.0.zip",
+  "md5": "346fee2bb4f085a9ca7e00ae984c9d06",
+  "method": "Recovery",
+  "name": "Redmi A1 / POCO C50 Russia",
+  "size": "1.5 GB",
+  "version": "V13.0.5.0.SGMRUXM",
+  "actual_size": 1509190816,
+  "received": 327418,
+  "partitions": 15,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 245760,
+      "sha256": "01c7729f7cd332d21067a91fed6e70475626f02283d75264848c57ddeb06fa01",
+      "kind": "other"
+    }
+  ]
+}

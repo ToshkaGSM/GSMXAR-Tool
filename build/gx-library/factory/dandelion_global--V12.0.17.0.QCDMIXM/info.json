@@ -1,0 +1,32 @@
+{
+  "branch": "Stable",
+  "codename": "dandelion_global",
+  "date": "2021-11-22",
+  "link": "https://cdnorg.d.miui.com/V12.0.17.0.QCDMIXM/miui_DANDELIONGlobal_V12.0.17.0.QCDMIXM_b405a40c3b_10.0.zip",
+  "md5": "b405a40c3b8ba9fcaec6aa8938f6b881",
+  "method": "Recovery",
+  "name": "Redmi 9A Global",
+  "size": "1.8 GB",
+  "version": "V12.0.17.0.QCDMIXM",
+  "actual_size": 1809037313,
+  "received": 444495,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader.img",
+      "origin": "zip-crc",
+      "length": 245640,
+      "sha256": "d1f43ad1b95bf21f5e418394e39c3e50078c139c0a5cf15304b4d2a6aca38a51",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 245640,
+      "sha256": "7d03df3f7311242e012cc8dda22a8cb309e96ab750112fca6f7eb07af0e75b0a",
+      "kind": "other"
+    }
+  ]
+}

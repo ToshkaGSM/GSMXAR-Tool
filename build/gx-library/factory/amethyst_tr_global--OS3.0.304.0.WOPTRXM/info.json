@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "amethyst_tr_global",
+  "date": "2026-12-14",
+  "link": "https://cdnorg.d.miui.com/OS3.0.304.0.WOPTRXM/amethyst_tr_global-ota_full-OS3.0.304.0.WOPTRXM-user-16.0-787ec552c1.zip",
+  "md5": "787ec552c118b56f4a6fcc994f9c8a3d",
+  "method": "Recovery",
+  "name": "Redmi Note 14 Pro+ 5G Turkey",
+  "size": "6.0 GB",
+  "version": "OS3.0.304.0.WOPTRXM",
+  "actual_size": 6034238769,
+  "received": 372513,
+  "partitions": 36,
+  "files": []
+}

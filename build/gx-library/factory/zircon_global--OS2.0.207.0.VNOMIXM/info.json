@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "zircon_global",
+  "date": "2025-10-23",
+  "link": "https://cdnorg.d.miui.com/OS2.0.207.0.VNOMIXM/zircon_global-ota_full-OS2.0.207.0.VNOMIXM-user-15.0-af1acdf692.zip",
+  "md5": "af1acdf692f08478b4d9f2a5d6c0b23a",
+  "method": "Recovery",
+  "name": "Redmi Note 13 Pro+ 5G Global",
+  "size": "6.2 GB",
+  "version": "OS2.0.207.0.VNOMIXM",
+  "actual_size": 6201013140,
+  "received": 623136,
+  "partitions": 38,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 626688,
+      "sha256": "d6efe9a909bd9044c1c0ddb798a3cff11e54ecac81aa5a85510fe727b29218c8",
+      "kind": "gfh"
+    }
+  ]
+}

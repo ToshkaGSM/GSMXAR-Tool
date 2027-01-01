@@ -1,0 +1,40 @@
+{
+  "branch": "Stable",
+  "codename": "dandelion_c3l2_eea_global",
+  "date": "2024-09-09",
+  "link": "https://cdnorg.d.miui.com/V12.5.18.0.RCZEUXM/miui_DANDELIONC3L2EEAGlobal_V12.5.18.0.RCZEUXM_95d778670c_11.0.zip",
+  "md5": "95d778670c5a2ff42cea67ce7b177e67",
+  "method": "Recovery",
+  "name": "Redmi 10A EEA",
+  "size": "2.0 GB",
+  "version": "V12.5.18.0.RCZEUXM",
+  "actual_size": 2028688779,
+  "received": 594348,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 239440,
+      "sha256": "02ed17aa454a6e1a2cc266f1ca72d57c370a79185f21da43988c47c5df457922",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw.img",
+      "origin": "zip-crc",
+      "length": 237392,
+      "sha256": "520b9cdbbecc21d7bbf560aa5d2d4f3655c7779f7b7a8966414ae9d66b9d8d2d",
+      "kind": "gfh"
+    },
+    {
+      "name": "preloader_ufs.img",
+      "member": "preloader_ufs.img",
+      "origin": "zip-crc",
+      "length": 239440,
+      "sha256": "02ed17aa454a6e1a2cc266f1ca72d57c370a79185f21da43988c47c5df457922",
+      "kind": "other"
+    }
+  ]
+}

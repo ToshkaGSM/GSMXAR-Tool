@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "ingres_global",
+  "date": "2026-01-20",
+  "link": "https://cdnorg.d.miui.com/OS2.0.3.0.ULJMIXM/ingres_global-ota_full-OS2.0.3.0.ULJMIXM-user-14.0-b7c6438dbb.zip",
+  "md5": "b7c6438dbb55d11200c99d940126985a",
+  "method": "Recovery",
+  "name": "POCO F4 GT Global",
+  "size": "5.4 GB",
+  "version": "OS2.0.3.0.ULJMIXM",
+  "actual_size": 5354021753,
+  "received": 355291,
+  "partitions": 33,
+  "files": []
+}

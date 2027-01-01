@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "marble_in_global",
+  "date": "2026-05-28",
+  "link": "https://cdnorg.d.miui.com/OS3.0.2.0.VMRINXM/marble_in_global-ota_full-OS3.0.2.0.VMRINXM-user-15.0-ddd54b3c1a.zip",
+  "md5": "ddd54b3c1afa909031b770e14f7a58b6",
+  "method": "Recovery",
+  "name": "POCO F5 India",
+  "size": "5.5 GB",
+  "version": "OS3.0.2.0.VMRINXM",
+  "actual_size": 5517009808,
+  "received": 361936,
+  "partitions": 33,
+  "files": []
+}

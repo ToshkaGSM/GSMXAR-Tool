@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "zephyr_tr_global",
+  "date": "2026-12-11",
+  "link": "https://cdnorg.d.miui.com/OS3.0.306.0.WBUTRXM/zephyr_tr_global-ota_full-OS3.0.306.0.WBUTRXM-user-16.0-e477dc9a82.zip",
+  "md5": "e477dc9a82bb50ee4bf97892e35bd876",
+  "method": "Recovery",
+  "name": "Redmi Note 17 4G Turkey",
+  "size": "5.3 GB",
+  "version": "OS3.0.306.0.WBUTRXM",
+  "actual_size": 5313736405,
+  "received": 346191,
+  "partitions": 32,
+  "files": []
+}

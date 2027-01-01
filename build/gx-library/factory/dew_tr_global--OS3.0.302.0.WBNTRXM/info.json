@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "dew_tr_global",
+  "date": "2026-11-19",
+  "link": "https://cdnorg.d.miui.com/OS3.0.302.0.WBNTRXM/dew_tr_global-ota_full-OS3.0.302.0.WBNTRXM-user-16.0-52fb1ec0cc.zip",
+  "md5": "52fb1ec0ccf5cc829916939012c81aa3",
+  "method": "Recovery",
+  "name": "Redmi 15C / POCO C85 Turkey",
+  "size": "4.9 GB",
+  "version": "OS3.0.302.0.WBNTRXM",
+  "actual_size": 4901167264,
+  "received": 503646,
+  "partitions": 24,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 344064,
+      "sha256": "4a4fb291e31f8457f7d8579a4536aeaaf5c301cea6d27dca7e1365a057f85b5e",
+      "kind": "other"
+    }
+  ]
+}

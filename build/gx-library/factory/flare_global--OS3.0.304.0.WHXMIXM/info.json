@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "flare_global",
+  "date": "2026-11-17",
+  "link": "https://cdnorg.d.miui.com/OS3.0.304.0.WHXMIXM/flare_global-ota_full-OS3.0.304.0.WHXMIXM-user-16.0-7213e927b5.zip",
+  "md5": "7213e927b569354312409f766d3b7667",
+  "method": "Recovery",
+  "name": "Redmi Pad SE 8.7 5G Global",
+  "size": "4.8 GB",
+  "version": "OS3.0.304.0.WHXMIXM",
+  "actual_size": 4774126919,
+  "received": 498073,
+  "partitions": 23,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 335872,
+      "sha256": "f3ef23853388dd4373473ebdb0fcfcc8be0a22d83bc14a1745c4068fe386d0e1",
+      "kind": "other"
+    }
+  ]
+}

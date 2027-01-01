@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "mocha",
+  "date": "2018-09-07",
+  "link": "https://cdnorg.d.miui.com/V9.2.4.0.KXFCNEK/miui_MIPAD_V9.2.4.0.KXFCNEK_97354839c6_4.4.zip",
+  "md5": "97354839c6d78ebac58921ad6e7aeee8",
+  "method": "Recovery",
+  "name": "MiPad 1 China",
+  "size": "418.4 MB",
+  "version": "V9.2.4.0.KXFCNEK",
+  "actual_size": 399040856,
+  "received": 296444,
+  "partitions": 0,
+  "files": []
+}

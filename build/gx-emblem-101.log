@@ -1,0 +1,55 @@
+00:02.031  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+Render device OPTIX NVIDIA GeForce RTX 5060
+C:\mtkclient-2.1.4.1\ops\gx_art.py:69: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  W.use_nodes=True
+C:\mtkclient-2.1.4.1\ops\gx_art.py:106: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes=True
+00:05.219  render           | Saved: 'C:\mtkclient-2.1.4.1\pro3\assets\device\gx-00.webp'
+Info: Saved as "teardown-gsmxar.blend"
+SAVED C:\mtkclient-2.1.4.1\pro3\assets\device\gx-00.webp 75278
+00:07.469  render           | Saved: 'C:\mtkclient-2.1.4.1\pro3\assets\device\gx-01.webp'
+SAVED C:\mtkclient-2.1.4.1\pro3\assets\device\gx-01.webp 76182
+00:09.750  render           | Saved: 'C:\mtkclient-2.1.4.1\pro3\assets\device\gx-02.webp'
+SAVED C:\mtkclient-2.1.4.1\pro3\assets\device\gx-02.webp 77050
+00:12.031  render           | Saved: 'C:\mtkclient-2.1.4.1\pro3\assets\device\gx-03.webp'
+SAVED C:\mtkclient-2.1.4.1\pro3\assets\device\gx-03.webp 77996
+00:14.312  render           | Saved: 'C:\mtkclient-2.1.4.1\pro3\assets\device\gx-04.webp'
+SAVED C:\mtkclient-2.1.4.1\pro3\assets\device\gx-04.webp 78566
+00:16.750  render           | Saved: 'C:\mtkclient-2.1.4.1\pro3\assets\device\gx-05.webp'
+SAVED C:\mtkclient-2.1.4.1\pro3\assets\device\gx-05.webp 77688
+00:19.047  render           | Saved: 'C:\mtkclient-2.1.4.1\pro3\assets\device\gx-06.webp'
+SAVED C:\mtkclient-2.1.4.1\pro3\assets\device\gx-06.webp 77710
+00:21.344  render           | Saved: 'C:\mtkclient-2.1.4.1\pro3\assets\device\gx-07.webp'
+SAVED C:\mtkclient-2.1.4.1\pro3\assets\device\gx-07.webp 78398
+00:23.859  render           | Saved: 'C:\mtkclient-2.1.4.1\pro3\assets\device\gx-08.webp'
+SAVED C:\mtkclient-2.1.4.1\pro3\assets\device\gx-08.webp 78986
+00:26.141  render           | Saved: 'C:\mtkclient-2.1.4.1\pro3\assets\device\gx-09.webp'
+SAVED C:\mtkclient-2.1.4.1\pro3\assets\device\gx-09.webp 77868
+00:28.484  render           | Saved: 'C:\mtkclient-2.1.4.1\pro3\assets\device\gx-10.webp'
+SAVED C:\mtkclient-2.1.4.1\pro3\assets\device\gx-10.webp 78168
+00:30.812  render           | Saved: 'C:\mtkclient-2.1.4.1\pro3\assets\device\gx-11.webp'
+SAVED C:\mtkclient-2.1.4.1\pro3\assets\device\gx-11.webp 78348
+00:33.172  render           | Saved: 'C:\mtkclient-2.1.4.1\pro3\assets\device\gx-12.webp'
+SAVED C:\mtkclient-2.1.4.1\pro3\assets\device\gx-12.webp 78786
+00:35.562  render           | Saved: 'C:\mtkclient-2.1.4.1\pro3\assets\device\gx-13.webp'
+SAVED C:\mtkclient-2.1.4.1\pro3\assets\device\gx-13.webp 78554
+00:38.203  render           | Saved: 'C:\mtkclient-2.1.4.1\pro3\assets\device\gx-14.webp'
+SAVED C:\mtkclient-2.1.4.1\pro3\assets\device\gx-14.webp 79132
+00:40.656  render           | Saved: 'C:\mtkclient-2.1.4.1\pro3\assets\device\gx-15.webp'
+SAVED C:\mtkclient-2.1.4.1\pro3\assets\device\gx-15.webp 78866
+00:43.016  render           | Saved: 'C:\mtkclient-2.1.4.1\pro3\assets\device\gx-16.webp'
+SAVED C:\mtkclient-2.1.4.1\pro3\assets\device\gx-16.webp 78954
+00:45.344  render           | Saved: 'C:\mtkclient-2.1.4.1\pro3\assets\device\gx-17.webp'
+SAVED C:\mtkclient-2.1.4.1\pro3\assets\device\gx-17.webp 79140
+00:47.656  render           | Saved: 'C:\mtkclient-2.1.4.1\pro3\assets\device\gx-18.webp'
+SAVED C:\mtkclient-2.1.4.1\pro3\assets\device\gx-18.webp 78998
+00:50.031  render           | Saved: 'C:\mtkclient-2.1.4.1\pro3\assets\device\gx-19.webp'
+SAVED C:\mtkclient-2.1.4.1\pro3\assets\device\gx-19.webp 79554
+00:52.359  render           | Saved: 'C:\mtkclient-2.1.4.1\pro3\assets\device\gx-20.webp'
+SAVED C:\mtkclient-2.1.4.1\pro3\assets\device\gx-20.webp 79718
+00:54.641  render           | Saved: 'C:\mtkclient-2.1.4.1\pro3\assets\device\gx-21.webp'
+SAVED C:\mtkclient-2.1.4.1\pro3\assets\device\gx-21.webp 80164
+00:56.937  render           | Saved: 'C:\mtkclient-2.1.4.1\pro3\assets\device\gx-22.webp'
+SAVED C:\mtkclient-2.1.4.1\pro3\assets\device\gx-22.webp 80538
+00:59.234  render           | Saved: 'C:\mtkclient-2.1.4.1\pro3\assets\device\gx-23.webp'
+SAVED C:\mtkclient-2.1.4.1\pro3\assets\device\gx-23.webp 81048

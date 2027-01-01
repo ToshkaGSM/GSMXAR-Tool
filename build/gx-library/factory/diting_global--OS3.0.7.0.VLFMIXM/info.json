@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "diting_global",
+  "date": "2026-09-30",
+  "link": "https://cdnorg.d.miui.com/OS3.0.7.0.VLFMIXM/diting_global-ota_full-OS3.0.7.0.VLFMIXM-user-15.0-cfaa381681.zip",
+  "md5": "cfaa3816819c5c52c5397ebac87202bb",
+  "method": "Recovery",
+  "name": "Xiaomi 12T Pro Global",
+  "size": "5.8 GB",
+  "version": "OS3.0.7.0.VLFMIXM",
+  "actual_size": 5819203170,
+  "received": 377700,
+  "partitions": 34,
+  "files": []
+}

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "emerald_r_tr_global",
+  "date": "2025-12-02",
+  "link": "https://cdnorg.d.miui.com/OS2.0.207.0.VFOTRXM/emerald_r_tr_global-ota_full-OS2.0.207.0.VFOTRXM-user-15.0-e48c977ced.zip",
+  "md5": "e48c977cedf1c658a3a785dd86a8bd81",
+  "method": "Recovery",
+  "name": "Redmi Note 14S Turkey",
+  "size": "4.9 GB",
+  "version": "OS2.0.207.0.VFOTRXM",
+  "actual_size": 4898957312,
+  "received": 504250,
+  "partitions": 25,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 360448,
+      "sha256": "df8b3a1c3afa1a781fd14b969be0f502619cba439b12ba6f88c1b79289e64956",
+      "kind": "gfh"
+    }
+  ]
+}

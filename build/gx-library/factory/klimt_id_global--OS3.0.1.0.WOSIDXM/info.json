@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "klimt_id_global",
+  "date": "2025-12-06",
+  "link": "https://cdnorg.d.miui.com/OS3.0.1.0.WOSIDXM/klimt_id_global-ota_full-OS3.0.1.0.WOSIDXM-user-16.0-09dd871042.zip",
+  "md5": "09dd8710421ae38e91df9b01ae891bd0",
+  "method": "Recovery",
+  "name": "Xiaomi 15T Pro Indonesia",
+  "size": "7.3 GB",
+  "version": "OS3.0.1.0.WOSIDXM",
+  "actual_size": 7265386082,
+  "received": 774947,
+  "partitions": 38,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 1036288,
+      "sha256": "ee0eb1f4bf1898c14400c13270b14f0a4fa53db59859cd1144f8954154f9afe4",
+      "kind": "no-emi"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "spesn_id_global",
+  "date": "2024-07-13",
+  "link": "https://cdnorg.d.miui.com/OS1.0.2.0.TGKIDXM/miui_SPESNIDGlobal_OS1.0.2.0.TGKIDXM_6d9330dde9_13.0.zip",
+  "md5": "6d9330dde92180f84065eeafbdc342f8",
+  "method": "Recovery",
+  "name": "Redmi Note 11 NFC Indonesia",
+  "size": "3.8 GB",
+  "version": "OS1.0.2.0.TGKIDXM",
+  "actual_size": 3706612209,
+  "received": 377373,
+  "partitions": 25,
+  "files": []
+}

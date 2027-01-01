@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "obsidian_global",
+  "date": "2026-12-04",
+  "link": "https://cdnorg.d.miui.com/OS4.0.2.0.XOFMIXM/obsidian_global-ota_full-OS4.0.2.0.XOFMIXM-user-17.0-3ebc6443df.zip",
+  "md5": "3ebc6443dfaca832c3df2fde25f2ffeb",
+  "method": "Recovery",
+  "name": "Redmi Note 14 Pro 4G Global",
+  "size": "5.9 GB",
+  "version": "OS4.0.2.0.XOFMIXM",
+  "actual_size": 5902273094,
+  "received": 551527,
+  "partitions": 26,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 376832,
+      "sha256": "c4696d6fadedeb55090c766db00421883e5e344c25653467640e583271a4a39b",
+      "kind": "no-emi"
+    }
+  ]
+}

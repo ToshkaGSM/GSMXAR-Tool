@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "flute_eea_global",
+  "date": "2026-11-30",
+  "link": "https://cdnorg.d.miui.com/OS4.0.2.0.XPWEUXM/flute_eea_global-ota_full-OS4.0.2.0.XPWEUXM-user-17.0-7e10660395.zip",
+  "md5": "7e10660395fabb615a888a9947149d98",
+  "method": "Recovery",
+  "name": "Redmi Pad 2 Pro / POCO Pad M1 EEA",
+  "size": "5.6 GB",
+  "version": "OS4.0.2.0.XPWEUXM",
+  "actual_size": 5619067106,
+  "received": 357650,
+  "partitions": 38,
+  "files": []
+}

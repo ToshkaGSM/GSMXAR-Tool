@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "shennong_t",
+  "date": "2024-11-09",
+  "link": "https://cdnorg.d.miui.com/OS2.0.6.0.VNBCNXM/shennong-ota_full-OS2.0.6.0.VNBCNXM-user-15.0-c166aacb6c.zip",
+  "md5": "c166aacb6ca2c36d52d30838b6d83fc7",
+  "method": "Recovery",
+  "name": "Xiaomi 14 Pro Ti Satellite China",
+  "size": "6.4 GB",
+  "version": "OS2.0.6.0.VNBCNXM",
+  "actual_size": 6424388691,
+  "received": 384132,
+  "partitions": 40,
+  "files": []
+}

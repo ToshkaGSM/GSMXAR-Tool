@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "nikel_global",
+  "date": "2019-02-15",
+  "link": "https://cdnorg.d.miui.com/V10.2.1.0.MBFMIXM/miui_HMNote4Global_V10.2.1.0.MBFMIXM_4897f98c7b_6.0.zip",
+  "md5": "4897f98c7bc679847b4f2609fbc31724",
+  "method": "Recovery",
+  "name": "Redmi Note 4 MTK Global",
+  "size": "1.5 GB",
+  "version": "V10.2.1.0.MBFMIXM",
+  "actual_size": 1360796761,
+  "received": 251721,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader.img",
+      "origin": "zip-crc",
+      "length": 188168,
+      "sha256": "786b48c3bf04c7e9d1dc97d0dffdeb179fd8324aafced55ec6628a2ce6f8fc5b",
+      "kind": "gfh"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "ruby_kr_global",
+  "date": "2026-11-23",
+  "link": "https://cdnorg.d.miui.com/OS2.0.7.0.UMOKRXM/ruby_kr_global-ota_full-OS2.0.7.0.UMOKRXM-user-14.0-24f0bb011d.zip",
+  "md5": "24f0bb011d71861f617f51b765bada26",
+  "method": "Recovery",
+  "name": "Redmi Note 12 Pro / Pro+ 5G South Korea",
+  "size": "5.1 GB",
+  "version": "OS2.0.7.0.UMOKRXM",
+  "actual_size": 5096508546,
+  "received": 571498,
+  "partitions": 26,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 475136,
+      "sha256": "6d86761547123221499f5222943ec6511d09c77faa53bab54ab8eaa8f3788f93",
+      "kind": "gfh"
+    }
+  ]
+}

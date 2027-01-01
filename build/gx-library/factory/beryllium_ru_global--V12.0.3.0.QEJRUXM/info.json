@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "beryllium_ru_global",
+  "date": "2021-01-29",
+  "link": "https://cdnorg.d.miui.com/V12.0.3.0.QEJRUXM/miui_POCOF1RUGlobal_V12.0.3.0.QEJRUXM_ac5b1649fc_10.0.zip",
+  "md5": "ac5b1649fc9ab2bdfa7ccce2bc15b5eb",
+  "method": "Recovery",
+  "name": "POCO F1 Russia",
+  "size": "2.1 GB",
+  "version": "V12.0.3.0.QEJRUXM",
+  "actual_size": 2107028370,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

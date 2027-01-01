@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "beryl_id_global",
+  "date": "2026-11-09",
+  "link": "https://cdnorg.d.miui.com/OS3.0.303.0.WOQIDXM/beryl_id_global-ota_full-OS3.0.303.0.WOQIDXM-user-16.0-300e4cb78a.zip",
+  "md5": "300e4cb78af5fd20bdad64f8f726fa58",
+  "method": "Recovery",
+  "name": "Redmi Note 14 5G / POCO M7 Pro 5G Indonesia",
+  "size": "6.1 GB",
+  "version": "OS3.0.303.0.WOQIDXM",
+  "actual_size": 6101534959,
+  "received": 617894,
+  "partitions": 30,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 483328,
+      "sha256": "b99105481da772f541a18d2ee0015e9c59020f869386bb17c5ba6c2aa9bbe0c8",
+      "kind": "no-emi"
+    }
+  ]
+}

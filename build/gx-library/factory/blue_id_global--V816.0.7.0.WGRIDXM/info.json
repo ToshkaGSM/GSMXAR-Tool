@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "blue_id_global",
+  "date": "2026-12-24",
+  "link": "https://cdnorg.d.miui.com/V816.0.7.0.WGRIDXM/miui_BLUEIDGlobal_V816.0.7.0.WGRIDXM_1b2f8ee926_16.0.zip",
+  "md5": "1b2f8ee926d73ebb8fb9a8f8a6fa5ea4",
+  "method": "Recovery",
+  "name": "Redmi A3 Indonesia",
+  "size": "2.3 GB",
+  "version": "V816.0.7.0.WGRIDXM",
+  "actual_size": 2336815126,
+  "received": 371598,
+  "partitions": 22,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 253952,
+      "sha256": "6d2207bb53e47d0c601e0f2e2d26ad6dacf5c58e964e2aedd3b6f3ef312c0887",
+      "kind": "other"
+    }
+  ]
+}

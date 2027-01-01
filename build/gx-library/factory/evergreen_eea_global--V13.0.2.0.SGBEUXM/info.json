@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "evergreen_eea_global",
+  "date": "2022-10-17",
+  "link": "https://cdnorg.d.miui.com/V13.0.2.0.SGBEUXM/miui_EVERGREENEEAGlobal_V13.0.2.0.SGBEUXM_d04d0a12c6_12.0.zip",
+  "md5": "d04d0a12c63d1072a26c6cb5a717e526",
+  "method": "Recovery",
+  "name": "POCO M4 Pro 5G EEA",
+  "size": "3.2 GB",
+  "version": "V13.0.2.0.SGBEUXM",
+  "actual_size": 3263908044,
+  "received": 546161,
+  "partitions": 20,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 413696,
+      "sha256": "c7d1ffcca9b5bdcfdea82e0a19bd1a8f31350caf10dcdf116d04d2e823a93eda",
+      "kind": "gfh"
+    }
+  ]
+}

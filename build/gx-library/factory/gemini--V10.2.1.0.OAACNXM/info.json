@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "gemini",
+  "date": "2019-01-07",
+  "link": "https://cdnorg.d.miui.com/V10.2.1.0.OAACNXM/miui_MI5_V10.2.1.0.OAACNXM_b647d74428_8.0.zip",
+  "md5": "b647d7442822adbe810de503456b111c",
+  "method": "Recovery",
+  "name": "Mi 5 China",
+  "size": "1.7 GB",
+  "version": "V10.2.1.0.OAACNXM",
+  "actual_size": 1654604122,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

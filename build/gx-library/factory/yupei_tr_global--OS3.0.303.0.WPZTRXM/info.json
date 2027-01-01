@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "yupei_tr_global",
+  "date": "2026-08-10",
+  "link": "https://cdnorg.d.miui.com/OS3.0.303.0.WPZTRXM/yupei_tr_global-ota_full-OS3.0.303.0.WPZTRXM-user-16.0-cd682a204c.zip",
+  "md5": "cd682a204cd555d4547f8f0bdb8e17ca",
+  "method": "Recovery",
+  "name": "Xiaomi Pad 8 / Xiaomi Pad 9 Turkey",
+  "size": "8.2 GB",
+  "version": "OS3.0.303.0.WPZTRXM",
+  "actual_size": 8171923810,
+  "received": 437235,
+  "partitions": 44,
+  "files": []
+}

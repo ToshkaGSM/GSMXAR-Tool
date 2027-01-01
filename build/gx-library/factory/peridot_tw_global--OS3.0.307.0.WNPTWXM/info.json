@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "peridot_tw_global",
+  "date": "2026-12-09",
+  "link": "https://cdnorg.d.miui.com/OS3.0.307.0.WNPTWXM/peridot_tw_global-ota_full-OS3.0.307.0.WNPTWXM-user-16.0-98e9acd0db.zip",
+  "md5": "98e9acd0db62e5bf14abf9915923dfe7",
+  "method": "Recovery",
+  "name": "POCO F6 Taiwan",
+  "size": "6.2 GB",
+  "version": "OS3.0.307.0.WNPTWXM",
+  "actual_size": 6215551645,
+  "received": 378589,
+  "partitions": 39,
+  "files": []
+}

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "rodin_tw_global",
+  "date": "2025-11-17",
+  "link": "https://cdnorg.d.miui.com/OS2.0.204.0.VOJTWXM/rodin_tw_global-ota_full-OS2.0.204.0.VOJTWXM-user-15.0-7be0988cba.zip",
+  "md5": "7be0988cba26571810743675c28abe7f",
+  "method": "Recovery",
+  "name": "POCO X7 Pro Taiwan",
+  "size": "5.9 GB",
+  "version": "OS2.0.204.0.VOJTWXM",
+  "actual_size": 5942064883,
+  "received": 703567,
+  "partitions": 40,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 925696,
+      "sha256": "1c5fb0df657d9b918e030e078e3d8d92b8120fcf7715b7edc58c6e4d0f80b7ef",
+      "kind": "no-emi"
+    }
+  ]
+}

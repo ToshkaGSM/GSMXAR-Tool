@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "darwin_global",
+  "date": "2026-12-05",
+  "link": "https://cdnorg.d.miui.com/OS3.0.308.0.WETMIXM/darwin_global-ota_full-OS3.0.308.0.WETMIXM-user-16.0-a16e4bae0e.zip",
+  "md5": "a16e4bae0e4b7a038f91a8d823f1df9a",
+  "method": "Recovery",
+  "name": "POCO X8s Global",
+  "size": "7.6 GB",
+  "version": "OS3.0.308.0.WETMIXM",
+  "actual_size": 7631742495,
+  "received": 426638,
+  "partitions": 45,
+  "files": []
+}

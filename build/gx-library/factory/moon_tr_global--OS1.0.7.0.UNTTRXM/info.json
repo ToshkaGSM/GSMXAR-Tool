@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "moon_tr_global",
+  "date": "2024-12-03",
+  "link": "https://cdnorg.d.miui.com/OS1.0.7.0.UNTTRXM/miui_MOONTRGlobal_OS1.0.7.0.UNTTRXM_7f377e53a8_14.0.zip",
+  "md5": "7f377e53a8636550e302434d0af8d9f0",
+  "method": "Recovery",
+  "name": "Redmi 13 / POCO M6 Turkey",
+  "size": "4.4 GB",
+  "version": "OS1.0.7.0.UNTTRXM",
+  "actual_size": 4357184804,
+  "received": 474648,
+  "partitions": 20,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 331776,
+      "sha256": "311bf259b17095862e65f1bb0f612a4b22cd7a263f44670200182d781e0eed96",
+      "kind": "other"
+    }
+  ]
+}

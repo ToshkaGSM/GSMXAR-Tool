@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "brussels_in_global",
+  "date": "2026-12-10",
+  "link": "https://cdnorg.d.miui.com/OS3.0.305.0.WDRINXM/brussels_in_global-ota_full-OS3.0.305.0.WDRINXM-user-16.0-3203a9e1e3.zip",
+  "md5": "3203a9e1e347a20639926abe00d148a0",
+  "method": "Recovery",
+  "name": "Redmi Note 17 Pro Max 5G / POCO X8 Power India",
+  "size": "5.7 GB",
+  "version": "OS3.0.305.0.WDRINXM",
+  "actual_size": 5744374124,
+  "received": 369470,
+  "partitions": 50,
+  "files": []
+}

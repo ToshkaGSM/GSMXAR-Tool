@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "erhu_ru_global",
+  "date": "2026-09-16",
+  "link": "https://cdnorg.d.miui.com/OS3.0.303.0.WDORUXM/erhu_ru_global-ota_full-OS3.0.303.0.WDORUXM-user-16.0-9030c32232.zip",
+  "md5": "9030c32232127f1938f289030ec743bb",
+  "method": "Recovery",
+  "name": "Redmi Pad 2 SE 4G Russia",
+  "size": "4.9 GB",
+  "version": "OS3.0.303.0.WDORUXM",
+  "actual_size": 4943438551,
+  "received": 331947,
+  "partitions": 31,
+  "files": []
+}

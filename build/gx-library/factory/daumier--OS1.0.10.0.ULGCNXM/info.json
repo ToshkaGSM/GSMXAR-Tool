@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "daumier",
+  "date": "2024-11-08",
+  "link": "https://cdnorg.d.miui.com/OS1.0.10.0.ULGCNXM/miui_DAUMIER_OS1.0.10.0.ULGCNXM_e45b3f7697_14.0.zip",
+  "md5": "e45b3f7697f8e18cab7a3d13d6824c16",
+  "method": "Recovery",
+  "name": "Xiaomi 12 Pro Dimensity China",
+  "size": "6.1 GB",
+  "version": "OS1.0.10.0.ULGCNXM",
+  "actual_size": 6082790519,
+  "received": 597729,
+  "partitions": 33,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 585728,
+      "sha256": "105b6dda61d8e043b9abe4972c68d862e2aa4edf4cdbbceda5ba04c1710f5a33",
+      "kind": "gfh"
+    }
+  ]
+}

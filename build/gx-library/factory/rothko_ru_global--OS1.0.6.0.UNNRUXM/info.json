@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "rothko_ru_global",
+  "date": "2024-10-29",
+  "link": "https://cdnorg.d.miui.com/OS1.0.6.0.UNNRUXM/miui_ROTHKORUGlobal_OS1.0.6.0.UNNRUXM_2821c1a99c_14.0.zip",
+  "md5": "2821c1a99c371cb1fbbbed70bbb77be4",
+  "method": "Recovery",
+  "name": "Xiaomi 14T Pro Russia",
+  "size": "5.7 GB",
+  "version": "OS1.0.6.0.UNNRUXM",
+  "actual_size": 5740118899,
+  "received": 686674,
+  "partitions": 38,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 905216,
+      "sha256": "4229e895625f8f188a0138d8c537e798b7debc56cee5c7eb4619a2fbdf0f7f68",
+      "kind": "no-emi"
+    }
+  ]
+}

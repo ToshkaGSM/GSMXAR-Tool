@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "venus_eea_global",
+  "date": "2026-01-14",
+  "link": "https://cdnorg.d.miui.com/OS2.0.3.0.UKBEUXM/venus_eea_global-ota_full-OS2.0.3.0.UKBEUXM-user-14.0-ee1d62228a.zip",
+  "md5": "ee1d62228a8396dbcb16bde0ac50686e",
+  "method": "Recovery",
+  "name": "Mi 11 EEA",
+  "size": "5.3 GB",
+  "version": "OS2.0.3.0.UKBEUXM",
+  "actual_size": 5295089639,
+  "received": 347666,
+  "partitions": 28,
+  "files": []
+}

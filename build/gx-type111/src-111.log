@@ -1,0 +1,16 @@
+Validated file hashes 171
+Passed src-111-tests
+Passed src-111-cache
+Passed src-111-pin
+File C:\mtkclient-2.1.4.1\build\gx-r111-src\native\sprd\build.ps1 cannot be loaded because running scripts is disabled 
+on this system. For more information, see about_Execution_Policies at https:/go.microsoft.com/fwlink/?LinkID=135170.
+    + CategoryInfo          : SecurityError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : UnauthorizedAccess
+
+Traceback (most recent call last):
+  File "C:\mtkclient-2.1.4.1\build\gx-type111\src-111.py", line 35, in <module>
+    run('src-111-native','powershell.exe','-NoProfile','-NonInteractive','-File',staged/'native/sprd/build.ps1')
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\mtkclient-2.1.4.1\build\gx-type111\src-111.py", line 25, in run
+    raise RuntimeError((logname,r.returncode))
+RuntimeError: ('src-111-native', 1)

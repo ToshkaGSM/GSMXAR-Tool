@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "kunzite_global",
+  "date": "2026-12-08",
+  "link": "https://cdnorg.d.miui.com/OS4.0.9.0.XPQMIXM/kunzite_global-ota_full-OS4.0.9.0.XPQMIXM-user-17.0-0071ea1612.zip",
+  "md5": "0071ea1612911d6aa70667298d41d3bc",
+  "method": "Recovery",
+  "name": "Redmi Note 15 5G / POCO M8 5G Global",
+  "size": "5.8 GB",
+  "version": "OS4.0.9.0.XPQMIXM",
+  "actual_size": 5773552112,
+  "received": 367820,
+  "partitions": 40,
+  "files": []
+}

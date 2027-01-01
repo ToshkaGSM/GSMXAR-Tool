@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "ishtar_ru_global",
+  "date": "2026-10-29",
+  "link": "https://cdnorg.d.miui.com/OS3.0.304.0.WMARUXM/ishtar_ru_global-ota_full-OS3.0.304.0.WMARUXM-user-16.0-b1230db89e.zip",
+  "md5": "b1230db89e0ae47817577b49cde6818f",
+  "method": "Recovery",
+  "name": "Xiaomi 13 Ultra Russia",
+  "size": "6.9 GB",
+  "version": "OS3.0.304.0.WMARUXM",
+  "actual_size": 6836901860,
+  "received": 404695,
+  "partitions": 36,
+  "files": []
+}

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "earth_global",
+  "date": "2023-10-11",
+  "link": "https://cdnorg.d.miui.com/V14.0.6.0.TCVMIXM/miui_EARTHGlobal_V14.0.6.0.TCVMIXM_200a18e40f_13.0.zip",
+  "md5": "200a18e40f1fd5e691f07ab72bbd0f00",
+  "method": "Recovery",
+  "name": "Redmi 12C / POCO C55 Global",
+  "size": "3.5 GB",
+  "version": "V14.0.6.0.TCVMIXM",
+  "actual_size": 3576730805,
+  "received": 434263,
+  "partitions": 19,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 315392,
+      "sha256": "f449bff72b4f8b92783f51aeba0a35269f8f1ab8be83daf1f0efb911184cd405",
+      "kind": "other"
+    }
+  ]
+}

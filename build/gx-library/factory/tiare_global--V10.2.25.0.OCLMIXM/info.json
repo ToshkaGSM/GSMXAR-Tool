@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "tiare_global",
+  "date": "2021-02-18",
+  "link": "https://cdnorg.d.miui.com/V10.2.25.0.OCLMIXM/miui_TIAREGlobal_V10.2.25.0.OCLMIXM_a53eaad613_8.1.zip",
+  "md5": "a53eaad61391daa4b77dc4834d4d9e95",
+  "method": "Recovery",
+  "name": "Redmi Go Global",
+  "size": "807.4 MB",
+  "version": "V10.2.25.0.OCLMIXM",
+  "actual_size": 807697850,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

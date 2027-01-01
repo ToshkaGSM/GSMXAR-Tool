@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "virgo_lte_ct",
+  "date": "2016-08-23",
+  "link": "https://cdnorg.d.miui.com/V6.7.6.0.KXJCNCH/miui_MINoteCT_V6.7.6.0.KXJCNCH_4d044f006e_4.4.zip",
+  "md5": "4d044f006e32a138c0e57ac5bdc116cb",
+  "method": "Recovery",
+  "name": "Mi Note LTE CT China",
+  "size": "480.2 MB",
+  "version": "V6.7.6.0.KXJCNCH",
+  "actual_size": 480194822,
+  "received": 322655,
+  "partitions": 0,
+  "files": []
+}

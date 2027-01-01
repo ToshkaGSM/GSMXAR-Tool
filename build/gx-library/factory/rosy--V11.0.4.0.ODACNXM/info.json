@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "rosy",
+  "date": "2019-12-25",
+  "link": "https://cdnorg.d.miui.com/V11.0.4.0.ODACNXM/miui_HM5_V11.0.4.0.ODACNXM_010a5305c2_8.1.zip",
+  "md5": "010a5305c215e34c7a9fde13ebc4f1b4",
+  "method": "Recovery",
+  "name": "Redmi 5 China",
+  "size": "1.6 GB",
+  "version": "V11.0.4.0.ODACNXM",
+  "actual_size": 1596749978,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

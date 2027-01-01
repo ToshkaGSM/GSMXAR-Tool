@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "yunluo_global",
+  "date": "2022-10-05",
+  "link": "https://cdnorg.d.miui.com/V13.1.4.0.SLYMIXM/miui_YUNLUOGlobal_V13.1.4.0.SLYMIXM_ebb88d24cd_12.0.zip",
+  "md5": "ebb88d24cd442fe2a87a1f734dae4bdf",
+  "method": "Recovery",
+  "name": "Redmi Pad Global",
+  "size": "3.7 GB",
+  "version": "V13.1.4.0.SLYMIXM",
+  "actual_size": 3598154377,
+  "received": 456486,
+  "partitions": 20,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 360448,
+      "sha256": "a7b08f4a0a9b35d638eea484065a696d284694901f0af3a80b803ba4c4760424",
+      "kind": "gfh"
+    }
+  ]
+}

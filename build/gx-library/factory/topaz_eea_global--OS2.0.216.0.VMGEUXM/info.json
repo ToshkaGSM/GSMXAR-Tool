@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "topaz_eea_global",
+  "date": "2026-12-10",
+  "link": "https://cdnorg.d.miui.com/OS2.0.216.0.VMGEUXM/topaz_eea_global-ota_full-OS2.0.216.0.VMGEUXM-user-15.0-190dae7d3a.zip",
+  "md5": "190dae7d3a716bbec2c06502d35cdf25",
+  "method": "Recovery",
+  "name": "Redmi Note 12 4G NFC EEA",
+  "size": "4.9 GB",
+  "version": "OS2.0.216.0.VMGEUXM",
+  "actual_size": 4945379536,
+  "received": 336592,
+  "partitions": 30,
+  "files": []
+}

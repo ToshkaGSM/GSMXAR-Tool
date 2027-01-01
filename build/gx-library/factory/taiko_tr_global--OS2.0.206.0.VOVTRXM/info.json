@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "taiko_tr_global",
+  "date": "2025-12-12",
+  "link": "https://cdnorg.d.miui.com/OS2.0.206.0.VOVTRXM/taiko_tr_global-ota_full-OS2.0.206.0.VOVTRXM-user-15.0-be92c5e6fc.zip",
+  "md5": "be92c5e6fc0c72e5f9f83a03cf38e023",
+  "method": "Recovery",
+  "name": "Redmi Pad 2 Turkey",
+  "size": "4.4 GB",
+  "version": "OS2.0.206.0.VOVTRXM",
+  "actual_size": 4431791166,
+  "received": 571123,
+  "partitions": 26,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 376832,
+      "sha256": "0deb9cbb23464608634cd720de681a48e61346dc8af6ceb50af9d4c80a2863c8",
+      "kind": "gfh"
+    }
+  ]
+}

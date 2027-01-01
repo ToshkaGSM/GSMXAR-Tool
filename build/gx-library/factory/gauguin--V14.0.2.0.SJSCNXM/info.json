@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "gauguin",
+  "date": "2023-03-24",
+  "link": "https://cdnorg.d.miui.com/V14.0.2.0.SJSCNXM/miui_GAUGUIN_V14.0.2.0.SJSCNXM_af14debf9a_12.0.zip",
+  "md5": "af14debf9a9a2a17d8277ee22205bbff",
+  "method": "Recovery",
+  "name": "Redmi Note 9 Pro 5G China",
+  "size": "4.4 GB",
+  "version": "V14.0.2.0.SJSCNXM",
+  "actual_size": 4444733549,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

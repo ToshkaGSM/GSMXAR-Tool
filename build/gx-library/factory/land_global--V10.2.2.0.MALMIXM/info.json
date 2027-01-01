@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "land_global",
+  "date": "2019-05-28",
+  "link": "https://cdnorg.d.miui.com/V10.2.2.0.MALMIXM/miui_HM3SGlobal_V10.2.2.0.MALMIXM_919500358f_6.0.zip",
+  "md5": "919500358f6b23fd6f70a88622ab7f8e",
+  "method": "Recovery",
+  "name": "Redmi 3S Global",
+  "size": "1.5 GB",
+  "version": "V10.2.2.0.MALMIXM",
+  "actual_size": 1362345120,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

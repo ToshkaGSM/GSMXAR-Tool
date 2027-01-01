@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "brussels_id_global",
+  "date": "2026-12-10",
+  "link": "https://cdnorg.d.miui.com/OS3.0.304.0.WDRIDXM/brussels_id_global-ota_full-OS3.0.304.0.WDRIDXM-user-16.0-e08521b415.zip",
+  "md5": "e08521b41520a6878d26aa583f9933f6",
+  "method": "Recovery",
+  "name": "Redmi Note 17 Pro Max 5G Indonesia",
+  "size": "6.0 GB",
+  "version": "OS3.0.304.0.WDRIDXM",
+  "actual_size": 5952610113,
+  "received": 376759,
+  "partitions": 50,
+  "files": []
+}

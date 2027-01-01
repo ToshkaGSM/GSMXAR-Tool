@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "umi_eea_global",
+  "date": "2026-02-03",
+  "link": "https://cdnorg.d.miui.com/OS1.0.5.0.TJBEUXM/miui_UMIEEAGlobal_OS1.0.5.0.TJBEUXM_45d6e7e461_13.0.zip",
+  "md5": "null",
+  "method": "Recovery",
+  "name": "Mi 10 EEA",
+  "size": "4.3 GB",
+  "version": "OS1.0.5.0.TJBEUXM",
+  "actual_size": 4250113786,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

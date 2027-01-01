@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "xuanyuan",
+  "date": "2026-11-27",
+  "link": "https://cdnorg.d.miui.com/OS4.0.5.0.XOACNXM/xuanyuan-ota_full-OS4.0.5.0.XOACNXM-user-17.0-20e202bc2b.zip",
+  "md5": "20e202bc2bbe2e00d20f9041e29c5312",
+  "method": "Recovery",
+  "name": "Xiaomi 15 Ultra China",
+  "size": "10.4 GB",
+  "version": "OS4.0.5.0.XOACNXM",
+  "actual_size": 10384591769,
+  "received": 509506,
+  "partitions": 48,
+  "files": []
+}

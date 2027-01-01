@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "gale_tr_global",
+  "date": "2025-12-22",
+  "link": "https://cdnorg.d.miui.com/OS2.0.203.0.VGPTRXM/gale_tr_global-ota_full-OS2.0.203.0.VGPTRXM-user-15.0-9a573474d8.zip",
+  "md5": "9a573474d84de2b295dfb6311b696299",
+  "method": "Recovery",
+  "name": "Redmi 13C / POCO C65 Turkey",
+  "size": "4.6 GB",
+  "version": "OS2.0.203.0.VGPTRXM",
+  "actual_size": 4582249230,
+  "received": 488836,
+  "partitions": 21,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 335872,
+      "sha256": "6b69bf719c3d283994ac520fef0cbf4327ec9ca0f40d2b8b6f8c001e7a8f27dc",
+      "kind": "other"
+    }
+  ]
+}

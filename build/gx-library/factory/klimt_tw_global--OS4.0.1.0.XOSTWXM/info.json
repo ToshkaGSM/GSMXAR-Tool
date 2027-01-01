@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "klimt_tw_global",
+  "date": "2026-12-14",
+  "link": "https://cdnorg.d.miui.com/OS4.0.1.0.XOSTWXM/klimt_tw_global-ota_full-OS4.0.1.0.XOSTWXM-user-17.0-b5ff0aae8c.zip",
+  "md5": "b5ff0aae8c816aa679d070f780b13862",
+  "method": "Recovery",
+  "name": "Xiaomi 15T Pro Taiwan",
+  "size": "7.6 GB",
+  "version": "OS4.0.1.0.XOSTWXM",
+  "actual_size": 7610670068,
+  "received": 784112,
+  "partitions": 39,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 1036288,
+      "sha256": "868d684613fe7db00fde4642b7fc84472e480489092bb06b761bbcd0849365d4",
+      "kind": "no-emi"
+    }
+  ]
+}

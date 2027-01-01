@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "HM2013023_sg_global",
+  "date": "2015-08-19",
+  "link": "https://cdnorg.d.miui.com/V6.6.1.0.KHBMICF/miui_HMWSGGlobal_V6.6.1.0.KHBMICF_033545b329_4.4.zip",
+  "md5": "033545b3296aa7a7d88152c1eb66a6e7",
+  "method": "Recovery",
+  "name": "Redmi 1 W Singapore",
+  "size": "668.5 MB",
+  "version": "V6.6.1.0.KHBMICF",
+  "actual_size": 637545748,
+  "received": 339184,
+  "partitions": 0,
+  "files": []
+}

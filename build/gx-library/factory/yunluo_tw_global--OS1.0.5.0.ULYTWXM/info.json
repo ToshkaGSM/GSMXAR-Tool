@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "yunluo_tw_global",
+  "date": "2024-10-17",
+  "link": "https://cdnorg.d.miui.com/OS1.0.5.0.ULYTWXM/miui_YUNLUOTWGlobal_OS1.0.5.0.ULYTWXM_148beb6794_14.0.zip",
+  "md5": "148beb6794fdb245a1fba0862641bc7f",
+  "method": "Recovery",
+  "name": "Redmi Pad Taiwan",
+  "size": "4.0 GB",
+  "version": "OS1.0.5.0.ULYTWXM",
+  "actual_size": 4011419269,
+  "received": 474226,
+  "partitions": 24,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 360448,
+      "sha256": "810080651762d9959f8253d9dcbc21da441ce7dd8f9a88881bc2c9148f89346c",
+      "kind": "gfh"
+    }
+  ]
+}

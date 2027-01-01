@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "frost_ru_global",
+  "date": "2024-03-15",
+  "link": "https://cdnorg.d.miui.com/V13.0.17.0.RGFRUXM/miui_FROSTRUGlobal_V13.0.17.0.RGFRUXM_d1fa23bb88_11.0.zip",
+  "md5": "d1fa23bb88998f78ce5fd5500dae766b",
+  "method": "Recovery",
+  "name": "POCO C40 Russia",
+  "size": "2.6 GB",
+  "version": "V13.0.17.0.RGFRUXM",
+  "actual_size": 2626805503,
+  "received": 324426,
+  "partitions": 21,
+  "files": []
+}

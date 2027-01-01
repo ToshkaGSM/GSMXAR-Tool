@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "hongkong_id_global",
+  "date": "2026-12-18",
+  "link": "https://cdnorg.d.miui.com/OS4.0.3.0.XFRIDXM/hongkong_id_global-ota_full-OS4.0.3.0.XFRIDXM-user-17.0-1928fccbd5.zip",
+  "md5": "1928fccbd5dd5196cb8d8d41c9116d29",
+  "method": "Recovery",
+  "name": "Xiaomi 18 Pro Indonesia",
+  "size": "11.4 GB",
+  "version": "OS4.0.3.0.XFRIDXM",
+  "actual_size": 11352940836,
+  "received": 552604,
+  "partitions": 66,
+  "files": []
+}

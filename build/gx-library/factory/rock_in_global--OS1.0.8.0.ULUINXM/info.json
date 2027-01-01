@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "rock_in_global",
+  "date": "2024-11-11",
+  "link": "https://cdnorg.d.miui.com/OS1.0.8.0.ULUINXM/miui_ROCKINGlobal_OS1.0.8.0.ULUINXM_69a0e9e7c2_14.0.zip",
+  "md5": "69a0e9e7c2556bd9f162e73d0d1730bd",
+  "method": "Recovery",
+  "name": "POCO M5 / Redmi 11 Prime 4G India",
+  "size": "3.9 GB",
+  "version": "OS1.0.8.0.ULUINXM",
+  "actual_size": 3863728557,
+  "received": 575578,
+  "partitions": 23,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 385024,
+      "sha256": "995ec6dfa0b7d0fd2d95572e9812d3fdb3c48ebcd9cc62ee55f5737a04c775a4",
+      "kind": "gfh"
+    }
+  ]
+}

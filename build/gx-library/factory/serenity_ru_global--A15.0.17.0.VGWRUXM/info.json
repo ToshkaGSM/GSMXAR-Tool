@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "serenity_ru_global",
+  "date": "2026-10-22",
+  "link": "https://cdnorg.d.miui.com/A15.0.17.0.VGWRUXM/miui_SERENITYRUGlobal_A15.0.17.0.VGWRUXM_a809bf637b_15.0.zip",
+  "md5": "a809bf637bef32aafa5aee874ca066b3",
+  "method": "Recovery",
+  "name": "Redmi A5 / A7 / POCO C71 / C81x Russia",
+  "size": "3.1 GB",
+  "version": "A15.0.17.0.VGWRUXM",
+  "actual_size": 3093333447,
+  "received": 267278,
+  "partitions": 32,
+  "files": []
+}

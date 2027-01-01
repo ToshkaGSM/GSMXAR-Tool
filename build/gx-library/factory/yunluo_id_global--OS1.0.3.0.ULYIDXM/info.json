@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "yunluo_id_global",
+  "date": "2024-11-14",
+  "link": "https://cdnorg.d.miui.com/OS1.0.3.0.ULYIDXM/miui_YUNLUOIDGlobal_OS1.0.3.0.ULYIDXM_9b4916c4e3_14.0.zip",
+  "md5": "9b4916c4e35e8d32d66ba45e2ebf0f99",
+  "method": "Recovery",
+  "name": "Redmi Pad Indonesia",
+  "size": "4.2 GB",
+  "version": "OS1.0.3.0.ULYIDXM",
+  "actual_size": 4155583695,
+  "received": 480235,
+  "partitions": 24,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 360448,
+      "sha256": "a072c2ba4940fd35ce5aa2687c3426f113f32b4f4a78f0aad58d5c37262ff305",
+      "kind": "gfh"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "sunstone_eea_global",
+  "date": "2026-03-02",
+  "link": "https://cdnorg.d.miui.com/OS2.0.9.0.UMQEUXM/sunstone_eea_global-ota_full-OS2.0.9.0.UMQEUXM-user-14.0-c5689b1f51.zip",
+  "md5": "c5689b1f516001f9bb42ef117324aeaf",
+  "method": "Recovery",
+  "name": "Redmi Note 12 5G EEA",
+  "size": "4.2 GB",
+  "version": "OS2.0.9.0.UMQEUXM",
+  "actual_size": 4175939480,
+  "received": 394885,
+  "partitions": 27,
+  "files": []
+}

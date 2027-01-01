@@ -1,0 +1,40 @@
+{
+  "branch": "Stable",
+  "codename": "merlin_eea_global",
+  "date": "2021-11-29",
+  "link": "https://cdnorg.d.miui.com/V12.5.3.0.RJOEUXM/miui_MERLINEEAGlobal_V12.5.3.0.RJOEUXM_cf3ed06242_11.0.zip",
+  "md5": "cf3ed0624296203030a046d664c60a33",
+  "method": "Recovery",
+  "name": "Redmi Note 9 EEA",
+  "size": "2.5 GB",
+  "version": "V12.5.3.0.RJOEUXM",
+  "actual_size": 2439591896,
+  "received": 671713,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 282800,
+      "sha256": "8025c82dffbdb5b119532e7606eda732b5afc03435a0d5402b6004da7d3cd7d6",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw.img",
+      "origin": "zip-crc",
+      "length": 280752,
+      "sha256": "e06e693c2d040ac213765471b8a9535d97e4ffe243072389e3fc2c5eb92534cf",
+      "kind": "gfh"
+    },
+    {
+      "name": "preloader_ufs.img",
+      "member": "preloader_ufs.img",
+      "origin": "zip-crc",
+      "length": 282800,
+      "sha256": "8025c82dffbdb5b119532e7606eda732b5afc03435a0d5402b6004da7d3cd7d6",
+      "kind": "other"
+    }
+  ]
+}

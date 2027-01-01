@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "myron_global",
+  "date": "2026-12-14",
+  "link": "https://cdnorg.d.miui.com/OS4.0.4.0.XPMMIXM/myron_global-ota_full-OS4.0.4.0.XPMMIXM-user-17.0-2463abfee1.zip",
+  "md5": "2463abfee15d0817e79c0929b7e68996",
+  "method": "Recovery",
+  "name": "Redmi K90 Pro Max / POCO F8 Ultra Global",
+  "size": "8.9 GB",
+  "version": "OS4.0.4.0.XPMMIXM",
+  "actual_size": 8936733842,
+  "received": 474735,
+  "partitions": 59,
+  "files": []
+}

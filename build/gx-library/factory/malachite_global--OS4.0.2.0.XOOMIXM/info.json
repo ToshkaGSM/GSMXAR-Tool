@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "malachite_global",
+  "date": "2026-12-16",
+  "link": "https://cdnorg.d.miui.com/OS4.0.2.0.XOOMIXM/malachite_global-ota_full-OS4.0.2.0.XOOMIXM-user-17.0-5991fb3016.zip",
+  "md5": "5991fb30167415186c412c3d1058d826",
+  "method": "Recovery",
+  "name": "Redmi Note 14 Pro 5G / POCO X7 Global",
+  "size": "7.0 GB",
+  "version": "OS4.0.2.0.XOOMIXM",
+  "actual_size": 6964684695,
+  "received": 731215,
+  "partitions": 37,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 847872,
+      "sha256": "b3a568492acc76af2f479df8927edf774d6bc5c71b72e7f87835bd871fa4f7f1",
+      "kind": "no-emi"
+    }
+  ]
+}

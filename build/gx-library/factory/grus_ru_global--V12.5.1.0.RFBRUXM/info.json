@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "grus_ru_global",
+  "date": "2021-06-04",
+  "link": "https://cdnorg.d.miui.com/V12.5.1.0.RFBRUXM/miui_GRUSRUGlobal_V12.5.1.0.RFBRUXM_3afb69f8a7_11.0.zip",
+  "md5": "3afb69f8a70b70e381d03ba7aa879fc7",
+  "method": "Recovery",
+  "name": "Mi 9 SE Russia",
+  "size": "2.6 GB",
+  "version": "V12.5.1.0.RFBRUXM",
+  "actual_size": 2536500458,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "renoir_tw_global",
+  "date": "2024-01-31",
+  "link": "https://cdnorg.d.miui.com/V14.0.6.0.TKITWXM/miui_RENOIRTWGlobal_V14.0.6.0.TKITWXM_055d7f5726_13.0.zip",
+  "md5": "055d7f5726f74200779143e778450faa",
+  "method": "Recovery",
+  "name": "Mi 11 Lite 5G Taiwan",
+  "size": "4.7 GB",
+  "version": "V14.0.6.0.TKITWXM",
+  "actual_size": 4671193597,
+  "received": 324414,
+  "partitions": 28,
+  "files": []
+}

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "rothko_eea_global",
+  "date": "2024-11-22",
+  "link": "https://cdnorg.d.miui.com/OS2.0.11.0.VNNEUXM/rothko_eea_global-ota_full-OS2.0.11.0.VNNEUXM-user-15.0-beefb44f76.zip",
+  "md5": "beefb44f76a1c5ff56f670d8d58cb9ea",
+  "method": "Recovery",
+  "name": "Xiaomi 14T Pro EEA",
+  "size": "6.3 GB",
+  "version": "OS2.0.11.0.VNNEUXM",
+  "actual_size": 6298746153,
+  "received": 710393,
+  "partitions": 38,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 909312,
+      "sha256": "ef1d2616b701c1e66f9dc8b64e2dba02312e35c91f4e72fc5f31755257f4ae09",
+      "kind": "no-emi"
+    }
+  ]
+}

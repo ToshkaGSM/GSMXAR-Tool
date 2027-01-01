@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "lilac_jp_global",
+  "date": "2025-03-12",
+  "link": "https://cdnorg.d.miui.com/V14.0.34.0.TKNJPXM/miui_LILACJPGlobal_V14.0.34.0.TKNJPXM_f908a3ff20_13.0.zip",
+  "md5": "f908a3ff20a751c729cff0575bb83911",
+  "method": "Recovery",
+  "name": "Redmi Note 10T Japan",
+  "size": "3.5 GB",
+  "version": "V14.0.34.0.TKNJPXM",
+  "actual_size": 3566449684,
+  "received": 368748,
+  "partitions": 27,
+  "files": []
+}

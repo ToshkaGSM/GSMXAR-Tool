@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "zircon_tr_global",
+  "date": "2025-11-24",
+  "link": "https://cdnorg.d.miui.com/OS2.0.206.0.VNOTRXM/zircon_tr_global-ota_full-OS2.0.206.0.VNOTRXM-user-15.0-ff932ec73c.zip",
+  "md5": "ff932ec73c2c78ebffc6c650d3b15086",
+  "method": "Recovery",
+  "name": "Redmi Note 13 Pro+ 5G Turkey",
+  "size": "6.2 GB",
+  "version": "OS2.0.206.0.VNOTRXM",
+  "actual_size": 6182318421,
+  "received": 622501,
+  "partitions": 38,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 626688,
+      "sha256": "7db0c953061309bc5ce3f32405688fd194839d6d6df4cf7c211b3890c8f8b7b7",
+      "kind": "gfh"
+    }
+  ]
+}

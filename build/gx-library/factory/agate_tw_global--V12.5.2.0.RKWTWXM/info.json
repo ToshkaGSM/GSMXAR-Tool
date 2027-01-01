@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "agate_tw_global",
+  "date": "2021-10-28",
+  "link": "https://cdnorg.d.miui.com/V12.5.2.0.RKWTWXM/miui_AGATETWGlobal_V12.5.2.0.RKWTWXM_05e65056a2_11.0.zip",
+  "md5": "05e65056a24ba06c74f4e73cc58e2eea",
+  "method": "Recovery",
+  "name": "Xiaomi 11T Taiwan",
+  "size": "2.8 GB",
+  "version": "V12.5.2.0.RKWTWXM",
+  "actual_size": 2808229566,
+  "received": 511053,
+  "partitions": 26,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 442368,
+      "sha256": "57beac8e6a5de01a623f607b6e5cb25990d6c892d05ef3f3ee84ff11659351be",
+      "kind": "gfh"
+    }
+  ]
+}

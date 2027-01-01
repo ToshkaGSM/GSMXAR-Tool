@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "redwood_in_global",
+  "date": "2026-01-14",
+  "link": "https://cdnorg.d.miui.com/OS2.0.15.0.UMSINXM/redwood_in_global-ota_full-OS2.0.15.0.UMSINXM-user-14.0-7bb63aee75.zip",
+  "md5": "7bb63aee7563154f1d285a2499397f90",
+  "method": "Recovery",
+  "name": "POCO X5 Pro 5G India",
+  "size": "5.0 GB",
+  "version": "OS2.0.15.0.UMSINXM",
+  "actual_size": 5033381638,
+  "received": 337301,
+  "partitions": 28,
+  "files": []
+}

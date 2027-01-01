@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "degas_tr_global",
+  "date": "2026-11-02",
+  "link": "https://cdnorg.d.miui.com/OS3.0.304.0.WNETRXM/degas_tr_global-ota_full-OS3.0.304.0.WNETRXM-user-16.0-58bc93035f.zip",
+  "md5": "58bc93035f6357e43ea058ef8aef0573",
+  "method": "Recovery",
+  "name": "Xiaomi 14T Turkey",
+  "size": "6.7 GB",
+  "version": "OS3.0.304.0.WNETRXM",
+  "actual_size": 6635589668,
+  "received": 678278,
+  "partitions": 39,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 753664,
+      "sha256": "ab57fd0530f72b4da5b993b3c84ec1cb7b287de04ba2ad754de77a7455981c62",
+      "kind": "no-emi"
+    }
+  ]
+}

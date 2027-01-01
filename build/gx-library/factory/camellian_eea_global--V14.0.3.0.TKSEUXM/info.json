@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "camellian_eea_global",
+  "date": "2023-07-07",
+  "link": "https://cdnorg.d.miui.com/V14.0.3.0.TKSEUXM/miui_CAMELLIANEEAGlobal_V14.0.3.0.TKSEUXM_3029e0954c_13.0.zip",
+  "md5": "3029e0954c125c1a65e36ecc41f6e273",
+  "method": "Recovery",
+  "name": "Redmi Note 10 5G EEA",
+  "size": "3.8 GB",
+  "version": "V14.0.3.0.TKSEUXM",
+  "actual_size": 3793906574,
+  "received": 575970,
+  "partitions": 21,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 401408,
+      "sha256": "656b1d5d1f4766b61913561d424cd39a0f000b171e2883ff5aab62a0792dde75",
+      "kind": "gfh"
+    }
+  ]
+}

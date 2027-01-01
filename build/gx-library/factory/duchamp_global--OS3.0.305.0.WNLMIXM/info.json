@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "duchamp_global",
+  "date": "2026-12-15",
+  "link": "https://cdnorg.d.miui.com/OS3.0.305.0.WNLMIXM/duchamp_global-ota_full-OS3.0.305.0.WNLMIXM-user-16.0-42030e8258.zip",
+  "md5": "42030e82589ebd23a98872a47ad43abb",
+  "method": "Recovery",
+  "name": "POCO X6 Pro 5G Global",
+  "size": "6.5 GB",
+  "version": "OS3.0.305.0.WNLMIXM",
+  "actual_size": 6546414524,
+  "received": 672258,
+  "partitions": 38,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 749568,
+      "sha256": "462745f521c96607f2c5e93261af064f1a3c1203716bc0d77ea00bbf8ec18c52",
+      "kind": "no-emi"
+    }
+  ]
+}

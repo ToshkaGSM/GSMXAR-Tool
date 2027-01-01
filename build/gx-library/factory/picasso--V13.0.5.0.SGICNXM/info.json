@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "picasso",
+  "date": "2022-11-04",
+  "link": "https://cdnorg.d.miui.com/V13.0.5.0.SGICNXM/miui_PICASSO_V13.0.5.0.SGICNXM_5d1ab6f4d3_12.0.zip",
+  "md5": "5d1ab6f4d35ec3ac097838cae7a44c70",
+  "method": "Recovery",
+  "name": "Redmi K30 5G China",
+  "size": "4.6 GB",
+  "version": "V13.0.5.0.SGICNXM",
+  "actual_size": 4600691562,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

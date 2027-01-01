@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "rolex",
+  "date": "2019-05-21",
+  "link": "https://cdnorg.d.miui.com/V10.2.2.0.MCCCNXM/miui_HM4A_V10.2.2.0.MCCCNXM_852aa3d7a2_6.0.zip",
+  "md5": "852aa3d7a26902893950f82de65b02bc",
+  "method": "Recovery",
+  "name": "Redmi 4A China",
+  "size": "1.6 GB",
+  "version": "V10.2.2.0.MCCCNXM",
+  "actual_size": 1537903985,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

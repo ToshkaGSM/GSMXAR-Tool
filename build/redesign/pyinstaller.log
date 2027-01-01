@@ -1,0 +1,258 @@
+190 INFO: PyInstaller: 6.22.3, contrib hooks: 2026.8
+190 INFO: Python: 3.13.0
+219 INFO: Platform: Windows-11-10.0.26100-SP0
+219 INFO: Python environment: C:\Program Files\Python313
+C:\Program Files\Python313\Lib\site-packages\Cryptodome\SelfTest\Signature\test_pkcs1_15.py:70: UserWarning: Warning: skipping extended tests for Signature Verification 186-3
+  test_vectors_verify = load_test_vectors(("Signature", "PKCS1-v1.5"),
+C:\Program Files\Python313\Lib\site-packages\Cryptodome\SelfTest\Signature\test_pkcs1_15.py:117: UserWarning: Warning: skipping extended tests for Signature Generation 186-2
+  test_vectors_sign  = load_test_vectors(("Signature", "PKCS1-v1.5"),
+C:\Program Files\Python313\Lib\site-packages\Cryptodome\SelfTest\Signature\test_pkcs1_15.py:122: UserWarning: Warning: skipping extended tests for Signature Generation 186-3
+  test_vectors_sign += load_test_vectors(("Signature", "PKCS1-v1.5"),
+C:\Program Files\Python313\Lib\site-packages\Cryptodome\SelfTest\Signature\test_pss.py:117: UserWarning: Warning: skipping extended tests for Signature Verification 186-3
+  test_vectors_verify = load_test_vectors(("Signature", "PKCS1-PSS"),
+C:\Program Files\Python313\Lib\site-packages\Cryptodome\SelfTest\Signature\test_pss.py:169: UserWarning: Warning: skipping extended tests for Signature Generation 186-2
+  test_vectors_sign = load_test_vectors(("Signature", "PKCS1-PSS"),
+C:\Program Files\Python313\Lib\site-packages\Cryptodome\SelfTest\Signature\test_pss.py:174: UserWarning: Warning: skipping extended tests for Signature Generation 186-3
+  test_vectors_sign += load_test_vectors(("Signature", "PKCS1-PSS"),
+C:\Program Files\Python313\Lib\site-packages\Cryptodome\SelfTest\Signature\test_dss.py:159: UserWarning: Warning: skipping extended tests for Signature Verification 186-3
+  test_vectors_verify = load_test_vectors(("Signature", "DSA"),
+C:\Program Files\Python313\Lib\site-packages\Cryptodome\SelfTest\Signature\test_dss.py:197: UserWarning: Warning: skipping extended tests for Signature Creation 186-3
+  test_vectors_sign = load_test_vectors(("Signature", "DSA"),
+C:\Program Files\Python313\Lib\site-packages\Cryptodome\SelfTest\Signature\test_dss.py:321: UserWarning: Warning: skipping extended tests for ECDSA Signature Verification 186-3
+  test_vectors_verify = load_test_vectors(("Signature", "ECDSA"),
+C:\Program Files\Python313\Lib\site-packages\Cryptodome\SelfTest\Signature\test_dss.py:328: UserWarning: Warning: skipping extended tests for ECDSA Signature Verification 186-3
+  test_vectors_verify += load_test_vectors(("Signature", "ECDSA"),
+C:\Program Files\Python313\Lib\site-packages\Cryptodome\SelfTest\Signature\test_dss.py:371: UserWarning: Warning: skipping extended tests for ECDSA Signature Verification 186-3
+  test_vectors_sign = load_test_vectors(("Signature", "ECDSA"),
+C:\Program Files\Python313\Lib\site-packages\Cryptodome\SelfTest\PublicKey\test_ECC_NIST.py:779: UserWarning: Warning: skipping extended tests for P-192 tests from point-at-infinity.org
+  tv_pai = load_test_vectors(("PublicKey", "ECC"),
+C:\Program Files\Python313\Lib\site-packages\Cryptodome\SelfTest\PublicKey\test_ECC_NIST.py:800: UserWarning: Warning: skipping extended tests for P-224 tests from point-at-infinity.org
+  tv_pai = load_test_vectors(("PublicKey", "ECC"),
+C:\Program Files\Python313\Lib\site-packages\Cryptodome\SelfTest\PublicKey\test_ECC_NIST.py:821: UserWarning: Warning: skipping extended tests for P-256 tests from point-at-infinity.org
+  tv_pai = load_test_vectors(("PublicKey", "ECC"),
+C:\Program Files\Python313\Lib\site-packages\Cryptodome\SelfTest\PublicKey\test_ECC_NIST.py:842: UserWarning: Warning: skipping extended tests for P-384 tests from point-at-infinity.org
+  tv_pai = load_test_vectors(("PublicKey", "ECC"),
+C:\Program Files\Python313\Lib\site-packages\Cryptodome\SelfTest\PublicKey\test_ECC_NIST.py:863: UserWarning: Warning: skipping extended tests for P-521 tests from point-at-infinity.org
+  tv_pai = load_test_vectors(("PublicKey", "ECC"),
+4732 INFO: Module search paths (PYTHONPATH):
+['C:\\mtkclient-2.1.4.1',
+ 'C:\\Program Files\\Python313\\python313.zip',
+ 'C:\\Program Files\\Python313\\DLLs',
+ 'C:\\Program Files\\Python313\\Lib',
+ 'C:\\Program Files\\Python313',
+ 'C:\\Users\\ToshkaGenne\\AppData\\Roaming\\Python\\Python313\\site-packages',
+ 'C:\\Program Files\\Python313\\Lib\\site-packages',
+ 'C:\\mtkclient-2.1.4.1']
+5411 INFO: Appending 'binaries' from .spec
+5411 INFO: Appending 'datas' from .spec
+5559 INFO: checking Analysis
+5559 INFO: Building Analysis because Analysis-00.toc is non existent
+5559 INFO: Looking for Python shared library...
+5559 INFO: Using Python shared library: C:\Program Files\Python313\python313.dll
+5559 INFO: Running Analysis Analysis-00.toc
+5559 INFO: Target bytecode optimization level: 0
+5559 INFO: Initializing module dependency graph...
+5561 INFO: Initializing module graph hook caches...
+5600 INFO: Analyzing modules for base_library.zip ...
+8131 INFO: Processing standard module hook 'hook-encodings.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+8749 INFO: Processing standard module hook 'hook-math.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+10266 INFO: Processing standard module hook 'hook-pickle.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+11883 INFO: Processing standard module hook 'hook-heapq.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+13445 INFO: Caching module dependency graph...
+13482 INFO: Analyzing C:\mtkclient-2.1.4.1\mtk_pro_tool.py
+13611 INFO: Processing standard module hook 'hook-multiprocessing.util.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+13856 INFO: Processing standard module hook 'hook-xml.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+14329 INFO: Processing standard module hook 'hook-_ctypes.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+14796 INFO: Processing standard module hook 'hook-usb.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+15181 INFO: Processing standard module hook 'hook-platform.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+15237 INFO: Processing standard module hook 'hook-Cryptodome.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+19319 INFO: Processing standard module hook 'hook-pycparser.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+19508 INFO: Processing standard module hook 'hook-setuptools.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+19510 INFO: SetuptoolsInfo: initializing cached setuptools info...
+20223 INFO: Processing pre-safe-import-module hook 'hook-distutils.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+20309 INFO: Processing standard module hook 'hook-sysconfig.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+20321 INFO: Processing pre-safe-import-module hook 'hook-jaraco.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+20322 INFO: Setuptools: 'jaraco' appears to be a full setuptools-vendored copy - creating alias to 'setuptools._vendor.jaraco'!
+20339 INFO: Processing pre-safe-import-module hook 'hook-more_itertools.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+20543 INFO: Processing standard module hook 'hook-_osx_support.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+20553 INFO: Processing pre-safe-import-module hook 'hook-typing_extensions.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+21467 INFO: Processing pre-safe-import-module hook 'hook-packaging.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+21866 INFO: Processing standard module hook 'hook-setuptools._vendor.jaraco.text.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+21868 INFO: Processing pre-safe-import-module hook 'hook-importlib_resources.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+22133 INFO: Processing pre-safe-import-module hook 'hook-backports.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+22134 INFO: Setuptools: 'backports' appears to be a full setuptools-vendored copy - creating alias to 'setuptools._vendor.backports'!
+22918 INFO: Processing pre-safe-import-module hook 'hook-tomli.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+22919 INFO: Setuptools: 'tomli' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.tomli'!
+23613 INFO: Processing pre-safe-import-module hook 'hook-wheel.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+24015 INFO: Processing standard module hook 'hook-webbrowser.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+25230 INFO: Processing standard module hook 'hook-capstone.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+26087 INFO: Processing standard module hook 'hook-PyQt6.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+26747 INFO: Processing standard module hook 'hook-PyQt6.QtWidgets.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+29146 INFO: Processing standard module hook 'hook-PyQt6.QtCore.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+32784 INFO: Processing standard module hook 'hook-PyQt6.QtGui.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+47485 INFO: Processing standard module hook 'hook-PyQt6.QtSvg.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+48005 INFO: Processing standard module hook 'hook-xml.etree.cElementTree.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+48017 INFO: Processing standard module hook 'hook-Crypto.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+51716 INFO: Processing standard module hook 'hook-PyQt6.QtNetwork.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+53364 INFO: Processing pre-safe-import-module hook 'hook-importlib_metadata.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+53365 INFO: Setuptools: 'importlib_metadata' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.importlib_metadata'!
+53395 INFO: Processing standard module hook 'hook-setuptools._vendor.importlib_metadata.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+53469 INFO: Processing pre-safe-import-module hook 'hook-zipp.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks\\pre_safe_import_module'
+53470 INFO: Setuptools: 'zipp' appears to be a setuptools-vendored copy - creating alias to 'setuptools._vendor.zipp'!
+53529 INFO: Processing standard module hook 'hook-cryptography.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+56743 INFO: hook-cryptography: cryptography does not seem to be using dynamically linked OpenSSL.
+57081 INFO: Processing standard module hook 'hook-bcrypt.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+57109 INFO: Analyzing hidden import 'Cryptodome.Cipher.ARC4'
+57117 INFO: Analyzing hidden import 'Cryptodome.Cipher.Blowfish'
+57125 INFO: Analyzing hidden import 'Cryptodome.Cipher.CAST'
+57132 INFO: Analyzing hidden import 'Cryptodome.Cipher.ChaCha20'
+57143 INFO: Analyzing hidden import 'Cryptodome.Cipher.ChaCha20_Poly1305'
+57164 INFO: Analyzing hidden import 'Cryptodome.Cipher.PKCS1_v1_5'
+57174 INFO: Analyzing hidden import 'Cryptodome.Cipher.Salsa20'
+57183 INFO: Analyzing hidden import 'Cryptodome.Cipher._ARC4'
+57183 INFO: Analyzing hidden import 'Cryptodome.Cipher._Salsa20'
+57183 INFO: Analyzing hidden import 'Cryptodome.Cipher._chacha20'
+57184 INFO: Analyzing hidden import 'Cryptodome.Cipher._pkcs1_decode'
+57184 INFO: Analyzing hidden import 'Cryptodome.Cipher._raw_aes'
+57184 INFO: Analyzing hidden import 'Cryptodome.Cipher._raw_aesni'
+57185 INFO: Analyzing hidden import 'Cryptodome.Cipher._raw_arc2'
+57185 INFO: Analyzing hidden import 'Cryptodome.Cipher._raw_blowfish'
+57185 INFO: Analyzing hidden import 'Cryptodome.Cipher._raw_cast'
+57185 INFO: Analyzing hidden import 'Cryptodome.Cipher._raw_cbc'
+57186 INFO: Analyzing hidden import 'Cryptodome.Cipher._raw_cfb'
+57186 INFO: Analyzing hidden import 'Cryptodome.Cipher._raw_ctr'
+57186 INFO: Analyzing hidden import 'Cryptodome.Cipher._raw_des'
+57186 INFO: Analyzing hidden import 'Cryptodome.Cipher._raw_des3'
+57187 INFO: Analyzing hidden import 'Cryptodome.Cipher._raw_ecb'
+57187 INFO: Analyzing hidden import 'Cryptodome.Cipher._raw_eksblowfish'
+57187 INFO: Analyzing hidden import 'Cryptodome.Cipher._raw_ocb'
+57187 INFO: Analyzing hidden import 'Cryptodome.Cipher._raw_ofb'
+57188 INFO: Analyzing hidden import 'Cryptodome.Hash.BLAKE2b'
+57198 INFO: Analyzing hidden import 'Cryptodome.Hash.KMAC128'
+57218 INFO: Analyzing hidden import 'Cryptodome.Hash.KMAC256'
+57230 INFO: Analyzing hidden import 'Cryptodome.Hash.KangarooTwelve'
+57251 INFO: Analyzing hidden import 'Cryptodome.Hash.MD2'
+57259 INFO: Analyzing hidden import 'Cryptodome.Hash.MD4'
+57267 INFO: Analyzing hidden import 'Cryptodome.Hash.RIPEMD'
+57279 INFO: Analyzing hidden import 'Cryptodome.Hash.SHA'
+57284 INFO: Analyzing hidden import 'Cryptodome.Hash.SHAKE128'
+57293 INFO: Analyzing hidden import 'Cryptodome.Hash.SHAKE256'
+57301 INFO: Analyzing hidden import 'Cryptodome.Hash.TupleHash128'
+57310 INFO: Analyzing hidden import 'Cryptodome.Hash.TupleHash256'
+57316 INFO: Analyzing hidden import 'Cryptodome.Hash.TurboSHAKE256'
+57322 INFO: Analyzing hidden import 'Cryptodome.Hash._BLAKE2b'
+57322 INFO: Analyzing hidden import 'Cryptodome.Hash._BLAKE2s'
+57322 INFO: Analyzing hidden import 'Cryptodome.Hash._MD2'
+57323 INFO: Analyzing hidden import 'Cryptodome.Hash._MD4'
+57323 INFO: Analyzing hidden import 'Cryptodome.Hash._MD5'
+57323 INFO: Analyzing hidden import 'Cryptodome.Hash._RIPEMD160'
+57323 INFO: Analyzing hidden import 'Cryptodome.Hash._SHA1'
+57324 INFO: Analyzing hidden import 'Cryptodome.Hash._SHA224'
+57324 INFO: Analyzing hidden import 'Cryptodome.Hash._SHA256'
+57324 INFO: Analyzing hidden import 'Cryptodome.Hash._SHA384'
+57324 INFO: Analyzing hidden import 'Cryptodome.Hash._SHA512'
+57325 INFO: Analyzing hidden import 'Cryptodome.Hash._ghash_clmul'
+57325 INFO: Analyzing hidden import 'Cryptodome.Hash._ghash_portable'
+57325 INFO: Analyzing hidden import 'Cryptodome.Hash._keccak'
+57326 INFO: Analyzing hidden import 'Cryptodome.Hash._poly1305'
+57326 INFO: Analyzing hidden import 'Cryptodome.Math._modexp'
+57326 INFO: Analyzing hidden import 'Cryptodome.Protocol.DH'
+57422 INFO: Analyzing hidden import 'Cryptodome.Protocol.HPKE'
+57439 INFO: Analyzing hidden import 'Cryptodome.Protocol.SecretSharing'
+57450 INFO: Analyzing hidden import 'Cryptodome.Protocol._scrypt'
+57451 INFO: Analyzing hidden import 'Cryptodome.PublicKey.DSA'
+57473 INFO: Analyzing hidden import 'Cryptodome.PublicKey.ElGamal'
+57484 INFO: Analyzing hidden import 'Cryptodome.PublicKey._curve25519'
+57485 INFO: Analyzing hidden import 'Cryptodome.PublicKey._curve448'
+57485 INFO: Analyzing hidden import 'Cryptodome.PublicKey._ec_ws'
+57485 INFO: Analyzing hidden import 'Cryptodome.PublicKey._ed25519'
+57486 INFO: Analyzing hidden import 'Cryptodome.PublicKey._ed448'
+57486 INFO: Analyzing hidden import 'Cryptodome.SelfTest'
+57607 INFO: Processing standard module hook 'hook-difflib.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+57699 INFO: Analyzing hidden import 'Cryptodome.SelfTest.Cipher'
+58164 INFO: Analyzing hidden import 'Cryptodome.SelfTest.Hash'
+58448 INFO: Analyzing hidden import 'Cryptodome.SelfTest.IO'
+58478 INFO: Analyzing hidden import 'Cryptodome.SelfTest.Math'
+58553 INFO: Analyzing hidden import 'Cryptodome.SelfTest.Protocol'
+58665 INFO: Analyzing hidden import 'Cryptodome.SelfTest.PublicKey'
+58967 INFO: Analyzing hidden import 'Cryptodome.SelfTest.Random'
+58985 INFO: Analyzing hidden import 'Cryptodome.SelfTest.Signature'
+59097 INFO: Analyzing hidden import 'Cryptodome.SelfTest.Util'
+59190 INFO: Analyzing hidden import 'Cryptodome.SelfTest.__main__'
+59200 INFO: Analyzing hidden import 'Cryptodome.Util._cpuid_c'
+59200 INFO: Analyzing hidden import 'Cryptodome.Util._strxor'
+59201 INFO: Processing module hooks (post-graph stage)...
+59201 WARNING: Hidden import "pycparser.lextab" not found!
+59201 WARNING: Hidden import "pycparser.yacctab" not found!
+59262 INFO: Performing binary vs. data reclassification (1726 entries)
+64560 INFO: Looking for ctypes DLLs
+64572 WARNING: Ignoring /System/Library/Frameworks/CoreFoundation.framework/CoreFoundation imported from C:\Program Files\Python313\Lib\site-packages\serial\tools\list_ports_osx.py - only basenames are supported with ctypes imports!
+64572 WARNING: Ignoring /System/Library/Frameworks/IOKit.framework/IOKit imported from C:\Program Files\Python313\Lib\site-packages\serial\tools\list_ports_osx.py - only basenames are supported with ctypes imports!
+64671 INFO: Analyzing run-time hooks ...
+64674 INFO: Including run-time hook 'pyi_rth_inspect.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+64683 INFO: Including run-time hook 'pyi_rth_pkgutil.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+64690 INFO: Including run-time hook 'pyi_rth_setuptools.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+64697 INFO: Including run-time hook 'pyi_rth_cryptography_openssl.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\rthooks'
+64702 INFO: Including run-time hook 'pyi_rth_usb.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\_pyinstaller_hooks_contrib\\rthooks'
+64711 INFO: Including run-time hook 'pyi_rth_pyqt6.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+64718 INFO: Processing pre-find-module-path hook 'hook-_pyi_rth_utils.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks\\pre_find_module_path'
+64725 INFO: Processing standard module hook 'hook-_pyi_rth_utils.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks'
+64737 INFO: Including run-time hook 'pyi_rth_multiprocessing.py' from 'C:\\Program Files\\Python313\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+64778 INFO: Creating base_library.zip...
+64794 INFO: Looking for dynamic libraries
+C:\Program Files\Python313\Lib\site-packages\Cryptodome\SelfTest\Signature\test_pkcs1_15.py:70: UserWarning: Warning: skipping extended tests for Signature Verification 186-3
+  test_vectors_verify = load_test_vectors(("Signature", "PKCS1-v1.5"),
+C:\Program Files\Python313\Lib\site-packages\Cryptodome\SelfTest\Signature\test_pkcs1_15.py:117: UserWarning: Warning: skipping extended tests for Signature Generation 186-2
+  test_vectors_sign  = load_test_vectors(("Signature", "PKCS1-v1.5"),
+C:\Program Files\Python313\Lib\site-packages\Cryptodome\SelfTest\Signature\test_pkcs1_15.py:122: UserWarning: Warning: skipping extended tests for Signature Generation 186-3
+  test_vectors_sign += load_test_vectors(("Signature", "PKCS1-v1.5"),
+C:\Program Files\Python313\Lib\site-packages\Cryptodome\SelfTest\Signature\test_pss.py:117: UserWarning: Warning: skipping extended tests for Signature Verification 186-3
+  test_vectors_verify = load_test_vectors(("Signature", "PKCS1-PSS"),
+C:\Program Files\Python313\Lib\site-packages\Cryptodome\SelfTest\Signature\test_pss.py:169: UserWarning: Warning: skipping extended tests for Signature Generation 186-2
+  test_vectors_sign = load_test_vectors(("Signature", "PKCS1-PSS"),
+C:\Program Files\Python313\Lib\site-packages\Cryptodome\SelfTest\Signature\test_pss.py:174: UserWarning: Warning: skipping extended tests for Signature Generation 186-3
+  test_vectors_sign += load_test_vectors(("Signature", "PKCS1-PSS"),
+C:\Program Files\Python313\Lib\site-packages\Cryptodome\SelfTest\Signature\test_dss.py:159: UserWarning: Warning: skipping extended tests for Signature Verification 186-3
+  test_vectors_verify = load_test_vectors(("Signature", "DSA"),
+C:\Program Files\Python313\Lib\site-packages\Cryptodome\SelfTest\Signature\test_dss.py:197: UserWarning: Warning: skipping extended tests for Signature Creation 186-3
+  test_vectors_sign = load_test_vectors(("Signature", "DSA"),
+C:\Program Files\Python313\Lib\site-packages\Cryptodome\SelfTest\Signature\test_dss.py:321: UserWarning: Warning: skipping extended tests for ECDSA Signature Verification 186-3
+  test_vectors_verify = load_test_vectors(("Signature", "ECDSA"),
+C:\Program Files\Python313\Lib\site-packages\Cryptodome\SelfTest\Signature\test_dss.py:328: UserWarning: Warning: skipping extended tests for ECDSA Signature Verification 186-3
+  test_vectors_verify += load_test_vectors(("Signature", "ECDSA"),
+C:\Program Files\Python313\Lib\site-packages\Cryptodome\SelfTest\Signature\test_dss.py:371: UserWarning: Warning: skipping extended tests for ECDSA Signature Verification 186-3
+  test_vectors_sign = load_test_vectors(("Signature", "ECDSA"),
+C:\Program Files\Python313\Lib\site-packages\Cryptodome\SelfTest\PublicKey\test_ECC_NIST.py:779: UserWarning: Warning: skipping extended tests for P-192 tests from point-at-infinity.org
+  tv_pai = load_test_vectors(("PublicKey", "ECC"),
+C:\Program Files\Python313\Lib\site-packages\Cryptodome\SelfTest\PublicKey\test_ECC_NIST.py:800: UserWarning: Warning: skipping extended tests for P-224 tests from point-at-infinity.org
+  tv_pai = load_test_vectors(("PublicKey", "ECC"),
+C:\Program Files\Python313\Lib\site-packages\Cryptodome\SelfTest\PublicKey\test_ECC_NIST.py:821: UserWarning: Warning: skipping extended tests for P-256 tests from point-at-infinity.org
+  tv_pai = load_test_vectors(("PublicKey", "ECC"),
+C:\Program Files\Python313\Lib\site-packages\Cryptodome\SelfTest\PublicKey\test_ECC_NIST.py:842: UserWarning: Warning: skipping extended tests for P-384 tests from point-at-infinity.org
+  tv_pai = load_test_vectors(("PublicKey", "ECC"),
+C:\Program Files\Python313\Lib\site-packages\Cryptodome\SelfTest\PublicKey\test_ECC_NIST.py:863: UserWarning: Warning: skipping extended tests for P-521 tests from point-at-infinity.org
+  tv_pai = load_test_vectors(("PublicKey", "ECC"),
+65518 INFO: Extra DLL search directories (AddDllDirectory): ['C:\\Program Files\\Python313\\Lib\\site-packages\\PyQt6\\Qt6\\bin']
+65518 INFO: Extra DLL search directories (PATH): ['C:\\Program Files\\Python313\\Lib\\site-packages\\PyQt6\\Qt6\\bin']
+67254 INFO: Warnings written to C:\mtkclient-2.1.4.1\build\Pro-2.1\MTKClientPro\warn-MTKClientPro.txt
+67305 INFO: Graph cross-reference written to C:\mtkclient-2.1.4.1\build\Pro-2.1\MTKClientPro\xref-MTKClientPro.html
+67393 INFO: checking PYZ
+67393 INFO: Building PYZ because PYZ-00.toc is non existent
+67393 INFO: Building PYZ (ZlibArchive) C:\mtkclient-2.1.4.1\build\Pro-2.1\MTKClientPro\PYZ-00.pyz
+67884 INFO: Building PYZ (ZlibArchive) C:\mtkclient-2.1.4.1\build\Pro-2.1\MTKClientPro\PYZ-00.pyz completed successfully.
+67915 INFO: checking PKG
+67915 INFO: Building PKG because PKG-00.toc is non existent
+67916 INFO: Building PKG (CArchive) MTKClientPro.pkg
+82727 INFO: Building PKG (CArchive) MTKClientPro.pkg completed successfully.
+82751 INFO: Bootloader C:\Program Files\Python313\Lib\site-packages\PyInstaller\bootloader\Windows-64bit-intel\runw.exe
+82751 INFO: checking EXE
+82752 INFO: Building EXE because EXE-00.toc is non existent
+82752 INFO: Building EXE from EXE-00.toc
+82752 INFO: Copying bootloader EXE to C:\mtkclient-2.1.4.1\dist\Pro-2.1\MTKClientPro.exe
+82811 INFO: Copying icon to EXE
+82838 INFO: Copying 0 resources to EXE
+82839 INFO: Embedding manifest in EXE
+82867 INFO: Appending PKG archive to EXE
+82916 INFO: Fixing EXE headers
+83479 INFO: Building EXE from EXE-00.toc completed successfully.
+83505 INFO: Build complete! The results are available in: C:\mtkclient-2.1.4.1\dist\Pro-2.1

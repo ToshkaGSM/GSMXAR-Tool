@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "haotian",
+  "date": "2026-11-30",
+  "link": "https://cdnorg.d.miui.com/OS4.0.5.0.XOBCNXM/haotian-ota_full-OS4.0.5.0.XOBCNXM-user-17.0-0af777b82c.zip",
+  "md5": "0af777b82cbfb398846bb604ea8f52a0",
+  "method": "Recovery",
+  "name": "Xiaomi 15 Pro China",
+  "size": "8.9 GB",
+  "version": "OS4.0.5.0.XOBCNXM",
+  "actual_size": 8940917147,
+  "received": 466651,
+  "partitions": 47,
+  "files": []
+}

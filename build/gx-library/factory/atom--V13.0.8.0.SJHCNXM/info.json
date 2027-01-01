@@ -1,0 +1,40 @@
+{
+  "branch": "Stable",
+  "codename": "atom",
+  "date": "2023-07-20",
+  "link": "https://cdnorg.d.miui.com/V13.0.8.0.SJHCNXM/miui_ATOM_V13.0.8.0.SJHCNXM_9fd4f22069_12.0.zip",
+  "md5": "9fd4f2206969d53375c2c19ca2587f35",
+  "method": "Recovery",
+  "name": "Redmi 10X 5G China",
+  "size": "3.4 GB",
+  "version": "V13.0.8.0.SJHCNXM",
+  "actual_size": 3459712637,
+  "received": 871586,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 441792,
+      "sha256": "9838121537166af90e6ab7b1507969b49dc5646cfa037b395630d50008dfb530",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw.img",
+      "origin": "zip-crc",
+      "length": 437696,
+      "sha256": "a50dc111395405b31fcf849dcf2c4ee3df1ff1b464cf9b76c569cba95e23c753",
+      "kind": "gfh"
+    },
+    {
+      "name": "preloader_ufs.img",
+      "member": "preloader_ufs.img",
+      "origin": "zip-crc",
+      "length": 441792,
+      "sha256": "9838121537166af90e6ab7b1507969b49dc5646cfa037b395630d50008dfb530",
+      "kind": "other"
+    }
+  ]
+}

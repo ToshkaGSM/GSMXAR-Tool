@@ -1,0 +1,32 @@
+{
+  "branch": "Stable",
+  "codename": "dandelion_tr_global",
+  "date": "2021-09-02",
+  "link": "https://cdnorg.d.miui.com/V12.0.7.0.QCDTRXM/miui_DANDELIONTRGlobal_V12.0.7.0.QCDTRXM_ad8a53cefe_10.0.zip",
+  "md5": "ad8a53cefede093e4bc3d870f2626e1d",
+  "method": "Recovery",
+  "name": "Redmi 9A Turkey",
+  "size": "1.8 GB",
+  "version": "V12.0.7.0.QCDTRXM",
+  "actual_size": 1833407148,
+  "received": 444266,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader.img",
+      "origin": "zip-crc",
+      "length": 245500,
+      "sha256": "50658bb0685e285421af2f30b9d097eeb298d5967f1c9d94ab67983e2102736d",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 245500,
+      "sha256": "08c14a10678ea4f367e287cb37a6d265cc538541ae65400a4fd8ee228a3d7ada",
+      "kind": "other"
+    }
+  ]
+}

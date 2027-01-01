@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "corot_ru_global",
+  "date": "2026-11-12",
+  "link": "https://cdnorg.d.miui.com/OS3.0.304.0.WMLRUXM/corot_ru_global-ota_full-OS3.0.304.0.WMLRUXM-user-16.0-1b62ba5169.zip",
+  "md5": "1b62ba516901e1570611d79dfcfd65c3",
+  "method": "Recovery",
+  "name": "Xiaomi 13T Pro Russia",
+  "size": "6.4 GB",
+  "version": "OS3.0.304.0.WMLRUXM",
+  "actual_size": 6468477296,
+  "received": 640888,
+  "partitions": 36,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 659456,
+      "sha256": "412a4657676a72a377059572e35e777752d9809d7fa6d6fd5d31b6b5e5daea08",
+      "kind": "gfh"
+    }
+  ]
+}

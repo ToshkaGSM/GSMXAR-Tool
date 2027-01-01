@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "pipa",
+  "date": "2026-06-08",
+  "link": "https://cdnorg.d.miui.com/OS2.0.20.0.UMZCNXM/pipa-ota_full-OS2.0.20.0.UMZCNXM-user-14.0-cc45265ce4.zip",
+  "md5": "cc45265ce48adb3a6a28eb35c343a966",
+  "method": "Recovery",
+  "name": "Xiaomi Pad 6 China",
+  "size": "5.6 GB",
+  "version": "OS2.0.20.0.UMZCNXM",
+  "actual_size": 5571398344,
+  "received": 346621,
+  "partitions": 28,
+  "files": []
+}

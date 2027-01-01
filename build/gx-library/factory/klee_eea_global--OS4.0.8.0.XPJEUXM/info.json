@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "klee_eea_global",
+  "date": "2026-11-20",
+  "link": "https://cdnorg.d.miui.com/OS4.0.8.0.XPJEUXM/klee_eea_global-ota_full-OS4.0.8.0.XPJEUXM-user-17.0-43ceacf96c.zip",
+  "md5": "43ceacf96cf7fe1f14ef0e278b13b719",
+  "method": "Recovery",
+  "name": "POCO X8 Pro EEA",
+  "size": "7.6 GB",
+  "version": "OS4.0.8.0.XPJEUXM",
+  "actual_size": 7579656657,
+  "received": 766986,
+  "partitions": 40,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 954368,
+      "sha256": "a8f7ad5a8b0e3ee7489b5bf0bf0145ae8e8544b5100cbc2ac7b4de747c167097",
+      "kind": "no-emi"
+    }
+  ]
+}

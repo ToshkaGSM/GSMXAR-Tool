@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "zircon_id_global",
+  "date": "2026-12-18",
+  "link": "https://cdnorg.d.miui.com/OS3.0.303.0.WNOIDXM/zircon_id_global-ota_full-OS3.0.303.0.WNOIDXM-user-16.0-b8b0d2c6f5.zip",
+  "md5": "b8b0d2c6f5952456773bfe9d51763342",
+  "method": "Recovery",
+  "name": "Redmi Note 13 Pro+ 5G Indonesia",
+  "size": "6.5 GB",
+  "version": "OS3.0.303.0.WNOIDXM",
+  "actual_size": 6479983969,
+  "received": 633797,
+  "partitions": 38,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 626688,
+      "sha256": "4cd3aafae32ff90ded70d2b43b64a90f7adf67729a3cc7ad28f50b20f24c185b",
+      "kind": "gfh"
+    }
+  ]
+}

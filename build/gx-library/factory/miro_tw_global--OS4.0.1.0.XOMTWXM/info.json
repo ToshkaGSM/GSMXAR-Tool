@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "miro_tw_global",
+  "date": "2026-12-09",
+  "link": "https://cdnorg.d.miui.com/OS4.0.1.0.XOMTWXM/miro_tw_global-ota_full-OS4.0.1.0.XOMTWXM-user-17.0-8373410ea4.zip",
+  "md5": "8373410ea4ed41924458c4cf220f5b2a",
+  "method": "Recovery",
+  "name": "Redmi K80 Pro / POCO F7 Ultra Taiwan",
+  "size": "8.2 GB",
+  "version": "OS4.0.1.0.XOMTWXM",
+  "actual_size": 8155228793,
+  "received": 443679,
+  "partitions": 48,
+  "files": []
+}

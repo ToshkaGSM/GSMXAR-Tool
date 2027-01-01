@@ -1,0 +1,40 @@
+{
+  "branch": "Stable",
+  "codename": "lancelot_global",
+  "date": "2023-01-31",
+  "link": "https://cdnorg.d.miui.com/V13.0.4.0.SJCMIXM/miui_LANCELOTGlobal_V13.0.4.0.SJCMIXM_cf8fa9fcdb_12.0.zip",
+  "md5": "cf8fa9fcdb4bac6ebf06a4dc7b0c79eb",
+  "method": "Recovery",
+  "name": "Redmi 9 Global",
+  "size": "2.7 GB",
+  "version": "V13.0.4.0.SJCMIXM",
+  "actual_size": 2716285116,
+  "received": 681907,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 288796,
+      "sha256": "148071f615272136cbadab86b3c6e2b33c0e34b048436f46e08a9536bb416186",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw.img",
+      "origin": "zip-crc",
+      "length": 286748,
+      "sha256": "78c8f814a134b17d1b0123c072ee31fd3e57fa26eb1762ee4f0971693cd32b6a",
+      "kind": "gfh"
+    },
+    {
+      "name": "preloader_ufs.img",
+      "member": "preloader_ufs.img",
+      "origin": "zip-crc",
+      "length": 288796,
+      "sha256": "148071f615272136cbadab86b3c6e2b33c0e34b048436f46e08a9536bb416186",
+      "kind": "other"
+    }
+  ]
+}

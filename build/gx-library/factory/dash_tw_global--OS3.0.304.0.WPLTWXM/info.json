@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "dash_tw_global",
+  "date": "2026-10-22",
+  "link": "https://cdnorg.d.miui.com/OS3.0.304.0.WPLTWXM/dash_tw_global-ota_full-OS3.0.304.0.WPLTWXM-user-16.0-d30205405e.zip",
+  "md5": "d30205405ea6cf31e33c8b865062a399",
+  "method": "Recovery",
+  "name": "POCO X8 Pro Max Taiwan",
+  "size": "7.1 GB",
+  "version": "OS3.0.304.0.WPLTWXM",
+  "actual_size": 7082489112,
+  "received": 776047,
+  "partitions": 39,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 1064960,
+      "sha256": "f27cd2a10190c420b106165f6ac53543b6a1ad73dbb454856e64ec3f648f8e22",
+      "kind": "no-emi"
+    }
+  ]
+}

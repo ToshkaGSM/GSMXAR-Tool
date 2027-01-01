@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "vili_jp_global",
+  "date": "2025-09-25",
+  "link": "https://cdnorg.d.miui.com/OS1.0.20.0.UKDJPXM/miui_VILIJPGlobal_OS1.0.20.0.UKDJPXM_034a0d3a00_14.0.zip",
+  "md5": "034a0d3a00080861344304395b6abb5d",
+  "method": "Recovery",
+  "name": "Xiaomi 11T Pro Japan",
+  "size": "5.0 GB",
+  "version": "OS1.0.20.0.UKDJPXM",
+  "actual_size": 5071164857,
+  "received": 341362,
+  "partitions": 28,
+  "files": []
+}

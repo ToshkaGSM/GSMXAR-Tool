@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "sea_tw_global",
+  "date": "2023-11-15",
+  "link": "https://cdnorg.d.miui.com/V14.0.5.0.THZTWXM/miui_SEATWGlobal_V14.0.5.0.THZTWXM_978b7e8c10_13.0.zip",
+  "md5": "978b7e8c102734a69bd9a5ca086cec35",
+  "method": "Recovery",
+  "name": "Redmi Note 12S Taiwan",
+  "size": "4.0 GB",
+  "version": "V14.0.5.0.THZTWXM",
+  "actual_size": 3924631496,
+  "received": 457627,
+  "partitions": 20,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 331776,
+      "sha256": "8981d90010e02777407b424c2644299a818f1ebf2744f27fc7ddc021abddbb3a",
+      "kind": "gfh"
+    }
+  ]
+}

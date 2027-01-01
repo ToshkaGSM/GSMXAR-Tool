@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "hydrogen_global",
+  "date": "2019-05-13",
+  "link": "https://cdnorg.d.miui.com/V10.2.2.0.NBCMIXM/miui_MIMAXGlobal_V10.2.2.0.NBCMIXM_642ad81312_7.0.zip",
+  "md5": "642ad813127e3b8f2f5648850b41a470",
+  "method": "Recovery",
+  "name": "Mi Max Global",
+  "size": "1.6 GB",
+  "version": "V10.2.2.0.NBCMIXM",
+  "actual_size": 1497997939,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

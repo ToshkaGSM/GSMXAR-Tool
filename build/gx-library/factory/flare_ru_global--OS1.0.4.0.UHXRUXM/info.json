@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "flare_ru_global",
+  "date": "2024-11-22",
+  "link": "https://cdnorg.d.miui.com/OS1.0.4.0.UHXRUXM/miui_FLARERUGlobal_OS1.0.4.0.UHXRUXM_a7473fc799_14.0.zip",
+  "md5": "a7473fc799b802a197779d36b15cf2e8",
+  "method": "Recovery",
+  "name": "Redmi Pad SE 8.7 5G Russia",
+  "size": "4.0 GB",
+  "version": "OS1.0.4.0.UHXRUXM",
+  "actual_size": 3951282870,
+  "received": 460221,
+  "partitions": 20,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 331776,
+      "sha256": "016dad3a30de8b270408442bd382f53e08ee3acca5d7c558667539e573472e27",
+      "kind": "other"
+    }
+  ]
+}

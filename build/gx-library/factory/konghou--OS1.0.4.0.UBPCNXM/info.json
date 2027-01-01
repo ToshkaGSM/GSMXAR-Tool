@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "konghou",
+  "date": "2025-07-21",
+  "link": "https://cdnorg.d.miui.com/OS1.0.4.0.UBPCNXM/miui_KONGHOU_OS1.0.4.0.UBPCNXM_c816cda75b_14.0.zip",
+  "md5": "null",
+  "method": "Recovery",
+  "name": "Xiaomi YU7 Back Row Mobile Control Screen China",
+  "size": "2.7 GB",
+  "version": "OS1.0.4.0.UBPCNXM",
+  "actual_size": 2680083471,
+  "received": 413637,
+  "partitions": 20,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 339968,
+      "sha256": "3354d4528045982277a172af83e73c0f9c288a4722e6ec6bbaa65f01d946463d",
+      "kind": "other"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "goya_eea_global",
+  "date": "2026-12-03",
+  "link": "https://cdnorg.d.miui.com/OS4.0.5.0.XOEEUXM/goya_eea_global-ota_full-OS4.0.5.0.XOEEUXM-user-17.0-27f67ea9b3.zip",
+  "md5": "27f67ea9b3f6f5f3436094ae09e98b9c",
+  "method": "Recovery",
+  "name": "Xiaomi 15T EEA",
+  "size": "7.5 GB",
+  "version": "OS4.0.5.0.XOEEUXM",
+  "actual_size": 7526812351,
+  "received": 766125,
+  "partitions": 40,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 950272,
+      "sha256": "30890c5b5db614687b9add62ce1d5865bb85b9680863f713a8446ae1013a812c",
+      "kind": "no-emi"
+    }
+  ]
+}

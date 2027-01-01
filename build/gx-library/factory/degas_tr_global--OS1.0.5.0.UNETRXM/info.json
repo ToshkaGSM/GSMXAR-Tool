@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "degas_tr_global",
+  "date": "2024-11-06",
+  "link": "https://cdnorg.d.miui.com/OS1.0.5.0.UNETRXM/miui_DEGASTRGlobal_OS1.0.5.0.UNETRXM_df3c246906_14.0.zip",
+  "md5": "df3c246906b37593ab0b0e593d2bd550",
+  "method": "Recovery",
+  "name": "Xiaomi 14T Turkey",
+  "size": "5.8 GB",
+  "version": "OS1.0.5.0.UNETRXM",
+  "actual_size": 5760195166,
+  "received": 645082,
+  "partitions": 39,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 753664,
+      "sha256": "442e344c0a247ebcb3eec0275db7bc73baa653ea1689e2df4a52bf5bf47d763d",
+      "kind": "no-emi"
+    }
+  ]
+}

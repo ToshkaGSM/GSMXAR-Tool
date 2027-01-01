@@ -1,0 +1,40 @@
+{
+  "branch": "Stable",
+  "codename": "cezanne",
+  "date": "2023-07-19",
+  "link": "https://cdnorg.d.miui.com/V14.0.5.0.SJNCNXM/miui_CEZANNE_V14.0.5.0.SJNCNXM_7ff0af0ef7_12.0.zip",
+  "md5": "7ff0af0ef71dbd70e1be3df9cc298b65",
+  "method": "Recovery",
+  "name": "Redmi K30 Ultra China",
+  "size": "4.0 GB",
+  "version": "V14.0.5.0.SJNCNXM",
+  "actual_size": 3986272893,
+  "received": 832983,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 416716,
+      "sha256": "a95a05dcce993c7f72471e1d7c181622f6e63e55986255969d8a4c8f93ba939d",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw.img",
+      "origin": "zip-crc",
+      "length": 412620,
+      "sha256": "2651018ee3639dff334b1bbb1e19b703440a2c94044807e59babe7688a072f47",
+      "kind": "gfh"
+    },
+    {
+      "name": "preloader_ufs.img",
+      "member": "preloader_ufs.img",
+      "origin": "zip-crc",
+      "length": 416716,
+      "sha256": "a95a05dcce993c7f72471e1d7c181622f6e63e55986255969d8a4c8f93ba939d",
+      "kind": "other"
+    }
+  ]
+}

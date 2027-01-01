@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "xun",
+  "date": "2026-07-02",
+  "link": "https://cdnorg.d.miui.com/OS2.0.209.0.VMUCNXM/xun-ota_full-OS2.0.209.0.VMUCNXM-user-15.0-25c747be4d.zip",
+  "md5": "25c747be4db24e530ea3dd3a9b540e9d",
+  "method": "Recovery",
+  "name": "Redmi Pad SE China",
+  "size": "4.7 GB",
+  "version": "OS2.0.209.0.VMUCNXM",
+  "actual_size": 4770504929,
+  "received": 322570,
+  "partitions": 30,
+  "files": []
+}

@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "ziyi",
+  "date": "2026-11-02",
+  "link": "https://cdnorg.d.miui.com/OS3.0.7.0.VLLCNXM/ziyi-ota_full-OS3.0.7.0.VLLCNXM-user-15.0-62b73a5a5d.zip",
+  "md5": "62b73a5a5da8c840ac1388bdb8353e8f",
+  "method": "Recovery",
+  "name": "Xiaomi Civi 2 China",
+  "size": "6.2 GB",
+  "version": "OS3.0.7.0.VLLCNXM",
+  "actual_size": 6275713355,
+  "received": 380052,
+  "partitions": 33,
+  "files": []
+}

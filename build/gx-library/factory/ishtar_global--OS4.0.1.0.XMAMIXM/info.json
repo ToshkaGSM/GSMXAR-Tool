@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "ishtar_global",
+  "date": "2026-12-18",
+  "link": "https://cdnorg.d.miui.com/OS4.0.1.0.XMAMIXM/ishtar_global-ota_full-OS4.0.1.0.XMAMIXM-user-17.0-f2b1115d07.zip",
+  "md5": "f2b1115d072d57a0cc184a0d02a68de6",
+  "method": "Recovery",
+  "name": "Xiaomi 13 Ultra Global",
+  "size": "7.2 GB",
+  "version": "OS4.0.1.0.XMAMIXM",
+  "actual_size": 7244113350,
+  "received": 413103,
+  "partitions": 37,
+  "files": []
+}

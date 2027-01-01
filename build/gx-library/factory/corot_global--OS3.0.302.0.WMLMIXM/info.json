@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "corot_global",
+  "date": "2026-09-30",
+  "link": "https://cdnorg.d.miui.com/OS3.0.302.0.WMLMIXM/corot_global-ota_full-OS3.0.302.0.WMLMIXM-user-16.0-277cf37730.zip",
+  "md5": "277cf37730de8397bf3b8206d083c5f2",
+  "method": "Recovery",
+  "name": "Xiaomi 13T Pro Global",
+  "size": "6.5 GB",
+  "version": "OS3.0.302.0.WMLMIXM",
+  "actual_size": 6538663625,
+  "received": 643858,
+  "partitions": 36,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 659456,
+      "sha256": "d7290cd693fc1ef92f3ebc033ca3bf0e3820035abe7a3c172574fabe6ab881db",
+      "kind": "gfh"
+    }
+  ]
+}

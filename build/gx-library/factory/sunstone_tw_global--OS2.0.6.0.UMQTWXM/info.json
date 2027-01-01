@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "sunstone_tw_global",
+  "date": "2025-08-28",
+  "link": "https://cdnorg.d.miui.com/OS2.0.6.0.UMQTWXM/sunstone_tw_global-ota_full-OS2.0.6.0.UMQTWXM-user-14.0-1711051af0.zip",
+  "md5": "1711051af0a4de312fd3aa86cd9f99a7",
+  "method": "Recovery",
+  "name": "Redmi Note 12 5G Taiwan",
+  "size": "4.0 GB",
+  "version": "OS2.0.6.0.UMQTWXM",
+  "actual_size": 3972535402,
+  "received": 380977,
+  "partitions": 27,
+  "files": []
+}

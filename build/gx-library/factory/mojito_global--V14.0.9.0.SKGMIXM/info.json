@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "mojito_global",
+  "date": "2024-06-28",
+  "link": "https://cdnorg.d.miui.com/V14.0.9.0.SKGMIXM/miui_MOJITOGlobal_V14.0.9.0.SKGMIXM_c2194877ea_12.0.zip",
+  "md5": "c2194877ea40e5202ed70131467902e3",
+  "method": "Recovery",
+  "name": "Redmi Note 10 Global",
+  "size": "2.9 GB",
+  "version": "V14.0.9.0.SKGMIXM",
+  "actual_size": 2932955826,
+  "received": 339453,
+  "partitions": 25,
+  "files": []
+}

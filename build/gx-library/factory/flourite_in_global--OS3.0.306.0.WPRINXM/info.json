@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "flourite_in_global",
+  "date": "2026-11-11",
+  "link": "https://cdnorg.d.miui.com/OS3.0.306.0.WPRINXM/flourite_in_global-ota_full-OS3.0.306.0.WPRINXM-user-16.0-2fbadd6359.zip",
+  "md5": "2fbadd6359694bf9b165d02327983dcf",
+  "method": "Recovery",
+  "name": "Redmi Note 15 Pro+ 5G / POCO M8 Pro 5G India",
+  "size": "6.5 GB",
+  "version": "OS3.0.306.0.WPRINXM",
+  "actual_size": 6497219111,
+  "received": 388040,
+  "partitions": 37,
+  "files": []
+}

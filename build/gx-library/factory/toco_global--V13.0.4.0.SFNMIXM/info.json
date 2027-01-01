@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "toco_global",
+  "date": "2022-11-03",
+  "link": "https://cdnorg.d.miui.com/V13.0.4.0.SFNMIXM/miui_TOCOGlobal_V13.0.4.0.SFNMIXM_0ae43c3aab_12.0.zip",
+  "md5": "0ae43c3aab645d0b15899f45fd15f536",
+  "method": "Recovery",
+  "name": "Mi Note 10 Lite Global",
+  "size": "3.1 GB",
+  "version": "V13.0.4.0.SFNMIXM",
+  "actual_size": 3129273028,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

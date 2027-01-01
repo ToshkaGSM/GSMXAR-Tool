@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "aristotle_global",
+  "date": "2026-11-17",
+  "link": "https://cdnorg.d.miui.com/OS3.0.302.0.WMFMIXM/aristotle_global-ota_full-OS3.0.302.0.WMFMIXM-user-16.0-63983792b0.zip",
+  "md5": "63983792b0d189b94d6756f3f0bdd01b",
+  "method": "Recovery",
+  "name": "Xiaomi 13T Global",
+  "size": "6.8 GB",
+  "version": "OS3.0.302.0.WMFMIXM",
+  "actual_size": 6726393477,
+  "received": 636282,
+  "partitions": 34,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 479232,
+      "sha256": "bc6aff4e37766cba72baf61e947748dd6aabe0d528399e9a4d03bf478da8a054",
+      "kind": "no-emi"
+    }
+  ]
+}

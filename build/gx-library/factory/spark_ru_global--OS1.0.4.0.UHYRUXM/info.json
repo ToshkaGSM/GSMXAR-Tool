@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "spark_ru_global",
+  "date": "2024-11-22",
+  "link": "https://cdnorg.d.miui.com/OS1.0.4.0.UHYRUXM/miui_SPARKRUGlobal_OS1.0.4.0.UHYRUXM_faf3d87b0d_14.0.zip",
+  "md5": "faf3d87b0d99156d89a6c79a4fcb5dd5",
+  "method": "Recovery",
+  "name": "Redmi Pad SE 8.7 4G Russia",
+  "size": "4.0 GB",
+  "version": "OS1.0.4.0.UHYRUXM",
+  "actual_size": 4017146829,
+  "received": 463070,
+  "partitions": 20,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 331776,
+      "sha256": "c9a21f967d37308ba59f6f0d62e24e868e9558eddf07fcdccef8474579db0179",
+      "kind": "other"
+    }
+  ]
+}

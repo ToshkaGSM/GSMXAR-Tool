@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "degas_tw_global",
+  "date": "2026-11-02",
+  "link": "https://cdnorg.d.miui.com/OS3.0.304.0.WNETWXM/degas_tw_global-ota_full-OS3.0.304.0.WNETWXM-user-16.0-bbd285748b.zip",
+  "md5": "bbd285748b253f89be899c6789dbc014",
+  "method": "Recovery",
+  "name": "Xiaomi 14T Taiwan",
+  "size": "6.4 GB",
+  "version": "OS3.0.304.0.WNETWXM",
+  "actual_size": 6492458559,
+  "received": 673041,
+  "partitions": 39,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 753664,
+      "sha256": "1fa2116abb91c1577439aed6c2bbb7f93ef87d39a31d5f3ffd0b5367e0bdcf33",
+      "kind": "no-emi"
+    }
+  ]
+}

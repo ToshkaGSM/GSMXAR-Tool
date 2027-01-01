@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "evergreen_tr_global",
+  "date": "2024-04-07",
+  "link": "https://cdnorg.d.miui.com/OS1.0.1.0.TGBTRXM/miui_EVERGREENTRGlobal_OS1.0.1.0.TGBTRXM_63803823e1_13.0.zip",
+  "md5": "63803823e15f213bcbc7b9ebfc9f509f",
+  "method": "Recovery",
+  "name": "POCO M4 Pro 5G Turkey",
+  "size": "3.8 GB",
+  "version": "OS1.0.1.0.TGBTRXM",
+  "actual_size": 3805678298,
+  "received": 585986,
+  "partitions": 22,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 413696,
+      "sha256": "68125fbe2ded282f8dd0313a6a4636cd1ff986294828175320c9f02cdc25e23c",
+      "kind": "gfh"
+    }
+  ]
+}

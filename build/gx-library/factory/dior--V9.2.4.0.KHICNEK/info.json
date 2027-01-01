@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "dior",
+  "date": "2018-09-07",
+  "link": "https://cdnorg.d.miui.com/V9.2.4.0.KHICNEK/miui_HMNoteLTE_V9.2.4.0.KHICNEK_5cf02cdf58_4.4.zip",
+  "md5": "5cf02cdf58c3904d0c02fa858cb9f065",
+  "method": "Recovery",
+  "name": "Redmi Note 4G China",
+  "size": "515.2 MB",
+  "version": "V9.2.4.0.KHICNEK",
+  "actual_size": 491286451,
+  "received": 315349,
+  "partitions": 0,
+  "files": []
+}

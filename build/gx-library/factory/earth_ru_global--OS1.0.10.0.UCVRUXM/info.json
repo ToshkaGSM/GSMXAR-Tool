@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "earth_ru_global",
+  "date": "2025-09-11",
+  "link": "https://cdnorg.d.miui.com/OS1.0.10.0.UCVRUXM/miui_EARTHRUGlobal_OS1.0.10.0.UCVRUXM_a9954558cd_14.0.zip",
+  "md5": "a9954558cdc827aa06279d9df9e1d989",
+  "method": "Recovery",
+  "name": "Redmi 12C / POCO C55 Russia",
+  "size": "4.2 GB",
+  "version": "OS1.0.10.0.UCVRUXM",
+  "actual_size": 4179943907,
+  "received": 455603,
+  "partitions": 19,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 315392,
+      "sha256": "83ea179b679e888f1489e65e8812054ef719123bd038d657c94f12778e274155",
+      "kind": "other"
+    }
+  ]
+}

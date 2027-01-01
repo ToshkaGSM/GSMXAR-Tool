@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "klein_ru_global",
+  "date": "2026-07-29",
+  "link": "https://cdnorg.d.miui.com/V816.0.4.0.WGSRUXM/miui_KLEINRUGlobal_V816.0.4.0.WGSRUXM_642c49e371_16.0.zip",
+  "md5": "642c49e371bfb94bbc50aca3afae833d",
+  "method": "Recovery",
+  "name": "Redmi A3x Russia",
+  "size": "3.0 GB",
+  "version": "V816.0.4.0.WGSRUXM",
+  "actual_size": 3007747544,
+  "received": 259001,
+  "partitions": 30,
+  "files": []
+}

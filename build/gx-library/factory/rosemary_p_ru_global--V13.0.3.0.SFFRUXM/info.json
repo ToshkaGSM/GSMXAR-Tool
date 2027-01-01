@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "rosemary_p_ru_global",
+  "date": "2022-10-17",
+  "link": "https://cdnorg.d.miui.com/V13.0.3.0.SFFRUXM/miui_ROSEMARYPRUGlobal_V13.0.3.0.SFFRUXM_9cca1050d1_12.0.zip",
+  "md5": "9cca1050d187b957f4e9a911c6a74033",
+  "method": "Recovery",
+  "name": "POCO M5S Russia",
+  "size": "3.3 GB",
+  "version": "V13.0.3.0.SFFRUXM",
+  "actual_size": 3290405283,
+  "received": 520851,
+  "partitions": 20,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 348160,
+      "sha256": "2736575d233c90f66cb23f0928dfa7dc27f01005d32a52007668d35b758d3b7b",
+      "kind": "gfh"
+    }
+  ]
+}

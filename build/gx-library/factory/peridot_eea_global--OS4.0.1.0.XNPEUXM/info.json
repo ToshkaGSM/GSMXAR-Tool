@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "peridot_eea_global",
+  "date": "2026-12-16",
+  "link": "https://cdnorg.d.miui.com/OS4.0.1.0.XNPEUXM/peridot_eea_global-ota_full-OS4.0.1.0.XNPEUXM-user-17.0-85c9de506c.zip",
+  "md5": "85c9de506ca90691e66b9029596d6c34",
+  "method": "Recovery",
+  "name": "POCO F6 EEA",
+  "size": "6.7 GB",
+  "version": "OS4.0.1.0.XNPEUXM",
+  "actual_size": 6710998961,
+  "received": 389355,
+  "partitions": 40,
+  "files": []
+}

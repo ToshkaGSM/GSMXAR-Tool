@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "viva_tr_global",
+  "date": "2024-04-01",
+  "link": "https://cdnorg.d.miui.com/OS1.0.1.0.TGDTRXM/miui_VIVATRGlobal_OS1.0.1.0.TGDTRXM_62e13eefde_13.0.zip",
+  "md5": "62e13eefdeddfad361a9e6707d317e8c",
+  "method": "Recovery",
+  "name": "Redmi Note 11 Pro 4G Turkey",
+  "size": "3.8 GB",
+  "version": "OS1.0.1.0.TGDTRXM",
+  "actual_size": 3721076117,
+  "received": 555024,
+  "partitions": 21,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 360448,
+      "sha256": "ffa58f9b96a4cc5760bd9e316b41cd1f18b88aebfd4a25f0837b15a55fac712c",
+      "kind": "gfh"
+    }
+  ]
+}

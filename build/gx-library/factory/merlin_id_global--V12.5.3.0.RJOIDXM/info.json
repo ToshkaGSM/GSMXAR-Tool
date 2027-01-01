@@ -1,0 +1,40 @@
+{
+  "branch": "Stable",
+  "codename": "merlin_id_global",
+  "date": "2021-11-29",
+  "link": "https://cdnorg.d.miui.com/V12.5.3.0.RJOIDXM/miui_MERLINIDGlobal_V12.5.3.0.RJOIDXM_c20abc8085_11.0.zip",
+  "md5": "c20abc8085be5ac849a8f1decca07167",
+  "method": "Recovery",
+  "name": "Redmi Note 9 Indonesia",
+  "size": "2.5 GB",
+  "version": "V12.5.3.0.RJOIDXM",
+  "actual_size": 2430496722,
+  "received": 671707,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 282800,
+      "sha256": "4e24bc6eafa51fd333e32141da10c4dd8ef00e7111b754d8abad1af1b5512e8a",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw.img",
+      "origin": "zip-crc",
+      "length": 280752,
+      "sha256": "79a7d8cfdc7293397449fd46cbe326d3d1f1682c89cbd9f09a43db913250e713",
+      "kind": "gfh"
+    },
+    {
+      "name": "preloader_ufs.img",
+      "member": "preloader_ufs.img",
+      "origin": "zip-crc",
+      "length": 282800,
+      "sha256": "4e24bc6eafa51fd333e32141da10c4dd8ef00e7111b754d8abad1af1b5512e8a",
+      "kind": "other"
+    }
+  ]
+}

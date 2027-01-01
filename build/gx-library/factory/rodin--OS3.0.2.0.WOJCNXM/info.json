@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "rodin",
+  "date": "2025-10-28",
+  "link": "https://cdnorg.d.miui.com/OS3.0.2.0.WOJCNXM/rodin-ota_full-OS3.0.2.0.WOJCNXM-user-16.0-710d36eea5.zip",
+  "md5": "710d36eea5b6f8c496ea6e0db8860c9d",
+  "method": "Recovery",
+  "name": "Redmi Turbo 4 China",
+  "size": "7.4 GB",
+  "version": "OS3.0.2.0.WOJCNXM",
+  "actual_size": 7408942610,
+  "received": 750797,
+  "partitions": 39,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 925696,
+      "sha256": "f51b28a8da1ae1de3f87beea872a99a1f05c58bc6cb463500cd4cef637546dbb",
+      "kind": "no-emi"
+    }
+  ]
+}

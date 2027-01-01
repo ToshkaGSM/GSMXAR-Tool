@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "venus_id_global",
+  "date": "2026-01-14",
+  "link": "https://cdnorg.d.miui.com/OS2.0.4.0.UKBIDXM/venus_id_global-ota_full-OS2.0.4.0.UKBIDXM-user-14.0-bd703248e8.zip",
+  "md5": "bd703248e8e1ecbb595f52d23cfa6a2c",
+  "method": "Recovery",
+  "name": "Mi 11 Indonesia",
+  "size": "5.3 GB",
+  "version": "OS2.0.4.0.UKBIDXM",
+  "actual_size": 5223422482,
+  "received": 344653,
+  "partitions": 28,
+  "files": []
+}

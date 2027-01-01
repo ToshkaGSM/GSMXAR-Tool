@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "pissarro_global",
+  "date": "2024-10-25",
+  "link": "https://cdnorg.d.miui.com/OS1.0.10.0.TKTMIXM/miui_PISSARROGlobal_OS1.0.10.0.TKTMIXM_22f7d6c33f_13.0.zip",
+  "md5": "22f7d6c33f72e01f2b994488b484e1b7",
+  "method": "Recovery",
+  "name": "Redmi Note 11 Pro+ 5G Global",
+  "size": "3.9 GB",
+  "version": "OS1.0.10.0.TKTMIXM",
+  "actual_size": 3812059896,
+  "received": 619156,
+  "partitions": 25,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 466944,
+      "sha256": "fc47ec1709e3889716a49b84781eac6d33a0a1869cb61e587aa1ba2528927e2e",
+      "kind": "gfh"
+    }
+  ]
+}

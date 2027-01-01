@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "fuxi_tr_global",
+  "date": "2023-02-27",
+  "link": "https://cdnorg.d.miui.com/V14.0.3.0.TMCTRXM/miui_FUXITRGlobal_V14.0.3.0.TMCTRXM_fed6212609_13.0.zip",
+  "md5": "fed621260942a39251a91d8c7ba07245",
+  "method": "Recovery",
+  "name": "Xiaomi 13 Turkey",
+  "size": "5.5 GB",
+  "version": "V14.0.3.0.TMCTRXM",
+  "actual_size": 5494182524,
+  "received": 358086,
+  "partitions": 36,
+  "files": []
+}

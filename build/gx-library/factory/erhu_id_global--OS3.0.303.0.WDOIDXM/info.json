@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "erhu_id_global",
+  "date": "2026-12-11",
+  "link": "https://cdnorg.d.miui.com/OS3.0.303.0.WDOIDXM/erhu_id_global-ota_full-OS3.0.303.0.WDOIDXM-user-16.0-ebf2c4b76a.zip",
+  "md5": "ebf2c4b76af46bf1c1332f91b322ec8d",
+  "method": "Recovery",
+  "name": "Redmi Pad 2 SE 4G Indonesia",
+  "size": "5.0 GB",
+  "version": "OS3.0.303.0.WDOIDXM",
+  "actual_size": 5035716070,
+  "received": 335589,
+  "partitions": 31,
+  "files": []
+}

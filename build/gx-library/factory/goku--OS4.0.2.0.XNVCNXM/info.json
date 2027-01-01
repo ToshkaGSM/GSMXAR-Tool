@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "goku",
+  "date": "2026-12-01",
+  "link": "https://cdnorg.d.miui.com/OS4.0.2.0.XNVCNXM/goku-ota_full-OS4.0.2.0.XNVCNXM-user-17.0-9825c6c893.zip",
+  "md5": "9825c6c8939d2d98b9bdcadec0c4a108",
+  "method": "Recovery",
+  "name": "MIX Fold 4 China",
+  "size": "8.2 GB",
+  "version": "OS4.0.2.0.XNVCNXM",
+  "actual_size": 8225805095,
+  "received": 431171,
+  "partitions": 41,
+  "files": []
+}

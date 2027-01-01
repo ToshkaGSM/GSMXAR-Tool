@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "plato_tw_global",
+  "date": "2024-11-06",
+  "link": "https://cdnorg.d.miui.com/OS1.0.6.0.ULQTWXM/miui_PLATOTWGlobal_OS1.0.6.0.ULQTWXM_b85ee63463_14.0.zip",
+  "md5": "b85ee63463f99a05bceb04b03d8a4235",
+  "method": "Recovery",
+  "name": "Xiaomi 12T Taiwan",
+  "size": "5.4 GB",
+  "version": "OS1.0.6.0.ULQTWXM",
+  "actual_size": 5337923498,
+  "received": 576236,
+  "partitions": 33,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 487424,
+      "sha256": "7fe724527393393963fdadb96df01093e7fc7ae838140cb99183b177354eb8d2",
+      "kind": "gfh"
+    }
+  ]
+}

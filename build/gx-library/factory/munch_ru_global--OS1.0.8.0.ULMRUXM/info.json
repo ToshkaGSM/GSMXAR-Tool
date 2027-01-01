@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "munch_ru_global",
+  "date": "2026-06-12",
+  "link": "https://cdnorg.d.miui.com/OS1.0.8.0.ULMRUXM/miui_MUNCHRUGlobal_OS1.0.8.0.ULMRUXM_976978f863_14.0.zip",
+  "md5": "976978f86300f75b601e49eded668255",
+  "method": "Recovery",
+  "name": "POCO F4 Russia",
+  "size": "4.7 GB",
+  "version": "OS1.0.8.0.ULMRUXM",
+  "actual_size": 4694849766,
+  "received": 328856,
+  "partitions": 28,
+  "files": []
+}

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "selene_eea_global",
+  "date": "2024-06-07",
+  "link": "https://cdnorg.d.miui.com/V14.0.9.0.TKUEUXM/miui_SELENEEEAGlobal_V14.0.9.0.TKUEUXM_2af6d64b91_13.0.zip",
+  "md5": "2af6d64b91b7a4689c77cfd90cfcaafa",
+  "method": "Recovery",
+  "name": "Redmi 10 / Redmi 10 2022 EEA",
+  "size": "3.5 GB",
+  "version": "V14.0.9.0.TKUEUXM",
+  "actual_size": 3586987946,
+  "received": 516269,
+  "partitions": 18,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 307200,
+      "sha256": "f49104d84a87030eee5d234cb0d3c31948eab6269083f440b1630dc665a348f9",
+      "kind": "other"
+    }
+  ]
+}

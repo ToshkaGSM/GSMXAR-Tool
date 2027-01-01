@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "lotus",
+  "date": "2020-11-26",
+  "link": "https://cdnorg.d.miui.com/V11.0.8.0.OFICNXM/miui_MIPLAY_V11.0.8.0.OFICNXM_d82ce7bb30_8.1.zip",
+  "md5": "d82ce7bb3080c2591fc5890eb55fd921",
+  "method": "Recovery",
+  "name": "Mi Play China",
+  "size": "2.0 GB",
+  "version": "V11.0.8.0.OFICNXM",
+  "actual_size": 2089593215,
+  "received": 281867,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader.img",
+      "origin": "zip-crc",
+      "length": 235008,
+      "sha256": "eca57c7b4a18c5239f0b21b514ec8f351c94d36a85218bf77a782b60bd13df22",
+      "kind": "full"
+    }
+  ]
+}

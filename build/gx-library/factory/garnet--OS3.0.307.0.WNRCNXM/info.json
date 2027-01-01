@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "garnet",
+  "date": "2026-11-25",
+  "link": "https://cdnorg.d.miui.com/OS3.0.307.0.WNRCNXM/garnet-ota_full-OS3.0.307.0.WNRCNXM-user-16.0-95617724a1.zip",
+  "md5": "95617724a1a61508ad9bed28aa8added",
+  "method": "Recovery",
+  "name": "Redmi Note 13 Pro 5G China",
+  "size": "6.4 GB",
+  "version": "OS3.0.307.0.WNRCNXM",
+  "actual_size": 6452504900,
+  "received": 386880,
+  "partitions": 33,
+  "files": []
+}

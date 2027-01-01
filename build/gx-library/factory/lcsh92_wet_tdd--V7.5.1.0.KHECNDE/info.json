@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "lcsh92_wet_tdd",
+  "date": "2018-08-03",
+  "link": "https://cdnorg.d.miui.com/V7.5.1.0.KHECNDE/miui_HMNoteTD_V7.5.1.0.KHECNDE_b9b75c8daf_4.4.zip",
+  "md5": "b9b75c8daf7caff9e1b990c4a6ca2869",
+  "method": "Recovery",
+  "name": "Redmi Note 1 TD China",
+  "size": "516.3 MB",
+  "version": "V7.5.1.0.KHECNDE",
+  "actual_size": 516297250,
+  "received": 355500,
+  "partitions": 0,
+  "files": []
+}

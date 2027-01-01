@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "spinel_tw_global",
+  "date": "2026-11-05",
+  "link": "https://cdnorg.d.miui.com/OS3.0.302.0.WPGTWXM/spinel_tw_global-ota_full-OS3.0.302.0.WPGTWXM-user-16.0-f389b18792.zip",
+  "md5": "f389b187923463a20294c569cc1a0964",
+  "method": "Recovery",
+  "name": "Redmi Note 15 4G Taiwan",
+  "size": "5.8 GB",
+  "version": "OS3.0.302.0.WPGTWXM",
+  "actual_size": 5783664082,
+  "received": 557934,
+  "partitions": 27,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 376832,
+      "sha256": "9364d28c12ac808d21b3a7e0b2c1fa732a43c6318ffaecaa03ec6e29dcd425ec",
+      "kind": "no-emi"
+    }
+  ]
+}

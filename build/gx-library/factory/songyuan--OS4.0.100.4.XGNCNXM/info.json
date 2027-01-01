@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "songyuan",
+  "date": "2026-12-26",
+  "link": "https://cdnorg.d.miui.com/OS4.0.100.4.XGNCNXM/songyuan-ota_full-OS4.0.100.4.XGNCNXM-user-17.0-0fbb5ed111.zip",
+  "md5": "null",
+  "method": "Recovery",
+  "name": "Redmi K100 Pro Max China",
+  "size": "10.0 GB",
+  "version": "OS4.0.100.4.XGNCNXM",
+  "actual_size": 10030394264,
+  "received": 502936,
+  "partitions": 59,
+  "files": []
+}

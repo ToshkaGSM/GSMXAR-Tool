@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "plato_eea_global",
+  "date": "2023-11-20",
+  "link": "https://cdnorg.d.miui.com/V14.0.17.0.TLQEUXM/miui_PLATOEEAGlobal_V14.0.17.0.TLQEUXM_b640197aba_13.0.zip",
+  "md5": "b640197ababd9707e8ae165258ea5323",
+  "method": "Recovery",
+  "name": "Xiaomi 12T EEA",
+  "size": "5.2 GB",
+  "version": "V14.0.17.0.TLQEUXM",
+  "actual_size": 5143000708,
+  "received": 567975,
+  "partitions": 33,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 483328,
+      "sha256": "453094662c9272e425c617ce823a5abdb138e26d7808a5d8f4dc3da83ded19ec",
+      "kind": "gfh"
+    }
+  ]
+}

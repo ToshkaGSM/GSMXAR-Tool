@@ -1,0 +1,40 @@
+{
+  "branch": "Stable",
+  "codename": "lancelot_eea_global",
+  "date": "2023-01-31",
+  "link": "https://cdnorg.d.miui.com/V13.0.3.0.SJCEUXM/miui_LANCELOTEEAGlobal_V13.0.3.0.SJCEUXM_f7755ce0ba_12.0.zip",
+  "md5": "f7755ce0ba70b1796c1db2cf1f4a13dc",
+  "method": "Recovery",
+  "name": "Redmi 9 EEA",
+  "size": "2.8 GB",
+  "version": "V13.0.3.0.SJCEUXM",
+  "actual_size": 2800264449,
+  "received": 681913,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 288796,
+      "sha256": "f47adddb170e911e22ba094ef7d93b8e1030fe54993db003694bb437e778e08c",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw.img",
+      "origin": "zip-crc",
+      "length": 286748,
+      "sha256": "ef7d4cde7bf85d9ac1696f21ab3d28ec047e6e725151f47d995f921dcc74b1e5",
+      "kind": "gfh"
+    },
+    {
+      "name": "preloader_ufs.img",
+      "member": "preloader_ufs.img",
+      "origin": "zip-crc",
+      "length": 288796,
+      "sha256": "f47adddb170e911e22ba094ef7d93b8e1030fe54993db003694bb437e778e08c",
+      "kind": "other"
+    }
+  ]
+}

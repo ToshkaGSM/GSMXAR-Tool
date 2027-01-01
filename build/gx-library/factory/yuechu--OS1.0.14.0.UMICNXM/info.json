@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "yuechu",
+  "date": "2024-12-04",
+  "link": "https://cdnorg.d.miui.com/OS1.0.14.0.UMICNXM/miui_YUECHU_OS1.0.14.0.UMICNXM_efd9540957_14.0.zip",
+  "md5": "efd9540957a0855adba093c7d8549ce7",
+  "method": "Recovery",
+  "name": "Xiaomi Civi 3 China",
+  "size": "6.3 GB",
+  "version": "OS1.0.14.0.UMICNXM",
+  "actual_size": 6379312282,
+  "received": 602475,
+  "partitions": 33,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 487424,
+      "sha256": "14b2db6fcf1a44bd31de5f3026a51235c800857a26c9b9ddb4ea31bc3912c22e",
+      "kind": "gfh"
+    }
+  ]
+}

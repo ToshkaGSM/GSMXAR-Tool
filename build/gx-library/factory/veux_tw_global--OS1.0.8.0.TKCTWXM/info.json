@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "veux_tw_global",
+  "date": "2024-12-26",
+  "link": "https://cdnorg.d.miui.com/OS1.0.8.0.TKCTWXM/miui_VEUXTWGlobal_OS1.0.8.0.TKCTWXM_f3804ef840_13.0.zip",
+  "md5": "f3804ef8406e4ced3754a54f44bca1f1",
+  "method": "Recovery",
+  "name": "Redmi Note 11 Pro 5G / POCO X4 Pro 5G Taiwan",
+  "size": "3.8 GB",
+  "version": "OS1.0.8.0.TKCTWXM",
+  "actual_size": 3728413000,
+  "received": 382113,
+  "partitions": 27,
+  "files": []
+}

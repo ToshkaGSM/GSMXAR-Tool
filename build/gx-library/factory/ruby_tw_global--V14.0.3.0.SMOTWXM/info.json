@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "ruby_tw_global",
+  "date": "2023-09-20",
+  "link": "https://cdnorg.d.miui.com/V14.0.3.0.SMOTWXM/miui_RUBYTWGlobal_V14.0.3.0.SMOTWXM_c701565739_12.0.zip",
+  "md5": "c701565739725478af39bc161e9a2064",
+  "method": "Recovery",
+  "name": "Redmi Note 12 Pro / Pro+ 5G Taiwan",
+  "size": "4.1 GB",
+  "version": "V14.0.3.0.SMOTWXM",
+  "actual_size": 4091452830,
+  "received": 534372,
+  "partitions": 24,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 475136,
+      "sha256": "41375bcd4a8b37a5181e2f7b0e92b4554685fdb64f1419039278b3407fbc1268",
+      "kind": "gfh"
+    }
+  ]
+}

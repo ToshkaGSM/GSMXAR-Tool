@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "nuwa_tr_global",
+  "date": "2023-02-27",
+  "link": "https://cdnorg.d.miui.com/V14.0.3.0.TMBTRXM/miui_NUWATRGlobal_V14.0.3.0.TMBTRXM_2e90882797_13.0.zip",
+  "md5": "2e908827970b60b4f85646de0431bf03",
+  "method": "Recovery",
+  "name": "Xiaomi 13 Pro Turkey",
+  "size": "5.6 GB",
+  "version": "V14.0.3.0.TMBTRXM",
+  "actual_size": 5530309366,
+  "received": 359244,
+  "partitions": 36,
+  "files": []
+}

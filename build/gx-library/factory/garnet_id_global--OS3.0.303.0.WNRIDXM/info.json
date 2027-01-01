@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "garnet_id_global",
+  "date": "2026-11-11",
+  "link": "https://cdnorg.d.miui.com/OS3.0.303.0.WNRIDXM/garnet_id_global-ota_full-OS3.0.303.0.WNRIDXM-user-16.0-4a40531031.zip",
+  "md5": "4a40531031c28d182b225d8b614daf2d",
+  "method": "Recovery",
+  "name": "Redmi Note 13 Pro 5G / POCO X6 5G Indonesia",
+  "size": "5.9 GB",
+  "version": "OS3.0.303.0.WNRIDXM",
+  "actual_size": 5889640114,
+  "received": 376753,
+  "partitions": 33,
+  "files": []
+}

@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "manet",
+  "date": "2026-12-22",
+  "link": "https://cdnorg.d.miui.com/OS4.0.4.0.XNMCNXM/manet-ota_full-OS4.0.4.0.XNMCNXM-user-17.0-a2fc9fb5d0.zip",
+  "md5": "a2fc9fb5d016020ba977486a4eede2e5",
+  "method": "Recovery",
+  "name": "Redmi K70 Pro China",
+  "size": "7.5 GB",
+  "version": "OS4.0.4.0.XNMCNXM",
+  "actual_size": 7539635636,
+  "received": 410335,
+  "partitions": 41,
+  "files": []
+}

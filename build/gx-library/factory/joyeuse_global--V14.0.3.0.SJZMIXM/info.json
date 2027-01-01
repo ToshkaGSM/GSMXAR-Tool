@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "joyeuse_global",
+  "date": "2023-03-27",
+  "link": "https://cdnorg.d.miui.com/V14.0.3.0.SJZMIXM/miui_JOYEUSEGlobal_V14.0.3.0.SJZMIXM_df17e3fabf_12.0.zip",
+  "md5": "df17e3fabf2284cc28efe8d10d012007",
+  "method": "Recovery",
+  "name": "Redmi Note 9 Pro Global",
+  "size": "2.9 GB",
+  "version": "V14.0.3.0.SJZMIXM",
+  "actual_size": 2890193683,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

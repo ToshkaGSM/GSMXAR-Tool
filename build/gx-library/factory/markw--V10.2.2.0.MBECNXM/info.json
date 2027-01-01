@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "markw",
+  "date": "2019-05-21",
+  "link": "https://cdnorg.d.miui.com/V10.2.2.0.MBECNXM/miui_HM4Pro_V10.2.2.0.MBECNXM_988d0d76c0_6.0.zip",
+  "md5": "988d0d76c0884dfca7638c42ca35e443",
+  "method": "Recovery",
+  "name": "Redmi 4 Prime China",
+  "size": "1.7 GB",
+  "version": "V10.2.2.0.MBECNXM",
+  "actual_size": 1557620023,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

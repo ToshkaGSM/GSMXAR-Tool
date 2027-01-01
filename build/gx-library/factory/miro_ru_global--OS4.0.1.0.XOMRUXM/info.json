@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "miro_ru_global",
+  "date": "2026-12-09",
+  "link": "https://cdnorg.d.miui.com/OS4.0.1.0.XOMRUXM/miro_ru_global-ota_full-OS4.0.1.0.XOMRUXM-user-17.0-4996424a5c.zip",
+  "md5": "4996424a5ca29c12db538c200a11191b",
+  "method": "Recovery",
+  "name": "Redmi K80 Pro / POCO F7 Ultra Russia",
+  "size": "8.2 GB",
+  "version": "OS4.0.1.0.XOMRUXM",
+  "actual_size": 8171580216,
+  "received": 444021,
+  "partitions": 48,
+  "files": []
+}

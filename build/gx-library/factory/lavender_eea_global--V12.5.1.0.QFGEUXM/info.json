@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "lavender_eea_global",
+  "date": "2021-09-13",
+  "link": "https://cdnorg.d.miui.com/V12.5.1.0.QFGEUXM/miui_LAVENDEREEAGlobal_V12.5.1.0.QFGEUXM_39f6c7990f_10.0.zip",
+  "md5": "39f6c7990f9d8dba751742bc3b01115d",
+  "method": "Recovery",
+  "name": "Redmi Note 7 EEA",
+  "size": "2.4 GB",
+  "version": "V12.5.1.0.QFGEUXM",
+  "actual_size": 2312467834,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

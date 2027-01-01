@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "cmi_eea_global",
+  "date": "2026-02-25",
+  "link": "https://cdnorg.d.miui.com/OS1.0.3.0.TJAEUXM/miui_CMIEEAGlobal_OS1.0.3.0.TJAEUXM_c21940ede5_13.0.zip",
+  "md5": "null",
+  "method": "Recovery",
+  "name": "Mi 10 Pro EEA",
+  "size": "4.2 GB",
+  "version": "OS1.0.3.0.TJAEUXM",
+  "actual_size": 4219817083,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

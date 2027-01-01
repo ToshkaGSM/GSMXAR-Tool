@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "beryl_global",
+  "date": "2025-11-21",
+  "link": "https://cdnorg.d.miui.com/OS2.0.208.0.VOQMIXM/beryl_global-ota_full-OS2.0.208.0.VOQMIXM-user-15.0-60d7e3f876.zip",
+  "md5": "60d7e3f8769862ef9f6bec63f2cf1d3a",
+  "method": "Recovery",
+  "name": "Redmi Note 14 5G / POCO M7 Pro 5G Global",
+  "size": "5.3 GB",
+  "version": "OS2.0.208.0.VOQMIXM",
+  "actual_size": 5226714451,
+  "received": 570755,
+  "partitions": 28,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 479232,
+      "sha256": "4f7b33a5b8e68fe0b3ae7413388327615f8e028484a377026c9ad9b7574e3647",
+      "kind": "gfh"
+    }
+  ]
+}

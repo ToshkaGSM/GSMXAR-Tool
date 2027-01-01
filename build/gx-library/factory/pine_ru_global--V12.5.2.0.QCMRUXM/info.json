@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "pine_ru_global",
+  "date": "2022-01-10",
+  "link": "https://cdnorg.d.miui.com/V12.5.2.0.QCMRUXM/miui_PINERUGlobal_V12.5.2.0.QCMRUXM_c423a86604_10.0.zip",
+  "md5": "c423a86604532f729b47c795687863ed",
+  "method": "Recovery",
+  "name": "Redmi 7A Russia",
+  "size": "1.9 GB",
+  "version": "V12.5.2.0.QCMRUXM",
+  "actual_size": 1912887304,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

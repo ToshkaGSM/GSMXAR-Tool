@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "camellian_ru_global",
+  "date": "2021-11-23",
+  "link": "https://cdnorg.d.miui.com/V12.5.1.0.RKSRUXM/miui_CAMELLIANRUGlobal_V12.5.1.0.RKSRUXM_f01a60544f_11.0.zip",
+  "md5": "f01a60544f561696d639c51dc2f75aee",
+  "method": "Recovery",
+  "name": "Redmi Note 10T / POCO M3 Pro Russia",
+  "size": "2.5 GB",
+  "version": "V12.5.1.0.RKSRUXM",
+  "actual_size": 2448322936,
+  "received": 481152,
+  "partitions": 19,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 389120,
+      "sha256": "d5b496a1e4b8e4a474c00843616c3ab200e8d3ea0d0bed5dfb75067aba6799ce",
+      "kind": "gfh"
+    }
+  ]
+}

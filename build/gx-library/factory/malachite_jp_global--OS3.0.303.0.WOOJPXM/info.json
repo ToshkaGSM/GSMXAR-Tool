@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "malachite_jp_global",
+  "date": "2026-10-12",
+  "link": "https://cdnorg.d.miui.com/OS3.0.303.0.WOOJPXM/malachite_jp_global-ota_full-OS3.0.303.0.WOOJPXM-user-16.0-7b87c04728.zip",
+  "md5": "7b87c04728c37fc24ac2280ee7d84526",
+  "method": "Recovery",
+  "name": "Redmi Note 14 Pro / POCO X7 Japan",
+  "size": "6.5 GB",
+  "version": "OS3.0.303.0.WOOJPXM",
+  "actual_size": 6463713336,
+  "received": 712524,
+  "partitions": 36,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 847872,
+      "sha256": "100f621da00fcbbb79ea28d2f82b1a5a5c45159a65345c764c1b5db165c91958",
+      "kind": "no-emi"
+    }
+  ]
+}

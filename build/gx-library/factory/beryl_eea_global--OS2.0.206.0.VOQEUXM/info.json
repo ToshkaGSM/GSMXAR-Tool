@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "beryl_eea_global",
+  "date": "2025-11-21",
+  "link": "https://cdnorg.d.miui.com/OS2.0.206.0.VOQEUXM/beryl_eea_global-ota_full-OS2.0.206.0.VOQEUXM-user-15.0-125c1cbb03.zip",
+  "md5": "125c1cbb036e91cfe3e2f2f0e93fe94e",
+  "method": "Recovery",
+  "name": "Redmi Note 14 5G / POCO M7 Pro 5G EEA",
+  "size": "5.3 GB",
+  "version": "OS2.0.206.0.VOQEUXM",
+  "actual_size": 5256834146,
+  "received": 572356,
+  "partitions": 28,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 479232,
+      "sha256": "70cfe1fbc0f21f9ee14ba8e78499c0fbe7dc70f690a33c188fb2a676fc3128f0",
+      "kind": "gfh"
+    }
+  ]
+}

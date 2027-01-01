@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "prada",
+  "date": "2019-05-21",
+  "link": "https://cdnorg.d.miui.com/V10.2.2.0.MCECNXM/miui_HM4_V10.2.2.0.MCECNXM_d4251f8a27_6.0.zip",
+  "md5": "d4251f8a272f17b06b0884ee79cb08ae",
+  "method": "Recovery",
+  "name": "Redmi 4 China",
+  "size": "1.6 GB",
+  "version": "V10.2.2.0.MCECNXM",
+  "actual_size": 1527972407,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "vida_in_global",
+  "date": "2022-09-06",
+  "link": "https://cdnorg.d.miui.com/V13.0.3.0.SGDINXM/miui_VIDAINGlobal_V13.0.3.0.SGDINXM_a906d719c2_12.0.zip",
+  "md5": "a906d719c25c3d512db5cbc5b09aa260",
+  "method": "Recovery",
+  "name": "Redmi Note 11 Pro 4G India",
+  "size": "3.0 GB",
+  "version": "V13.0.3.0.SGDINXM",
+  "actual_size": 3038097006,
+  "received": 505622,
+  "partitions": 19,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 360448,
+      "sha256": "b2f103b2aeae0b77876e4126dfc331f6dc7ee69cc0dd99eca5707aaac7d66b6a",
+      "kind": "gfh"
+    }
+  ]
+}

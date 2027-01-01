@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "xaga_in_global",
+  "date": "2023-11-29",
+  "link": "https://cdnorg.d.miui.com/V14.0.6.0.TLOINXM/miui_XAGAINGlobal_V14.0.6.0.TLOINXM_3b41cc4ccf_13.0.zip",
+  "md5": "3b41cc4ccf896ffb67cb0f9ebeeb7a6a",
+  "method": "Recovery",
+  "name": "Redmi K50i / Pro India",
+  "size": "5.0 GB",
+  "version": "V14.0.6.0.TLOINXM",
+  "actual_size": 5023955744,
+  "received": 564886,
+  "partitions": 33,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 483328,
+      "sha256": "7af262b19889a646f86c6bb372d14b8e65286c97da24facd6e8d22cfa2ce8a44",
+      "kind": "gfh"
+    }
+  ]
+}

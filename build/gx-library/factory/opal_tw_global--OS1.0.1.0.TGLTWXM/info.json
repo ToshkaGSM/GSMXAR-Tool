@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "opal_tw_global",
+  "date": "2024-03-18",
+  "link": "https://cdnorg.d.miui.com/OS1.0.1.0.TGLTWXM/miui_OPALTWGlobal_OS1.0.1.0.TGLTWXM_4978707ffb_13.0.zip",
+  "md5": "4978707ffb54b09bfc318d35cd4dd3b1",
+  "method": "Recovery",
+  "name": "Redmi Note 11S 5G Taiwan",
+  "size": "3.8 GB",
+  "version": "OS1.0.1.0.TGLTWXM",
+  "actual_size": 3754207972,
+  "received": 581937,
+  "partitions": 22,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 413696,
+      "sha256": "76c57a5592881217db52cb367c45234dce8b21ce512f4fa03bc6bf952e38b4b0",
+      "kind": "gfh"
+    }
+  ]
+}

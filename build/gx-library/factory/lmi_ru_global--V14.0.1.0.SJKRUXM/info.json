@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "lmi_ru_global",
+  "date": "2023-04-06",
+  "link": "https://cdnorg.d.miui.com/V14.0.1.0.SJKRUXM/miui_LMIRUGlobal_V14.0.1.0.SJKRUXM_a93cfe1001_12.0.zip",
+  "md5": "a93cfe1001e01419dabc6d5375b604e3",
+  "method": "Recovery",
+  "name": "POCO F2 Pro Russia",
+  "size": "3.7 GB",
+  "version": "V14.0.1.0.SJKRUXM",
+  "actual_size": 3604101572,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "rosy_global",
+  "date": "2020-01-09",
+  "link": "https://cdnorg.d.miui.com/V11.0.2.0.ODAMIXM/miui_HM5Global_V11.0.2.0.ODAMIXM_25c20fae94_8.1.zip",
+  "md5": "25c20fae9411ec2ac647f289662a450f",
+  "method": "Recovery",
+  "name": "Redmi 5 Global",
+  "size": "1.5 GB",
+  "version": "V11.0.2.0.ODAMIXM",
+  "actual_size": 1492728577,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

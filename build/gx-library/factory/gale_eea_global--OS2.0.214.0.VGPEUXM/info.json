@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "gale_eea_global",
+  "date": "2026-12-02",
+  "link": "https://cdnorg.d.miui.com/OS2.0.214.0.VGPEUXM/gale_eea_global-ota_full-OS2.0.214.0.VGPEUXM-user-15.0-3975cd2762.zip",
+  "md5": "3975cd276287d2182d678611bc39688e",
+  "method": "Recovery",
+  "name": "Redmi 13C / POCO C65 EEA",
+  "size": "4.7 GB",
+  "version": "OS2.0.214.0.VGPEUXM",
+  "actual_size": 4692109068,
+  "received": 492661,
+  "partitions": 21,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 335872,
+      "sha256": "6fbfb6fa8c589b010dc293fe325563ca612a11927f27b355a678fba08c81361f",
+      "kind": "other"
+    }
+  ]
+}

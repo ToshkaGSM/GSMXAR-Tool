@@ -1,0 +1,40 @@
+{
+  "branch": "Stable",
+  "codename": "begonia_id_global",
+  "date": "2022-06-13",
+  "link": "https://cdnorg.d.miui.com/V12.5.6.0.RGGIDXM/miui_BEGONIAIDGlobal_V12.5.6.0.RGGIDXM_e5599068e6_11.0.zip",
+  "md5": "e5599068e6cc767b5992944d156e74fd",
+  "method": "Recovery",
+  "name": "Redmi Note 8 Pro Indonesia",
+  "size": "2.4 GB",
+  "version": "V12.5.6.0.RGGIDXM",
+  "actual_size": 2380661632,
+  "received": 735137,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 327016,
+      "sha256": "4045be44217fc12244aabafcaf241b912b390e8d523c0d56a6ce8467b06555c7",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw.img",
+      "origin": "zip-crc",
+      "length": 322920,
+      "sha256": "c9baa35dc9d8791f928e1f89e8071ea00f498b429e2342730e7a6170e88c6564",
+      "kind": "gfh"
+    },
+    {
+      "name": "preloader_ufs.img",
+      "member": "preloader_ufs.img",
+      "origin": "zip-crc",
+      "length": 327016,
+      "sha256": "4045be44217fc12244aabafcaf241b912b390e8d523c0d56a6ce8467b06555c7",
+      "kind": "other"
+    }
+  ]
+}

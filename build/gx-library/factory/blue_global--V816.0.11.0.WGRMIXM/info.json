@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "blue_global",
+  "date": "2026-11-20",
+  "link": "https://cdnorg.d.miui.com/V816.0.11.0.WGRMIXM/miui_BLUEGlobal_V816.0.11.0.WGRMIXM_882b32752d_16.0.zip",
+  "md5": "882b32752d9ce8fd7939bae15c5cde8e",
+  "method": "Recovery",
+  "name": "Redmi A3 Global",
+  "size": "2.4 GB",
+  "version": "V816.0.11.0.WGRMIXM",
+  "actual_size": 2371318350,
+  "received": 372854,
+  "partitions": 22,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 253952,
+      "sha256": "6d8948a3a2a2a2afa76de616c985e5245f3b7df91c5e4ed91fdb7eeb6ac0c63b",
+      "kind": "other"
+    }
+  ]
+}

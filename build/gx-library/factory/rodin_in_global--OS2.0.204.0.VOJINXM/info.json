@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "rodin_in_global",
+  "date": "2025-11-17",
+  "link": "https://cdnorg.d.miui.com/OS2.0.204.0.VOJINXM/rodin_in_global-ota_full-OS2.0.204.0.VOJINXM-user-15.0-35e5b82208.zip",
+  "md5": "35e5b82208daba7699f0f31bc6913f4e",
+  "method": "Recovery",
+  "name": "POCO X7 Pro India",
+  "size": "5.9 GB",
+  "version": "OS2.0.204.0.VOJINXM",
+  "actual_size": 5862064765,
+  "received": 701281,
+  "partitions": 40,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 925696,
+      "sha256": "cd6b26064f0192f6010e02b25f5f7e1178bd637d18e0e365c6270c4717ef6189",
+      "kind": "no-emi"
+    }
+  ]
+}

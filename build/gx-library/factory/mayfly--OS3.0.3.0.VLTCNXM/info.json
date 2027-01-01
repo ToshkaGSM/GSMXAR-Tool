@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "mayfly",
+  "date": "2026-03-23",
+  "link": "https://cdnorg.d.miui.com/OS3.0.3.0.VLTCNXM/mayfly-ota_full-OS3.0.3.0.VLTCNXM-user-15.0-16f6dcd338.zip",
+  "md5": "16f6dcd3383d20ccae404262cdd14340",
+  "method": "Recovery",
+  "name": "Xiaomi 12S China",
+  "size": "6.3 GB",
+  "version": "OS3.0.3.0.VLTCNXM",
+  "actual_size": 6350036109,
+  "received": 389908,
+  "partitions": 34,
+  "files": []
+}

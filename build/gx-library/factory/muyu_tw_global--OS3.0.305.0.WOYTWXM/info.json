@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "muyu_tw_global",
+  "date": "2026-10-08",
+  "link": "https://cdnorg.d.miui.com/OS3.0.305.0.WOYTWXM/muyu_tw_global-ota_full-OS3.0.305.0.WOYTWXM-user-16.0-583b969c97.zip",
+  "md5": "583b969c97b90b7c819d4b32bee1f116",
+  "method": "Recovery",
+  "name": "Xiaomi Pad 7 Pro Taiwan",
+  "size": "6.3 GB",
+  "version": "OS3.0.305.0.WOYTWXM",
+  "actual_size": 6313927103,
+  "received": 377023,
+  "partitions": 37,
+  "files": []
+}

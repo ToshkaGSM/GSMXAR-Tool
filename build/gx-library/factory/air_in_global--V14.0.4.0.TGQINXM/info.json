@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "air_in_global",
+  "date": "2023-12-18",
+  "link": "https://cdnorg.d.miui.com/V14.0.4.0.TGQINXM/miui_AIRINGlobal_V14.0.4.0.TGQINXM_323ad93ff9_13.0.zip",
+  "md5": "323ad93ff93a143ab7e274ce3e5c5465",
+  "method": "Recovery",
+  "name": "Redmi 13R 5G / POCO M6 5G India",
+  "size": "4.1 GB",
+  "version": "V14.0.4.0.TGQINXM",
+  "actual_size": 4131012336,
+  "received": 479306,
+  "partitions": 32,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 376832,
+      "sha256": "8d4e49f3aa9facb9688fd5c1d3d7bace8080a3501aadb2a4c65d6f08a8f921e3",
+      "kind": "gfh"
+    }
+  ]
+}

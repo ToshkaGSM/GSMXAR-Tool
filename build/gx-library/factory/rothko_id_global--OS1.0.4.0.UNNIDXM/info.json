@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "rothko_id_global",
+  "date": "2024-11-04",
+  "link": "https://cdnorg.d.miui.com/OS1.0.4.0.UNNIDXM/miui_ROTHKOIDGlobal_OS1.0.4.0.UNNIDXM_33a4b916d9_14.0.zip",
+  "md5": "33a4b916d99c2b57d6503907dfcf4053",
+  "method": "Recovery",
+  "name": "Xiaomi 14T Pro India",
+  "size": "5.8 GB",
+  "version": "OS1.0.4.0.UNNIDXM",
+  "actual_size": 5832164405,
+  "received": 690499,
+  "partitions": 38,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 905216,
+      "sha256": "3b7f4c0785bae8659eaef7599e146e86de2c5011e7cdb82f814b38e5b46a4eea",
+      "kind": "no-emi"
+    }
+  ]
+}

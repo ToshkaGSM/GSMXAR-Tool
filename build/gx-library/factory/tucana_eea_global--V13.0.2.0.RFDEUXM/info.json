@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "tucana_eea_global",
+  "date": "2022-09-09",
+  "link": "https://cdnorg.d.miui.com/V13.0.2.0.RFDEUXM/miui_TUCANAEEAGlobal_V13.0.2.0.RFDEUXM_4c2cbbe0bf_11.0.zip",
+  "md5": "4c2cbbe0bf22653a85bc29f44d109cf9",
+  "method": "Recovery",
+  "name": "Mi Note 10 / Note 10 Pro EEA",
+  "size": "3.2 GB",
+  "version": "V13.0.2.0.RFDEUXM",
+  "actual_size": 3202483228,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

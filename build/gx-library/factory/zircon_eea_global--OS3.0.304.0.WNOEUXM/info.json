@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "zircon_eea_global",
+  "date": "2026-11-03",
+  "link": "https://cdnorg.d.miui.com/OS3.0.304.0.WNOEUXM/zircon_eea_global-ota_full-OS3.0.304.0.WNOEUXM-user-16.0-dab21962d0.zip",
+  "md5": "dab21962d01463b8b851c14417f0939c",
+  "method": "Recovery",
+  "name": "Redmi Note 13 Pro+ 5G EEA",
+  "size": "6.5 GB",
+  "version": "OS3.0.304.0.WNOEUXM",
+  "actual_size": 6601449013,
+  "received": 638363,
+  "partitions": 38,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 626688,
+      "sha256": "8a38aadd1ffc7d163149c0f894f258f5fb224ce0e9535a4492dcb58d3efaf45d",
+      "kind": "gfh"
+    }
+  ]
+}

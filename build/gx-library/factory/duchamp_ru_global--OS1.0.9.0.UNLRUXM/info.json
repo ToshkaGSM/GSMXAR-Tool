@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "duchamp_ru_global",
+  "date": "2024-11-14",
+  "link": "https://cdnorg.d.miui.com/OS1.0.9.0.UNLRUXM/miui_DUCHAMPRUGlobal_OS1.0.9.0.UNLRUXM_50aae88e60_14.0.zip",
+  "md5": "50aae88e601d6535a3b301a176009d96",
+  "method": "Recovery",
+  "name": "POCO X6 Pro 5G Russia",
+  "size": "5.4 GB",
+  "version": "OS1.0.9.0.UNLRUXM",
+  "actual_size": 5349240638,
+  "received": 628093,
+  "partitions": 38,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 749568,
+      "sha256": "2cd07aaefb71c491897f5cb50f2682a86d3f6a3d44b6a4deaf7f9b1479987adb",
+      "kind": "no-emi"
+    }
+  ]
+}

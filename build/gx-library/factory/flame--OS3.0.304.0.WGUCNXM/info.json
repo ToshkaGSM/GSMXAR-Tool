@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "flame",
+  "date": "2026-12-03",
+  "link": "https://cdnorg.d.miui.com/OS3.0.304.0.WGUCNXM/flame-ota_full-OS3.0.304.0.WGUCNXM-user-16.0-a9e83c06e8.zip",
+  "md5": "a9e83c06e8f9a75027ba9c2363f0af29",
+  "method": "Recovery",
+  "name": "Redmi 14R 5G China",
+  "size": "4.8 GB",
+  "version": "OS3.0.304.0.WGUCNXM",
+  "actual_size": 4760971597,
+  "received": 341168,
+  "partitions": 36,
+  "files": []
+}

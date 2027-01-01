@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "evergreen_ru_global",
+  "date": "2022-09-23",
+  "link": "https://cdnorg.d.miui.com/V13.0.2.0.SGBRUXM/miui_EVERGREENRUGlobal_V13.0.2.0.SGBRUXM_68e6c8690a_12.0.zip",
+  "md5": "68e6c8690a4ad43b536a7b8694eb5233",
+  "method": "Recovery",
+  "name": "POCO M4 Pro 5G Russia",
+  "size": "3.2 GB",
+  "version": "V13.0.2.0.SGBRUXM",
+  "actual_size": 3240599550,
+  "received": 544686,
+  "partitions": 20,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 413696,
+      "sha256": "c965865f7a58ef7d6a9848d113ab68778c2746c80479967bcb488392cbcca9e3",
+      "kind": "gfh"
+    }
+  ]
+}

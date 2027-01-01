@@ -1,0 +1,40 @@
+{
+  "branch": "Stable",
+  "codename": "angelicain_in_rf_global",
+  "date": "2023-08-07",
+  "link": "https://cdnorg.d.miui.com/V12.5.5.0.RCRINRF/miui_ANGELICAININRFGlobal_V12.5.5.0.RCRINRF_a6450b32f4_11.0.zip",
+  "md5": "a6450b32f451622c810bd6e05aeefc8a",
+  "method": "Recovery",
+  "name": "POCO C31 India",
+  "size": "2.0 GB",
+  "version": "V12.5.5.0.RCRINRF",
+  "actual_size": 1996738784,
+  "received": 592208,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 238372,
+      "sha256": "25acd877b3c6ec51d78b5cdb2f41a4dca86e62871cd86139c07e24a5a8fb041b",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw.img",
+      "origin": "zip-crc",
+      "length": 236324,
+      "sha256": "9b9e0184c8ae43be3a1be930302cdbe56e940aa789c7f2e6bc2e2998926329e7",
+      "kind": "gfh"
+    },
+    {
+      "name": "preloader_ufs.img",
+      "member": "preloader_ufs.img",
+      "origin": "zip-crc",
+      "length": 238372,
+      "sha256": "25acd877b3c6ec51d78b5cdb2f41a4dca86e62871cd86139c07e24a5a8fb041b",
+      "kind": "other"
+    }
+  ]
+}

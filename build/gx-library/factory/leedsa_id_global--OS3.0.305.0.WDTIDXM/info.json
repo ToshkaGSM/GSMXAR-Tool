@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "leedsa_id_global",
+  "date": "2026-11-20",
+  "link": "https://cdnorg.d.miui.com/OS3.0.305.0.WDTIDXM/leedsa_id_global-ota_full-OS3.0.305.0.WDTIDXM-user-16.0-700e379f81.zip",
+  "md5": "700e379f81dd76a5294ca5886dbf3c2e",
+  "method": "Recovery",
+  "name": "Redmi 17 / POCO C95 Pro Indonesia",
+  "size": "5.0 GB",
+  "version": "OS3.0.305.0.WDTIDXM",
+  "actual_size": 5095080147,
+  "received": 504678,
+  "partitions": 25,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 339968,
+      "sha256": "1869426041afa39ceb60abf15a3bf92e5d66fac4d5bd51aa4356e6f4e1318af1",
+      "kind": "other"
+    }
+  ]
+}

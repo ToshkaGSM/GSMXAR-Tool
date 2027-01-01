@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "rothko_id_global",
+  "date": "2026-11-04",
+  "link": "https://cdnorg.d.miui.com/OS3.0.302.0.WNNIDXM/rothko_id_global-ota_full-OS3.0.302.0.WNNIDXM-user-16.0-5e15837311.zip",
+  "md5": "5e15837311804233f2eb1c5e7fbf1dd1",
+  "method": "Recovery",
+  "name": "Xiaomi 14T Pro Indonesia",
+  "size": "6.4 GB",
+  "version": "OS3.0.302.0.WNNIDXM",
+  "actual_size": 6404167957,
+  "received": 707416,
+  "partitions": 38,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 909312,
+      "sha256": "2bd8768e2ad9be392a525a4e0f73c7fe873b4f7ae300c8a62b3197530a6af2d6",
+      "kind": "no-emi"
+    }
+  ]
+}

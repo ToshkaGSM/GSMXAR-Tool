@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "odin",
+  "date": "2025-12-13",
+  "link": "https://cdnorg.d.miui.com/OS1.0.8.0.UKMCNXM/miui_ODIN_OS1.0.8.0.UKMCNXM_68477e189f_14.0.zip",
+  "md5": "null",
+  "method": "Recovery",
+  "name": "MIX 4 China",
+  "size": "5.9 GB",
+  "version": "OS1.0.8.0.UKMCNXM",
+  "actual_size": 5869960013,
+  "received": 357143,
+  "partitions": 28,
+  "files": []
+}

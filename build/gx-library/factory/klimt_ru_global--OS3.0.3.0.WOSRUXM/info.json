@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "klimt_ru_global",
+  "date": "2025-12-08",
+  "link": "https://cdnorg.d.miui.com/OS3.0.3.0.WOSRUXM/klimt_ru_global-ota_full-OS3.0.3.0.WOSRUXM-user-16.0-87207d2e5b.zip",
+  "md5": "87207d2e5ba7b1673edddf473b00f0f3",
+  "method": "Recovery",
+  "name": "Xiaomi 15T Pro Russia",
+  "size": "7.2 GB",
+  "version": "OS3.0.3.0.WOSRUXM",
+  "actual_size": 7140770891,
+  "received": 769809,
+  "partitions": 38,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 1036288,
+      "sha256": "232365cc03d6c95cdd6b066f9df4f1d4b221c26b0108f609a5714c59362367b4",
+      "kind": "no-emi"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "zircon",
+  "date": "2026-09-29",
+  "link": "https://cdnorg.d.miui.com/OS3.0.305.0.WNOCNXM/zircon-ota_full-OS3.0.305.0.WNOCNXM-user-16.0-eff1e6a7f9.zip",
+  "md5": "eff1e6a7f95268e5fc9c85a2a7fc3e02",
+  "method": "Recovery",
+  "name": "Redmi Note 13 Pro+ 5G China",
+  "size": "7.1 GB",
+  "version": "OS3.0.305.0.WNOCNXM",
+  "actual_size": 7055204838,
+  "received": 644281,
+  "partitions": 38,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 626688,
+      "sha256": "87feeedccfaf04c668035c3932eebe101cce5b0b2fcb9c31bd0ccc69ad0f4a23",
+      "kind": "gfh"
+    }
+  ]
+}

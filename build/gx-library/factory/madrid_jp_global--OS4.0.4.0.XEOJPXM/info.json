@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "madrid_jp_global",
+  "date": "2026-11-26",
+  "link": "https://cdnorg.d.miui.com/OS4.0.4.0.XEOJPXM/madrid_jp_global-ota_full-OS4.0.4.0.XEOJPXM-user-17.0-8c82042cc1.zip",
+  "md5": "8c82042cc17db6a8034cf6e67581c79e",
+  "method": "Recovery",
+  "name": "Xiaomi 18 Pro Max Japan",
+  "size": "11.8 GB",
+  "version": "OS4.0.4.0.XEOJPXM",
+  "actual_size": 11446730686,
+  "received": 558079,
+  "partitions": 67,
+  "files": []
+}

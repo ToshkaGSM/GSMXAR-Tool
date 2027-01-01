@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "rock_ru_global",
+  "date": "2023-09-23",
+  "link": "https://cdnorg.d.miui.com/V14.0.4.0.TLURUXM/miui_ROCKRUGlobal_V14.0.4.0.TLURUXM_d12d7cc0b5_13.0.zip",
+  "md5": "d12d7cc0b5313f7405d83d1be513ff02",
+  "method": "Recovery",
+  "name": "POCO M5 Russia",
+  "size": "3.7 GB",
+  "version": "V14.0.4.0.TLURUXM",
+  "actual_size": 3669904303,
+  "received": 558566,
+  "partitions": 23,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 385024,
+      "sha256": "55e070b47d17879a848d7d0e7a4c41de5423cc1db1a482ffe81f43354e2ebd09",
+      "kind": "gfh"
+    }
+  ]
+}

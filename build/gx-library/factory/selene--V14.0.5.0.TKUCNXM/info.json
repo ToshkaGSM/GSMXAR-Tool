@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "selene",
+  "date": "2024-07-25",
+  "link": "https://cdnorg.d.miui.com/V14.0.5.0.TKUCNXM/miui_SELENE_V14.0.5.0.TKUCNXM_12e46d144e_13.0.zip",
+  "md5": "12e46d144e83a0bf85cc4b25e8721845",
+  "method": "Recovery",
+  "name": "Redmi 10 / Redmi 10 2022 China",
+  "size": "4.1 GB",
+  "version": "V14.0.5.0.TKUCNXM",
+  "actual_size": 4068528242,
+  "received": 507483,
+  "partitions": 18,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 307200,
+      "sha256": "bc3ec1f3fb4ad6eb47c206e6b38d6f578eee745cf37011f0b39bdbbf14840be6",
+      "kind": "other"
+    }
+  ]
+}

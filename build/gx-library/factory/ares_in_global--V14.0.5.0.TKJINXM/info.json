@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "ares_in_global",
+  "date": "2023-10-19",
+  "link": "https://cdnorg.d.miui.com/V14.0.5.0.TKJINXM/miui_ARESINGlobal_V14.0.5.0.TKJINXM_f82c4bfd01_13.0.zip",
+  "md5": "f82c4bfd01e78bd4a4cab6039f767787",
+  "method": "Recovery",
+  "name": "POCO F3 GT India",
+  "size": "3.9 GB",
+  "version": "V14.0.5.0.TKJINXM",
+  "actual_size": 3894354775,
+  "received": 597182,
+  "partitions": 26,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 458752,
+      "sha256": "4dc9a6f5609cb809d0ea8460154666a2baffae05971cdcb6c8c0104f0e926f09",
+      "kind": "gfh"
+    }
+  ]
+}

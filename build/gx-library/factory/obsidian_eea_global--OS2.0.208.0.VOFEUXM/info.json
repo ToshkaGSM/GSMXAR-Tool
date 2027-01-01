@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "obsidian_eea_global",
+  "date": "2025-11-20",
+  "link": "https://cdnorg.d.miui.com/OS2.0.208.0.VOFEUXM/obsidian_eea_global-ota_full-OS2.0.208.0.VOFEUXM-user-15.0-4a12688ad3.zip",
+  "md5": "4a12688ad39fd30373c35c800b622be1",
+  "method": "Recovery",
+  "name": "Redmi Note 14 Pro 4G EEA",
+  "size": "4.9 GB",
+  "version": "OS2.0.208.0.VOFEUXM",
+  "actual_size": 4927264231,
+  "received": 511500,
+  "partitions": 25,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 372736,
+      "sha256": "02e4b7600eaeafd83ae5104d6faef201ca819bffbb4e01416d358640cf75f0b0",
+      "kind": "gfh"
+    }
+  ]
+}

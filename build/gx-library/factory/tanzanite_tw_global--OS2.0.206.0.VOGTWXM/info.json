@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "tanzanite_tw_global",
+  "date": "2025-11-19",
+  "link": "https://cdnorg.d.miui.com/OS2.0.206.0.VOGTWXM/tanzanite_tw_global-ota_full-OS2.0.206.0.VOGTWXM-user-15.0-b78efd5a8a.zip",
+  "md5": "b78efd5a8acb25b5501b9106dd5640e1",
+  "method": "Recovery",
+  "name": "Redmi Note 14 4G Taiwan",
+  "size": "4.8 GB",
+  "version": "OS2.0.206.0.VOGTWXM",
+  "actual_size": 4811944685,
+  "received": 507341,
+  "partitions": 25,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 372736,
+      "sha256": "d9a7fb6cb8dfd1bc90bd8561e7378a32e1b10cf53ba3537d31316fa21ec4dcad",
+      "kind": "gfh"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "star_in_global",
+  "date": "2026-01-15",
+  "link": "https://cdnorg.d.miui.com/OS2.0.3.0.UKAINXM/star_in_global-ota_full-OS2.0.3.0.UKAINXM-user-14.0-264d15959b.zip",
+  "md5": "264d15959b1bf057affa54264dbb59f2",
+  "method": "Recovery",
+  "name": "Mi 11 Ultra India",
+  "size": "5.4 GB",
+  "version": "OS2.0.3.0.UKAINXM",
+  "actual_size": 5337188433,
+  "received": 350166,
+  "partitions": 28,
+  "files": []
+}

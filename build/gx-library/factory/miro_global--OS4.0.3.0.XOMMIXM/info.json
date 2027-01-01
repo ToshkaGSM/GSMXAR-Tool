@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "miro_global",
+  "date": "2026-12-02",
+  "link": "https://cdnorg.d.miui.com/OS4.0.3.0.XOMMIXM/miro_global-ota_full-OS4.0.3.0.XOMMIXM-user-17.0-3ab0644b51.zip",
+  "md5": "3ab0644b519541a49997d5131cb40afc",
+  "method": "Recovery",
+  "name": "Redmi K80 Pro / POCO F7 Ultra Global",
+  "size": "8.3 GB",
+  "version": "OS4.0.3.0.XOMMIXM",
+  "actual_size": 8342580996,
+  "received": 450804,
+  "partitions": 48,
+  "files": []
+}

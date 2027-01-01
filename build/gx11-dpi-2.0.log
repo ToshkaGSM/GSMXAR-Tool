@@ -1,0 +1,23 @@
+test_command_history_success_failure_and_reset (test_gx_ui.Workspace.test_command_history_success_failure_and_reset) ... ok
+test_drop_and_plan_includes_hidden (test_gx_ui.Workspace.test_drop_and_plan_includes_hidden) ... ok
+test_file_check_transfer_and_stale_result (test_gx_ui.Workspace.test_file_check_transfer_and_stale_result) ... ok
+test_global_shortcuts (test_gx_ui.Workspace.test_global_shortcuts) ... ok
+test_guarded_actions_and_transfer_focus (test_gx_ui.Workspace.test_guarded_actions_and_transfer_focus) ... ok
+test_history_filter_clear_cancel_and_search_log (test_gx_ui.Workspace.test_history_filter_clear_cancel_and_search_log) ... ok
+test_mi_preview_layout_and_action_guard (test_gx_ui.Workspace.test_mi_preview_layout_and_action_guard) ... ok
+test_mi_refusal_unauthorized_and_rescan_after_guarded_abort (test_gx_ui.Workspace.test_mi_refusal_unauthorized_and_rescan_after_guarded_abort) ... ok
+test_mi_scan_filter_select_restore_and_hidden_rows (test_gx_ui.Workspace.test_mi_scan_filter_select_restore_and_hidden_rows) ... ok
+test_motion_toggle_quiescent_on_hidden_page (test_gx_ui.Workspace.test_motion_toggle_quiescent_on_hidden_page) ... ok
+test_move_adb_terminal_no_implicit_execution (test_gx_ui.Workspace.test_move_adb_terminal_no_implicit_execution) ... ok
+test_no_background_flash_bat_and_preview (test_gx_ui.Workspace.test_no_background_flash_bat_and_preview) ... ok
+test_palette_keyboard_and_displayed_data (test_gx_ui.Workspace.test_palette_keyboard_and_displayed_data) ... ok
+test_palette_routes_to_adb_and_refresh_preserves_panel (test_gx_ui.Workspace.test_palette_routes_to_adb_and_refresh_preserves_panel) ... ok
+test_read_only_scan_and_auth_required (test_gx_ui.Workspace.test_read_only_scan_and_auth_required) ... ok
+test_scaled_desktop_and_context_help (test_gx_ui.Workspace.test_scaled_desktop_and_context_help) ... ok
+test_serial_events_are_not_guesses (test_gx_ui.Workspace.test_serial_events_are_not_guesses) ... ok
+test_workspace_switch_and_narrow (test_gx_ui.Workspace.test_workspace_switch_and_narrow) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 9.808s
+
+OK

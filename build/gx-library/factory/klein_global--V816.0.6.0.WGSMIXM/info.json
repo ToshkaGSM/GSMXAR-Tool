@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "klein_global",
+  "date": "2026-12-09",
+  "link": "https://cdnorg.d.miui.com/V816.0.6.0.WGSMIXM/miui_KLEINGlobal_V816.0.6.0.WGSMIXM_65ef41b3ca_16.0.zip",
+  "md5": "65ef41b3ca4d6d77de87475f20146b27",
+  "method": "Recovery",
+  "name": "Redmi A3x Global",
+  "size": "3.1 GB",
+  "version": "V816.0.6.0.WGSMIXM",
+  "actual_size": 3115154350,
+  "received": 263336,
+  "partitions": 30,
+  "files": []
+}

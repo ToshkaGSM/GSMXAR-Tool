@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "hennessy",
+  "date": "2018-09-07",
+  "link": "https://cdnorg.d.miui.com/V9.6.1.0.LHNCNFD/miui_HMNote3_V9.6.1.0.LHNCNFD_c1e5a895a8_5.0.zip",
+  "md5": "c1e5a895a8e843f946227a0fc1ad79a9",
+  "method": "Recovery",
+  "name": "Redmi Note 3 (MTK) China",
+  "size": "1.1 GB",
+  "version": "V9.6.1.0.LHNCNFD",
+  "actual_size": 1009993161,
+  "received": 489362,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader.img",
+      "origin": "zip-crc",
+      "length": 189400,
+      "sha256": "8afd57d5b2c3714ace932b7def3c656546fec0ab1885ff885af9d8443da607b1",
+      "kind": "gfh"
+    }
+  ]
+}

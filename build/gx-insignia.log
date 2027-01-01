@@ -1,0 +1,8 @@
+00:02.109  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+Render device OPTIX NVIDIA GeForce RTX 5060
+C:\mtkclient-2.1.4.1\ops\gx_art.py:69: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  W.use_nodes=True
+C:\mtkclient-2.1.4.1\ops\gx_art.py:106: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes=True
+00:07.625  render           | Saved: 'C:\mtkclient-2.1.4.1\build\gx-art\gx-23.webp'
+SAVED C:\mtkclient-2.1.4.1\build\gx-art\gx-23.webp 147028

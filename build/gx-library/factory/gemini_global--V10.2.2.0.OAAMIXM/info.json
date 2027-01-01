@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "gemini_global",
+  "date": "2019-02-04",
+  "link": "https://cdnorg.d.miui.com/V10.2.2.0.OAAMIXM/miui_MI5Global_V10.2.2.0.OAAMIXM_d16c808eba_8.0.zip",
+  "md5": "d16c808eba4f89e329138b84518799d7",
+  "method": "Recovery",
+  "name": "Mi 5 Global",
+  "size": "1.6 GB",
+  "version": "V10.2.2.0.OAAMIXM",
+  "actual_size": 1480438800,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

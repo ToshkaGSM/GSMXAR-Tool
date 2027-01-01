@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "degas_ru_global",
+  "date": "2024-12-11",
+  "link": "https://cdnorg.d.miui.com/OS1.0.6.0.UNERUXM/miui_DEGASRUGlobal_OS1.0.6.0.UNERUXM_d9436fd6cd_14.0.zip",
+  "md5": "d9436fd6cdf4694078ecb0c6154adaea",
+  "method": "Recovery",
+  "name": "Xiaomi 14T Russia",
+  "size": "5.7 GB",
+  "version": "OS1.0.6.0.UNERUXM",
+  "actual_size": 5718986644,
+  "received": 643166,
+  "partitions": 39,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 753664,
+      "sha256": "4aba6ac6969492c2991984571723699a6fe6605493a22bfad772a0a6a216c166",
+      "kind": "no-emi"
+    }
+  ]
+}

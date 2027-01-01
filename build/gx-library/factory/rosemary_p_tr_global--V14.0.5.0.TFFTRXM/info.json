@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "rosemary_p_tr_global",
+  "date": "2025-01-21",
+  "link": "https://cdnorg.d.miui.com/V14.0.5.0.TFFTRXM/miui_ROSEMARYPTRGlobal_V14.0.5.0.TFFTRXM_83ab6e6b8e_13.0.zip",
+  "md5": "83ab6e6b8e56a1f0770f6acc4d8acb4b",
+  "method": "Recovery",
+  "name": "POCO M5S Turkey",
+  "size": "3.8 GB",
+  "version": "V14.0.5.0.TFFTRXM",
+  "actual_size": 3741727564,
+  "received": 553077,
+  "partitions": 22,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 352256,
+      "sha256": "e7d6d40a88f3fc46479f73d078d477afff0023aa3b4a2d4f0372cbe3ff084b7b",
+      "kind": "gfh"
+    }
+  ]
+}

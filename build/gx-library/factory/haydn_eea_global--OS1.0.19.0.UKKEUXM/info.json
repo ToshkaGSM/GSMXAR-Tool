@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "haydn_eea_global",
+  "date": "2025-12-23",
+  "link": "https://cdnorg.d.miui.com/OS1.0.19.0.UKKEUXM/miui_HAYDNEEAGlobal_OS1.0.19.0.UKKEUXM_8285a85d82_14.0.zip",
+  "md5": "8285a85d82bd6c5e07788cc46184c071",
+  "method": "Recovery",
+  "name": "Mi 11i EEA",
+  "size": "5.0 GB",
+  "version": "OS1.0.19.0.UKKEUXM",
+  "actual_size": 5058773530,
+  "received": 340519,
+  "partitions": 28,
+  "files": []
+}

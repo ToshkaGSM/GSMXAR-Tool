@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "diting_tw_global",
+  "date": "2026-11-17",
+  "link": "https://cdnorg.d.miui.com/OS3.0.6.0.VLFTWXM/diting_tw_global-ota_full-OS3.0.6.0.VLFTWXM-user-15.0-c0785f6daf.zip",
+  "md5": "c0785f6daff331b36811d5006c5c9b90",
+  "method": "Recovery",
+  "name": "Xiaomi 12T Pro Taiwan",
+  "size": "5.7 GB",
+  "version": "OS3.0.6.0.VLFTWXM",
+  "actual_size": 5660846552,
+  "received": 371714,
+  "partitions": 34,
+  "files": []
+}

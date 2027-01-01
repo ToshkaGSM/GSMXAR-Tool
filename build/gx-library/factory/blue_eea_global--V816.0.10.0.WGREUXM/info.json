@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "blue_eea_global",
+  "date": "2026-12-24",
+  "link": "https://cdnorg.d.miui.com/V816.0.10.0.WGREUXM/miui_BLUEEEAGlobal_V816.0.10.0.WGREUXM_5f4076a8fe_16.0.zip",
+  "md5": "5f4076a8fe800fa7c3d4330bdfbff5a0",
+  "method": "Recovery",
+  "name": "Redmi A3 EEA",
+  "size": "2.4 GB",
+  "version": "V816.0.10.0.WGREUXM",
+  "actual_size": 2401701935,
+  "received": 373819,
+  "partitions": 22,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 253952,
+      "sha256": "6d2207bb53e47d0c601e0f2e2d26ad6dacf5c58e964e2aedd3b6f3ef312c0887",
+      "kind": "other"
+    }
+  ]
+}

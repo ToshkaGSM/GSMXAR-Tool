@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "goya_tr_global",
+  "date": "2025-12-02",
+  "link": "https://cdnorg.d.miui.com/OS3.0.2.0.WOETRXM/goya_tr_global-ota_full-OS3.0.2.0.WOETRXM-user-16.0-41474f8db2.zip",
+  "md5": "41474f8db2fdf8b8416ab257fd28ae44",
+  "method": "Recovery",
+  "name": "Xiaomi 15T Turkey",
+  "size": "6.9 GB",
+  "version": "OS3.0.2.0.WOETRXM",
+  "actual_size": 6873829535,
+  "received": 740246,
+  "partitions": 39,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 933888,
+      "sha256": "42768756e2e3e6b5b009c2add690801aea8f6c85801536b23805d04ba33a5ce2",
+      "kind": "no-emi"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "dada_global",
+  "date": "2026-12-16",
+  "link": "https://cdnorg.d.miui.com/OS4.0.2.0.XOCMIXM/dada_global-ota_full-OS4.0.2.0.XOCMIXM-user-17.0-aa5f679c72.zip",
+  "md5": "aa5f679c724e99b171ac701fc3f6f42f",
+  "method": "Recovery",
+  "name": "Xiaomi 15 Global",
+  "size": "8.8 GB",
+  "version": "OS4.0.2.0.XOCMIXM",
+  "actual_size": 8758207302,
+  "received": 466135,
+  "partitions": 48,
+  "files": []
+}

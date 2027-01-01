@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "apollo_tw_global",
+  "date": "2023-04-23",
+  "link": "https://cdnorg.d.miui.com/V14.0.1.0.SJDTWXM/miui_APOLLOTWGlobal_V14.0.1.0.SJDTWXM_a91513833f_12.0.zip",
+  "md5": "a91513833fe34ca5870550b7c06bc8cc",
+  "method": "Recovery",
+  "name": "Mi 10T / Mi 10T Pro Taiwan",
+  "size": "3.3 GB",
+  "version": "V14.0.1.0.SJDTWXM",
+  "actual_size": 3364650275,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "rodin_eea_global",
+  "date": "2026-11-26",
+  "link": "https://cdnorg.d.miui.com/OS4.0.1.0.XOJEUXM/rodin_eea_global-ota_full-OS4.0.1.0.XOJEUXM-user-17.0-2687b032ac.zip",
+  "md5": "2687b032acc8f4b6c2231a0b105a4b4f",
+  "method": "Recovery",
+  "name": "POCO X7 Pro EEA",
+  "size": "7.3 GB",
+  "version": "OS4.0.1.0.XOJEUXM",
+  "actual_size": 7276408196,
+  "received": 755843,
+  "partitions": 40,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 946176,
+      "sha256": "2ef67279b10d9ebb9439b49e9eabc63ffbda02e3505de3c61878b74d39239492",
+      "kind": "no-emi"
+    }
+  ]
+}

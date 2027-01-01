@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "gold",
+  "date": "2023-11-14",
+  "link": "https://cdnorg.d.miui.com/V14.0.7.0.TNQCNXM/miui_GOLD_V14.0.7.0.TNQCNXM_71f8604e0a_13.0.zip",
+  "md5": "71f8604e0acec808b72dbcbe81e85949",
+  "method": "Recovery",
+  "name": "Redmi Note 13 5G / 13R Pro China",
+  "size": "5.0 GB",
+  "version": "V14.0.7.0.TNQCNXM",
+  "actual_size": 5033366484,
+  "received": 523294,
+  "partitions": 22,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 405504,
+      "sha256": "52ff38575766b5066680c0e5ea412ef3968085ff0c70d255aec0cdba629df5d0",
+      "kind": "gfh"
+    }
+  ]
+}

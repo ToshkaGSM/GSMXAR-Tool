@@ -1,0 +1,40 @@
+{
+  "branch": "Stable",
+  "codename": "begonia_ru_global",
+  "date": "2021-11-05",
+  "link": "https://cdnorg.d.miui.com/V12.5.3.0.RGGRUXM/miui_BEGONIARUGlobal_V12.5.3.0.RGGRUXM_6104b1dfb0_11.0.zip",
+  "md5": "6104b1dfb003404dfd7cb798b588dba4",
+  "method": "Recovery",
+  "name": "Redmi Note 8 Pro Russia",
+  "size": "2.4 GB",
+  "version": "V12.5.3.0.RGGRUXM",
+  "actual_size": 2401187498,
+  "received": 735122,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 327016,
+      "sha256": "0cebe82464756f26f1fbeae0db9abaac280dfd0d6c5343eb940a895d949e884c",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw.img",
+      "origin": "zip-crc",
+      "length": 322920,
+      "sha256": "e05d9a81c8913d8f51957b09e08483da6a6772c06046da3984b702eb78cb87d7",
+      "kind": "gfh"
+    },
+    {
+      "name": "preloader_ufs.img",
+      "member": "preloader_ufs.img",
+      "origin": "zip-crc",
+      "length": 327016,
+      "sha256": "0cebe82464756f26f1fbeae0db9abaac280dfd0d6c5343eb940a895d949e884c",
+      "kind": "other"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "aristotle_ru_global",
+  "date": "2023-09-27",
+  "link": "https://cdnorg.d.miui.com/V14.0.3.0.TMFRUXM/miui_ARISTOTLERUGlobal_V14.0.3.0.TMFRUXM_c66a67a6d7_13.0.zip",
+  "md5": "c66a67a6d78e709a5b925c0e61404c3b",
+  "method": "Recovery",
+  "name": "Xiaomi 13T Russia",
+  "size": "5.3 GB",
+  "version": "V14.0.3.0.TMFRUXM",
+  "actual_size": 5215301324,
+  "received": 570422,
+  "partitions": 33,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 487424,
+      "sha256": "d568ce0738fb7e3ef88fb9da0dc40d35ff4f885c5c6268678463ad53d1dbf112",
+      "kind": "gfh"
+    }
+  ]
+}

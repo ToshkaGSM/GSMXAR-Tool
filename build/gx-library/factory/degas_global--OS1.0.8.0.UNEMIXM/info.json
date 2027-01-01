@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "degas_global",
+  "date": "2024-11-27",
+  "link": "https://cdnorg.d.miui.com/OS1.0.8.0.UNEMIXM/miui_DEGASGlobal_OS1.0.8.0.UNEMIXM_ba07561dc0_14.0.zip",
+  "md5": "ba07561dc05eebead2277a53c6c2e928",
+  "method": "Recovery",
+  "name": "Xiaomi 14T Global",
+  "size": "5.8 GB",
+  "version": "OS1.0.8.0.UNEMIXM",
+  "actual_size": 5786987092,
+  "received": 646223,
+  "partitions": 39,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 753664,
+      "sha256": "05ed153ef392f1e5f3b54ac591eb0d97804c2f1e32d4354386de76f29c3fed6f",
+      "kind": "no-emi"
+    }
+  ]
+}

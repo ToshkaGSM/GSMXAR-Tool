@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "earth_eea_global",
+  "date": "2026-08-13",
+  "link": "https://cdnorg.d.miui.com/OS1.0.17.0.UCVEUXM/miui_EARTHEEAGlobal_OS1.0.17.0.UCVEUXM_fbf9a9d72b_14.0.zip",
+  "md5": "fbf9a9d72b3407a7ee9b00346047f85b",
+  "method": "Recovery",
+  "name": "Redmi 12C / POCO C55 EEA",
+  "size": "4.2 GB",
+  "version": "OS1.0.17.0.UCVEUXM",
+  "actual_size": 4206853541,
+  "received": 456293,
+  "partitions": 19,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 315392,
+      "sha256": "5af7dcd709f3c3fbdc23f65f07a0196e7ab5b0716fbfc9f14484d8b8e3e0a396",
+      "kind": "other"
+    }
+  ]
+}

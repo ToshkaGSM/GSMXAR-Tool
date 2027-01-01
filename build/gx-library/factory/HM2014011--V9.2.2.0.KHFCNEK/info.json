@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "HM2014011",
+  "date": "2018-09-07",
+  "link": "https://cdnorg.d.miui.com/V9.2.2.0.KHFCNEK/miui_HM1STD_V9.2.2.0.KHFCNEK_12f519b8e6_4.4.zip",
+  "md5": "12f519b8e61a872830341160c0faaba2",
+  "method": "Recovery",
+  "name": "Redmi 1S TD 3G China",
+  "size": "580.1 MB",
+  "version": "V9.2.2.0.KHFCNEK",
+  "actual_size": 553208022,
+  "received": 300933,
+  "partitions": 0,
+  "files": []
+}

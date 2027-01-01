@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "xaga_tr_global",
+  "date": "2023-09-26",
+  "link": "https://cdnorg.d.miui.com/V14.0.4.0.TLOTRXM/miui_XAGATRGlobal_V14.0.4.0.TLOTRXM_643419eedd_13.0.zip",
+  "md5": "643419eeddbdbfcdcffc5b675f9772ec",
+  "method": "Recovery",
+  "name": "Redmi Note 11T Pro / POCO X4 GT / Pro Turkey",
+  "size": "5.0 GB",
+  "version": "V14.0.4.0.TLOTRXM",
+  "actual_size": 5026431386,
+  "received": 564199,
+  "partitions": 33,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 483328,
+      "sha256": "bcdcbef209086c862ada8dabe45653abea9fdd0ac4b31db8588e59c2e259e609",
+      "kind": "gfh"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "branch": "Stable",
+  "codename": "merlin_in_global",
+  "date": "2020-11-20",
+  "link": "https://cdnorg.d.miui.com/V12.0.5.0.QJOINXM/miui_MERLININGlobal_V12.0.5.0.QJOINXM_d9f8703e6b_10.0.zip",
+  "md5": "d9f8703e6beb575a9b403a0ba94afa14",
+  "method": "Recovery",
+  "name": "Redmi Note 9 India",
+  "size": "2.0 GB",
+  "version": "V12.0.5.0.QJOINXM",
+  "actual_size": 1989250816,
+  "received": 486707,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader.img",
+      "origin": "zip-crc",
+      "length": 278512,
+      "sha256": "26901db9aed78c19b7d996dd8093cc2398535b634d7fb4f9aaadf8af2b7dc499",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 278512,
+      "sha256": "8419a7701f0c13f5f3feb84760a9e1469beb453bdbfdefbd38c6ce8d315c9705",
+      "kind": "other"
+    }
+  ]
+}

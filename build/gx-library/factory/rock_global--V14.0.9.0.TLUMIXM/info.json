@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "rock_global",
+  "date": "2023-11-09",
+  "link": "https://cdnorg.d.miui.com/V14.0.9.0.TLUMIXM/miui_ROCKGlobal_V14.0.9.0.TLUMIXM_bc18926a42_13.0.zip",
+  "md5": "bc18926a4290339156762dae201ed1ce",
+  "method": "Recovery",
+  "name": "POCO M5 Global",
+  "size": "3.8 GB",
+  "version": "V14.0.9.0.TLUMIXM",
+  "actual_size": 3734186599,
+  "received": 563177,
+  "partitions": 23,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 385024,
+      "sha256": "b73a80109fe1f42617fa33faa651c5f680af875d46ddd985e3209ecacf000e59",
+      "kind": "gfh"
+    }
+  ]
+}

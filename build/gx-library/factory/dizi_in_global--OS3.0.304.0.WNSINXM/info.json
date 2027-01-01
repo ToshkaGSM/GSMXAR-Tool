@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "dizi_in_global",
+  "date": "2026-11-02",
+  "link": "https://cdnorg.d.miui.com/OS3.0.304.0.WNSINXM/dizi_in_global-ota_full-OS3.0.304.0.WNSINXM-user-16.0-97af10fa3b.zip",
+  "md5": "97af10fa3bea7cca5ca51a2146cf57ea",
+  "method": "Recovery",
+  "name": "Redmi Pad Pro / POCO Pad India",
+  "size": "4.9 GB",
+  "version": "OS3.0.304.0.WNSINXM",
+  "actual_size": 4891220037,
+  "received": 333661,
+  "partitions": 35,
+  "files": []
+}

@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "xuanyuan_tw_global",
+  "date": "2026-12-11",
+  "link": "https://cdnorg.d.miui.com/OS4.0.1.0.XOATWXM/xuanyuan_tw_global-ota_full-OS4.0.1.0.XOATWXM-user-17.0-1815f108fa.zip",
+  "md5": "1815f108faad2d5985f91718c8c90256",
+  "method": "Recovery",
+  "name": "Xiaomi 15 Ultra Taiwan",
+  "size": "9.4 GB",
+  "version": "OS4.0.1.0.XOATWXM",
+  "actual_size": 9380975855,
+  "received": 483368,
+  "partitions": 48,
+  "files": []
+}

@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "lmi_global",
+  "date": "2023-03-24",
+  "link": "https://cdnorg.d.miui.com/V14.0.1.0.SJKMIXM/miui_LMIGlobal_V14.0.1.0.SJKMIXM_440715d694_12.0.zip",
+  "md5": "440715d694dd13271004ae11140ac85a",
+  "method": "Recovery",
+  "name": "POCO F2 Pro Global",
+  "size": "3.8 GB",
+  "version": "V14.0.1.0.SJKMIXM",
+  "actual_size": 3711757484,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

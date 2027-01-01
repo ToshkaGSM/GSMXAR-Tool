@@ -1,0 +1,14 @@
+test_all_three_mtk_entries_go_to_fastboot_not_nv (test_gx_13_ui.UI.test_all_three_mtk_entries_go_to_fastboot_not_nv) ... ok
+test_both_driver_entry_points_no_implicit_install (test_gx_13_ui.UI.test_both_driver_entry_points_no_implicit_install) ... ok
+test_brom_requires_explicit_consent_success_and_restart_prompt (test_gx_13_ui.UI.test_brom_requires_explicit_consent_success_and_restart_prompt) ... ok
+test_detection_isolated_from_service_and_from_later_session (test_gx_13_ui.UI.test_detection_isolated_from_service_and_from_later_session) ... ok
+test_equal_79_profiles_and_independent_choices (test_gx_13_ui.UI.test_equal_79_profiles_and_independent_choices) ... ok
+test_explicit_unlock_ui_double_click_has_one_confirmation_and_result (test_gx_13_ui.UI.test_explicit_unlock_ui_double_click_has_one_confirmation_and_result) ... ok
+test_fastboot_path_search_and_console (test_gx_13_ui.UI.test_fastboot_path_search_and_console) ... ok
+test_spft_detection_never_sends_flash_plan_or_accidental_auth (test_gx_13_ui.UI.test_spft_detection_never_sends_flash_plan_or_accidental_auth) ... ok
+test_stale_preview_cannot_issue_command (test_gx_13_ui.UI.test_stale_preview_cannot_issue_command) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 4.058s
+
+OK

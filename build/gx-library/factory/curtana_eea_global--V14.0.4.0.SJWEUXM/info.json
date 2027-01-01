@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "curtana_eea_global",
+  "date": "2023-04-18",
+  "link": "https://cdnorg.d.miui.com/V14.0.4.0.SJWEUXM/miui_CURTANAEEAGlobal_V14.0.4.0.SJWEUXM_3fedd97c69_12.0.zip",
+  "md5": "3fedd97c69062fba3c3c0a2dc065345a",
+  "method": "Recovery",
+  "name": "Redmi Note 9S EEA",
+  "size": "3.0 GB",
+  "version": "V14.0.4.0.SJWEUXM",
+  "actual_size": 2953544667,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

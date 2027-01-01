@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "selene_tr_global",
+  "date": "2023-12-18",
+  "link": "https://cdnorg.d.miui.com/V14.0.3.0.TKUTRXM/miui_SELENETRGlobal_V14.0.3.0.TKUTRXM_6721329ea2_13.0.zip",
+  "md5": "6721329ea2fb2400849fc5533669349c",
+  "method": "Recovery",
+  "name": "Redmi 10 / Redmi 10 2022 Turkey",
+  "size": "3.4 GB",
+  "version": "V14.0.3.0.TKUTRXM",
+  "actual_size": 3467257429,
+  "received": 511255,
+  "partitions": 18,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 307200,
+      "sha256": "a84911be86f3984771597c7a4073fd58c2a179da4d1cad59ee3df8f958f30aeb",
+      "kind": "other"
+    }
+  ]
+}

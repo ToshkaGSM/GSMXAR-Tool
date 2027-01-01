@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "munch",
+  "date": "2026-03-24",
+  "link": "https://cdnorg.d.miui.com/OS1.0.15.0.ULMCNXM/miui_MUNCH_OS1.0.15.0.ULMCNXM_945b975314_14.0.zip",
+  "md5": "945b97531490db7e212a0817bff32422",
+  "method": "Recovery",
+  "name": "Redmi K40S China",
+  "size": "5.4 GB",
+  "version": "OS1.0.15.0.ULMCNXM",
+  "actual_size": 5326089223,
+  "received": 340298,
+  "partitions": 28,
+  "files": []
+}

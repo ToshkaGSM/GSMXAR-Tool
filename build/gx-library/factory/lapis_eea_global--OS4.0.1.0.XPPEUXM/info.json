@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "lapis_eea_global",
+  "date": "2026-12-16",
+  "link": "https://cdnorg.d.miui.com/OS4.0.1.0.XPPEUXM/lapis_eea_global-ota_full-OS4.0.1.0.XPPEUXM-user-17.0-a2f78570d1.zip",
+  "md5": "a2f78570d1959ce554706f78c4790cf3",
+  "method": "Recovery",
+  "name": "Redmi Note 15 Pro 5G EEA",
+  "size": "7.2 GB",
+  "version": "OS4.0.1.0.XPPEUXM",
+  "actual_size": 7170734657,
+  "received": 748015,
+  "partitions": 37,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 868352,
+      "sha256": "c630363cbb2b0ae1ae0da56d806d0d960cba95a6173ca8d3a1b96474a53922cb",
+      "kind": "no-emi"
+    }
+  ]
+}

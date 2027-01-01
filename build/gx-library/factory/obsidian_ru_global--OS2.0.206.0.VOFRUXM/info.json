@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "obsidian_ru_global",
+  "date": "2025-11-20",
+  "link": "https://cdnorg.d.miui.com/OS2.0.206.0.VOFRUXM/obsidian_ru_global-ota_full-OS2.0.206.0.VOFRUXM-user-15.0-a02f4db01c.zip",
+  "md5": "a02f4db01c97f8f5df931b8432860b34",
+  "method": "Recovery",
+  "name": "Redmi Note 14 Pro 4G Russia",
+  "size": "4.8 GB",
+  "version": "OS2.0.206.0.VOFRUXM",
+  "actual_size": 4822721145,
+  "received": 507350,
+  "partitions": 25,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 372736,
+      "sha256": "92460297931f98bfa87702de1ff93098b044f677a47ced48281c5d942033600e",
+      "kind": "gfh"
+    }
+  ]
+}

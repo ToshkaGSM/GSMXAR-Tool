@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "topaz_id_global",
+  "date": "2026-11-12",
+  "link": "https://cdnorg.d.miui.com/OS2.0.206.0.VMGIDXM/topaz_id_global-ota_full-OS2.0.206.0.VMGIDXM-user-15.0-e405c483d9.zip",
+  "md5": "e405c483d9b5992e8dd91dece1a70073",
+  "method": "Recovery",
+  "name": "Redmi Note 12 4G NFC Indonesia",
+  "size": "4.8 GB",
+  "version": "OS2.0.206.0.VMGIDXM",
+  "actual_size": 4849958203,
+  "received": 333059,
+  "partitions": 30,
+  "files": []
+}

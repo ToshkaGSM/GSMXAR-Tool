@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "willow_global",
+  "date": "2022-07-01",
+  "link": "https://cdnorg.d.miui.com/V12.5.6.0.RCXMIXM/miui_WILLOWGlobal_V12.5.6.0.RCXMIXM_b9c4b22e3f_11.0.zip",
+  "md5": "b9c4b22e3f78e8a60119d4cc3c124a0b",
+  "method": "Recovery",
+  "name": "Redmi Note 8T Global",
+  "size": "2.6 GB",
+  "version": "V12.5.6.0.RCXMIXM",
+  "actual_size": 2569597525,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

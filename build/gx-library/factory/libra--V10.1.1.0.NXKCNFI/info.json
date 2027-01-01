@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "libra",
+  "date": "2018-10-30",
+  "link": "https://cdnorg.d.miui.com/V10.1.1.0.NXKCNFI/miui_MI4c_V10.1.1.0.NXKCNFI_13b9b312d0_7.0.zip",
+  "md5": "13b9b312d09291b267665b29b90f59f8",
+  "method": "Recovery",
+  "name": "Mi 4c China",
+  "size": "1.2 GB",
+  "version": "V10.1.1.0.NXKCNFI",
+  "actual_size": 1075198708,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

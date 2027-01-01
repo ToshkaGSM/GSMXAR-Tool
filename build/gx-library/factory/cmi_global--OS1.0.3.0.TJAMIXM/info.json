@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "cmi_global",
+  "date": "2026-01-15",
+  "link": "https://cdnorg.d.miui.com/OS1.0.3.0.TJAMIXM/miui_CMIGlobal_OS1.0.3.0.TJAMIXM_67011007eb_13.0.zip",
+  "md5": "67011007eba0ea192b140bbf46f29c84",
+  "method": "Recovery",
+  "name": "Mi 10 Pro Global",
+  "size": "4.2 GB",
+  "version": "OS1.0.3.0.TJAMIXM",
+  "actual_size": 4218025942,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

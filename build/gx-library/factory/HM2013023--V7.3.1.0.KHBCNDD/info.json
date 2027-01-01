@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "HM2013023",
+  "date": "2016-05-12",
+  "link": "https://cdnorg.d.miui.com/V7.3.1.0.KHBCNDD/miui_HMW_V7.3.1.0.KHBCNDD_49c9fc7ce6_4.4.zip",
+  "md5": "49c9fc7ce6be59b9a7bddd35f5a82596",
+  "method": "Recovery",
+  "name": "Redmi 1 W Global",
+  "size": "507.6 MB",
+  "version": "V7.3.1.0.KHBCNDD",
+  "actual_size": 507628320,
+  "received": 335705,
+  "partitions": 0,
+  "files": []
+}

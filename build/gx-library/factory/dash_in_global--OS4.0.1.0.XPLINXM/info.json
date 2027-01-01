@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "dash_in_global",
+  "date": "2026-12-13",
+  "link": "https://cdnorg.d.miui.com/OS4.0.1.0.XPLINXM/dash_in_global-ota_full-OS4.0.1.0.XPLINXM-user-17.0-db6ffb0329.zip",
+  "md5": "db6ffb0329c15e6d21c51c28a05c5912",
+  "method": "Recovery",
+  "name": "POCO X8 Pro Max India",
+  "size": "7.5 GB",
+  "version": "OS4.0.1.0.XPLINXM",
+  "actual_size": 7545933614,
+  "received": 794423,
+  "partitions": 40,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 1064960,
+      "sha256": "b7941c1e5041a487797b2397edf5ca3fe6854344a77f050df69da6f8a4087bad",
+      "kind": "no-emi"
+    }
+  ]
+}

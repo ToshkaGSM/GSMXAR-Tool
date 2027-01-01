@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "flourite_tw_global",
+  "date": "2026-11-25",
+  "link": "https://cdnorg.d.miui.com/OS3.0.304.0.WPRTWXM/flourite_tw_global-ota_full-OS3.0.304.0.WPRTWXM-user-16.0-30e48c5e2c.zip",
+  "md5": "30e48c5e2c90151cd8b973eacd60a93c",
+  "method": "Recovery",
+  "name": "Redmi Note 15 Pro+ 5G / POCO M8 Pro 5G Taiwan",
+  "size": "6.5 GB",
+  "version": "OS3.0.304.0.WPRTWXM",
+  "actual_size": 6551457055,
+  "received": 389574,
+  "partitions": 37,
+  "files": []
+}

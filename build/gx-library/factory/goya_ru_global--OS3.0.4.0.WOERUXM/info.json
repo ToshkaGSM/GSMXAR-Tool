@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "goya_ru_global",
+  "date": "2025-12-01",
+  "link": "https://cdnorg.d.miui.com/OS3.0.4.0.WOERUXM/goya_ru_global-ota_full-OS3.0.4.0.WOERUXM-user-16.0-36fd217d28.zip",
+  "md5": "36fd217d2893611d58b07b116ae65da8",
+  "method": "Recovery",
+  "name": "Xiaomi 15T Russia",
+  "size": "6.8 GB",
+  "version": "OS3.0.4.0.WOERUXM",
+  "actual_size": 6782203392,
+  "received": 736480,
+  "partitions": 39,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 933888,
+      "sha256": "90cf1b929b2ad507420aa923c07dfaf3439fe70df2f5117b884ac15c6ae41e3e",
+      "kind": "no-emi"
+    }
+  ]
+}

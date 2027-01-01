@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "dew_id_global",
+  "date": "2026-11-19",
+  "link": "https://cdnorg.d.miui.com/OS3.0.303.0.WBNIDXM/dew_id_global-ota_full-OS3.0.303.0.WBNIDXM-user-16.0-b7b7c9373f.zip",
+  "md5": "b7b7c9373fe46e0838f0fa41dcb518df",
+  "method": "Recovery",
+  "name": "Redmi 15C / POCO C85 Indonesia",
+  "size": "4.9 GB",
+  "version": "OS3.0.303.0.WBNIDXM",
+  "actual_size": 4901001249,
+  "received": 503477,
+  "partitions": 24,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 344064,
+      "sha256": "6f984bf1f3c54aa9c9cd7fbe6e1a5d9bed321417de4bc2cfd3d44683e4c937b5",
+      "kind": "other"
+    }
+  ]
+}

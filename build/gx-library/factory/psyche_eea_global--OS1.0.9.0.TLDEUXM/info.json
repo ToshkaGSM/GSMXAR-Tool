@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "psyche_eea_global",
+  "date": "2026-06-15",
+  "link": "https://cdnorg.d.miui.com/OS1.0.9.0.TLDEUXM/miui_PSYCHEEEAGlobal_OS1.0.9.0.TLDEUXM_6f9314cf33_13.0.zip",
+  "md5": "6f9314cf3357f0997e701e4302c2148e",
+  "method": "Recovery",
+  "name": "Xiaomi 12X EEA",
+  "size": "3.8 GB",
+  "version": "OS1.0.9.0.TLDEUXM",
+  "actual_size": 3841123139,
+  "received": 396508,
+  "partitions": 28,
+  "files": []
+}

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "rosemary_ru_global",
+  "date": "2021-11-29",
+  "link": "https://cdnorg.d.miui.com/V12.5.6.0.RKLRUXM/miui_ROSEMARYRUGlobal_V12.5.6.0.RKLRUXM_f95f50082d_11.0.zip",
+  "md5": "f95f50082d502d113aa0dd9a97b5a0a0",
+  "method": "Recovery",
+  "name": "Redmi Note 10S Russia",
+  "size": "2.7 GB",
+  "version": "V12.5.6.0.RKLRUXM",
+  "actual_size": 2719739471,
+  "received": 479518,
+  "partitions": 20,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 327680,
+      "sha256": "d1a88b2f21468c291bdf20e267dbe23ed0cfab674cac5baa293489239ccdebb5",
+      "kind": "gfh"
+    }
+  ]
+}

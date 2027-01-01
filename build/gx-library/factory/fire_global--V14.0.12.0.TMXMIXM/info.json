@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "fire_global",
+  "date": "2023-10-25",
+  "link": "https://cdnorg.d.miui.com/V14.0.12.0.TMXMIXM/miui_FIREGlobal_V14.0.12.0.TMXMIXM_be1115dfaa_13.0.zip",
+  "md5": "be1115dfaa55e5cd2d97da0cf2523b5d",
+  "method": "Recovery",
+  "name": "Redmi 12 Global",
+  "size": "4.1 GB",
+  "version": "V14.0.12.0.TMXMIXM",
+  "actual_size": 4029100782,
+  "received": 451953,
+  "partitions": 19,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 315392,
+      "sha256": "5fc941208cfc0062ec8b855c6081c7372e6f77760f1bda2232e9e912114764bf",
+      "kind": "other"
+    }
+  ]
+}

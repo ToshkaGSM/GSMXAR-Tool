@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "violet",
+  "date": "2021-11-17",
+  "link": "https://cdnorg.d.miui.com/V12.5.4.0.QFHCNXM/miui_VIOLET_V12.5.4.0.QFHCNXM_8706bb89a6_10.0.zip",
+  "md5": "8706bb89a6e2acb7759275e7ce470e99",
+  "method": "Recovery",
+  "name": "Redmi Note 7 Pro China",
+  "size": "2.4 GB",
+  "version": "V12.5.4.0.QFHCNXM",
+  "actual_size": 2326188186,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

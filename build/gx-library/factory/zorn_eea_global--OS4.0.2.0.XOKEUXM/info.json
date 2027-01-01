@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "zorn_eea_global",
+  "date": "2026-12-04",
+  "link": "https://cdnorg.d.miui.com/OS4.0.2.0.XOKEUXM/zorn_eea_global-ota_full-OS4.0.2.0.XOKEUXM-user-17.0-43c007dc1b.zip",
+  "md5": "43c007dc1b8c79d69506f5c10aa50e03",
+  "method": "Recovery",
+  "name": "POCO F7 Pro EEA",
+  "size": "7.0 GB",
+  "version": "OS4.0.2.0.XOKEUXM",
+  "actual_size": 6972941416,
+  "received": 410477,
+  "partitions": 41,
+  "files": []
+}

@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "myron",
+  "date": "2026-11-24",
+  "link": "https://cdnorg.d.miui.com/OS4.0.8.0.XPMCNXM/myron-ota_full-OS4.0.8.0.XPMCNXM-user-17.0-ca83a8bdc4.zip",
+  "md5": "ca83a8bdc4dfa5897f0fff8a44abc53a",
+  "method": "Recovery",
+  "name": "Redmi K90 Pro Max China",
+  "size": "10.2 GB",
+  "version": "OS4.0.8.0.XPMCNXM",
+  "actual_size": 10249390666,
+  "received": 508480,
+  "partitions": 59,
+  "files": []
+}

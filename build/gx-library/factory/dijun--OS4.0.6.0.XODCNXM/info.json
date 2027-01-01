@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "dijun",
+  "date": "2026-11-30",
+  "link": "https://cdnorg.d.miui.com/OS4.0.6.0.XODCNXM/dijun-ota_full-OS4.0.6.0.XODCNXM-user-17.0-8e120ae1af.zip",
+  "md5": "8e120ae1afd496495a3b0e5f9d1a64a4",
+  "method": "Recovery",
+  "name": "Xiaomi 15S Pro China",
+  "size": "7.9 GB",
+  "version": "OS4.0.6.0.XODCNXM",
+  "actual_size": 7884308008,
+  "received": 424013,
+  "partitions": 42,
+  "files": []
+}

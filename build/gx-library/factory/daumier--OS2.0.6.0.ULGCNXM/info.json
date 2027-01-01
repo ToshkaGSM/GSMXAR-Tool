@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "daumier",
+  "date": "2025-06-26",
+  "link": "https://cdnorg.d.miui.com/OS2.0.6.0.ULGCNXM/daumier-ota_full-OS2.0.6.0.ULGCNXM-user-14.0-507b0b4906.zip",
+  "md5": "507b0b4906bf3966a5dd3044a1e2268e",
+  "method": "Recovery",
+  "name": "Xiaomi 12 Pro Dimensity China",
+  "size": "6.2 GB",
+  "version": "OS2.0.6.0.ULGCNXM",
+  "actual_size": 6250278541,
+  "received": 603628,
+  "partitions": 33,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 585728,
+      "sha256": "467692586dc041e6865297886fa45acb2a2a3ce407d18b9c3ff64b90e5c40d13",
+      "kind": "gfh"
+    }
+  ]
+}

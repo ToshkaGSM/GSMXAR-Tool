@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "monet_tw_global",
+  "date": "2022-11-14",
+  "link": "https://cdnorg.d.miui.com/V13.0.3.0.SJITWXM/miui_MONETTWGlobal_V13.0.3.0.SJITWXM_ce1142f4a0_12.0.zip",
+  "md5": "ce1142f4a0c1c6cf8a16839e33f259b8",
+  "method": "Recovery",
+  "name": "Mi 10 Lite Taiwan",
+  "size": "3.4 GB",
+  "version": "V13.0.3.0.SJITWXM",
+  "actual_size": 3391907374,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

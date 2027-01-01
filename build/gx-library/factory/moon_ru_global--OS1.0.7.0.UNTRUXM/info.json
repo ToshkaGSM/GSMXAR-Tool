@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "moon_ru_global",
+  "date": "2024-12-03",
+  "link": "https://cdnorg.d.miui.com/OS1.0.7.0.UNTRUXM/miui_MOONRUGlobal_OS1.0.7.0.UNTRUXM_70172e0e64_14.0.zip",
+  "md5": "70172e0e64200405637f39c88efd2c48",
+  "method": "Recovery",
+  "name": "Redmi 13 / POCO M6 Russia",
+  "size": "4.3 GB",
+  "version": "OS1.0.7.0.UNTRUXM",
+  "actual_size": 4292175822,
+  "received": 471979,
+  "partitions": 20,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 331776,
+      "sha256": "845e28eb18c384672b2a8317f3b6d9b5e6a719087d94de9c201fd24a3aa5cc14",
+      "kind": "other"
+    }
+  ]
+}

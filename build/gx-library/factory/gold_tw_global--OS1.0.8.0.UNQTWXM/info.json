@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "gold_tw_global",
+  "date": "2024-12-04",
+  "link": "https://cdnorg.d.miui.com/OS1.0.8.0.UNQTWXM/miui_GOLDTWGlobal_OS1.0.8.0.UNQTWXM_a4a94f4577_14.0.zip",
+  "md5": "a4a94f457716c527476a2c03ac37fd98",
+  "method": "Recovery",
+  "name": "Redmi Note 13 5G / POCO X6 Neo 5G Taiwan",
+  "size": "4.6 GB",
+  "version": "OS1.0.8.0.UNQTWXM",
+  "actual_size": 4646240925,
+  "received": 529441,
+  "partitions": 22,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 417792,
+      "sha256": "be1682d34ba091434584d5da8c202af67d11773ab4c8bba7191edc59be2abfa9",
+      "kind": "gfh"
+    }
+  ]
+}

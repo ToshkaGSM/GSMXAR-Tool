@@ -1,0 +1,40 @@
+{
+  "branch": "Stable",
+  "codename": "lancelot_id_global",
+  "date": "2021-11-29",
+  "link": "https://cdnorg.d.miui.com/V12.5.2.0.RJCIDXM/miui_LANCELOTIDGlobal_V12.5.2.0.RJCIDXM_546f6ab778_11.0.zip",
+  "md5": "546f6ab7784128895f0992c32e888d32",
+  "method": "Recovery",
+  "name": "Redmi 9 Indonesia",
+  "size": "2.4 GB",
+  "version": "V12.5.2.0.RJCIDXM",
+  "actual_size": 2410516704,
+  "received": 671836,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 282536,
+      "sha256": "3beea626972b6263b97b34839978532bc26acb9551dbcac66a013de0ca9ba3b0",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw.img",
+      "origin": "zip-crc",
+      "length": 280488,
+      "sha256": "18e132d24880fdface03dcc901d4aa7e4f092fb0dd87e6d43f383de7f0e1f92b",
+      "kind": "gfh"
+    },
+    {
+      "name": "preloader_ufs.img",
+      "member": "preloader_ufs.img",
+      "origin": "zip-crc",
+      "length": 282536,
+      "sha256": "3beea626972b6263b97b34839978532bc26acb9551dbcac66a013de0ca9ba3b0",
+      "kind": "other"
+    }
+  ]
+}

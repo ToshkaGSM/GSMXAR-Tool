@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "davinci_global",
+  "date": "2021-08-06",
+  "link": "https://cdnorg.d.miui.com/V12.1.4.0.RFJMIXM/miui_DAVINCIGlobal_V12.1.4.0.RFJMIXM_e0ac13ed89_11.0.zip",
+  "md5": "e0ac13ed89b9b4ae7d873ba687f9f00b",
+  "method": "Recovery",
+  "name": "Mi 9T Global",
+  "size": "2.6 GB",
+  "version": "V12.1.4.0.RFJMIXM",
+  "actual_size": 2558418283,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

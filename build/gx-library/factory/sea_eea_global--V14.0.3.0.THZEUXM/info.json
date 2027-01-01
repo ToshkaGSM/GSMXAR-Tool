@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "sea_eea_global",
+  "date": "2023-07-24",
+  "link": "https://cdnorg.d.miui.com/V14.0.3.0.THZEUXM/miui_SEAEEAGlobal_V14.0.3.0.THZEUXM_446d9944ef_13.0.zip",
+  "md5": "446d9944efe7c52f6d2cdcc7690acb29",
+  "method": "Recovery",
+  "name": "Redmi Note 12S EEA",
+  "size": "4.0 GB",
+  "version": "V14.0.3.0.THZEUXM",
+  "actual_size": 3980425084,
+  "received": 459895,
+  "partitions": 20,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 331776,
+      "sha256": "8fb881a1de169d4ff792bd0b1e251defbc8598a60d4fa753780c130d59bdd34b",
+      "kind": "gfh"
+    }
+  ]
+}

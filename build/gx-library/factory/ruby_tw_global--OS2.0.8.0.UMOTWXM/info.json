@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "ruby_tw_global",
+  "date": "2026-02-03",
+  "link": "https://cdnorg.d.miui.com/OS2.0.8.0.UMOTWXM/ruby_tw_global-ota_full-OS2.0.8.0.UMOTWXM-user-14.0-249d93d816.zip",
+  "md5": "249d93d8161f2d52b76c76d5620c7bb3",
+  "method": "Recovery",
+  "name": "Redmi Note 12 Pro / Pro+ 5G Taiwan",
+  "size": "4.8 GB",
+  "version": "OS2.0.8.0.UMOTWXM",
+  "actual_size": 4884488454,
+  "received": 564333,
+  "partitions": 26,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 475136,
+      "sha256": "ad5d017a779631a777c184d15a2c7f245f4edf6d3b991edddd85737be57f174c",
+      "kind": "gfh"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "spring_tw_global",
+  "date": "2026-12-04",
+  "link": "https://cdnorg.d.miui.com/OS3.0.302.0.WOUTWXM/spring_tw_global-ota_full-OS3.0.302.0.WOUTWXM-user-16.0-518652bd85.zip",
+  "md5": "518652bd85ae24e29b6b52b50eff5b2c",
+  "method": "Recovery",
+  "name": "Redmi 15 5G / POCO M7 Plus 5G Taiwan",
+  "size": "4.9 GB",
+  "version": "OS3.0.302.0.WOUTWXM",
+  "actual_size": 4852716136,
+  "received": 333149,
+  "partitions": 32,
+  "files": []
+}

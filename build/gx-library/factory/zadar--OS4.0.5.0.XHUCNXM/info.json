@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "zadar",
+  "date": "2026-12-26",
+  "link": "https://cdnorg.d.miui.com/OS4.0.5.0.XHUCNXM/zadar-ota_full-OS4.0.5.0.XHUCNXM-user-17.0-b5e97d4d85.zip",
+  "md5": "b5e97d4d85f6c20b5ca0633803e0ea2e",
+  "method": "Recovery",
+  "name": "Redmi Note 18 Pro 5G China",
+  "size": "7.1 GB",
+  "version": "OS4.0.5.0.XHUCNXM",
+  "actual_size": 7081969594,
+  "received": 718893,
+  "partitions": 37,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 798720,
+      "sha256": "83a1c33cbde7e88b76ea894d29b48a02a2890948d8409596182fb49746148027",
+      "kind": "no-emi"
+    }
+  ]
+}

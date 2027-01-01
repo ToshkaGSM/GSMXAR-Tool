@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "aristotle_id_global",
+  "date": "2023-12-09",
+  "link": "https://cdnorg.d.miui.com/V14.0.5.0.TMFIDXM/miui_ARISTOTLEIDGlobal_V14.0.5.0.TMFIDXM_ecc815f118_13.0.zip",
+  "md5": "ecc815f1186615db401e364717ae37ba",
+  "method": "Recovery",
+  "name": "Xiaomi 13T Indonesia",
+  "size": "5.4 GB",
+  "version": "V14.0.5.0.TMFIDXM",
+  "actual_size": 5323061082,
+  "received": 574823,
+  "partitions": 33,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 487424,
+      "sha256": "66add3156ddea407959423d1d4a867798d3ba49e1cb9e99afb78164d1631c00f",
+      "kind": "gfh"
+    }
+  ]
+}

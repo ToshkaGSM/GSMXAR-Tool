@@ -1,0 +1,15 @@
+Testing handoff (3, 0, 0) (4, 1, 1)
+147 INFO: PyInstaller: 6.22.3, contrib hooks: 2026.8
+148 INFO: Python: 3.13.0
+169 INFO: Platform: Windows-11-10.0.26100-SP0
+169 INFO: Python environment: C:\Program Files\Python313
+169 INFO: wrote C:\mtkclient-2.1.4.1\build\gx-handoff-y3_lq3v_\src-0\fixture.spec
+Built 0 12764383
+143 INFO: PyInstaller: 6.22.3, contrib hooks: 2026.8
+143 INFO: Python: 3.13.0
+164 INFO: Platform: Windows-11-10.0.26100-SP0
+164 INFO: Python environment: C:\Program Files\Python313
+165 INFO: wrote C:\mtkclient-2.1.4.1\build\gx-handoff-y3_lq3v_\src-1\fixture.spec
+Built 1 12764607
+Verified update and .old
+Verified automatic rollback

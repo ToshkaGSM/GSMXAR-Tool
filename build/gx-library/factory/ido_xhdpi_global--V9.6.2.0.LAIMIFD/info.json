@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "ido_xhdpi_global",
+  "date": "2018-09-08",
+  "link": "https://cdnorg.d.miui.com/V9.6.2.0.LAIMIFD/miui_HM3Global_V9.6.2.0.LAIMIFD_99f034030c_5.1.zip",
+  "md5": "99f034030c4c2ef5d23f21493d6b88da",
+  "method": "Recovery",
+  "name": "Redmi 3/3 Pro Global",
+  "size": "1.0 GB",
+  "version": "V9.6.2.0.LAIMIFD",
+  "actual_size": 985414926,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

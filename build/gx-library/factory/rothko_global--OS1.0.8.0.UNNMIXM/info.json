@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "rothko_global",
+  "date": "2024-10-28",
+  "link": "https://cdnorg.d.miui.com/OS1.0.8.0.UNNMIXM/miui_ROTHKOGlobal_OS1.0.8.0.UNNMIXM_b2186be214_14.0.zip",
+  "md5": "b2186be214ee3bec6d014a4cc04e9a35",
+  "method": "Recovery",
+  "name": "Xiaomi 14T Pro Global",
+  "size": "5.8 GB",
+  "version": "OS1.0.8.0.UNNMIXM",
+  "actual_size": 5809176555,
+  "received": 689753,
+  "partitions": 38,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 905216,
+      "sha256": "92472452889987246d29bbd3403dd77a2be946b87dd2b9a03c5a24378a517003",
+      "kind": "no-emi"
+    }
+  ]
+}

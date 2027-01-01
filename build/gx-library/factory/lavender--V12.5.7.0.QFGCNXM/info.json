@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "lavender",
+  "date": "2021-11-17",
+  "link": "https://cdnorg.d.miui.com/V12.5.7.0.QFGCNXM/miui_LAVENDER_V12.5.7.0.QFGCNXM_10b2f7da11_10.0.zip",
+  "md5": "10b2f7da1147c68533e5be845a1b36aa",
+  "method": "Recovery",
+  "name": "Redmi Note 7 China",
+  "size": "2.5 GB",
+  "version": "V12.5.7.0.QFGCNXM",
+  "actual_size": 2503421199,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "dada_id_global",
+  "date": "2026-12-02",
+  "link": "https://cdnorg.d.miui.com/OS4.0.1.0.XOCIDXM/dada_id_global-ota_full-OS4.0.1.0.XOCIDXM-user-17.0-122e8aab7d.zip",
+  "md5": "122e8aab7d3b08992583d2ce6365df9d",
+  "method": "Recovery",
+  "name": "Xiaomi 15 Indonesia",
+  "size": "8.8 GB",
+  "version": "OS4.0.1.0.XOCIDXM",
+  "actual_size": 8764920380,
+  "received": 466366,
+  "partitions": 48,
+  "files": []
+}

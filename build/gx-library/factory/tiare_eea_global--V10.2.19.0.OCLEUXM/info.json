@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "tiare_eea_global",
+  "date": "2021-02-19",
+  "link": "https://cdnorg.d.miui.com/V10.2.19.0.OCLEUXM/miui_TIAREEEAGlobal_V10.2.19.0.OCLEUXM_be2df7fd78_8.1.zip",
+  "md5": "be2df7fd78cdf721b9b039334e0df567",
+  "method": "Recovery",
+  "name": "Redmi Go EEA",
+  "size": "807.4 MB",
+  "version": "V10.2.19.0.OCLEUXM",
+  "actual_size": 807275860,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "degas_tw_global",
+  "date": "2024-12-11",
+  "link": "https://cdnorg.d.miui.com/OS1.0.6.0.UNETWXM/miui_DEGASTWGlobal_OS1.0.6.0.UNETWXM_078265615d_14.0.zip",
+  "md5": "078265615de2b63aa41c9fe45ac20634",
+  "method": "Recovery",
+  "name": "Xiaomi 14T Taiwan",
+  "size": "5.7 GB",
+  "version": "OS1.0.6.0.UNETWXM",
+  "actual_size": 5683505839,
+  "received": 642112,
+  "partitions": 39,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 753664,
+      "sha256": "2deb4e280c67beecbc44eee00ced89d54eebca664df771b4bbf63d42b48b8dcf",
+      "kind": "no-emi"
+    }
+  ]
+}

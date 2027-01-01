@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "brussels_eea_global",
+  "date": "2026-12-02",
+  "link": "https://cdnorg.d.miui.com/OS3.0.310.0.WDREUXM/brussels_eea_global-ota_full-OS3.0.310.0.WDREUXM-user-16.0-802fc9cb04.zip",
+  "md5": "802fc9cb0414c47e0645f5bbc58553d1",
+  "method": "Recovery",
+  "name": "Redmi Note 17 Pro Max 5G EEA",
+  "size": "6.1 GB",
+  "version": "OS3.0.310.0.WDREUXM",
+  "actual_size": 6074359091,
+  "received": 381325,
+  "partitions": 50,
+  "files": []
+}

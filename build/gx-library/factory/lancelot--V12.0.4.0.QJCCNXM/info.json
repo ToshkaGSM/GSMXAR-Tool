@@ -1,0 +1,32 @@
+{
+  "branch": "Stable",
+  "codename": "lancelot",
+  "date": "2020-09-26",
+  "link": "https://cdnorg.d.miui.com/V12.0.4.0.QJCCNXM/miui_LANCELOT_V12.0.4.0.QJCCNXM_c97f5caa5e_10.0.zip",
+  "md5": "c97f5caa5e347b9dfa888fed3c52e5c0",
+  "method": "Recovery",
+  "name": "Redmi 9 China",
+  "size": "2.1 GB",
+  "version": "V12.0.4.0.QJCCNXM",
+  "actual_size": 2147665500,
+  "received": 486454,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader.img",
+      "origin": "zip-crc",
+      "length": 278224,
+      "sha256": "4911a719532f4f6115f8d81c02e8a62378483f4cb2e52ef9d889e8566b8fb39b",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 278224,
+      "sha256": "e3816c20b99cae6e8c3143abfbfcbe9c2513f401173a7373e75c64eb71b59b6a",
+      "kind": "other"
+    }
+  ]
+}

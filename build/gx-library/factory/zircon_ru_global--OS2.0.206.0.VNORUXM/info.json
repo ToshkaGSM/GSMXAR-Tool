@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "zircon_ru_global",
+  "date": "2025-12-04",
+  "link": "https://cdnorg.d.miui.com/OS2.0.206.0.VNORUXM/zircon_ru_global-ota_full-OS2.0.206.0.VNORUXM-user-15.0-f6583b18b3.zip",
+  "md5": "f6583b18b354d0cee8a5320a3ee4627a",
+  "method": "Recovery",
+  "name": "Redmi Note 13 Pro+ 5G Russia",
+  "size": "6.1 GB",
+  "version": "OS2.0.206.0.VNORUXM",
+  "actual_size": 6102881547,
+  "received": 619153,
+  "partitions": 38,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 626688,
+      "sha256": "ec30adbdcb508d03a59e310ee494072778c09ba2dc90131c40bf192093a274bd",
+      "kind": "gfh"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "sea_global",
+  "date": "2024-11-27",
+  "link": "https://cdnorg.d.miui.com/OS1.0.12.0.UHZMIXM/miui_SEAGlobal_OS1.0.12.0.UHZMIXM_a74dc265c2_14.0.zip",
+  "md5": "a74dc265c255f30d4ca35a3ecf575759",
+  "method": "Recovery",
+  "name": "Redmi Note 12S Global",
+  "size": "4.3 GB",
+  "version": "OS1.0.12.0.UHZMIXM",
+  "actual_size": 4274008631,
+  "received": 470335,
+  "partitions": 20,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 331776,
+      "sha256": "0e0994eb3be5fcdc8eb3ca4502c0dc706822646592708536246f909ba73e1fda",
+      "kind": "gfh"
+    }
+  ]
+}

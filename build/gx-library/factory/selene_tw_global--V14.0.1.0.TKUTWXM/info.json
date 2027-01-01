@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "selene_tw_global",
+  "date": "2023-08-14",
+  "link": "https://cdnorg.d.miui.com/V14.0.1.0.TKUTWXM/miui_SELENETWGlobal_V14.0.1.0.TKUTWXM_3b4a0aa2fc_13.0.zip",
+  "md5": "3b4a0aa2fc41a4ec2f9c5fad9f031b44",
+  "method": "Recovery",
+  "name": "Redmi 10 / Redmi 10 2022 Taiwan",
+  "size": "3.3 GB",
+  "version": "V14.0.1.0.TKUTWXM",
+  "actual_size": 3303313608,
+  "received": 498801,
+  "partitions": 18,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 307200,
+      "sha256": "7da6369c8c5ff122f1657516d5f79002b86613dd28adee12c25c5831e0533c4d",
+      "kind": "other"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "duchamp_ru_global",
+  "date": "2025-11-14",
+  "link": "https://cdnorg.d.miui.com/OS2.0.208.0.VNLRUXM/duchamp_ru_global-ota_full-OS2.0.208.0.VNLRUXM-user-15.0-a2daeedd65.zip",
+  "md5": "a2daeedd6553305ff21d715542e20d79",
+  "method": "Recovery",
+  "name": "POCO X6 Pro 5G Russia",
+  "size": "5.8 GB",
+  "version": "OS2.0.208.0.VNLRUXM",
+  "actual_size": 5753971398,
+  "received": 641910,
+  "partitions": 38,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 749568,
+      "sha256": "bdbd0e805b58736705e67205b438bc39d50d3f88a49cc2cb63505d3bf76dcae8",
+      "kind": "no-emi"
+    }
+  ]
+}

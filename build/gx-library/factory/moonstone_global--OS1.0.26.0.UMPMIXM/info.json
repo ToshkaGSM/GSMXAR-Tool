@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "moonstone_global",
+  "date": "2025-12-26",
+  "link": "https://cdnorg.d.miui.com/OS1.0.26.0.UMPMIXM/miui_MOONSTONEGlobal_OS1.0.26.0.UMPMIXM_bf72b5f852_14.0.zip",
+  "md5": "bf72b5f85221577f5fe70102435f48a3",
+  "method": "Recovery",
+  "name": "POCO X5 5G Global",
+  "size": "3.9 GB",
+  "version": "OS1.0.26.0.UMPMIXM",
+  "actual_size": 3906911035,
+  "received": 382375,
+  "partitions": 27,
+  "files": []
+}

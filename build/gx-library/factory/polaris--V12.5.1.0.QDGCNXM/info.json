@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "polaris",
+  "date": "2021-07-16",
+  "link": "https://cdnorg.d.miui.com/V12.5.1.0.QDGCNXM/miui_MIMIX2S_V12.5.1.0.QDGCNXM_8326b14c82_10.0.zip",
+  "md5": "8326b14c82af27ae95b6ed7e13b725a1",
+  "method": "Recovery",
+  "name": "Mi MIX 2S China",
+  "size": "2.2 GB",
+  "version": "V12.5.1.0.QDGCNXM",
+  "actual_size": 2173366280,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

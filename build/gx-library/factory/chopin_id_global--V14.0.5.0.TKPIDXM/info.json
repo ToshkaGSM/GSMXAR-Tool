@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "chopin_id_global",
+  "date": "2024-01-04",
+  "link": "https://cdnorg.d.miui.com/V14.0.5.0.TKPIDXM/miui_CHOPINIDGlobal_V14.0.5.0.TKPIDXM_37288285f1_13.0.zip",
+  "md5": "37288285f1bf49bb835388d939139eca",
+  "method": "Recovery",
+  "name": "POCO X3 GT Indonesia",
+  "size": "4.0 GB",
+  "version": "V14.0.5.0.TKPIDXM",
+  "actual_size": 3923024519,
+  "received": 593778,
+  "partitions": 26,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 454656,
+      "sha256": "ae73a73b502eb2deea639dedb955f730a277b9fab03a64e10e0f7de947347eac",
+      "kind": "gfh"
+    }
+  ]
+}

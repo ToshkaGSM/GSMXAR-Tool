@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "chopin_global",
+  "date": "2023-11-29",
+  "link": "https://cdnorg.d.miui.com/V14.0.5.0.TKPMIXM/miui_CHOPINGlobal_V14.0.5.0.TKPMIXM_d4d24b2906_13.0.zip",
+  "md5": "d4d24b2906ba1d6cc60594a86d158548",
+  "method": "Recovery",
+  "name": "POCO X3 GT Global",
+  "size": "4.0 GB",
+  "version": "V14.0.5.0.TKPMIXM",
+  "actual_size": 3951072697,
+  "received": 596683,
+  "partitions": 26,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 454656,
+      "sha256": "ff08222f4f5580c4f81ca9d92edf0756ee7eb01b2bec5837a51d5e2b63accfb3",
+      "kind": "gfh"
+    }
+  ]
+}

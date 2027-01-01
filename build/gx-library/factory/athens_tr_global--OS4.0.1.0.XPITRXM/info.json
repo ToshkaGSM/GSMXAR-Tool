@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "athens_tr_global",
+  "date": "2026-12-16",
+  "link": "https://cdnorg.d.miui.com/OS4.0.1.0.XPITRXM/athens_tr_global-ota_full-OS4.0.1.0.XPITRXM-user-17.0-47daf387a3.zip",
+  "md5": "47daf387a344a603966063ddfa7e6643",
+  "method": "Recovery",
+  "name": "POCO F9 Pro Turkey",
+  "size": "9.1 GB",
+  "version": "OS4.0.1.0.XPITRXM",
+  "actual_size": 9052077934,
+  "received": 477817,
+  "partitions": 59,
+  "files": []
+}

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "rock_tr_global",
+  "date": "2024-07-04",
+  "link": "https://cdnorg.d.miui.com/OS1.0.2.0.ULUTRXM/miui_ROCKTRGlobal_OS1.0.2.0.ULUTRXM_53df2a2205_14.0.zip",
+  "md5": "53df2a220570b0a4e3838a22d7c64766",
+  "method": "Recovery",
+  "name": "POCO M5 Turkey",
+  "size": "4.0 GB",
+  "version": "OS1.0.2.0.ULUTRXM",
+  "actual_size": 3932648896,
+  "received": 576763,
+  "partitions": 23,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 385024,
+      "sha256": "04e7581a47406fb7df83ffad440795a0c0491250ad65cb6f2013eaaa40957bf2",
+      "kind": "gfh"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "piano_global",
+  "date": "2026-12-17",
+  "link": "https://cdnorg.d.miui.com/OS4.0.1.0.XPYMIXM/piano_global-ota_full-OS4.0.1.0.XPYMIXM-user-17.0-c8bfb5c4fc.zip",
+  "md5": "c8bfb5c4fc5b21f9cba658b32514f3c1",
+  "method": "Recovery",
+  "name": "Xiaomi Pad 8 Pro Global",
+  "size": "9.1 GB",
+  "version": "OS4.0.1.0.XPYMIXM",
+  "actual_size": 9126493681,
+  "received": 470588,
+  "partitions": 47,
+  "files": []
+}

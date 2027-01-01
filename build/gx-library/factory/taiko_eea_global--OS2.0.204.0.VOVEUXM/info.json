@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "taiko_eea_global",
+  "date": "2025-10-15",
+  "link": "https://cdnorg.d.miui.com/OS2.0.204.0.VOVEUXM/taiko_eea_global-ota_full-OS2.0.204.0.VOVEUXM-user-15.0-3d8b6be546.zip",
+  "md5": "3d8b6be546a6bbf76b6ae865c3ac6308",
+  "method": "Recovery",
+  "name": "Redmi Pad 2 EEA",
+  "size": "4.4 GB",
+  "version": "OS2.0.204.0.VOVEUXM",
+  "actual_size": 4430684318,
+  "received": 571078,
+  "partitions": 26,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 376832,
+      "sha256": "cbcff58d295513b71f6dd34901c800303cf1e489939887c145d91b851dd7740b",
+      "kind": "gfh"
+    }
+  ]
+}

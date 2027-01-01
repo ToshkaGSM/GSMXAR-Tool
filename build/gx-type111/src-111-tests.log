@@ -1,0 +1,29 @@
+test_cancel_during_change_verifies_then_stops (test_gx_adb.Cleaner.test_cancel_during_change_verifies_then_stops) ... ok
+test_explicit_user_and_recovery_after_rescan (test_gx_adb.Cleaner.test_explicit_user_and_recovery_after_rescan) ... ok
+test_only_xiaomi_and_consistent_lists (test_gx_adb.Cleaner.test_only_xiaomi_and_consistent_lists) ... ok
+test_permission_lost_on_second_item_partial_outcome (test_gx_adb.Cleaner.test_permission_lost_on_second_item_partial_outcome) ... ok
+test_scans_only_known_system_entries (test_gx_adb.Cleaner.test_scans_only_known_system_entries) ... ok
+test_unavailable_stale_and_forged_action (test_gx_adb.Cleaner.test_unavailable_stale_and_forged_action) ... ok
+test_unplug_while_writing_never_claims_success_or_retries (test_gx_adb.Cleaner.test_unplug_while_writing_never_claims_success_or_retries) ... ok
+test_user_change_model_change_ota_and_reconnect (test_gx_adb.Cleaner.test_user_change_model_change_ota_and_reconnect) ... ok
+test_zero_exit_with_no_effect_and_oem_refusal_are_failures (test_gx_adb.Cleaner.test_zero_exit_with_no_effect_and_oem_refusal_are_failures) ... ok
+test_24_shortcuts_and_manual_use_same_parser (test_gx_adb.Console.test_24_shortcuts_and_manual_use_same_parser) ... ok
+test_local_commands_do_not_require_target (test_gx_adb.Console.test_local_commands_do_not_require_target) ... ok
+test_reboot_settings_need_confirmation_and_current_connection (test_gx_adb.Console.test_reboot_settings_need_confirmation_and_current_connection) ... ok
+test_reject_injection_wrong_serial_shell_and_nested_flags (test_gx_adb.Console.test_reject_injection_wrong_serial_shell_and_nested_flags) ... ok
+test_storage_and_date_commands (test_gx_adb.Console.test_storage_and_date_commands) ... ok
+test_sanitized_subprocess_and_output_bound (test_gx_adb.Process.test_sanitized_subprocess_and_output_bound) ... ok
+test_device_time_is_separate_from_pc_and_not_guessed (test_gx_adb.Storage.test_device_time_is_separate_from_pc_and_not_guessed) ... ok
+test_df_shapes_and_reserves (test_gx_adb.Storage.test_df_shapes_and_reserves) ... ok
+test_modern_xiaomi_protected_data_no_private_files (test_gx_adb.Storage.test_modern_xiaomi_protected_data_no_private_files) ... ok
+test_only_uses_other_counters_when_necessary (test_gx_adb.Storage.test_only_uses_other_counters_when_necessary) ... ok
+test_stat_includes_separate_free_and_available_counts (test_gx_adb.Storage.test_stat_includes_separate_free_and_available_counts) ... ok
+test_elided_value_survives_font_change (test_gx_typography.Typography.test_elided_value_survives_font_change) ... ok
+test_platform_override_is_preserved (test_gx_typography.Typography.test_platform_override_is_preserved) ... ok
+test_text_faces_and_weights (test_gx_typography.Typography.test_text_faces_and_weights) ... ok
+test_windows_grayscale_edges (test_gx_typography.Typography.test_windows_grayscale_edges) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 2.151s
+
+OK

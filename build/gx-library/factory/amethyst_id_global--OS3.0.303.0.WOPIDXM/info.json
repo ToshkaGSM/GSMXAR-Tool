@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "amethyst_id_global",
+  "date": "2026-10-10",
+  "link": "https://cdnorg.d.miui.com/OS3.0.303.0.WOPIDXM/amethyst_id_global-ota_full-OS3.0.303.0.WOPIDXM-user-16.0-2dee3c2950.zip",
+  "md5": "2dee3c2950a9a7f4b69bb3dc9680cfa4",
+  "method": "Recovery",
+  "name": "Redmi Note 14 Pro+ 5G Indonesia",
+  "size": "6.0 GB",
+  "version": "OS3.0.303.0.WOPIDXM",
+  "actual_size": 6016692966,
+  "received": 371768,
+  "partitions": 36,
+  "files": []
+}

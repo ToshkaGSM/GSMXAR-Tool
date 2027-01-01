@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "andromeda_eea_global",
+  "date": "2021-05-31",
+  "link": "https://cdnorg.d.miui.com/V12.0.7.0.PEMEUXM/miui_ANDROMEDAEEAGlobal_V12.0.7.0.PEMEUXM_ebd7b385e7_9.0.zip",
+  "md5": "ebd7b385e75ae534a0c46d199c5f2427",
+  "method": "Recovery",
+  "name": "Mi MIX 3 5G EEA",
+  "size": "2.4 GB",
+  "version": "V12.0.7.0.PEMEUXM",
+  "actual_size": 2409556461,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

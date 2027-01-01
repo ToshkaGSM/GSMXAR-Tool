@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "selene_id_global",
+  "date": "2023-10-19",
+  "link": "https://cdnorg.d.miui.com/V14.0.4.0.TKUIDXM/miui_SELENEIDGlobal_V14.0.4.0.TKUIDXM_ada7782d83_13.0.zip",
+  "md5": "ada7782d83b0adee2b27fab1e56f2d4b",
+  "method": "Recovery",
+  "name": "Redmi 10 / Redmi 10 2022 Indonesia",
+  "size": "3.4 GB",
+  "version": "V14.0.4.0.TKUIDXM",
+  "actual_size": 3435988710,
+  "received": 508338,
+  "partitions": 18,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 307200,
+      "sha256": "7c8f0701d08c28d711a872c03c59e428a43097b4b8b759dfab3d9e5c576b31de",
+      "kind": "other"
+    }
+  ]
+}

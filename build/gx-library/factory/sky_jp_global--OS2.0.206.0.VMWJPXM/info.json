@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "sky_jp_global",
+  "date": "2026-11-21",
+  "link": "https://cdnorg.d.miui.com/OS2.0.206.0.VMWJPXM/sky_jp_global-ota_full-OS2.0.206.0.VMWJPXM-user-15.0-7436bdd4ce.zip",
+  "md5": "7436bdd4ce9b9063497cfb418b9c3458",
+  "method": "Recovery",
+  "name": "Redmi 12 5G Japan",
+  "size": "5.0 GB",
+  "version": "OS2.0.206.0.VMWJPXM",
+  "actual_size": 4962454678,
+  "received": 338300,
+  "partitions": 34,
+  "files": []
+}

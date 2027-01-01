@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "evergo",
+  "date": "2022-11-30",
+  "link": "https://cdnorg.d.miui.com/V13.0.8.0.SGBCNXM/miui_EVERGO_V13.0.8.0.SGBCNXM_79f590f148_12.0.zip",
+  "md5": "79f590f14823ca8da7c76f858b03bd65",
+  "method": "Recovery",
+  "name": "Redmi Note 11 5G China",
+  "size": "3.9 GB",
+  "version": "V13.0.8.0.SGBCNXM",
+  "actual_size": 3837405180,
+  "received": 545012,
+  "partitions": 20,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 413696,
+      "sha256": "3dfb280fcc33d6f9a4c44fa26185499cb8a334a47cc3c22b67e259fd3f210a26",
+      "kind": "gfh"
+    }
+  ]
+}

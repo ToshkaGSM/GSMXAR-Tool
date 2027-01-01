@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "psyche_ru_global",
+  "date": "2026-06-15",
+  "link": "https://cdnorg.d.miui.com/OS1.0.8.0.TLDRUXM/miui_PSYCHERUGlobal_OS1.0.8.0.TLDRUXM_bf6b6e7e97_13.0.zip",
+  "md5": "bf6b6e7e9752a065e30d5a4ee0cd0f62",
+  "method": "Recovery",
+  "name": "Xiaomi 12X Russia",
+  "size": "4.0 GB",
+  "version": "OS1.0.8.0.TLDRUXM",
+  "actual_size": 3991534703,
+  "received": 402524,
+  "partitions": 28,
+  "files": []
+}

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "aristotle_tw_global",
+  "date": "2023-11-08",
+  "link": "https://cdnorg.d.miui.com/V14.0.4.0.TMFTWXM/miui_ARISTOTLETWGlobal_V14.0.4.0.TMFTWXM_95d6326f95_13.0.zip",
+  "md5": "95d6326f951e3b04d072aeb93851c170",
+  "method": "Recovery",
+  "name": "Xiaomi 13T Taiwan",
+  "size": "5.3 GB",
+  "version": "V14.0.4.0.TMFTWXM",
+  "actual_size": 5226416974,
+  "received": 571172,
+  "partitions": 33,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 487424,
+      "sha256": "338b2bd3e05ec62f017749a5b2331d1a5a1343ca67493a15a15387d4f426c6ec",
+      "kind": "gfh"
+    }
+  ]
+}

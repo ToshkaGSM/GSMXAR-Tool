@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "lmi_tr_global",
+  "date": "2023-03-29",
+  "link": "https://cdnorg.d.miui.com/V14.0.1.0.SJKTRXM/miui_LMITRGlobal_V14.0.1.0.SJKTRXM_ef08045263_12.0.zip",
+  "md5": "ef0804526320ca81cf2c4bc53f3561df",
+  "method": "Recovery",
+  "name": "POCO F2 Pro Turkey",
+  "size": "3.7 GB",
+  "version": "V14.0.1.0.SJKTRXM",
+  "actual_size": 3612791626,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

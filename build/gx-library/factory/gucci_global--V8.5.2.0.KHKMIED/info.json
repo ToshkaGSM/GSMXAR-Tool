@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "gucci_global",
+  "date": "2018-09-07",
+  "link": "https://cdnorg.d.miui.com/V8.5.2.0.KHKMIED/miui_HMNote1SGlobal_V8.5.2.0.KHKMIED_fdea83e717_4.4.zip",
+  "md5": "fdea83e717da77d8495e8551c0f7e385",
+  "method": "Recovery",
+  "name": "Redmi Note 1S 4G Global",
+  "size": "950.4 MB",
+  "version": "V8.5.2.0.KHKMIED",
+  "actual_size": 906437799,
+  "received": 432807,
+  "partitions": 0,
+  "files": []
+}

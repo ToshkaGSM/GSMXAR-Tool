@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "spinel_ru_global",
+  "date": "2026-12-23",
+  "link": "https://cdnorg.d.miui.com/OS4.0.1.0.XPGRUXM/spinel_ru_global-ota_full-OS4.0.1.0.XPGRUXM-user-17.0-58151bbd58.zip",
+  "md5": "58151bbd58b186b2cf8a258bb3981159",
+  "method": "Recovery",
+  "name": "Redmi Note 15 4G Russia",
+  "size": "6.3 GB",
+  "version": "OS4.0.1.0.XPGRUXM",
+  "actual_size": 6344237742,
+  "received": 574537,
+  "partitions": 27,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 376832,
+      "sha256": "c6616b8362ac8358d91f848e9fece8108c8f0a2987aacff759dd464a16e8a14e",
+      "kind": "no-emi"
+    }
+  ]
+}

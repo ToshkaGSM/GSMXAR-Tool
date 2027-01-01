@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "agate_global",
+  "date": "2022-09-01",
+  "link": "https://cdnorg.d.miui.com/V13.0.5.0.SKWMIXM/miui_AGATEGlobal_V13.0.5.0.SKWMIXM_17fc478cc3_12.0.zip",
+  "md5": "17fc478cc35eb16fa160cf028e8b25a0",
+  "method": "Recovery",
+  "name": "Xiaomi 11T Global",
+  "size": "3.5 GB",
+  "version": "V13.0.5.0.SKWMIXM",
+  "actual_size": 3526209708,
+  "received": 567159,
+  "partitions": 25,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 458752,
+      "sha256": "4600ea36d3e505532f1df7473c9ee56551c80e634745fc694ffe6cc4e379df25",
+      "kind": "gfh"
+    }
+  ]
+}

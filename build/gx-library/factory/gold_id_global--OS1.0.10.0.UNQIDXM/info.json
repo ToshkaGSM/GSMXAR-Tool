@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "gold_id_global",
+  "date": "2024-12-05",
+  "link": "https://cdnorg.d.miui.com/OS1.0.10.0.UNQIDXM/miui_GOLDIDGlobal_OS1.0.10.0.UNQIDXM_10ee003a94_14.0.zip",
+  "md5": "10ee003a940ad598a1e4b7cf61e148fe",
+  "method": "Recovery",
+  "name": "Redmi Note 13 5G / POCO X6 Neo 5G Indonesia",
+  "size": "4.7 GB",
+  "version": "OS1.0.10.0.UNQIDXM",
+  "actual_size": 4722463725,
+  "received": 532632,
+  "partitions": 22,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 417792,
+      "sha256": "ccc6d3f9faf0108e7417256660669d9c1ddd64ebf88e687e1dc513705c630d40",
+      "kind": "gfh"
+    }
+  ]
+}

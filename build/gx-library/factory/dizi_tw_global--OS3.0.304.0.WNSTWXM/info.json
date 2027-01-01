@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "dizi_tw_global",
+  "date": "2026-11-06",
+  "link": "https://cdnorg.d.miui.com/OS3.0.304.0.WNSTWXM/dizi_tw_global-ota_full-OS3.0.304.0.WNSTWXM-user-16.0-65faa30dba.zip",
+  "md5": "65faa30dba17abd4775f10d25211657a",
+  "method": "Recovery",
+  "name": "Redmi Pad Pro / POCO Pad Taiwan",
+  "size": "4.9 GB",
+  "version": "OS3.0.304.0.WNSTWXM",
+  "actual_size": 4954117491,
+  "received": 335427,
+  "partitions": 35,
+  "files": []
+}

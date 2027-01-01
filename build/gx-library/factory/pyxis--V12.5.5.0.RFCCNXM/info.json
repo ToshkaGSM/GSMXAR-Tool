@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "pyxis",
+  "date": "2021-11-11",
+  "link": "https://cdnorg.d.miui.com/V12.5.5.0.RFCCNXM/miui_PYXIS_V12.5.5.0.RFCCNXM_c3b5b178ff_11.0.zip",
+  "md5": "c3b5b178ff252d0c97627072f70dd7e4",
+  "method": "Recovery",
+  "name": "Mi CC 9 China",
+  "size": "2.6 GB",
+  "version": "V12.5.5.0.RFCCNXM",
+  "actual_size": 2630398680,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

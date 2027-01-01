@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "turner_global",
+  "date": "2025-11-29",
+  "link": "https://cdnorg.d.miui.com/OS3.0.2.0.WAOMIXM/turner_global-ota_full-OS3.0.2.0.WAOMIXM-user-16.0-17cb59a66b.zip",
+  "md5": "17cb59a66b881c03b7d3c714f2c1d3c7",
+  "method": "Recovery",
+  "name": "Xiaomi Pad Mini Global",
+  "size": "6.0 GB",
+  "version": "OS3.0.2.0.WAOMIXM",
+  "actual_size": 6051063094,
+  "received": 731183,
+  "partitions": 35,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 1036288,
+      "sha256": "b8e239f62a946ee231c99e04a2b2ee45c12bbcf8d9fcf1c6eb330fed193a87ea",
+      "kind": "no-emi"
+    }
+  ]
+}

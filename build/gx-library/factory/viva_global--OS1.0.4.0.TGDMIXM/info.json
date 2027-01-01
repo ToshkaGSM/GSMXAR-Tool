@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "viva_global",
+  "date": "2024-08-13",
+  "link": "https://cdnorg.d.miui.com/OS1.0.4.0.TGDMIXM/miui_VIVAGlobal_OS1.0.4.0.TGDMIXM_711b120a23_13.0.zip",
+  "md5": "711b120a23b0b1bace3faa29c11817f3",
+  "method": "Recovery",
+  "name": "Redmi Note 11 Pro 4G Global",
+  "size": "3.8 GB",
+  "version": "OS1.0.4.0.TGDMIXM",
+  "actual_size": 3770267977,
+  "received": 561038,
+  "partitions": 21,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 360448,
+      "sha256": "37c8cfb2c58a51667c7a172625e801d427e65d29a1b990db03ecac82b6c851c1",
+      "kind": "gfh"
+    }
+  ]
+}

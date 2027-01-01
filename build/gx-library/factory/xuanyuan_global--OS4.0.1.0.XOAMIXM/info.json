@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "xuanyuan_global",
+  "date": "2026-12-02",
+  "link": "https://cdnorg.d.miui.com/OS4.0.1.0.XOAMIXM/xuanyuan_global-ota_full-OS4.0.1.0.XOAMIXM-user-17.0-9012583f77.zip",
+  "md5": "9012583f77160f3f76e7702549e61907",
+  "method": "Recovery",
+  "name": "Xiaomi 15 Ultra Global",
+  "size": "9.6 GB",
+  "version": "OS4.0.1.0.XOAMIXM",
+  "actual_size": 9568342493,
+  "received": 490438,
+  "partitions": 48,
+  "files": []
+}

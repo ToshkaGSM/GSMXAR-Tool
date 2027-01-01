@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "mojito_eea_global",
+  "date": "2023-12-08",
+  "link": "https://cdnorg.d.miui.com/V14.0.6.0.SKGEUXM/miui_MOJITOEEAGlobal_V14.0.6.0.SKGEUXM_7016704d64_12.0.zip",
+  "md5": "7016704d64cbd512f25f8d130180971e",
+  "method": "Recovery",
+  "name": "Redmi Note 10 EEA",
+  "size": "2.9 GB",
+  "version": "V14.0.6.0.SKGEUXM",
+  "actual_size": 2928648350,
+  "received": 339275,
+  "partitions": 25,
+  "files": []
+}

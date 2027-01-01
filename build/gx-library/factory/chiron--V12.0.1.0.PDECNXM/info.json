@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "chiron",
+  "date": "2020-09-07",
+  "link": "https://cdnorg.d.miui.com/V12.0.1.0.PDECNXM/miui_MIMIX2_V12.0.1.0.PDECNXM_ba60e4bd60_9.0.zip",
+  "md5": "ba60e4bd60d2688f973f5352cd8d9930",
+  "method": "Recovery",
+  "name": "Mi MIX 2 China",
+  "size": "2.1 GB",
+  "version": "V12.0.1.0.PDECNXM",
+  "actual_size": 2169676244,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

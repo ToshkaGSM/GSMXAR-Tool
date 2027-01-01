@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "fog_ru_global",
+  "date": "2024-09-13",
+  "link": "https://cdnorg.d.miui.com/V14.0.7.0.TGERUXM/miui_FOGRUGlobal_V14.0.7.0.TGERUXM_7b12c8335c_13.0.zip",
+  "md5": "7b12c8335cbe56b887e4d6046a8c84a1",
+  "method": "Recovery",
+  "name": "Redmi 10C Russia",
+  "size": "3.5 GB",
+  "version": "V14.0.7.0.TGERUXM",
+  "actual_size": 3493075279,
+  "received": 362415,
+  "partitions": 25,
+  "files": []
+}

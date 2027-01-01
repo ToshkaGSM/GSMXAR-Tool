@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "lake",
+  "date": "2026-11-10",
+  "link": "https://cdnorg.d.miui.com/OS3.0.306.0.WGTCNXM/lake-ota_full-OS3.0.306.0.WGTCNXM-user-16.0-098836604d.zip",
+  "md5": "098836604db05d6219d380b4c1026163",
+  "method": "Recovery",
+  "name": "Redmi 14C China",
+  "size": "4.8 GB",
+  "version": "OS3.0.306.0.WGTCNXM",
+  "actual_size": 4821916119,
+  "received": 492889,
+  "partitions": 24,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 339968,
+      "sha256": "51038d733a725649845b3b124a662074dd306f0e88cf8889140343d0e08ff131",
+      "kind": "other"
+    }
+  ]
+}

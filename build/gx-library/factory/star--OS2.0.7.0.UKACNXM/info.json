@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "star",
+  "date": "2025-11-20",
+  "link": "https://cdnorg.d.miui.com/OS2.0.7.0.UKACNXM/star-ota_full-OS2.0.7.0.UKACNXM-user-14.0-ac1c7f7203.zip",
+  "md5": "null",
+  "method": "Recovery",
+  "name": "Mi 11 Pro / Ultra China",
+  "size": "6.0 GB",
+  "version": "OS2.0.7.0.UKACNXM",
+  "actual_size": 5978724232,
+  "received": 362324,
+  "partitions": 28,
+  "files": []
+}

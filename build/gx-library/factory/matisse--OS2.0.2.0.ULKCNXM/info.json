@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "matisse",
+  "date": "2025-04-08",
+  "link": "https://cdnorg.d.miui.com/OS2.0.2.0.ULKCNXM/matisse-ota_full-OS2.0.2.0.ULKCNXM-user-14.0-c6fec65231.zip",
+  "md5": "c6fec65231f74521b1c6c401ca0659d0",
+  "method": "Recovery",
+  "name": "Redmi K50 Pro China",
+  "size": "6.2 GB",
+  "version": "OS2.0.2.0.ULKCNXM",
+  "actual_size": 6199633140,
+  "received": 602965,
+  "partitions": 33,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 585728,
+      "sha256": "baa9dc5f77cd193be44b515aeb464bc2c8faf4812fc24ce4491158fad2fa3cf9",
+      "kind": "gfh"
+    }
+  ]
+}

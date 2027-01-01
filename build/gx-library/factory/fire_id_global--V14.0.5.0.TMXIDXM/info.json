@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "fire_id_global",
+  "date": "2023-11-01",
+  "link": "https://cdnorg.d.miui.com/V14.0.5.0.TMXIDXM/miui_FIREIDGlobal_V14.0.5.0.TMXIDXM_866af30e29_13.0.zip",
+  "md5": "866af30e29adefad98621998d9d5e585",
+  "method": "Recovery",
+  "name": "Redmi 12 Indonesia",
+  "size": "4.0 GB",
+  "version": "V14.0.5.0.TMXIDXM",
+  "actual_size": 3972047526,
+  "received": 449621,
+  "partitions": 19,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 315392,
+      "sha256": "db0000775328223fbb90c974f9b55b8b6d98603c496b78308a9ae9f6082e8817",
+      "kind": "other"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "star_global",
+  "date": "2026-01-15",
+  "link": "https://cdnorg.d.miui.com/OS2.0.7.0.UKAMIXM/star_global-ota_full-OS2.0.7.0.UKAMIXM-user-14.0-32d5cd92ee.zip",
+  "md5": "32d5cd92eeec023630a4723c3dc0312e",
+  "method": "Recovery",
+  "name": "Mi 11 Ultra Global",
+  "size": "5.5 GB",
+  "version": "OS2.0.7.0.UKAMIXM",
+  "actual_size": 5433731371,
+  "received": 353417,
+  "partitions": 28,
+  "files": []
+}

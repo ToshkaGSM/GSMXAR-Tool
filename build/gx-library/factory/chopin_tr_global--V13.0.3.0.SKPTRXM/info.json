@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "chopin_tr_global",
+  "date": "2022-08-18",
+  "link": "https://cdnorg.d.miui.com/V13.0.3.0.SKPTRXM/miui_CHOPINTRGlobal_V13.0.3.0.SKPTRXM_e08aecd028_12.0.zip",
+  "md5": "e08aecd0281f97332c3318fab0d6e380",
+  "method": "Recovery",
+  "name": "POCO X3 GT Turkey",
+  "size": "3.4 GB",
+  "version": "V13.0.3.0.SKPTRXM",
+  "actual_size": 3423135786,
+  "received": 560631,
+  "partitions": 25,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 454656,
+      "sha256": "6c574ff72dd8faec6b20b3759f96e097043ff0e506ffe8ae71692bb97d6a1b62",
+      "kind": "gfh"
+    }
+  ]
+}

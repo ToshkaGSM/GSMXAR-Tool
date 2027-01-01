@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "chagall_in_global",
+  "date": "2026-12-17",
+  "link": "https://cdnorg.d.miui.com/OS4.0.2.0.XPTINXM/chagall_in_global-ota_full-OS4.0.2.0.XPTINXM-user-17.0-ec4b96fe0a.zip",
+  "md5": "ec4b96fe0aa9bf4ca9fd19f713c36bbb",
+  "method": "Recovery",
+  "name": "Xiaomi 17T India",
+  "size": "7.8 GB",
+  "version": "OS4.0.2.0.XPTINXM",
+  "actual_size": 7782566972,
+  "received": 774491,
+  "partitions": 40,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 954368,
+      "sha256": "85630f9fab1a403c59bcc984a8a1eb84a18e0605cc4c1272c2e44615fdc4f242",
+      "kind": "no-emi"
+    }
+  ]
+}

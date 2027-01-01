@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "camellian_global",
+  "date": "2021-10-18",
+  "link": "https://cdnorg.d.miui.com/V12.5.2.0.RKSMIXM/miui_CAMELLIANGlobal_V12.5.2.0.RKSMIXM_b9584f4d34_11.0.zip",
+  "md5": "b9584f4d340ea40a32d58bf82bf0f3d9",
+  "method": "Recovery",
+  "name": "Redmi Note 10 5G Global",
+  "size": "2.4 GB",
+  "version": "V12.5.2.0.RKSMIXM",
+  "actual_size": 2394093294,
+  "received": 475843,
+  "partitions": 19,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 389120,
+      "sha256": "447b2b7186e92833b9bb6faf028f4d0820a1fdc8b02d13e5755f3c19c8d84101",
+      "kind": "gfh"
+    }
+  ]
+}

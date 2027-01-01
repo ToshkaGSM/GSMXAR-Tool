@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "nuwa_global",
+  "date": "2026-12-03",
+  "link": "https://cdnorg.d.miui.com/OS3.0.304.0.WMBMIXM/nuwa_global-ota_full-OS3.0.304.0.WMBMIXM-user-16.0-737f48ac8a.zip",
+  "md5": "737f48ac8a32a96dbe9ec9a2024958f3",
+  "method": "Recovery",
+  "name": "Xiaomi 13 Pro Global",
+  "size": "6.5 GB",
+  "version": "OS3.0.304.0.WMBMIXM",
+  "actual_size": 6544334981,
+  "received": 396185,
+  "partitions": 36,
+  "files": []
+}

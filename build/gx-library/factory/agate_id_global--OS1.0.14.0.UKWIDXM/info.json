@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "agate_id_global",
+  "date": "2025-08-20",
+  "link": "https://cdnorg.d.miui.com/OS1.0.14.0.UKWIDXM/miui_AGATEIDGlobal_OS1.0.14.0.UKWIDXM_66bc365e12_14.0.zip",
+  "md5": "66bc365e12ca051a323bace364448ff1",
+  "method": "Recovery",
+  "name": "Xiaomi 11T Indonesia",
+  "size": "4.9 GB",
+  "version": "OS1.0.14.0.UKWIDXM",
+  "actual_size": 4903661547,
+  "received": 541038,
+  "partitions": 25,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 462848,
+      "sha256": "19d1336b66e6cd0de441d4e86e37ce81fcd8ba93644cdae2d126f8efa915e512",
+      "kind": "gfh"
+    }
+  ]
+}

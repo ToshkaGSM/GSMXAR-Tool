@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "onyx_ru_global",
+  "date": "2026-11-18",
+  "link": "https://cdnorg.d.miui.com/OS3.0.304.0.WOLRUXM/onyx_ru_global-ota_full-OS3.0.304.0.WOLRUXM-user-16.0-ba7d1897c1.zip",
+  "md5": "ba7d1897c1752d53f3d7919ae81dd434",
+  "method": "Recovery",
+  "name": "POCO F7 Russia",
+  "size": "7.2 GB",
+  "version": "OS3.0.304.0.WOLRUXM",
+  "actual_size": 7180777793,
+  "received": 408923,
+  "partitions": 45,
+  "files": []
+}

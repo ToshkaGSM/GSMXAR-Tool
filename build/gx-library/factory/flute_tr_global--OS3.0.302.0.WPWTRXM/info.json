@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "flute_tr_global",
+  "date": "2026-08-21",
+  "link": "https://cdnorg.d.miui.com/OS3.0.302.0.WPWTRXM/flute_tr_global-ota_full-OS3.0.302.0.WPWTRXM-user-16.0-c402f54277.zip",
+  "md5": "c402f54277e0f62c6f3be9be12b9c518",
+  "method": "Recovery",
+  "name": "Redmi Pad 2 Pro / POCO Pad M1 Turkey",
+  "size": "5.2 GB",
+  "version": "OS3.0.302.0.WPWTRXM",
+  "actual_size": 5100789238,
+  "received": 336854,
+  "partitions": 37,
+  "files": []
+}

@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "ingres_tr_global",
+  "date": "2026-01-20",
+  "link": "https://cdnorg.d.miui.com/OS2.0.3.0.ULJTRXM/ingres_tr_global-ota_full-OS2.0.3.0.ULJTRXM-user-14.0-64836c6f71.zip",
+  "md5": "null",
+  "method": "Recovery",
+  "name": "POCO F4 GT Turkey",
+  "size": "5.3 GB",
+  "version": "OS2.0.3.0.ULJTRXM",
+  "actual_size": 5340509549,
+  "received": 354889,
+  "partitions": 33,
+  "files": []
+}

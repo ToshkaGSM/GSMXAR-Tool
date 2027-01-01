@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "selenes",
+  "date": "2023-05-16",
+  "link": "https://cdnorg.d.miui.com/V14.0.2.0.TKUCNXM/miui_SELENE_V14.0.2.0.TKUCNXM_f349844cfd_13.0.zip",
+  "md5": "f349844cfd1de5088a50777cd54938a4",
+  "method": "Recovery",
+  "name": "Redmi Note 11 4G China",
+  "size": "4.2 GB",
+  "version": "V14.0.2.0.TKUCNXM",
+  "actual_size": 4138174037,
+  "received": 513944,
+  "partitions": 18,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 307200,
+      "sha256": "8216263c17ccfe2ead8d486e232296da013aac0e0e7f43644b4df4e9885e19d3",
+      "kind": "other"
+    }
+  ]
+}

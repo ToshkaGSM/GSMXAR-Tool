@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "piano_ru_global",
+  "date": "2026-08-10",
+  "link": "https://cdnorg.d.miui.com/OS3.0.304.0.WPYRUXM/piano_ru_global-ota_full-OS3.0.304.0.WPYRUXM-user-16.0-1329aff334.zip",
+  "md5": "1329aff334ff29e988cd468848e99080",
+  "method": "Recovery",
+  "name": "Xiaomi Pad 8 Pro Russia",
+  "size": "8.5 GB",
+  "version": "OS3.0.304.0.WPYRUXM",
+  "actual_size": 8469361201,
+  "received": 446527,
+  "partitions": 46,
+  "files": []
+}

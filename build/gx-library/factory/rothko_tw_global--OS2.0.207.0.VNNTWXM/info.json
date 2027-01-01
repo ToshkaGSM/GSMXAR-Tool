@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "rothko_tw_global",
+  "date": "2025-11-17",
+  "link": "https://cdnorg.d.miui.com/OS2.0.207.0.VNNTWXM/rothko_tw_global-ota_full-OS2.0.207.0.VNNTWXM-user-15.0-2205ff1768.zip",
+  "md5": "2205ff176882f21ba89d2f1b4f9307a0",
+  "method": "Recovery",
+  "name": "Xiaomi 14T Pro Taiwan",
+  "size": "6.1 GB",
+  "version": "OS2.0.207.0.VNNTWXM",
+  "actual_size": 6142281994,
+  "received": 704139,
+  "partitions": 38,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 909312,
+      "sha256": "753d4e55afa832b237510f124b5ca0dee36a600a3f5967d73e1f186339ab8d2e",
+      "kind": "no-emi"
+    }
+  ]
+}

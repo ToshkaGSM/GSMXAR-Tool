@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "tissot",
+  "date": "2020-08-23",
+  "link": "https://cdnorg.d.miui.com/V10.0.24.0.PDHMIXM/miui_TISSOT_V10.0.24.0.PDHMIXM_bcbbe1fad4_9.0.zip",
+  "md5": "bcbbe1fad4880f15eaea5468906358cd",
+  "method": "Recovery",
+  "name": "Mi A1 Global",
+  "size": "1.2 GB",
+  "version": "V10.0.24.0.PDHMIXM",
+  "actual_size": 1161716529,
+  "received": 230648,
+  "partitions": 13,
+  "files": []
+}

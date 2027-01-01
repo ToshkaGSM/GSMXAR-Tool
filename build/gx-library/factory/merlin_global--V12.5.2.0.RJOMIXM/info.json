@@ -1,0 +1,40 @@
+{
+  "branch": "Stable",
+  "codename": "merlin_global",
+  "date": "2021-10-22",
+  "link": "https://cdnorg.d.miui.com/V12.5.2.0.RJOMIXM/miui_MERLINGlobal_V12.5.2.0.RJOMIXM_e26fe1882b_11.0.zip",
+  "md5": "e26fe1882b23b9ba86358d2dd2e1a9ac",
+  "method": "Recovery",
+  "name": "Redmi Note 9 Global",
+  "size": "2.4 GB",
+  "version": "V12.5.2.0.RJOMIXM",
+  "actual_size": 2369601914,
+  "received": 671697,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 282800,
+      "sha256": "9a3a221a90ad133a805dd21801f81636a8e70fa07c44b6c527a398c3cb625b84",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw.img",
+      "origin": "zip-crc",
+      "length": 280752,
+      "sha256": "3a367139daa2e762505ddbe9527a8e579e641350455fd7a951e4e578e8a4d9bf",
+      "kind": "gfh"
+    },
+    {
+      "name": "preloader_ufs.img",
+      "member": "preloader_ufs.img",
+      "origin": "zip-crc",
+      "length": 282800,
+      "sha256": "9a3a221a90ad133a805dd21801f81636a8e70fa07c44b6c527a398c3cb625b84",
+      "kind": "other"
+    }
+  ]
+}

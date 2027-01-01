@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "koto_tw_global",
+  "date": "2026-11-06",
+  "link": "https://cdnorg.d.miui.com/OS3.0.303.0.WOWTWXM/koto_tw_global-ota_full-OS3.0.303.0.WOWTWXM-user-16.0-b8d4b1007b.zip",
+  "md5": "b8d4b1007bc31f0568a8c12b8a9f7fc4",
+  "method": "Recovery",
+  "name": "Redmi Pad 2 4G Taiwan",
+  "size": "5.4 GB",
+  "version": "OS3.0.303.0.WOWTWXM",
+  "actual_size": 5374129680,
+  "received": 535694,
+  "partitions": 27,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 372736,
+      "sha256": "3126b1bed33f6bb94b99d4bf02927730bfc7dca01852c637ac692ca4e1cf78b0",
+      "kind": "no-emi"
+    }
+  ]
+}

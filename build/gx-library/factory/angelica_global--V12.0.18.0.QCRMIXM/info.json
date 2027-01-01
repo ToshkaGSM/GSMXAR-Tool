@@ -1,0 +1,32 @@
+{
+  "branch": "Stable",
+  "codename": "angelica_global",
+  "date": "2021-11-06",
+  "link": "https://cdnorg.d.miui.com/V12.0.18.0.QCRMIXM/miui_ANGELICAGlobal_V12.0.18.0.QCRMIXM_55bbc61cf9_10.0.zip",
+  "md5": "55bbc61cf97a8245bb664d9fe6f528e0",
+  "method": "Recovery",
+  "name": "Redmi 9C Global",
+  "size": "1.8 GB",
+  "version": "V12.0.18.0.QCRMIXM",
+  "actual_size": 1808997843,
+  "received": 444499,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader.img",
+      "origin": "zip-crc",
+      "length": 245624,
+      "sha256": "3370a5ded7308d85ceef8f843ecdf0e8e4242f5d4416fa5346762b0997e1fa99",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 245624,
+      "sha256": "891630b0327a82a1eb02951678da2e3f37c231121ca9d0a929c0d5d507f79fea",
+      "kind": "other"
+    }
+  ]
+}

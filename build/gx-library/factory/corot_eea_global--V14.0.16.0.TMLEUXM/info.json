@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "corot_eea_global",
+  "date": "2023-12-06",
+  "link": "https://cdnorg.d.miui.com/V14.0.16.0.TMLEUXM/miui_COROTEEAGlobal_V14.0.16.0.TMLEUXM_9462d925c3_13.0.zip",
+  "md5": "9462d925c38d241aac0db4df83936cc6",
+  "method": "Recovery",
+  "name": "Xiaomi 13T Pro EEA",
+  "size": "5.7 GB",
+  "version": "V14.0.16.0.TMLEUXM",
+  "actual_size": 5696077198,
+  "received": 611009,
+  "partitions": 36,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 659456,
+      "sha256": "0b408e122bb275f9f3fcf14880cf771acfc52150d8233cde76c38a6ef799ff30",
+      "kind": "gfh"
+    }
+  ]
+}

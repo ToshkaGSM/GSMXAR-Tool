@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "beryl_tw_global",
+  "date": "2026-06-26",
+  "link": "https://cdnorg.d.miui.com/OS3.0.301.0.WOQTWXM/beryl_tw_global-ota_full-OS3.0.301.0.WOQTWXM-user-16.0-e75cf82ce9.zip",
+  "md5": "e75cf82ce99b750f0d8d78a0db92e3c0",
+  "method": "Recovery",
+  "name": "Redmi Note 14 5G / POCO M7 Pro 5G Taiwan",
+  "size": "6.0 GB",
+  "version": "OS3.0.301.0.WOQTWXM",
+  "actual_size": 5964733233,
+  "received": 612962,
+  "partitions": 30,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 483328,
+      "sha256": "b5a842637becd10fc6a11e8d6904359c0e032ba9113157bf38b9d62f16e67684",
+      "kind": "no-emi"
+    }
+  ]
+}

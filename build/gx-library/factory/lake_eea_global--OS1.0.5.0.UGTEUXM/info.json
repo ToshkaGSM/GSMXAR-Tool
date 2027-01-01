@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "lake_eea_global",
+  "date": "2024-10-28",
+  "link": "https://cdnorg.d.miui.com/OS1.0.5.0.UGTEUXM/miui_LAKEEEAGlobal_OS1.0.5.0.UGTEUXM_651b9e2c99_14.0.zip",
+  "md5": "651b9e2c990832458298bfeb711eca8b",
+  "method": "Recovery",
+  "name": "Redmi 14C / POCO C75 / Redmi A3 Pro EEA",
+  "size": "4.3 GB",
+  "version": "OS1.0.5.0.UGTEUXM",
+  "actual_size": 4245871111,
+  "received": 473280,
+  "partitions": 20,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 339968,
+      "sha256": "03cda25bc6e91f27887ffa8c8fa55f9a79047f92700105a9c49aa0c0d653359a",
+      "kind": "other"
+    }
+  ]
+}

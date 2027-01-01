@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "chagall_global",
+  "date": "2026-12-15",
+  "link": "https://cdnorg.d.miui.com/OS4.0.8.0.XPTMIXM/chagall_global-ota_full-OS4.0.8.0.XPTMIXM-user-17.0-9ee5c7d099.zip",
+  "md5": "9ee5c7d09912fc731c4d27fdb7828f7e",
+  "method": "Recovery",
+  "name": "Xiaomi 17T Global",
+  "size": "8.0 GB",
+  "version": "OS4.0.8.0.XPTMIXM",
+  "actual_size": 8020545834,
+  "received": 782651,
+  "partitions": 40,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 954368,
+      "sha256": "3edb4a5b951189ad0d9c0768c93bb38b83ad6f66f8cca3b0143c1652848c764e",
+      "kind": "no-emi"
+    }
+  ]
+}

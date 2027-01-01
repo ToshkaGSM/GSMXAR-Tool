@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "muyu_tr_global",
+  "date": "2026-10-08",
+  "link": "https://cdnorg.d.miui.com/OS3.0.305.0.WOYTRXM/muyu_tr_global-ota_full-OS3.0.305.0.WOYTRXM-user-16.0-d0a1857b1c.zip",
+  "md5": "d0a1857b1c5b3975a503da68e02324cb",
+  "method": "Recovery",
+  "name": "Xiaomi Pad 7 Pro Turkey",
+  "size": "6.4 GB",
+  "version": "OS3.0.305.0.WOYTRXM",
+  "actual_size": 6430447098,
+  "received": 381305,
+  "partitions": 37,
+  "files": []
+}

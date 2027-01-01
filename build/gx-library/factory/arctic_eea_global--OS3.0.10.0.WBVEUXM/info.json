@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "arctic_eea_global",
+  "date": "2026-10-27",
+  "link": "https://cdnorg.d.miui.com/OS3.0.10.0.WBVEUXM/arctic_eea_global-ota_full-OS3.0.10.0.WBVEUXM-user-16.0-7b19d2a6d0.zip",
+  "md5": "7b19d2a6d0252572bee6a9acbd7b3861",
+  "method": "Recovery",
+  "name": "Redmi A7 Pro / POCO C81 / C81 Pro EEA",
+  "size": "5.5 GB",
+  "version": "OS3.0.10.0.WBVEUXM",
+  "actual_size": 5442652005,
+  "received": 351865,
+  "partitions": 34,
+  "files": []
+}

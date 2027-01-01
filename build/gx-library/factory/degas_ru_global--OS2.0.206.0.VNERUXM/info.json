@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "degas_ru_global",
+  "date": "2025-11-22",
+  "link": "https://cdnorg.d.miui.com/OS2.0.206.0.VNERUXM/degas_ru_global-ota_full-OS2.0.206.0.VNERUXM-user-15.0-209a4724fb.zip",
+  "md5": "209a4724fb283c137879807fa8e744d3",
+  "method": "Recovery",
+  "name": "Xiaomi 14T Russia",
+  "size": "6.1 GB",
+  "version": "OS2.0.206.0.VNERUXM",
+  "actual_size": 6140845260,
+  "received": 659054,
+  "partitions": 39,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 753664,
+      "sha256": "7fad15c573d270a55c7c4211d57dbec0f6f29923a0f34bc5bba62b886a820d17",
+      "kind": "no-emi"
+    }
+  ]
+}

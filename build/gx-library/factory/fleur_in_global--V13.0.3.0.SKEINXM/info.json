@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "fleur_in_global",
+  "date": "2022-11-23",
+  "link": "https://cdnorg.d.miui.com/V13.0.3.0.SKEINXM/miui_FLEURINGlobal_V13.0.3.0.SKEINXM_a6994af41a_12.0.zip",
+  "md5": "a6994af41a71c2f627fb4c0d1f54ee70",
+  "method": "Recovery",
+  "name": "Redmi Note 11S 4G / POCO M4 Pro 4G India",
+  "size": "3.1 GB",
+  "version": "V13.0.3.0.SKEINXM",
+  "actual_size": 3066814790,
+  "received": 483935,
+  "partitions": 18,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 307200,
+      "sha256": "d0db4f397572f323e93bc4e1a351bc784ae9d273746874c201eb3d515423776a",
+      "kind": "gfh"
+    }
+  ]
+}

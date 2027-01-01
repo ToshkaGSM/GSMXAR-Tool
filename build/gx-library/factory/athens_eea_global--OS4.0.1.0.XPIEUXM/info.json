@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "athens_eea_global",
+  "date": "2026-12-16",
+  "link": "https://cdnorg.d.miui.com/OS4.0.1.0.XPIEUXM/athens_eea_global-ota_full-OS4.0.1.0.XPIEUXM-user-17.0-520fb5206c.zip",
+  "md5": "520fb5206cca40aaa0d2cac01a0cc604",
+  "method": "Recovery",
+  "name": "POCO F9 Pro EEA",
+  "size": "9.1 GB",
+  "version": "OS4.0.1.0.XPIEUXM",
+  "actual_size": 9067379758,
+  "received": 478607,
+  "partitions": 59,
+  "files": []
+}

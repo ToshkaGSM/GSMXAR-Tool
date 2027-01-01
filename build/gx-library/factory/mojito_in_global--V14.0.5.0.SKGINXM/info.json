@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "mojito_in_global",
+  "date": "2023-11-21",
+  "link": "https://cdnorg.d.miui.com/V14.0.5.0.SKGINXM/miui_MOJITOINGlobal_V14.0.5.0.SKGINXM_94c89dca01_12.0.zip",
+  "md5": "94c89dca01e453a4d1d27950e9fb7547",
+  "method": "Recovery",
+  "name": "Redmi Note 10 India",
+  "size": "2.9 GB",
+  "version": "V14.0.5.0.SKGINXM",
+  "actual_size": 2912041215,
+  "received": 338488,
+  "partitions": 25,
+  "files": []
+}

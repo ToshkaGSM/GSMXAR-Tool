@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "fuxi_global",
+  "date": "2026-10-16",
+  "link": "https://cdnorg.d.miui.com/OS3.0.307.0.WMCMIXM/fuxi_global-ota_full-OS3.0.307.0.WMCMIXM-user-16.0-9fc6b1672f.zip",
+  "md5": "9fc6b1672fd2fa92e3f6867737efa148",
+  "method": "Recovery",
+  "name": "Xiaomi 13 Global",
+  "size": "6.4 GB",
+  "version": "OS3.0.307.0.WMCMIXM",
+  "actual_size": 6453530540,
+  "received": 393493,
+  "partitions": 36,
+  "files": []
+}

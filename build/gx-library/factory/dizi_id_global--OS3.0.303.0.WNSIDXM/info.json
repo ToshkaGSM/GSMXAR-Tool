@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "dizi_id_global",
+  "date": "2026-11-02",
+  "link": "https://cdnorg.d.miui.com/OS3.0.303.0.WNSIDXM/dizi_id_global-ota_full-OS3.0.303.0.WNSIDXM-user-16.0-2c7f92bb57.zip",
+  "md5": "2c7f92bb570c046ac7ba5905c919a7d6",
+  "method": "Recovery",
+  "name": "Redmi Pad Pro / POCO Pad Indonesia",
+  "size": "5.0 GB",
+  "version": "OS3.0.303.0.WNSIDXM",
+  "actual_size": 5078708774,
+  "received": 340162,
+  "partitions": 35,
+  "files": []
+}

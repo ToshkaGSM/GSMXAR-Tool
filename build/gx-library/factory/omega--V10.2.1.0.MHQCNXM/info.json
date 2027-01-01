@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "omega",
+  "date": "2019-01-04",
+  "link": "https://cdnorg.d.miui.com/V10.2.1.0.MHQCNXM/miui_HMPro_V10.2.1.0.MHQCNXM_45fe42a556_6.0.zip",
+  "md5": "45fe42a5564f153f39955f58bac02fcb",
+  "method": "Recovery",
+  "name": "Redmi Pro China",
+  "size": "1.5 GB",
+  "version": "V10.2.1.0.MHQCNXM",
+  "actual_size": 1379203929,
+  "received": 251694,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader.img",
+      "origin": "zip-crc",
+      "length": 187348,
+      "sha256": "beeae12dab47379383294eb064a02bec1452654372583f5771a89fcf8e0b113f",
+      "kind": "gfh"
+    }
+  ]
+}

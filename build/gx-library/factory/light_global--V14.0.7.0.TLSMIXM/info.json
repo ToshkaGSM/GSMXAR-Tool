@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "light_global",
+  "date": "2023-12-07",
+  "link": "https://cdnorg.d.miui.com/V14.0.7.0.TLSMIXM/miui_LIGHTGlobal_V14.0.7.0.TLSMIXM_4d83cdcfde_13.0.zip",
+  "md5": "4d83cdcfde0ca3bcde468e447e8f24f6",
+  "method": "Recovery",
+  "name": "Redmi 10 5G / POCO M4 5G Global",
+  "size": "3.8 GB",
+  "version": "V14.0.7.0.TLSMIXM",
+  "actual_size": 3706972111,
+  "received": 573614,
+  "partitions": 22,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 405504,
+      "sha256": "eb479c74f1c577e92f573efea5c4ca0d22a49a02be2f0653b4cd0d2759ed6dd1",
+      "kind": "gfh"
+    }
+  ]
+}

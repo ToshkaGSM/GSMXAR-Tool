@@ -1,0 +1,40 @@
+{
+  "branch": "Stable",
+  "codename": "lancelot_tr_global",
+  "date": "2022-08-29",
+  "link": "https://cdnorg.d.miui.com/V12.5.6.0.RJCTRXM/miui_LANCELOTTRGlobal_V12.5.6.0.RJCTRXM_3256284410_11.0.zip",
+  "md5": "325628441045c75ea4308e12cd020f2d",
+  "method": "Recovery",
+  "name": "Redmi 9 Turkey",
+  "size": "2.5 GB",
+  "version": "V12.5.6.0.RJCTRXM",
+  "actual_size": 2420047809,
+  "received": 671772,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 282488,
+      "sha256": "88a0fc5c428f5ccc081576eeee45efa251a421644104a63df3e563adff960fa7",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw.img",
+      "origin": "zip-crc",
+      "length": 280440,
+      "sha256": "b9208469d7d24001c3b2fd13d7a85da7bcf4d81517bd7acaace2679b919f9da2",
+      "kind": "gfh"
+    },
+    {
+      "name": "preloader_ufs.img",
+      "member": "preloader_ufs.img",
+      "origin": "zip-crc",
+      "length": 282488,
+      "sha256": "88a0fc5c428f5ccc081576eeee45efa251a421644104a63df3e563adff960fa7",
+      "kind": "other"
+    }
+  ]
+}

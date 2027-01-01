@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "sapphiren_global",
+  "date": "2026-08-25",
+  "link": "https://cdnorg.d.miui.com/OS2.0.211.0.VNHMIXM/sapphiren_global-ota_full-OS2.0.211.0.VNHMIXM-user-15.0-63358263ec.zip",
+  "md5": "63358263eccb21e0e2024960a1905920",
+  "method": "Recovery",
+  "name": "Redmi Note 13 NFC Global",
+  "size": "4.9 GB",
+  "version": "OS2.0.211.0.VNHMIXM",
+  "actual_size": 4912299158,
+  "received": 330535,
+  "partitions": 31,
+  "files": []
+}

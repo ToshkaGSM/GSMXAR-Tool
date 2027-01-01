@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "willow_eea_global",
+  "date": "2022-06-17",
+  "link": "https://cdnorg.d.miui.com/V12.5.5.0.RCXEUXM/miui_WILLOWEEAGlobal_V12.5.5.0.RCXEUXM_4a8a71d8ef_11.0.zip",
+  "md5": "4a8a71d8ef7b834784ac6286c39e5da7",
+  "method": "Recovery",
+  "name": "Redmi Note 8T EEA",
+  "size": "2.6 GB",
+  "version": "V12.5.5.0.RCXEUXM",
+  "actual_size": 2571175683,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

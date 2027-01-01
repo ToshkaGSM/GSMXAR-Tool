@@ -1,0 +1,40 @@
+{
+  "branch": "Stable",
+  "codename": "cereus_global",
+  "date": "2020-09-22",
+  "link": "https://cdnorg.d.miui.com/V11.0.5.0.PCGMIXM/miui_HM6Global_V11.0.5.0.PCGMIXM_492a4cb4f5_9.0.zip",
+  "md5": "492a4cb4f5fe1137a813f71b0458b453",
+  "method": "Recovery",
+  "name": "Redmi 6 Global",
+  "size": "1.5 GB",
+  "version": "V11.0.5.0.PCGMIXM",
+  "actual_size": 1487574822,
+  "received": 588205,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader.img",
+      "origin": "zip-crc",
+      "length": 237056,
+      "sha256": "ee41b2cd45203b2b3511839fc6a88d67768815a54e54e4d255127de98c60f75e",
+      "kind": "full"
+    },
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 236720,
+      "sha256": "f365afbc85ab366e6e7ec3668d301ca32de0eadfd9760611a28b9368ede42083",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_ufs.img",
+      "member": "preloader_ufs.img",
+      "origin": "zip-crc",
+      "length": 238768,
+      "sha256": "8895bc5e3ddf3d4810a241f28dd93697f029952c485b7059a72557622c604d20",
+      "kind": "other"
+    }
+  ]
+}

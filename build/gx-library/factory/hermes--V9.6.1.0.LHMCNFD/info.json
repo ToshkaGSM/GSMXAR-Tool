@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "hermes",
+  "date": "2018-09-07",
+  "link": "https://cdnorg.d.miui.com/V9.6.1.0.LHMCNFD/miui_HMNote2_V9.6.1.0.LHMCNFD_f99fc12ea5_5.0.zip",
+  "md5": "f99fc12ea53f002a51211eafabaef765",
+  "method": "Recovery",
+  "name": "Redmi Note 2 China",
+  "size": "1.1 GB",
+  "version": "V9.6.1.0.LHMCNFD",
+  "actual_size": 1015400408,
+  "received": 460142,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader.img",
+      "origin": "zip-crc",
+      "length": 161792,
+      "sha256": "03c4a63a40ed57fc5e263937e31a00cf47bda56e41086530481fe5c647f9f7d8",
+      "kind": "gfh"
+    }
+  ]
+}

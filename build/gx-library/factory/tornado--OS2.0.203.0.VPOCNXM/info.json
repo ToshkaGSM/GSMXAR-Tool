@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "tornado",
+  "date": "2025-11-07",
+  "link": "https://cdnorg.d.miui.com/OS2.0.203.0.VPOCNXM/tornado-ota_full-OS2.0.203.0.VPOCNXM-user-15.0-c475aea23c.zip",
+  "md5": "c475aea23c4e832d49c0101de076fc6b",
+  "method": "Recovery",
+  "name": "Redmi 15C 5G / 15R 5G China",
+  "size": "5.3 GB",
+  "version": "OS2.0.203.0.VPOCNXM",
+  "actual_size": 5225203501,
+  "received": 523870,
+  "partitions": 32,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 393216,
+      "sha256": "b47e44558bf01ba828c71457c07583a6222b2cf9ac15753ac200d468666495e9",
+      "kind": "gfh"
+    }
+  ]
+}

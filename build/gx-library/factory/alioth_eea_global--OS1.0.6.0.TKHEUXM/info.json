@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "alioth_eea_global",
+  "date": "2026-02-03",
+  "link": "https://cdnorg.d.miui.com/OS1.0.6.0.TKHEUXM/miui_ALIOTHEEAGlobal_OS1.0.6.0.TKHEUXM_5b9445cf78_13.0.zip",
+  "md5": "5b9445cf787145078340791dbe791806",
+  "method": "Recovery",
+  "name": "POCO F3 EEA",
+  "size": "4.0 GB",
+  "version": "OS1.0.6.0.TKHEUXM",
+  "actual_size": 3973918872,
+  "received": 397574,
+  "partitions": 28,
+  "files": []
+}

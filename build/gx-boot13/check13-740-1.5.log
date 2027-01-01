@@ -1,0 +1,14 @@
+testing C:\mtkclient-2.1.4.1\build\gx-boot13\check13-740x410-1.5 windows 1.5
+size 740 410 content 980 618
+rec layout 740 410 PyQt6.QtCore.QSize(357, 414) PyQt6.QtCore.QSize(514, 414) PyQt6.QtCore.QSize(333, 129) PyQt6.QtCore.QSize(333, 36) PyQt6.QtCore.QSize(490, 264)
+screens 13 controls 388 checks 0
+('FitLabel', 'muted') ('Manrope', 13, 500, 2176, 2)
+('QLabel', 'key') ('JetBrains Mono', 11, 600, 2176, 2)
+('QLabel', 'muted') ('Manrope', 13, 500, 2176, 2)
+('QLabel', 'section') ('Manrope', 16, 700, 2176, 2)
+('Button', '') ('Manrope', 13, 600, 2176, 2)
+('QLabel', 'strong') ('Manrope', 14, 700, 2176, 2)
+('FitLabel', 'section') ('Manrope', 16, 700, 2176, 2)
+('FitLabel', 'strong') ('Manrope', 14, 700, 2176, 2)
+('QLabel', 'note') ('Manrope', 13, 500, 2176, 2)
+('QLabel', 'overline') ('JetBrains Mono', 11, 600, 2176, 2)

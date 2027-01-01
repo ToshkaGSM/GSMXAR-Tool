@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "yunluo_ru_global",
+  "date": "2025-05-07",
+  "link": "https://cdnorg.d.miui.com/OS1.0.7.0.ULYRUXM/miui_YUNLUORUGlobal_OS1.0.7.0.ULYRUXM_7e07c5a86f_14.0.zip",
+  "md5": "7e07c5a86fa783a26e7224ef235dff54",
+  "method": "Recovery",
+  "name": "Redmi Pad Russia",
+  "size": "4.2 GB",
+  "version": "OS1.0.7.0.ULYRUXM",
+  "actual_size": 4140645835,
+  "received": 479429,
+  "partitions": 24,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 360448,
+      "sha256": "ff1e8638581e6d757890437936e456ca993a903d9a68b7a85c17370e2edd8bde",
+      "kind": "gfh"
+    }
+  ]
+}

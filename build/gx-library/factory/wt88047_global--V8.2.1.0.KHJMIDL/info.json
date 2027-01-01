@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "wt88047_global",
+  "date": "2018-09-07",
+  "link": "https://cdnorg.d.miui.com/V8.2.1.0.KHJMIDL/miui_HM2XWCGlobal_V8.2.1.0.KHJMIDL_b1291d1139_4.4.zip",
+  "md5": "b1291d1139d27050a12062883cb75278",
+  "method": "Recovery",
+  "name": "Redmi 2 Global",
+  "size": "844.3 MB",
+  "version": "V8.2.1.0.KHJMIDL",
+  "actual_size": 805239572,
+  "received": 402226,
+  "partitions": 0,
+  "files": []
+}

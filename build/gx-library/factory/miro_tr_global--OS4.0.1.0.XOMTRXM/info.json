@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "miro_tr_global",
+  "date": "2026-12-09",
+  "link": "https://cdnorg.d.miui.com/OS4.0.1.0.XOMTRXM/miro_tr_global-ota_full-OS4.0.1.0.XOMTRXM-user-17.0-457d165688.zip",
+  "md5": "457d1656880dddc639bbd777697f3085",
+  "method": "Recovery",
+  "name": "Redmi K80 Pro / POCO F7 Ultra Turkey",
+  "size": "8.3 GB",
+  "version": "OS4.0.1.0.XOMTRXM",
+  "actual_size": 8291236251,
+  "received": 448752,
+  "partitions": 48,
+  "files": []
+}

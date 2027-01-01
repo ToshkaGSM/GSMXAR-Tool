@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "olive",
+  "date": "2022-01-10",
+  "link": "https://cdnorg.d.miui.com/V12.5.5.0.QCNCNXM/miui_OLIVE_V12.5.5.0.QCNCNXM_e55e6cc0b5_10.0.zip",
+  "md5": "e55e6cc0b54337761b0a67fcac2f3d41",
+  "method": "Recovery",
+  "name": "Redmi 8 China",
+  "size": "2.3 GB",
+  "version": "V12.5.5.0.QCNCNXM",
+  "actual_size": 2281136424,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

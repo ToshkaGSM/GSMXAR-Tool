@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "tanzanite_tr_global",
+  "date": "2026-10-19",
+  "link": "https://cdnorg.d.miui.com/OS3.0.303.0.WOGTRXM/tanzanite_tr_global-ota_full-OS3.0.303.0.WOGTRXM-user-16.0-020563bdba.zip",
+  "md5": "020563bdba2fb1e436a7f89b435bfc39",
+  "method": "Recovery",
+  "name": "Redmi Note 14 4G Turkey",
+  "size": "5.3 GB",
+  "version": "OS3.0.303.0.WOGTRXM",
+  "actual_size": 5287097804,
+  "received": 532397,
+  "partitions": 26,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 376832,
+      "sha256": "005504feaf2f39b3b6cd7873f88bd19e4ad7af6f8b2a3e4f23398c85f266f24b",
+      "kind": "no-emi"
+    }
+  ]
+}

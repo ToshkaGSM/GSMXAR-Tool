@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "spring_tr_global",
+  "date": "2026-11-24",
+  "link": "https://cdnorg.d.miui.com/OS3.0.304.0.WOUTRXM/spring_tr_global-ota_full-OS3.0.304.0.WOUTRXM-user-16.0-002de48fd9.zip",
+  "md5": "002de48fd97aa0f24171365e3e5c5851",
+  "method": "Recovery",
+  "name": "Redmi 15 5G / POCO M7 Plus 5G Turkey",
+  "size": "4.9 GB",
+  "version": "OS3.0.304.0.WOUTRXM",
+  "actual_size": 4989307195,
+  "received": 338342,
+  "partitions": 32,
+  "files": []
+}

@@ -1,0 +1,32 @@
+{
+  "branch": "Stable",
+  "codename": "cattail_in_global",
+  "date": "2020-11-03",
+  "link": "https://cdnorg.d.miui.com/V12.0.3.0.QCTINXM/miui_CATTAILINGlobal_V12.0.3.0.QCTINXM_7b2bb11bfe_10.0.zip",
+  "md5": "7b2bb11bfefa02a6b70318ed413bec3a",
+  "method": "Recovery",
+  "name": "Redmi 9 India",
+  "size": "1.6 GB",
+  "version": "V12.0.3.0.QCTINXM",
+  "actual_size": 1639353942,
+  "received": 444311,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader.img",
+      "origin": "zip-crc",
+      "length": 245092,
+      "sha256": "3d7aea7e0e3d2bfca7da5545a9fa436699c6becf8374db6fafa1b8161ad3c1f2",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 245092,
+      "sha256": "39be789a6a7fa40b527830bbeae6f92a8c17a7cfac1d68acda5d5c87f5090455",
+      "kind": "other"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "dizi",
+  "date": "2026-11-04",
+  "link": "https://cdnorg.d.miui.com/OS3.0.308.0.WNSCNXM/dizi-ota_full-OS3.0.308.0.WNSCNXM-user-16.0-dbd14a49c9.zip",
+  "md5": "dbd14a49c9f5c0bd6369a4ffa0868cd6",
+  "method": "Recovery",
+  "name": "Redmi Pad Pro China",
+  "size": "5.5 GB",
+  "version": "OS3.0.308.0.WNSCNXM",
+  "actual_size": 5470398348,
+  "received": 345349,
+  "partitions": 35,
+  "files": []
+}

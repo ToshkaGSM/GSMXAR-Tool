@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "zizhan",
+  "date": "2026-08-25",
+  "link": "https://cdnorg.d.miui.com/OS3.0.9.0.VLRCNXM/zizhan-ota_full-OS3.0.9.0.VLRCNXM-user-15.0-30ba6b19a5.zip",
+  "md5": "30ba6b19a500099b85d1c88a3022c7d3",
+  "method": "Recovery",
+  "name": "Xiaomi MIX Fold 2 China",
+  "size": "6.4 GB",
+  "version": "OS3.0.9.0.VLRCNXM",
+  "actual_size": 6467751457,
+  "received": 393438,
+  "partitions": 34,
+  "files": []
+}

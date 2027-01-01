@@ -1,0 +1,40 @@
+{
+  "branch": "Stable",
+  "codename": "merlin",
+  "date": "2021-11-02",
+  "link": "https://cdnorg.d.miui.com/V12.5.3.0.RJOCNXM/miui_MERLIN_V12.5.3.0.RJOCNXM_d583d95853_11.0.zip",
+  "md5": "d583d95853d482db86787a24d8b1b17c",
+  "method": "Recovery",
+  "name": "Redmi 10X 4G China",
+  "size": "3.0 GB",
+  "version": "V12.5.3.0.RJOCNXM",
+  "actual_size": 3011936592,
+  "received": 671710,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 282800,
+      "sha256": "b6bf437c02e879c3131b676cf6f793531b6f98deb5db4c1422066610a6cda74e",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw.img",
+      "origin": "zip-crc",
+      "length": 280752,
+      "sha256": "6fd34e1797f4e8fd0d1832faf2a4b34791695e499c93333aa39ea82621952ab7",
+      "kind": "gfh"
+    },
+    {
+      "name": "preloader_ufs.img",
+      "member": "preloader_ufs.img",
+      "origin": "zip-crc",
+      "length": 282800,
+      "sha256": "b6bf437c02e879c3131b676cf6f793531b6f98deb5db4c1422066610a6cda74e",
+      "kind": "other"
+    }
+  ]
+}

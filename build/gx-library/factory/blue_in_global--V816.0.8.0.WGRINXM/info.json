@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "blue_in_global",
+  "date": "2026-11-20",
+  "link": "https://cdnorg.d.miui.com/V816.0.8.0.WGRINXM/miui_BLUEINGlobal_V816.0.8.0.WGRINXM_9eace18364_16.0.zip",
+  "md5": "9eace18364d3f2a92fa3e61e3ba6a165",
+  "method": "Recovery",
+  "name": "POCO C61 / Redmi A3 India",
+  "size": "2.3 GB",
+  "version": "V816.0.8.0.WGRINXM",
+  "actual_size": 2260981408,
+  "received": 369487,
+  "partitions": 22,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 253952,
+      "sha256": "6d8948a3a2a2a2afa76de616c985e5245f3b7df91c5e4ed91fdb7eeb6ac0c63b",
+      "kind": "other"
+    }
+  ]
+}

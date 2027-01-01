@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "hermes_global",
+  "date": "2018-09-07",
+  "link": "https://cdnorg.d.miui.com/V9.6.3.0.LHMMIFD/miui_HMNote2Global_V9.6.3.0.LHMMIFD_83711029cc_5.0.zip",
+  "md5": "83711029ccbded537bac9601b6fbf8c1",
+  "method": "Recovery",
+  "name": "Redmi Note 2 Global",
+  "size": "1.1 GB",
+  "version": "V9.6.3.0.LHMMIFD",
+  "actual_size": 1006432106,
+  "received": 450960,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader.img",
+      "origin": "zip-crc",
+      "length": 161792,
+      "sha256": "a584b181d23b5182414a670af8f5d58b4943f3dea1fe6c7f7d60124d3e53dd8d",
+      "kind": "gfh"
+    }
+  ]
+}

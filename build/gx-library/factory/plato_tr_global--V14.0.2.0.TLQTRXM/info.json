@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "plato_tr_global",
+  "date": "2023-04-25",
+  "link": "https://cdnorg.d.miui.com/V14.0.2.0.TLQTRXM/miui_PLATOTRGlobal_V14.0.2.0.TLQTRXM_96905b934b_13.0.zip",
+  "md5": "96905b934bd3590a9e7b774ea2681634",
+  "method": "Recovery",
+  "name": "Xiaomi 12T Turkey",
+  "size": "5.0 GB",
+  "version": "V14.0.2.0.TLQTRXM",
+  "actual_size": 5052448288,
+  "received": 565402,
+  "partitions": 33,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 483328,
+      "sha256": "e19452adaca890403440fc9f175b2df2bbe0633a008b4fee8d61139103c0f538",
+      "kind": "gfh"
+    }
+  ]
+}

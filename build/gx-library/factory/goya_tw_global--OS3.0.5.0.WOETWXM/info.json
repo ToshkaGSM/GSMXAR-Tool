@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "goya_tw_global",
+  "date": "2025-12-11",
+  "link": "https://cdnorg.d.miui.com/OS3.0.5.0.WOETWXM/goya_tw_global-ota_full-OS3.0.5.0.WOETWXM-user-16.0-2f82a69bbb.zip",
+  "md5": "2f82a69bbb254fc8535519475874d754",
+  "method": "Recovery",
+  "name": "Xiaomi 15T Taiwan",
+  "size": "6.8 GB",
+  "version": "OS3.0.5.0.WOETWXM",
+  "actual_size": 6727073163,
+  "received": 734923,
+  "partitions": 39,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 933888,
+      "sha256": "de1ef0a96a8db34e716db9c29072c6b9646e08eff77118111f43c3fb3f0e065a",
+      "kind": "no-emi"
+    }
+  ]
+}

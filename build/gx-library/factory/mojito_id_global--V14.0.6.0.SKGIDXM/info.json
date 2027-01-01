@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "mojito_id_global",
+  "date": "2023-11-02",
+  "link": "https://cdnorg.d.miui.com/V14.0.6.0.SKGIDXM/miui_MOJITOIDGlobal_V14.0.6.0.SKGIDXM_6730533347_12.0.zip",
+  "md5": "6730533347f8225153797b64fec81c55",
+  "method": "Recovery",
+  "name": "Redmi Note 10 Indonesia",
+  "size": "2.9 GB",
+  "version": "V14.0.6.0.SKGIDXM",
+  "actual_size": 2881285315,
+  "received": 335935,
+  "partitions": 25,
+  "files": []
+}

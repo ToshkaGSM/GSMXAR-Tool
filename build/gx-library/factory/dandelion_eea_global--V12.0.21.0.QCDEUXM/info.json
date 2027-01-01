@@ -1,0 +1,32 @@
+{
+  "branch": "Stable",
+  "codename": "dandelion_eea_global",
+  "date": "2023-03-20",
+  "link": "https://cdnorg.d.miui.com/V12.0.21.0.QCDEUXM/miui_DANDELIONEEAGlobal_V12.0.21.0.QCDEUXM_0567564f83_10.0.zip",
+  "md5": "0567564f83dd03841e566c6a645a7bd5",
+  "method": "Recovery",
+  "name": "Redmi 9A / 9AT EEA",
+  "size": "1.9 GB",
+  "version": "V12.0.21.0.QCDEUXM",
+  "actual_size": 1879658104,
+  "received": 444676,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader.img",
+      "origin": "zip-crc",
+      "length": 245464,
+      "sha256": "26ad52298f635d3dd576d82b6617e000f44832d45d19c0310190d36b77baeef0",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 245464,
+      "sha256": "f3742b3271e46165feb29e9e69400ceabbd42ad73f46b561e956ba4f182672da",
+      "kind": "other"
+    }
+  ]
+}

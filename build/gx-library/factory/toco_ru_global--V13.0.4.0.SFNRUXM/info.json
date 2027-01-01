@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "toco_ru_global",
+  "date": "2022-11-09",
+  "link": "https://cdnorg.d.miui.com/V13.0.4.0.SFNRUXM/miui_TOCORUGlobal_V13.0.4.0.SFNRUXM_a788f8a2b2_12.0.zip",
+  "md5": "a788f8a2b2c012589e17ee958ce35760",
+  "method": "Recovery",
+  "name": "Mi Note 10 Lite Russia",
+  "size": "3.1 GB",
+  "version": "V13.0.4.0.SFNRUXM",
+  "actual_size": 3095865519,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

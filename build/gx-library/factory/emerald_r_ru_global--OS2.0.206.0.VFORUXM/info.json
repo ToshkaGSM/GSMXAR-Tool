@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "emerald_r_ru_global",
+  "date": "2025-11-28",
+  "link": "https://cdnorg.d.miui.com/OS2.0.206.0.VFORUXM/emerald_r_ru_global-ota_full-OS2.0.206.0.VFORUXM-user-15.0-0c5f375ae1.zip",
+  "md5": "0c5f375ae1b17a2d968fa311674d1804",
+  "method": "Recovery",
+  "name": "Redmi Note 14S Russia",
+  "size": "4.8 GB",
+  "version": "OS2.0.206.0.VFORUXM",
+  "actual_size": 4817529787,
+  "received": 500836,
+  "partitions": 25,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 360448,
+      "sha256": "361211e8469e45330ba47f0047ab0d68f0620e7d20af845e0f9a8d9f48c88d76",
+      "kind": "gfh"
+    }
+  ]
+}

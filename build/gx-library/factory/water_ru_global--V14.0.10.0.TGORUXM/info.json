@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "water_ru_global",
+  "date": "2023-10-30",
+  "link": "https://cdnorg.d.miui.com/V14.0.10.0.TGORUXM/miui_WATERRUGlobal_V14.0.10.0.TGORUXM_b49b7b0272_13.0.zip",
+  "md5": "b49b7b027290bb21aadc09fd4c869c47",
+  "method": "Recovery",
+  "name": "Redmi A2 / A2+ / POCO C51 Russia",
+  "size": "1.5 GB",
+  "version": "V14.0.10.0.TGORUXM",
+  "actual_size": 1499385240,
+  "received": 356539,
+  "partitions": 16,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 249856,
+      "sha256": "31108434b6d4ffaa2d9498fbbe361c62899766d094c4dfdde93bb65708ecde61",
+      "kind": "other"
+    }
+  ]
+}

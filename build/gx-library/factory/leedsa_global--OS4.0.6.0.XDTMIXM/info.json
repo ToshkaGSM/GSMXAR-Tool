@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "leedsa_global",
+  "date": "2026-12-12",
+  "link": "https://cdnorg.d.miui.com/OS4.0.6.0.XDTMIXM/leedsa_global-ota_full-OS4.0.6.0.XDTMIXM-user-17.0-01d6d5b9f0.zip",
+  "md5": "01d6d5b9f09b7f7441be6db80e220718",
+  "method": "Recovery",
+  "name": "Redmi 17 / POCO C95 Pro Global",
+  "size": "5.6 GB",
+  "version": "OS4.0.6.0.XDTMIXM",
+  "actual_size": 5593638149,
+  "received": 524150,
+  "partitions": 26,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 339968,
+      "sha256": "573793bcea8257b46b2e9f5424ce5a4420dd7241a473b81b880480320aef07a3",
+      "kind": "other"
+    }
+  ]
+}

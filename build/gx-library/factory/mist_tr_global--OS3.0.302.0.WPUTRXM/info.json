@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "mist_tr_global",
+  "date": "2026-10-19",
+  "link": "https://cdnorg.d.miui.com/OS3.0.302.0.WPUTRXM/mist_tr_global-ota_full-OS3.0.302.0.WPUTRXM-user-16.0-1e0d388c7d.zip",
+  "md5": "1e0d388c7d23871c63f5aa19a9d7cf5d",
+  "method": "Recovery",
+  "name": "Redmi Note 17 5G Turkey",
+  "size": "4.9 GB",
+  "version": "OS3.0.302.0.WPUTRXM",
+  "actual_size": 4986776328,
+  "received": 338140,
+  "partitions": 38,
+  "files": []
+}

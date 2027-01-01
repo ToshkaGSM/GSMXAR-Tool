@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "biloba_eea_global",
+  "date": "2023-07-03",
+  "link": "https://cdnorg.d.miui.com/V14.0.4.0.TCUEUXM/miui_BILOBAEEAGlobal_V14.0.4.0.TCUEUXM_869b3b14f2_13.0.zip",
+  "md5": "869b3b14f2a4ba6f5145b016a56b5671",
+  "method": "Recovery",
+  "name": "Redmi Note 8 (2021) EEA",
+  "size": "3.3 GB",
+  "version": "V14.0.4.0.TCUEUXM",
+  "actual_size": 3347970976,
+  "received": 512122,
+  "partitions": 18,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 323584,
+      "sha256": "63e4a9523d8cda16870aa432de1853c01fb357f4d3a5995d290594f5ce5bf1f8",
+      "kind": "other"
+    }
+  ]
+}

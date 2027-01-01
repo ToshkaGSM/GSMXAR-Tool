@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "erhu_tw_global",
+  "date": "2026-12-12",
+  "link": "https://cdnorg.d.miui.com/OS3.0.303.0.WDOTWXM/erhu_tw_global-ota_full-OS3.0.303.0.WDOTWXM-user-16.0-758a13c5e4.zip",
+  "md5": "758a13c5e46ff9ee57b4f8c0a72672f2",
+  "method": "Recovery",
+  "name": "Redmi Pad 2 SE 4G Taiwan",
+  "size": "4.9 GB",
+  "version": "OS3.0.303.0.WDOTWXM",
+  "actual_size": 4902063641,
+  "received": 330689,
+  "partitions": 31,
+  "files": []
+}

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "selene_global",
+  "date": "2021-11-17",
+  "link": "https://cdnorg.d.miui.com/V12.5.9.0.RKUMIXM/miui_SELENEGlobal_V12.5.9.0.RKUMIXM_9db452b99e_11.0.zip",
+  "md5": "9db452b99e051c07a82011e729b597bc",
+  "method": "Recovery",
+  "name": "Redmi 10 Global",
+  "size": "2.5 GB",
+  "version": "V12.5.9.0.RKUMIXM",
+  "actual_size": 2445127255,
+  "received": 440125,
+  "partitions": 16,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 303104,
+      "sha256": "2ab16d94f8ad7a8058e7c26ea056a9880c7c2f4289b4c067263635cf464a2359",
+      "kind": "other"
+    }
+  ]
+}

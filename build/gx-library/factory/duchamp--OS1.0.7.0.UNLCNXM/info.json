@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "duchamp",
+  "date": "2023-12-11",
+  "link": "https://cdnorg.d.miui.com/OS1.0.7.0.UNLCNXM/miui_DUCHAMP_OS1.0.7.0.UNLCNXM_376a47cb7e_14.0.zip",
+  "md5": "376a47cb7e1b90e254d21f61188f086b",
+  "method": "Recovery",
+  "name": "Redmi K70E China",
+  "size": "6.3 GB",
+  "version": "OS1.0.7.0.UNLCNXM",
+  "actual_size": 6387646511,
+  "received": 656107,
+  "partitions": 38,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 745472,
+      "sha256": "c8e2fc4166e84dc700581c97f4cc1f87cd3618b0792e3f8d440a5c791a044da8",
+      "kind": "no-emi"
+    }
+  ]
+}

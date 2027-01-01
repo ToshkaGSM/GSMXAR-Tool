@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "onyx_tw_global",
+  "date": "2026-11-18",
+  "link": "https://cdnorg.d.miui.com/OS3.0.304.0.WOLTWXM/onyx_tw_global-ota_full-OS3.0.304.0.WOLTWXM-user-16.0-5d436bb1a2.zip",
+  "md5": "5d436bb1a215403897a7b942fcfb9384",
+  "method": "Recovery",
+  "name": "POCO F7 Taiwan",
+  "size": "7.2 GB",
+  "version": "OS3.0.304.0.WOLTWXM",
+  "actual_size": 7153610378,
+  "received": 408126,
+  "partitions": 45,
+  "files": []
+}

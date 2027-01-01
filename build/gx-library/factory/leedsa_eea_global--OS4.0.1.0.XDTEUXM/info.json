@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "leedsa_eea_global",
+  "date": "2026-12-07",
+  "link": "https://cdnorg.d.miui.com/OS4.0.1.0.XDTEUXM/leedsa_eea_global-ota_full-OS4.0.1.0.XDTEUXM-user-17.0-4231111939.zip",
+  "md5": "42311119397d8d73a665381e32a6b2ef",
+  "method": "Recovery",
+  "name": "Redmi 17 / POCO C95 Pro EEA",
+  "size": "5.6 GB",
+  "version": "OS4.0.1.0.XDTEUXM",
+  "actual_size": 5601315897,
+  "received": 524828,
+  "partitions": 26,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 339968,
+      "sha256": "79ea42e2e172c262c0122e16df82617697877323d19d2041c880f9a0acf89a8d",
+      "kind": "other"
+    }
+  ]
+}

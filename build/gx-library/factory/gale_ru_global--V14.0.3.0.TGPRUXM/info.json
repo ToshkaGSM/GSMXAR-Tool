@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "gale_ru_global",
+  "date": "2023-12-21",
+  "link": "https://cdnorg.d.miui.com/V14.0.3.0.TGPRUXM/miui_GALERUGlobal_V14.0.3.0.TGPRUXM_26369ac8f8_13.0.zip",
+  "md5": "26369ac8f867d2d2239cba42fabb6d72",
+  "method": "Recovery",
+  "name": "Redmi 13C / POCO C65 Russia",
+  "size": "3.9 GB",
+  "version": "V14.0.3.0.TGPRUXM",
+  "actual_size": 3901842564,
+  "received": 456275,
+  "partitions": 18,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 335872,
+      "sha256": "2995cb7b412ac003ca03e462fa949e0821474d6a4b907b6d16163baa14300dd8",
+      "kind": "other"
+    }
+  ]
+}

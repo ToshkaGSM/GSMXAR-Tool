@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "light_ru_global",
+  "date": "2023-10-16",
+  "link": "https://cdnorg.d.miui.com/V14.0.3.0.TLSRUXM/miui_LIGHTRUGlobal_V14.0.3.0.TLSRUXM_d5348ebb48_13.0.zip",
+  "md5": "d5348ebb48d6820994eff9644593e608",
+  "method": "Recovery",
+  "name": "Redmi 10 5G / POCO M4 5G Russia",
+  "size": "3.5 GB",
+  "version": "V14.0.3.0.TLSRUXM",
+  "actual_size": 3581934126,
+  "received": 564709,
+  "partitions": 22,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 405504,
+      "sha256": "dae3b1122934c845f0dad929408ce76af9a04bb8c8bea99684bac48f64e30bce",
+      "kind": "gfh"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "darwin_ru_global",
+  "date": "2026-10-30",
+  "link": "https://cdnorg.d.miui.com/OS3.0.302.0.WETRUXM/darwin_ru_global-ota_full-OS3.0.302.0.WETRUXM-user-16.0-08643bcf6d.zip",
+  "md5": "08643bcf6d5a26de4419c1ef53c0fe2e",
+  "method": "Recovery",
+  "name": "POCO X8s Russia",
+  "size": "7.5 GB",
+  "version": "OS3.0.302.0.WETRUXM",
+  "actual_size": 7501542161,
+  "received": 421346,
+  "partitions": 45,
+  "files": []
+}

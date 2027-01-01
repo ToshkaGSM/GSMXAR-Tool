@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "ruan_ru_global",
+  "date": "2026-11-06",
+  "link": "https://cdnorg.d.miui.com/OS3.0.306.0.WFSRUXM/ruan_ru_global-ota_full-OS3.0.306.0.WFSRUXM-user-16.0-8b0d6efbc6.zip",
+  "md5": "8b0d6efbc6fae3f9cea478e8abca55c2",
+  "method": "Recovery",
+  "name": "Redmi Pad Pro 5G / POCO Pad 5G Russia",
+  "size": "5.2 GB",
+  "version": "OS3.0.306.0.WFSRUXM",
+  "actual_size": 5135892986,
+  "received": 344757,
+  "partitions": 35,
+  "files": []
+}

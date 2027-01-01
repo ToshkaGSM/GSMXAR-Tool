@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "fuxi_tw_global",
+  "date": "2026-11-13",
+  "link": "https://cdnorg.d.miui.com/OS3.0.304.0.WMCTWXM/fuxi_tw_global-ota_full-OS3.0.304.0.WMCTWXM-user-16.0-b347c89d5b.zip",
+  "md5": "b347c89d5b7966fbbea2b6dd5a5dc4d9",
+  "method": "Recovery",
+  "name": "Xiaomi 13 Taiwan",
+  "size": "6.3 GB",
+  "version": "OS3.0.304.0.WMCTWXM",
+  "actual_size": 6310874223,
+  "received": 388069,
+  "partitions": 36,
+  "files": []
+}

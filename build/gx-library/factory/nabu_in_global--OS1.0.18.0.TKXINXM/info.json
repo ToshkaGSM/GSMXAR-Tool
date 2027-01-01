@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "nabu_in_global",
+  "date": "2025-04-01",
+  "link": "https://cdnorg.d.miui.com/OS1.0.18.0.TKXINXM/miui_NABUINGlobal_OS1.0.18.0.TKXINXM_964de8bd79_13.0.zip",
+  "md5": "964de8bd79b80836783f9d88e98f2bbf",
+  "method": "Recovery",
+  "name": "Xiaomi Pad 5 India",
+  "size": "3.5 GB",
+  "version": "OS1.0.18.0.TKXINXM",
+  "actual_size": 3596772947,
+  "received": 366891,
+  "partitions": 27,
+  "files": []
+}

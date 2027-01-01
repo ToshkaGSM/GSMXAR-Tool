@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "rothko",
+  "date": "2025-12-18",
+  "link": "https://cdnorg.d.miui.com/OS3.0.5.0.WNNCNXM/rothko-ota_full-OS3.0.5.0.WNNCNXM-user-16.0-1f79c7ecff.zip",
+  "md5": "1f79c7ecffeeb2d91039a026e52a85f2",
+  "method": "Recovery",
+  "name": "Redmi K70 Ultra China",
+  "size": "7.6 GB",
+  "version": "OS3.0.5.0.WNNCNXM",
+  "actual_size": 7570068554,
+  "received": 745118,
+  "partitions": 37,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 909312,
+      "sha256": "54c55b4e2e9a1e4a354749e93b6435887718e4c62d8aa93c3b2a7806a80b8cb3",
+      "kind": "no-emi"
+    }
+  ]
+}

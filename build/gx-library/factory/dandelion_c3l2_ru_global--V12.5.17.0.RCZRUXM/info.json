@@ -1,0 +1,40 @@
+{
+  "branch": "Stable",
+  "codename": "dandelion_c3l2_ru_global",
+  "date": "2024-09-09",
+  "link": "https://cdnorg.d.miui.com/V12.5.17.0.RCZRUXM/miui_DANDELIONC3L2RUGlobal_V12.5.17.0.RCZRUXM_17ac97f65c_11.0.zip",
+  "md5": "17ac97f65ce7b81ffc49f9511da6791d",
+  "method": "Recovery",
+  "name": "Redmi 10A Russia",
+  "size": "2.0 GB",
+  "version": "V12.5.17.0.RCZRUXM",
+  "actual_size": 2015331685,
+  "received": 594350,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 239440,
+      "sha256": "623cf50ab0e76cb20cc9cb56382125b8443ac6d46a59e9d08dd0afe33ac6ac32",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw.img",
+      "origin": "zip-crc",
+      "length": 237392,
+      "sha256": "5b68dd972698220048cc6ae6c8781aaf234aec0043843c4548a44630481674dc",
+      "kind": "gfh"
+    },
+    {
+      "name": "preloader_ufs.img",
+      "member": "preloader_ufs.img",
+      "origin": "zip-crc",
+      "length": 239440,
+      "sha256": "623cf50ab0e76cb20cc9cb56382125b8443ac6d46a59e9d08dd0afe33ac6ac32",
+      "kind": "other"
+    }
+  ]
+}

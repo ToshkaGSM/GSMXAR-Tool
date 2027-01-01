@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "aurora",
+  "date": "2026-12-01",
+  "link": "https://cdnorg.d.miui.com/OS4.0.2.0.XNACNXM/aurora-ota_full-OS4.0.2.0.XNACNXM-user-17.0-738eed61aa.zip",
+  "md5": "738eed61aa0caa0a2472a5f07866271a",
+  "method": "Recovery",
+  "name": "Xiaomi 14 Ultra China",
+  "size": "8.4 GB",
+  "version": "OS4.0.2.0.XNACNXM",
+  "actual_size": 8362753327,
+  "received": 434611,
+  "partitions": 42,
+  "files": []
+}

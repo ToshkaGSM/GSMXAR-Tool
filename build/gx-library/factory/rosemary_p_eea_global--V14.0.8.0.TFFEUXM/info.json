@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "rosemary_p_eea_global",
+  "date": "2024-08-23",
+  "link": "https://cdnorg.d.miui.com/V14.0.8.0.TFFEUXM/miui_ROSEMARYPEEAGlobal_V14.0.8.0.TFFEUXM_85b4498485_13.0.zip",
+  "md5": "85b4498485700900d825b7dd219f735a",
+  "method": "Recovery",
+  "name": "POCO M5S EEA",
+  "size": "3.8 GB",
+  "version": "V14.0.8.0.TFFEUXM",
+  "actual_size": 3749526783,
+  "received": 553688,
+  "partitions": 22,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 352256,
+      "sha256": "21c9c47fa5a49f173911e6e1d9024feea39d0a44e43586b814e12da42c7e3e78",
+      "kind": "gfh"
+    }
+  ]
+}

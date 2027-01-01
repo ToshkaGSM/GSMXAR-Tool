@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "tornado_global",
+  "date": "2026-11-22",
+  "link": "https://cdnorg.d.miui.com/OS4.0.8.0.XPOMIXM/tornado_global-ota_full-OS4.0.8.0.XPOMIXM-user-17.0-2e65cd863e.zip",
+  "md5": "2e65cd863e53e9243b56c1bc4717da2b",
+  "method": "Recovery",
+  "name": "Redmi 15C 5G / 15R 5G / 17C 5G Global",
+  "size": "6.0 GB",
+  "version": "OS4.0.8.0.XPOMIXM",
+  "actual_size": 6010720285,
+  "received": 568578,
+  "partitions": 33,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 413696,
+      "sha256": "a2331d357093405654b9d26ee4ec3ab16f5284b797dd9bb58bae90c093d15169",
+      "kind": "no-emi"
+    }
+  ]
+}

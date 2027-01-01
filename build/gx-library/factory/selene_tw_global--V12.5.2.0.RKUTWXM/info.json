@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "selene_tw_global",
+  "date": "2021-10-31",
+  "link": "https://cdnorg.d.miui.com/V12.5.2.0.RKUTWXM/miui_SELENETWGlobal_V12.5.2.0.RKUTWXM_f18983cf28_11.0.zip",
+  "md5": "f18983cf28f009b6d6867ad9fd7bc140",
+  "method": "Recovery",
+  "name": "Redmi 10 Taiwan",
+  "size": "2.5 GB",
+  "version": "V12.5.2.0.RKUTWXM",
+  "actual_size": 2415956886,
+  "received": 437959,
+  "partitions": 16,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 303104,
+      "sha256": "2dd5986f8bfca7e07e590667e9712b1b516196c412ed9a828d7e7e1b86bf4149",
+      "kind": "other"
+    }
+  ]
+}

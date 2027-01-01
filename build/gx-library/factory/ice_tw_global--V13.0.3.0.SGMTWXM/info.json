@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "ice_tw_global",
+  "date": "2022-11-09",
+  "link": "https://cdnorg.d.miui.com/V13.0.3.0.SGMTWXM/miui_ICETWGlobal_V13.0.3.0.SGMTWXM_7de35271ce_12.0.zip",
+  "md5": "7de35271ce6cfd9be62107787538b3ca",
+  "method": "Recovery",
+  "name": "Redmi A1 / POCO C50 Taiwan",
+  "size": "1.5 GB",
+  "version": "V13.0.3.0.SGMTWXM",
+  "actual_size": 1481290882,
+  "received": 326445,
+  "partitions": 15,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 245760,
+      "sha256": "b581342b1ad3efefc7257eed5a1754ddad25d93477cd45aa6af5ddb9215bbedb",
+      "kind": "other"
+    }
+  ]
+}

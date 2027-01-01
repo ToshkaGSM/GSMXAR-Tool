@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "grus_global",
+  "date": "2021-05-25",
+  "link": "https://cdnorg.d.miui.com/V12.5.1.0.RFBMIXM/miui_GRUSGlobal_V12.5.1.0.RFBMIXM_c04478d703_11.0.zip",
+  "md5": "c04478d7035051c90e8a8484cfd83e55",
+  "method": "Recovery",
+  "name": "Mi 9 SE Global",
+  "size": "2.6 GB",
+  "version": "V12.5.1.0.RFBMIXM",
+  "actual_size": 2538189861,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

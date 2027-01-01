@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "malachite_tr_global",
+  "date": "2026-10-12",
+  "link": "https://cdnorg.d.miui.com/OS3.0.303.0.WOOTRXM/malachite_tr_global-ota_full-OS3.0.303.0.WOOTRXM-user-16.0-fb2ea32e3f.zip",
+  "md5": "fb2ea32e3fc8345c1ce425de7948a601",
+  "method": "Recovery",
+  "name": "Redmi Note 14 Pro 5G / POCO X7 Turkey",
+  "size": "6.4 GB",
+  "version": "OS3.0.303.0.WOOTRXM",
+  "actual_size": 6482350775,
+  "received": 712870,
+  "partitions": 36,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 847872,
+      "sha256": "3f93d5673fc51068f21592c341f23f6176e999aa7814923a48edcc06bfc59b98",
+      "kind": "no-emi"
+    }
+  ]
+}

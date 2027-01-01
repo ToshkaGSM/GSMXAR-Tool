@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "gale_tw_global",
+  "date": "2025-09-25",
+  "link": "https://cdnorg.d.miui.com/OS2.0.201.0.VGPTWXM/gale_tw_global-ota_full-OS2.0.201.0.VGPTWXM-user-15.0-bebc0e0c1a.zip",
+  "md5": "bebc0e0c1ab600b809d6865fca2cdfa0",
+  "method": "Recovery",
+  "name": "Redmi 13C / POCO C65 Taiwan",
+  "size": "4.4 GB",
+  "version": "OS2.0.201.0.VGPTWXM",
+  "actual_size": 4408012495,
+  "received": 482505,
+  "partitions": 21,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 335872,
+      "sha256": "0658e66bcb7bc2ade65827065b90a3408504d402510285b7f1356b03e4a5bbf0",
+      "kind": "other"
+    }
+  ]
+}

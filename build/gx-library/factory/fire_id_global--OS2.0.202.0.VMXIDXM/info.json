@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "fire_id_global",
+  "date": "2025-09-16",
+  "link": "https://cdnorg.d.miui.com/OS2.0.202.0.VMXIDXM/fire_id_global-ota_full-OS2.0.202.0.VMXIDXM-user-15.0-2f29db65f0.zip",
+  "md5": "2f29db65f06b4c47b29a67a2d6029188",
+  "method": "Recovery",
+  "name": "Redmi 12 Indonesia",
+  "size": "4.6 GB",
+  "version": "OS2.0.202.0.VMXIDXM",
+  "actual_size": 4595859352,
+  "received": 481868,
+  "partitions": 22,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 323584,
+      "sha256": "a1b71bb8167e69bf40999849498253b49d3f52a4fa50d124c1292152a6eb6d16",
+      "kind": "other"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "taiko_ru_global",
+  "date": "2026-10-28",
+  "link": "https://cdnorg.d.miui.com/OS3.0.303.0.WOVRUXM/taiko_ru_global-ota_full-OS3.0.303.0.WOVRUXM-user-16.0-0361c2d6fe.zip",
+  "md5": "0361c2d6fe5cdd06c4f8adeb873d8dc5",
+  "method": "Recovery",
+  "name": "Redmi Pad 2 Russia",
+  "size": "5.5 GB",
+  "version": "OS3.0.303.0.WOVRUXM",
+  "actual_size": 5435107403,
+  "received": 536769,
+  "partitions": 27,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 372736,
+      "sha256": "55a8f803ffb264fb3245cac58a789273e4abe4de9d253af24c15593bf635c235",
+      "kind": "no-emi"
+    }
+  ]
+}

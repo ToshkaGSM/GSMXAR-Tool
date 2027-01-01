@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "rembrandt",
+  "date": "2026-05-06",
+  "link": "https://cdnorg.d.miui.com/OS2.0.25.0.UMMCNXM/rembrandt-ota_full-OS2.0.25.0.UMMCNXM-user-14.0-c538fa7b98.zip",
+  "md5": "c538fa7b9842ea86a4e6a2e4d22e009c",
+  "method": "Recovery",
+  "name": "Redmi K60E China",
+  "size": "6.1 GB",
+  "version": "OS2.0.25.0.UMMCNXM",
+  "actual_size": 6173827971,
+  "received": 595874,
+  "partitions": 33,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 487424,
+      "sha256": "68689139d76d4566cd7b17185cf3f1183c1f01d357ce1e04d702d859097291e5",
+      "kind": "gfh"
+    }
+  ]
+}

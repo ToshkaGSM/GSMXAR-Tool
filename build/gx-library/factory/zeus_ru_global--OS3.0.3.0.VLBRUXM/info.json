@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "zeus_ru_global",
+  "date": "2026-06-09",
+  "link": "https://cdnorg.d.miui.com/OS3.0.3.0.VLBRUXM/zeus_ru_global-ota_full-OS3.0.3.0.VLBRUXM-user-15.0-d5f3b2f6ce.zip",
+  "md5": "d5f3b2f6ce932616f3807d89dd9470b2",
+  "method": "Recovery",
+  "name": "Xiaomi 12 Pro Russia",
+  "size": "5.7 GB",
+  "version": "OS3.0.3.0.VLBRUXM",
+  "actual_size": 5709508802,
+  "received": 369022,
+  "partitions": 33,
+  "files": []
+}

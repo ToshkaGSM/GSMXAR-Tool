@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "vermeer_tw_global",
+  "date": "2026-10-28",
+  "link": "https://cdnorg.d.miui.com/OS3.0.303.0.WNKTWXM/vermeer_tw_global-ota_full-OS3.0.303.0.WNKTWXM-user-16.0-5c13775b6f.zip",
+  "md5": "5c13775b6fb38b7f496e7c85e5f4f373",
+  "method": "Recovery",
+  "name": "POCO F6 Pro Taiwan",
+  "size": "7.0 GB",
+  "version": "OS3.0.303.0.WNKTWXM",
+  "actual_size": 6973692055,
+  "received": 408295,
+  "partitions": 36,
+  "files": []
+}

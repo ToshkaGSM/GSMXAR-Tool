@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "sky_tw_global",
+  "date": "2026-10-30",
+  "link": "https://cdnorg.d.miui.com/OS2.0.210.0.VMWTWXM/sky_tw_global-ota_full-OS2.0.210.0.VMWTWXM-user-15.0-90d39dc7ee.zip",
+  "md5": "90d39dc7eec630628a16ee326b6a5fd8",
+  "method": "Recovery",
+  "name": "Redmi 12 5G / POCO M6 Pro 5G Taiwan",
+  "size": "4.8 GB",
+  "version": "OS2.0.210.0.VMWTWXM",
+  "actual_size": 4823756547,
+  "received": 332822,
+  "partitions": 34,
+  "files": []
+}

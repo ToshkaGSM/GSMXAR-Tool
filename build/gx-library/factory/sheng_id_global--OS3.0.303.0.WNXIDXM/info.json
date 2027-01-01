@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "sheng_id_global",
+  "date": "2026-10-13",
+  "link": "https://cdnorg.d.miui.com/OS3.0.303.0.WNXIDXM/sheng_id_global-ota_full-OS3.0.303.0.WNXIDXM-user-16.0-e145bf54d9.zip",
+  "md5": "e145bf54d9b6dcc9d73950366052fb52",
+  "method": "Recovery",
+  "name": "Xiaomi Pad 6S Pro 12.4 Indonesia",
+  "size": "6.3 GB",
+  "version": "OS3.0.303.0.WNXIDXM",
+  "actual_size": 6323134861,
+  "received": 381588,
+  "partitions": 36,
+  "files": []
+}

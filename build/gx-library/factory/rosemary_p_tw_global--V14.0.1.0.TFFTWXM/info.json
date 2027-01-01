@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "rosemary_p_tw_global",
+  "date": "2023-06-22",
+  "link": "https://cdnorg.d.miui.com/V14.0.1.0.TFFTWXM/miui_ROSEMARYPTWGlobal_V14.0.1.0.TFFTWXM_1821dc02aa_13.0.zip",
+  "md5": "1821dc02aa42534e982fbbd38af1ab58",
+  "method": "Recovery",
+  "name": "POCO M5S Taiwan",
+  "size": "3.7 GB",
+  "version": "V14.0.1.0.TFFTWXM",
+  "actual_size": 3636086852,
+  "received": 549828,
+  "partitions": 22,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 348160,
+      "sha256": "d7c579590cf0b4a5276a597edb577a4816a5bb0ca38f337a374e910b042d077c",
+      "kind": "gfh"
+    }
+  ]
+}

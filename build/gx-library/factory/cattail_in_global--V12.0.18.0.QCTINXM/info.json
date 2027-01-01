@@ -1,0 +1,32 @@
+{
+  "branch": "Stable",
+  "codename": "cattail_in_global",
+  "date": "2022-09-02",
+  "link": "https://cdnorg.d.miui.com/V12.0.18.0.QCTINXM/miui_CATTAILINGlobal_V12.0.18.0.QCTINXM_9eefea9735_10.0.zip",
+  "md5": "9eefea973530703e15188246d4d56597",
+  "method": "Recovery",
+  "name": "Redmi 9 / 9 Activ India",
+  "size": "1.8 GB",
+  "version": "V12.0.18.0.QCTINXM",
+  "actual_size": 1785827528,
+  "received": 444615,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader.img",
+      "origin": "zip-crc",
+      "length": 245288,
+      "sha256": "be6880b2701523eac7a13a9057f11d06ae79f160c8ce0a0674aecd119885151d",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 245288,
+      "sha256": "1031fde533bbf1d1128b72e32a8adff38444a38d30249aeadc3b9e749942ef5a",
+      "kind": "other"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "branch": "Stable",
+  "codename": "dandelion_c3l2_in_global",
+  "date": "2024-03-21",
+  "link": "https://cdnorg.d.miui.com/V12.5.18.0.RCZINXM/miui_DANDELIONC3L2INGlobal_V12.5.18.0.RCZINXM_bc5685ca3b_11.0.zip",
+  "md5": "bc5685ca3b74bc321c55c9c4ca7e27cc",
+  "method": "Recovery",
+  "name": "Redmi 10A / 10A Sport India",
+  "size": "1.9 GB",
+  "version": "V12.5.18.0.RCZINXM",
+  "actual_size": 1975812651,
+  "received": 594334,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 239440,
+      "sha256": "2568ac2c28a1503d401727e2e4d5797628653d7dbc5957c80c4e5986cf8dc7a0",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw.img",
+      "origin": "zip-crc",
+      "length": 237392,
+      "sha256": "202aaf27e3cd066f5c27d943c088d479b06b7674f419b9555436f0d2da647958",
+      "kind": "gfh"
+    },
+    {
+      "name": "preloader_ufs.img",
+      "member": "preloader_ufs.img",
+      "origin": "zip-crc",
+      "length": 239440,
+      "sha256": "2568ac2c28a1503d401727e2e4d5797628653d7dbc5957c80c4e5986cf8dc7a0",
+      "kind": "other"
+    }
+  ]
+}

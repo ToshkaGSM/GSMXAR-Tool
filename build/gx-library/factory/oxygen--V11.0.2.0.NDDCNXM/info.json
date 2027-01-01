@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "oxygen",
+  "date": "2019-11-06",
+  "link": "https://cdnorg.d.miui.com/V11.0.2.0.NDDCNXM/miui_MIMAX2_V11.0.2.0.NDDCNXM_192ff3e011_7.1.zip",
+  "md5": "192ff3e01140642e52b4e7e66e36e50c",
+  "method": "Recovery",
+  "name": "Mi Max 2 China",
+  "size": "2.0 GB",
+  "version": "V11.0.2.0.NDDCNXM",
+  "actual_size": 1996410622,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

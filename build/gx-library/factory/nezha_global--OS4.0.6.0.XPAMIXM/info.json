@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "nezha_global",
+  "date": "2026-12-10",
+  "link": "https://cdnorg.d.miui.com/OS4.0.6.0.XPAMIXM/nezha_global-ota_full-OS4.0.6.0.XPAMIXM-user-17.0-91edc9badd.zip",
+  "md5": "91edc9badd88ac8478cacd5222da8f54",
+  "method": "Recovery",
+  "name": "Xiaomi 17 Ultra Global",
+  "size": "9.8 GB",
+  "version": "OS4.0.6.0.XPAMIXM",
+  "actual_size": 9813919341,
+  "received": 505458,
+  "partitions": 59,
+  "files": []
+}

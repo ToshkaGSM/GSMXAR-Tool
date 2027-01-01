@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "nabu_ru_global",
+  "date": "2024-09-29",
+  "link": "https://cdnorg.d.miui.com/OS1.0.5.0.TKXRUXM/miui_NABURUGlobal_OS1.0.5.0.TKXRUXM_8ff8a80846_13.0.zip",
+  "md5": "8ff8a80846b0260d10e212263181ccc7",
+  "method": "Recovery",
+  "name": "Xiaomi Pad 5 Russia",
+  "size": "3.7 GB",
+  "version": "OS1.0.5.0.TKXRUXM",
+  "actual_size": 3628515414,
+  "received": 368513,
+  "partitions": 27,
+  "files": []
+}

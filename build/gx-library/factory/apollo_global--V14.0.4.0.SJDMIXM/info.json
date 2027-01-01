@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "apollo_global",
+  "date": "2023-07-19",
+  "link": "https://cdnorg.d.miui.com/V14.0.4.0.SJDMIXM/miui_APOLLOGlobal_V14.0.4.0.SJDMIXM_e4e90d8dcc_12.0.zip",
+  "md5": "e4e90d8dcca710dc45471145cf0c9fee",
+  "method": "Recovery",
+  "name": "Mi 10T / Mi 10T Pro Global",
+  "size": "3.5 GB",
+  "version": "V14.0.4.0.SJDMIXM",
+  "actual_size": 3530738240,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

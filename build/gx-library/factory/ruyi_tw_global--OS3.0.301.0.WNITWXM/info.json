@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "ruyi_tw_global",
+  "date": "2026-05-29",
+  "link": "https://cdnorg.d.miui.com/OS3.0.301.0.WNITWXM/ruyi_tw_global-ota_full-OS3.0.301.0.WNITWXM-user-16.0-9a0c270044.zip",
+  "md5": "9a0c27004408e55bee6e8f4b2cd98ceb",
+  "method": "Recovery",
+  "name": "MIX Flip Taiwan",
+  "size": "7.0 GB",
+  "version": "OS3.0.301.0.WNITWXM",
+  "actual_size": 6990735408,
+  "received": 405769,
+  "partitions": 40,
+  "files": []
+}

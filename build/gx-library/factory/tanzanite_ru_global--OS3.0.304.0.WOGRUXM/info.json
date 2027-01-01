@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "tanzanite_ru_global",
+  "date": "2026-12-11",
+  "link": "https://cdnorg.d.miui.com/OS3.0.304.0.WOGRUXM/tanzanite_ru_global-ota_full-OS3.0.304.0.WOGRUXM-user-16.0-1a02e72a3a.zip",
+  "md5": "1a02e72a3aec31ac8cccf06b9f23482b",
+  "method": "Recovery",
+  "name": "Redmi Note 14 4G Russia",
+  "size": "5.2 GB",
+  "version": "OS3.0.304.0.WOGRUXM",
+  "actual_size": 5211240342,
+  "received": 529140,
+  "partitions": 26,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 376832,
+      "sha256": "3c304d54f3190facae5fc382e61f18b1f7f7b8b41d2ee9591c1c9efc108375de",
+      "kind": "no-emi"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "curtana_global",
+  "date": "2023-06-12",
+  "link": "https://cdnorg.d.miui.com/V14.0.4.0.SJWMIXM/miui_CURTANAGlobal_V14.0.4.0.SJWMIXM_e2b5a2bc43_12.0.zip",
+  "md5": "e2b5a2bc430821aa61459ae8323eab0b",
+  "method": "Recovery",
+  "name": "Redmi Note 9S Global",
+  "size": "2.9 GB",
+  "version": "V14.0.4.0.SJWMIXM",
+  "actual_size": 2873173196,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

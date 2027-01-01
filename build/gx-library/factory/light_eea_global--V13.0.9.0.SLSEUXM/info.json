@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "light_eea_global",
+  "date": "2022-12-11",
+  "link": "https://cdnorg.d.miui.com/V13.0.9.0.SLSEUXM/miui_LIGHTEEAGlobal_V13.0.9.0.SLSEUXM_9f07048898_12.0.zip",
+  "md5": "9f070488988dc96a4eb29ad7f3b03fc8",
+  "method": "Recovery",
+  "name": "Redmi 10 5G / POCO M4 5G EEA",
+  "size": "3.2 GB",
+  "version": "V13.0.9.0.SLSEUXM",
+  "actual_size": 3193106337,
+  "received": 537496,
+  "partitions": 20,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 401408,
+      "sha256": "c4b352ba36741c19e6b920284f39ba998bf82aca58b0c9bc56d0b5b94c0941af",
+      "kind": "gfh"
+    }
+  ]
+}

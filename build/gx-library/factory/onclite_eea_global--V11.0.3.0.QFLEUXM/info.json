@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "onclite_eea_global",
+  "date": "2021-08-19",
+  "link": "https://cdnorg.d.miui.com/V11.0.3.0.QFLEUXM/miui_ONCLITEEEAGlobal_V11.0.3.0.QFLEUXM_e1fa92376f_10.0.zip",
+  "md5": "e1fa92376f4e306acbc150cee5165569",
+  "method": "Recovery",
+  "name": "Redmi 7 EEA",
+  "size": "2.0 GB",
+  "version": "V11.0.3.0.QFLEUXM",
+  "actual_size": 2036601651,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

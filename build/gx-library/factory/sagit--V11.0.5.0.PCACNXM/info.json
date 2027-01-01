@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "sagit",
+  "date": "2020-03-10",
+  "link": "https://cdnorg.d.miui.com/V11.0.5.0.PCACNXM/miui_MI6_V11.0.5.0.PCACNXM_996ffd2660_9.0.zip",
+  "md5": "996ffd266017d37bd698ced0a12821fb",
+  "method": "Recovery",
+  "name": "Mi 6 China",
+  "size": "1.8 GB",
+  "version": "V11.0.5.0.PCACNXM",
+  "actual_size": 1856710623,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

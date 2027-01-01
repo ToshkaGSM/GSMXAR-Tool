@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "thyme",
+  "date": "2024-06-12",
+  "link": "https://cdnorg.d.miui.com/OS1.0.4.0.TGACNXM/miui_THYME_OS1.0.4.0.TGACNXM_80dbab1cd4_13.0.zip",
+  "md5": "80dbab1cd4930b8874b1123beea56049",
+  "method": "Recovery",
+  "name": "Mi 10S China",
+  "size": "4.2 GB",
+  "version": "OS1.0.4.0.TGACNXM",
+  "actual_size": 4155617504,
+  "received": 378302,
+  "partitions": 28,
+  "files": []
+}

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "emerald_ru_global",
+  "date": "2025-12-09",
+  "link": "https://cdnorg.d.miui.com/OS2.0.213.0.VNFRUXM/emerald_ru_global-ota_full-OS2.0.213.0.VNFRUXM-user-15.0-0544eaed02.zip",
+  "md5": "0544eaed0205fde94db23aae3f0d9e3d",
+  "method": "Recovery",
+  "name": "Redmi Note 13 Pro 4G / POCO M6 Pro Russia",
+  "size": "4.8 GB",
+  "version": "OS2.0.213.0.VNFRUXM",
+  "actual_size": 4880114985,
+  "received": 502772,
+  "partitions": 25,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 360448,
+      "sha256": "64a43b023211eda5f44c4825ffdfd04d539ba1f015aa843395198828fbe02c8e",
+      "kind": "gfh"
+    }
+  ]
+}

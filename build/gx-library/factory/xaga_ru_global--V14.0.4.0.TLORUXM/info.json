@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "xaga_ru_global",
+  "date": "2023-11-29",
+  "link": "https://cdnorg.d.miui.com/V14.0.4.0.TLORUXM/miui_XAGARUGlobal_V14.0.4.0.TLORUXM_5ffef1c540_13.0.zip",
+  "md5": "5ffef1c540ce481a8607dd9736a4469f",
+  "method": "Recovery",
+  "name": "Redmi Note 11T Pro / POCO X4 GT / Pro Russia",
+  "size": "5.0 GB",
+  "version": "V14.0.4.0.TLORUXM",
+  "actual_size": 5002480120,
+  "received": 563230,
+  "partitions": 33,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 483328,
+      "sha256": "9572b56e834612838ecf8cef00b969d67b34b91e2ed63213fb01f7df3a102529",
+      "kind": "gfh"
+    }
+  ]
+}

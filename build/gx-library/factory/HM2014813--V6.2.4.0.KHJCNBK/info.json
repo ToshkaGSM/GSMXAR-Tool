@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "HM2014813",
+  "date": "2015-03-29",
+  "link": "https://cdnorg.d.miui.com/V6.2.4.0.KHJCNBK/miui_HM2014813_V6.2.4.0.KHJCNBK_1cd78f2131_4.4.zip",
+  "md5": "1cd78f21317356f055a6c0488c47c606",
+  "method": "Recovery",
+  "name": "Redmi 2 LTE China",
+  "size": "362.6 MB",
+  "version": "V6.2.4.0.KHJCNBK",
+  "actual_size": 362563597,
+  "received": 335709,
+  "partitions": 0,
+  "files": []
+}

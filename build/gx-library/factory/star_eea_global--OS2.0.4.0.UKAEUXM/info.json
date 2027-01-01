@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "star_eea_global",
+  "date": "2026-01-19",
+  "link": "https://cdnorg.d.miui.com/OS2.0.4.0.UKAEUXM/star_eea_global-ota_full-OS2.0.4.0.UKAEUXM-user-14.0-62c812f3cf.zip",
+  "md5": "62c812f3cfe7e35cae65db0910684742",
+  "method": "Recovery",
+  "name": "Mi 11 Ultra EEA",
+  "size": "5.5 GB",
+  "version": "OS2.0.4.0.UKAEUXM",
+  "actual_size": 5424161477,
+  "received": 353130,
+  "partitions": 28,
+  "files": []
+}

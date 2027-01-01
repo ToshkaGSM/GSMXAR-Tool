@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "oxygen_global",
+  "date": "2019-11-06",
+  "link": "https://cdnorg.d.miui.com/V11.0.2.0.NDDMIXM/miui_MIMAX2Global_V11.0.2.0.NDDMIXM_94263d6240_7.1.zip",
+  "md5": "94263d62405eca3e0b15d79269a4ea1f",
+  "method": "Recovery",
+  "name": "Mi Max 2 Global",
+  "size": "1.9 GB",
+  "version": "V11.0.2.0.NDDMIXM",
+  "actual_size": 1945351861,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

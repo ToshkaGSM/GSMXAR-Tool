@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "yunluo",
+  "date": "2024-11-14",
+  "link": "https://cdnorg.d.miui.com/OS1.0.8.0.ULYCNXM/miui_YUNLUO_OS1.0.8.0.ULYCNXM_0f98c0db8c_14.0.zip",
+  "md5": "0f98c0db8c70974a2153ed375a4bb415",
+  "method": "Recovery",
+  "name": "Redmi Pad China",
+  "size": "4.3 GB",
+  "version": "OS1.0.8.0.ULYCNXM",
+  "actual_size": 4337823643,
+  "received": 478697,
+  "partitions": 24,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 360448,
+      "sha256": "f9b6d6d5157a165beb549af1d1d0c51e8042c1128a6ac34205bba83f15f5e8a4",
+      "kind": "gfh"
+    }
+  ]
+}

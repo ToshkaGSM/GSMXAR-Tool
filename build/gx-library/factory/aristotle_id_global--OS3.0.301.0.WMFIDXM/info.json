@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "aristotle_id_global",
+  "date": "2026-11-17",
+  "link": "https://cdnorg.d.miui.com/OS3.0.301.0.WMFIDXM/aristotle_id_global-ota_full-OS3.0.301.0.WMFIDXM-user-16.0-626286c6e7.zip",
+  "md5": "626286c6e79ad783d04717357bfa683c",
+  "method": "Recovery",
+  "name": "Xiaomi 13T Indonesia",
+  "size": "6.7 GB",
+  "version": "OS3.0.301.0.WMFIDXM",
+  "actual_size": 6710778857,
+  "received": 635773,
+  "partitions": 34,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 479232,
+      "sha256": "0c30fb3b8bf92334452a8dbe285aa6583d860d508618761895edab8d7b901b9f",
+      "kind": "no-emi"
+    }
+  ]
+}

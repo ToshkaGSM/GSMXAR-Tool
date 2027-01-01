@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "houji_tw_global",
+  "date": "2026-10-29",
+  "link": "https://cdnorg.d.miui.com/OS3.0.305.0.WNCTWXM/houji_tw_global-ota_full-OS3.0.305.0.WNCTWXM-user-16.0-08f59dd161.zip",
+  "md5": "08f59dd161fb015d76190aaf71c9c5fc",
+  "method": "Recovery",
+  "name": "Xiaomi 14 Taiwan",
+  "size": "6.4 GB",
+  "version": "OS3.0.305.0.WNCTWXM",
+  "actual_size": 6408276629,
+  "received": 378851,
+  "partitions": 40,
+  "files": []
+}

@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "zephyr_ru_global",
+  "date": "2026-11-27",
+  "link": "https://cdnorg.d.miui.com/OS3.0.308.0.WBURUXM/zephyr_ru_global-ota_full-OS3.0.308.0.WBURUXM-user-16.0-426b107f1a.zip",
+  "md5": "426b107f1afd977ebeea4be243655e59",
+  "method": "Recovery",
+  "name": "Redmi Note 17 4G Russia",
+  "size": "5.2 GB",
+  "version": "OS3.0.308.0.WBURUXM",
+  "actual_size": 5216020254,
+  "received": 342086,
+  "partitions": 32,
+  "files": []
+}

@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "mist_id_global",
+  "date": "2026-10-19",
+  "link": "https://cdnorg.d.miui.com/OS3.0.302.0.WPUIDXM/mist_id_global-ota_full-OS3.0.302.0.WPUIDXM-user-16.0-bb9d5d0a4d.zip",
+  "md5": "bb9d5d0a4d8e7d12d580c411d0ba70bd",
+  "method": "Recovery",
+  "name": "Redmi Note 17 5G Indonesia",
+  "size": "4.9 GB",
+  "version": "OS3.0.302.0.WPUIDXM",
+  "actual_size": 4973624425,
+  "received": 337623,
+  "partitions": 38,
+  "files": []
+}

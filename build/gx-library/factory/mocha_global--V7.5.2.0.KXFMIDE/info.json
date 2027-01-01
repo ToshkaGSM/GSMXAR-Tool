@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "mocha_global",
+  "date": "2018-09-07",
+  "link": "https://cdnorg.d.miui.com/V7.5.2.0.KXFMIDE/miui_MIPADGlobal_V7.5.2.0.KXFMIDE_c4f7d5f70d_4.4.zip",
+  "md5": "c4f7d5f70d62de7732d422209dbed49a",
+  "method": "Recovery",
+  "name": "MiPad 1 Global",
+  "size": "609.2 MB",
+  "version": "V7.5.2.0.KXFMIDE",
+  "actual_size": 581004293,
+  "received": 301525,
+  "partitions": 0,
+  "files": []
+}

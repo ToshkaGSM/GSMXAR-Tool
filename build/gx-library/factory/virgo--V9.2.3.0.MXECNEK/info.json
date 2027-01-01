@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "virgo",
+  "date": "2018-09-07",
+  "link": "https://cdnorg.d.miui.com/V9.2.3.0.MXECNEK/miui_MINote_V9.2.3.0.MXECNEK_5655a9f1ad_6.0.zip",
+  "md5": "5655a9f1adb345b28634a7df7cab92f0",
+  "method": "Recovery",
+  "name": "Mi Note China",
+  "size": "806.1 MB",
+  "version": "V9.2.3.0.MXECNEK",
+  "actual_size": 768759934,
+  "received": 350008,
+  "partitions": 0,
+  "files": []
+}

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "air_tw_global",
+  "date": "2024-08-15",
+  "link": "https://cdnorg.d.miui.com/OS1.0.2.0.UGQTWXM/miui_AIRTWGlobal_OS1.0.2.0.UGQTWXM_c89f345ac6_14.0.zip",
+  "md5": "c89f345ac6c9a6d89502a5de7a382994",
+  "method": "Recovery",
+  "name": "Redmi 13R 5G / 13C 5G Taiwan",
+  "size": "4.4 GB",
+  "version": "OS1.0.2.0.UGQTWXM",
+  "actual_size": 4353934854,
+  "received": 484364,
+  "partitions": 32,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 372736,
+      "sha256": "8bcc5506bea0c3a8340b38ceac77c27a7700df57944a1a46bee3ca4ac99b76d5",
+      "kind": "gfh"
+    }
+  ]
+}

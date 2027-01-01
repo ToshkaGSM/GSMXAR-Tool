@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "yuechu",
+  "date": "2026-07-21",
+  "link": "https://cdnorg.d.miui.com/OS3.0.10.0.VMICNXM/yuechu-ota_full-OS3.0.10.0.VMICNXM-user-15.0-d8eb8d8777.zip",
+  "md5": "d8eb8d8777eab9c6f5766c40486536ac",
+  "method": "Recovery",
+  "name": "Xiaomi Civi 3 China",
+  "size": "6.9 GB",
+  "version": "OS3.0.10.0.VMICNXM",
+  "actual_size": 6899961085,
+  "received": 624512,
+  "partitions": 33,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 487424,
+      "sha256": "85ce23e28b4fe64ca876b43306bbfee16fa780ad6c58cc8dacee15cdb66aa4c3",
+      "kind": "gfh"
+    }
+  ]
+}

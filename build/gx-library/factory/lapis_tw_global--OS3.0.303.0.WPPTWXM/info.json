@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "lapis_tw_global",
+  "date": "2026-10-08",
+  "link": "https://cdnorg.d.miui.com/OS3.0.303.0.WPPTWXM/lapis_tw_global-ota_full-OS3.0.303.0.WPPTWXM-user-16.0-7bc45a530d.zip",
+  "md5": "7bc45a530da54e67035d14d037e4ea97",
+  "method": "Recovery",
+  "name": "Redmi Note 15 Pro 5G Taiwan",
+  "size": "6.4 GB",
+  "version": "OS3.0.303.0.WPPTWXM",
+  "actual_size": 6413438668,
+  "received": 718636,
+  "partitions": 36,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 868352,
+      "sha256": "b98f84af2abd61cfe3397070503e8a189bdde5a5576bf01e5e9fe90879ee6f36",
+      "kind": "no-emi"
+    }
+  ]
+}

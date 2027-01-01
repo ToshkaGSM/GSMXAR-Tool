@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "veux_eea_global",
+  "date": "2026-01-08",
+  "link": "https://cdnorg.d.miui.com/OS1.0.13.0.TKCEUXM/miui_VEUXEEAGlobal_OS1.0.13.0.TKCEUXM_82c98a1644_13.0.zip",
+  "md5": "82c98a16444aa88e504677c9cd372ac0",
+  "method": "Recovery",
+  "name": "Redmi Note 11 Pro 5G / POCO X4 Pro 5G EEA",
+  "size": "4.0 GB",
+  "version": "OS1.0.13.0.TKCEUXM",
+  "actual_size": 3927096030,
+  "received": 392800,
+  "partitions": 27,
+  "files": []
+}

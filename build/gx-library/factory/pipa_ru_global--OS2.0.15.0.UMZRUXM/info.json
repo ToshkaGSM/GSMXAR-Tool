@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "pipa_ru_global",
+  "date": "2026-05-12",
+  "link": "https://cdnorg.d.miui.com/OS2.0.15.0.UMZRUXM/pipa_ru_global-ota_full-OS2.0.15.0.UMZRUXM-user-14.0-7b61f7ebcb.zip",
+  "md5": "7b61f7ebcbc1174321efb7579044f298",
+  "method": "Recovery",
+  "name": "Xiaomi Pad 6 Russia",
+  "size": "4.6 GB",
+  "version": "OS2.0.15.0.UMZRUXM",
+  "actual_size": 4669649450,
+  "received": 325585,
+  "partitions": 28,
+  "files": []
+}

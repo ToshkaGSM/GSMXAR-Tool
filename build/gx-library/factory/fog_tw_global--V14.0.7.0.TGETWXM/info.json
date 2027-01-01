@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "fog_tw_global",
+  "date": "2025-04-01",
+  "link": "https://cdnorg.d.miui.com/V14.0.7.0.TGETWXM/miui_FOGTWGlobal_V14.0.7.0.TGETWXM_d31b2227e9_13.0.zip",
+  "md5": "d31b2227e948ca539c16f4cfd3e95d1b",
+  "method": "Recovery",
+  "name": "Redmi 10C Taiwan",
+  "size": "3.4 GB",
+  "version": "V14.0.7.0.TGETWXM",
+  "actual_size": 3463670976,
+  "received": 359763,
+  "partitions": 25,
+  "files": []
+}

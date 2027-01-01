@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "moon_tw_global",
+  "date": "2024-12-03",
+  "link": "https://cdnorg.d.miui.com/OS1.0.6.0.UNTTWXM/miui_MOONTWGlobal_OS1.0.6.0.UNTTWXM_e095374500_14.0.zip",
+  "md5": "e09537450013efc885444902e8236bf7",
+  "method": "Recovery",
+  "name": "Redmi 13 / POCO M6 Taiwan",
+  "size": "4.2 GB",
+  "version": "OS1.0.6.0.UNTTWXM",
+  "actual_size": 4186296776,
+  "received": 469181,
+  "partitions": 20,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 331776,
+      "sha256": "2e16a345828d016eef7a46286bded2fe8de724b68c5acfe9cf1a8c6d339fc316",
+      "kind": "other"
+    }
+  ]
+}

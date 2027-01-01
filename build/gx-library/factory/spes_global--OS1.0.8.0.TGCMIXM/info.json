@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "spes_global",
+  "date": "2024-10-17",
+  "link": "https://cdnorg.d.miui.com/OS1.0.8.0.TGCMIXM/miui_SPESGlobal_OS1.0.8.0.TGCMIXM_953c1be1f4_13.0.zip",
+  "md5": "953c1be1f469c70869bb4d841ad7bf9f",
+  "method": "Recovery",
+  "name": "Redmi Note 11 Global",
+  "size": "3.9 GB",
+  "version": "OS1.0.8.0.TGCMIXM",
+  "actual_size": 3821069886,
+  "received": 384018,
+  "partitions": 25,
+  "files": []
+}

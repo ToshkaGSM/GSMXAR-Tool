@@ -1,0 +1,32 @@
+{
+  "branch": "Stable",
+  "codename": "dandelion_id_global",
+  "date": "2021-11-18",
+  "link": "https://cdnorg.d.miui.com/V12.0.10.0.QCDIDXM/miui_DANDELIONIDGlobal_V12.0.10.0.QCDIDXM_62384cb075_10.0.zip",
+  "md5": "62384cb075201a459cac93bc3be96aeb",
+  "method": "Recovery",
+  "name": "Redmi 9A Indonesia",
+  "size": "1.8 GB",
+  "version": "V12.0.10.0.QCDIDXM",
+  "actual_size": 1857399194,
+  "received": 444497,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader.img",
+      "origin": "zip-crc",
+      "length": 245640,
+      "sha256": "30c105c0c14a78b6165cebbbc6a9d5521510716738154fdc16e23cadb0022b78",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 245640,
+      "sha256": "b76799ace939ae7fc5d3f7acca10683084dfb54e53d652ef96910c3f12b37616",
+      "kind": "other"
+    }
+  ]
+}

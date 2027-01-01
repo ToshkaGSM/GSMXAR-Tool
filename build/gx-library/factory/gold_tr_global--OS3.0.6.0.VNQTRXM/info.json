@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "gold_tr_global",
+  "date": "2026-12-30",
+  "link": "https://cdnorg.d.miui.com/OS3.0.6.0.VNQTRXM/gold_tr_global-ota_full-OS3.0.6.0.VNQTRXM-user-15.0-8fd7f7bb65.zip",
+  "md5": "8fd7f7bb654de5467d208cbce681764f",
+  "method": "Recovery",
+  "name": "Redmi Note 13 5G / POCO X6 Neo 5G Turkey",
+  "size": "5.4 GB",
+  "version": "OS3.0.6.0.VNQTRXM",
+  "actual_size": 5410468533,
+  "received": 567598,
+  "partitions": 25,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 430080,
+      "sha256": "2b8b8ba94535e3dffbe7a128c0f7f490ab6675a8dc325195d521ce42fa7281c9",
+      "kind": "gfh"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "andromeda",
+  "date": "2019-11-22",
+  "link": "https://cdnorg.d.miui.com/V10.3.18.0.PEMCNXM/miui_ANDROMEDA_V10.3.18.0.PEMCNXM_ce7a4aefa2_9.0.zip",
+  "md5": "ce7a4aefa2ae1379061c78df51901562",
+  "method": "Recovery",
+  "name": "Mi MIX 3 5G China",
+  "size": "2.1 GB",
+  "version": "V10.3.18.0.PEMCNXM",
+  "actual_size": 2106562419,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

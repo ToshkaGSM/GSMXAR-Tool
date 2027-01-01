@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "psyche_global",
+  "date": "2026-05-19",
+  "link": "https://cdnorg.d.miui.com/OS1.0.9.0.TLDMIXM/miui_PSYCHEGlobal_OS1.0.9.0.TLDMIXM_e6b1d0a5b2_13.0.zip",
+  "md5": "e6b1d0a5b2abc78c6bb6fdac023fc984",
+  "method": "Recovery",
+  "name": "Xiaomi 12X Global",
+  "size": "3.8 GB",
+  "version": "OS1.0.9.0.TLDMIXM",
+  "actual_size": 3842165667,
+  "received": 396456,
+  "partitions": 28,
+  "files": []
+}

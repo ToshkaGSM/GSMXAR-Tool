@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "lmi",
+  "date": "2023-05-12",
+  "link": "https://cdnorg.d.miui.com/V14.0.5.0.SJKCNXM/miui_LMI_V14.0.5.0.SJKCNXM_41456619f8_12.0.zip",
+  "md5": "41456619f83094d13f2bf79fa3178784",
+  "method": "Recovery",
+  "name": "Redmi K30 Pro China",
+  "size": "4.7 GB",
+  "version": "V14.0.5.0.SJKCNXM",
+  "actual_size": 4719824073,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

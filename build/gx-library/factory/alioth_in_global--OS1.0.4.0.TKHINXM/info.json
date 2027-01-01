@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "alioth_in_global",
+  "date": "2026-02-03",
+  "link": "https://cdnorg.d.miui.com/OS1.0.4.0.TKHINXM/miui_ALIOTHINGlobal_OS1.0.4.0.TKHINXM_209ccdaffe_13.0.zip",
+  "md5": "209ccdaffef103769688ebfcc27aac71",
+  "method": "Recovery",
+  "name": "Mi 11X India",
+  "size": "3.9 GB",
+  "version": "OS1.0.4.0.TKHINXM",
+  "actual_size": 3942492499,
+  "received": 394708,
+  "partitions": 28,
+  "files": []
+}

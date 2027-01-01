@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "organ_ru_global",
+  "date": "2026-08-31",
+  "link": "https://cdnorg.d.miui.com/OS3.0.302.0.WPXRUXM/organ_ru_global-ota_full-OS3.0.302.0.WPXRUXM-user-16.0-0375c40cb1.zip",
+  "md5": "0375c40cb15bbca32a73952bc1c4db78",
+  "method": "Recovery",
+  "name": "Redmi Pad 2 Pro 5G Russia",
+  "size": "5.0 GB",
+  "version": "OS3.0.302.0.WPXRUXM",
+  "actual_size": 5043956291,
+  "received": 338143,
+  "partitions": 37,
+  "files": []
+}

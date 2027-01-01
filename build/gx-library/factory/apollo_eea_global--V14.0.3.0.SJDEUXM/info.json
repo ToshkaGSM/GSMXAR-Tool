@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "apollo_eea_global",
+  "date": "2023-07-18",
+  "link": "https://cdnorg.d.miui.com/V14.0.3.0.SJDEUXM/miui_APOLLOEEAGlobal_V14.0.3.0.SJDEUXM_12a52d883e_12.0.zip",
+  "md5": "12a52d883e5f9bbf96ba9458828f335b",
+  "method": "Recovery",
+  "name": "Mi 10T / Mi 10T Pro EEA",
+  "size": "3.4 GB",
+  "version": "V14.0.3.0.SJDEUXM",
+  "actual_size": 3468085687,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

@@ -1,0 +1,40 @@
+{
+  "branch": "Stable",
+  "codename": "bomb",
+  "date": "2022-10-26",
+  "link": "https://cdnorg.d.miui.com/V13.0.4.0.SJLCNXM/miui_BOMB_V13.0.4.0.SJLCNXM_f85a99254a_12.0.zip",
+  "md5": "f85a99254acfdd133dbfed87cc011226",
+  "method": "Recovery",
+  "name": "Redmi 10X Pro China",
+  "size": "3.5 GB",
+  "version": "V13.0.4.0.SJLCNXM",
+  "actual_size": 3571121536,
+  "received": 870023,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 440936,
+      "sha256": "96a9da4272dfdb031882f43e49688e8535761087be6c5f36a89b8890b3a365dd",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw.img",
+      "origin": "zip-crc",
+      "length": 436840,
+      "sha256": "18620fa9c2aac7dc5047160f12655b92a2d3ca262f29bc2f8aa6431447943b87",
+      "kind": "gfh"
+    },
+    {
+      "name": "preloader_ufs.img",
+      "member": "preloader_ufs.img",
+      "origin": "zip-crc",
+      "length": 440936,
+      "sha256": "96a9da4272dfdb031882f43e49688e8535761087be6c5f36a89b8890b3a365dd",
+      "kind": "other"
+    }
+  ]
+}

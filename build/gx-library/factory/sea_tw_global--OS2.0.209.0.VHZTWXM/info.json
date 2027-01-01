@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "sea_tw_global",
+  "date": "2026-02-02",
+  "link": "https://cdnorg.d.miui.com/OS2.0.209.0.VHZTWXM/sea_tw_global-ota_full-OS2.0.209.0.VHZTWXM-user-15.0-7f84eeff9d.zip",
+  "md5": "7f84eeff9dbf7b1918da15f3a9713247",
+  "method": "Recovery",
+  "name": "Redmi Note 12S Taiwan",
+  "size": "4.5 GB",
+  "version": "OS2.0.209.0.VHZTWXM",
+  "actual_size": 4557680528,
+  "received": 493724,
+  "partitions": 23,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 344064,
+      "sha256": "60f61f8ac242b26734dd728e8acc10f1118d8729e3c09ee7e9d990da26d0445c",
+      "kind": "gfh"
+    }
+  ]
+}

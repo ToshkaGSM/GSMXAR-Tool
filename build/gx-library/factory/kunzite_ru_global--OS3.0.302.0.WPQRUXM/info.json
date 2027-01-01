@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "kunzite_ru_global",
+  "date": "2026-11-10",
+  "link": "https://cdnorg.d.miui.com/OS3.0.302.0.WPQRUXM/kunzite_ru_global-ota_full-OS3.0.302.0.WPQRUXM-user-16.0-93f37b4873.zip",
+  "md5": "93f37b48734a67fd6d45160c24c68b18",
+  "method": "Recovery",
+  "name": "Redmi Note 15 5G / POCO M8 5G Russia",
+  "size": "5.0 GB",
+  "version": "OS3.0.302.0.WPQRUXM",
+  "actual_size": 5073866920,
+  "received": 340894,
+  "partitions": 39,
+  "files": []
+}

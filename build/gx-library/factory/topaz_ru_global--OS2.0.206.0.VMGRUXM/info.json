@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "topaz_ru_global",
+  "date": "2026-11-12",
+  "link": "https://cdnorg.d.miui.com/OS2.0.206.0.VMGRUXM/topaz_ru_global-ota_full-OS2.0.206.0.VMGRUXM-user-15.0-8c8d81b466.zip",
+  "md5": "8c8d81b466927b02629e3c85f7220557",
+  "method": "Recovery",
+  "name": "Redmi Note 12 4G NFC Russia",
+  "size": "4.8 GB",
+  "version": "OS2.0.206.0.VMGRUXM",
+  "actual_size": 4850739738,
+  "received": 333397,
+  "partitions": 30,
+  "files": []
+}

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "rosemary_id_global",
+  "date": "2023-04-17",
+  "link": "https://cdnorg.d.miui.com/V14.0.2.0.TKLIDXM/miui_ROSEMARYIDGlobal_V14.0.2.0.TKLIDXM_4bd9e461c9_13.0.zip",
+  "md5": "4bd9e461c949e7e00aac4600b4a03853",
+  "method": "Recovery",
+  "name": "Redmi Note 10S Indonesia",
+  "size": "3.5 GB",
+  "version": "V14.0.2.0.TKLIDXM",
+  "actual_size": 3525309841,
+  "received": 544456,
+  "partitions": 22,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 348160,
+      "sha256": "2ad5760f21c83834ce4e595b0823c44eef00bd712c261c4455c145957b8baed4",
+      "kind": "gfh"
+    }
+  ]
+}

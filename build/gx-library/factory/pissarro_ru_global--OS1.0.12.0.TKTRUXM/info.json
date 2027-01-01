@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "pissarro_ru_global",
+  "date": "2026-05-13",
+  "link": "https://cdnorg.d.miui.com/OS1.0.12.0.TKTRUXM/miui_PISSARRORUGlobal_OS1.0.12.0.TKTRUXM_8f74618cfc_13.0.zip",
+  "md5": "8f74618cfccdbab94c1e3f133cea37fc",
+  "method": "Recovery",
+  "name": "Redmi Note 11 Pro+ 5G Russia",
+  "size": "3.8 GB",
+  "version": "OS1.0.12.0.TKTRUXM",
+  "actual_size": 3807354659,
+  "received": 619780,
+  "partitions": 25,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 466944,
+      "sha256": "ba0f5805e5762554beaf9feb6b88adab0fce2f7abda05d4a91508e11eb948e5c",
+      "kind": "gfh"
+    }
+  ]
+}

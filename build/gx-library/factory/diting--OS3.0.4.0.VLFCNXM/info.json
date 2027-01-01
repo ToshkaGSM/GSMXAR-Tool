@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "diting",
+  "date": "2026-11-18",
+  "link": "https://cdnorg.d.miui.com/OS3.0.4.0.VLFCNXM/diting-ota_full-OS3.0.4.0.VLFCNXM-user-15.0-12132539c6.zip",
+  "md5": "12132539c6fd33e64fab72de26423c0e",
+  "method": "Recovery",
+  "name": "Redmi K50 Ultra China",
+  "size": "6.4 GB",
+  "version": "OS3.0.4.0.VLFCNXM",
+  "actual_size": 6433904247,
+  "received": 390448,
+  "partitions": 34,
+  "files": []
+}

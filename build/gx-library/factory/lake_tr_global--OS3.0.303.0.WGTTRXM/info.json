@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "lake_tr_global",
+  "date": "2026-12-17",
+  "link": "https://cdnorg.d.miui.com/OS3.0.303.0.WGTTRXM/lake_tr_global-ota_full-OS3.0.303.0.WGTTRXM-user-16.0-47a634b7eb.zip",
+  "md5": "47a634b7ebeadf43735827e61470a0fa",
+  "method": "Recovery",
+  "name": "Redmi 14C/17C/A3 Pro / POCO C75 Turkey",
+  "size": "4.8 GB",
+  "version": "OS3.0.303.0.WGTTRXM",
+  "actual_size": 4812256020,
+  "received": 498272,
+  "partitions": 24,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 335872,
+      "sha256": "9b87c77451ff05e888409c9e66a4c52fd4c7958d7cb8d4cc9d0857122b3b5b60",
+      "kind": "other"
+    }
+  ]
+}

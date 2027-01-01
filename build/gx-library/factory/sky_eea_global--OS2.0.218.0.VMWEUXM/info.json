@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "sky_eea_global",
+  "date": "2026-10-28",
+  "link": "https://cdnorg.d.miui.com/OS2.0.218.0.VMWEUXM/sky_eea_global-ota_full-OS2.0.218.0.VMWEUXM-user-15.0-24f347146e.zip",
+  "md5": "24f347146e578cff0898dbd5d23925b9",
+  "method": "Recovery",
+  "name": "Redmi 12 5G / POCO M6 Pro 5G EEA",
+  "size": "5.0 GB",
+  "version": "OS2.0.218.0.VMWEUXM",
+  "actual_size": 5072197537,
+  "received": 342010,
+  "partitions": 34,
+  "files": []
+}

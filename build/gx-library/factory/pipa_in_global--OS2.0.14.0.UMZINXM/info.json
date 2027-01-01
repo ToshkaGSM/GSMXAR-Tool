@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "pipa_in_global",
+  "date": "2026-05-09",
+  "link": "https://cdnorg.d.miui.com/OS2.0.14.0.UMZINXM/pipa_in_global-ota_full-OS2.0.14.0.UMZINXM-user-14.0-00783b8e7f.zip",
+  "md5": "00783b8e7ff2110e9bb7c79375906ee4",
+  "method": "Recovery",
+  "name": "Xiaomi Pad 6 India",
+  "size": "4.6 GB",
+  "version": "OS2.0.14.0.UMZINXM",
+  "actual_size": 4578905196,
+  "received": 322723,
+  "partitions": 28,
+  "files": []
+}

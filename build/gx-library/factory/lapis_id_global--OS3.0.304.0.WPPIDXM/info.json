@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "lapis_id_global",
+  "date": "2026-12-01",
+  "link": "https://cdnorg.d.miui.com/OS3.0.304.0.WPPIDXM/lapis_id_global-ota_full-OS3.0.304.0.WPPIDXM-user-16.0-0d1c7123b0.zip",
+  "md5": "0d1c7123b03ff2b426699cb93e1f6c63",
+  "method": "Recovery",
+  "name": "Redmi Note 15 Pro 5G Indonesia",
+  "size": "6.6 GB",
+  "version": "OS3.0.304.0.WPPIDXM",
+  "actual_size": 6561569209,
+  "received": 724008,
+  "partitions": 36,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 868352,
+      "sha256": "e7ff1db5eee90af9cbd24d25257e2560c95ebdf0abf512305cedf1bb8573fcad",
+      "kind": "no-emi"
+    }
+  ]
+}

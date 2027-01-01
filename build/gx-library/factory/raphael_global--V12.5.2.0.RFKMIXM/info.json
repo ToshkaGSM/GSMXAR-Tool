@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "raphael_global",
+  "date": "2021-08-13",
+  "link": "https://cdnorg.d.miui.com/V12.5.2.0.RFKMIXM/miui_RAPHAELGlobal_V12.5.2.0.RFKMIXM_edbf5f63e8_11.0.zip",
+  "md5": "edbf5f63e81c66b703b6d9597142defd",
+  "method": "Recovery",
+  "name": "Mi 9T Pro Global",
+  "size": "2.7 GB",
+  "version": "V12.5.2.0.RFKMIXM",
+  "actual_size": 2636850339,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

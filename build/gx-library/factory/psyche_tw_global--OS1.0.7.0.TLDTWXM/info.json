@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "psyche_tw_global",
+  "date": "2026-06-15",
+  "link": "https://cdnorg.d.miui.com/OS1.0.7.0.TLDTWXM/miui_PSYCHETWGlobal_OS1.0.7.0.TLDTWXM_65e562302c_13.0.zip",
+  "md5": "65e562302c96148c037ed40c328ef671",
+  "method": "Recovery",
+  "name": "Xiaomi 12X Taiwan",
+  "size": "3.9 GB",
+  "version": "OS1.0.7.0.TLDTWXM",
+  "actual_size": 3887285535,
+  "received": 394888,
+  "partitions": 28,
+  "files": []
+}

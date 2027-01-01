@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "cetus",
+  "date": "2025-10-20",
+  "link": "https://cdnorg.d.miui.com/OS1.0.8.0.TJTCNXM/miui_CETUS_OS1.0.8.0.TJTCNXM_b73cff445f_13.0.zip",
+  "md5": "b73cff445f25d1730c685c409d88a319",
+  "method": "Recovery",
+  "name": "Mi MIX Fold China",
+  "size": "5.4 GB",
+  "version": "OS1.0.8.0.TJTCNXM",
+  "actual_size": 5372194731,
+  "received": 341061,
+  "partitions": 28,
+  "files": []
+}

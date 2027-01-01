@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "rosemary_tw_global",
+  "date": "2021-09-13",
+  "link": "https://cdnorg.d.miui.com/V12.5.3.0.RKLTWXM/miui_ROSEMARYTWGlobal_V12.5.3.0.RKLTWXM_6859ed5f30_11.0.zip",
+  "md5": "6859ed5f305503891611051ab8d5a577",
+  "method": "Recovery",
+  "name": "Redmi Note 10S Taiwan",
+  "size": "2.6 GB",
+  "version": "V12.5.3.0.RKLTWXM",
+  "actual_size": 2582851548,
+  "received": 469434,
+  "partitions": 20,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 327680,
+      "sha256": "e7789d76ce8c93bb8bf8a7d81beeae98f3ce464fe0254eeb20e06943148fddee",
+      "kind": "gfh"
+    }
+  ]
+}

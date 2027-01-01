@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "ziyi_eea_global",
+  "date": "2026-11-02",
+  "link": "https://cdnorg.d.miui.com/OS3.0.8.0.VLLEUXM/ziyi_eea_global-ota_full-OS3.0.8.0.VLLEUXM-user-15.0-f5cb4f7d65.zip",
+  "md5": "f5cb4f7d6586c413bc850ce6eaeef1a1",
+  "method": "Recovery",
+  "name": "Xiaomi Civi 2 / 13 Lite EEA",
+  "size": "5.9 GB",
+  "version": "OS3.0.8.0.VLLEUXM",
+  "actual_size": 5868464252,
+  "received": 375630,
+  "partitions": 33,
+  "files": []
+}

@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "mojito_ru_global",
+  "date": "2023-11-28",
+  "link": "https://cdnorg.d.miui.com/V14.0.6.0.SKGRUXM/miui_MOJITORUGlobal_V14.0.6.0.SKGRUXM_e94226fdfa_12.0.zip",
+  "md5": "e94226fdfa442e0ce6301863e256c169",
+  "method": "Recovery",
+  "name": "Redmi Note 10 Russia",
+  "size": "2.9 GB",
+  "version": "V14.0.6.0.SKGRUXM",
+  "actual_size": 2888436942,
+  "received": 337561,
+  "partitions": 25,
+  "files": []
+}

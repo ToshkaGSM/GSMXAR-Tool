@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "diting_ru_global",
+  "date": "2026-11-17",
+  "link": "https://cdnorg.d.miui.com/OS3.0.6.0.VLFRUXM/diting_ru_global-ota_full-OS3.0.6.0.VLFRUXM-user-15.0-d11f8634b2.zip",
+  "md5": "d11f8634b2ec6be92edaa0ae97e81d45",
+  "method": "Recovery",
+  "name": "Xiaomi 12T Pro Russia",
+  "size": "5.8 GB",
+  "version": "OS3.0.6.0.VLFRUXM",
+  "actual_size": 5769643801,
+  "received": 376104,
+  "partitions": 34,
+  "files": []
+}

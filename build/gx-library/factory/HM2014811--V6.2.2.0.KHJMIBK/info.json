@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "HM2014811",
+  "date": "2015-10-17",
+  "link": "https://cdnorg.d.miui.com/V6.2.2.0.KHJMIBK/miui_HM2014811Global_V6.2.2.0.KHJMIBK_b8207ca764_4.4.zip",
+  "md5": "b8207ca76488d715ee04f53454e6b9c0",
+  "method": "Recovery",
+  "name": "Redmi 2 LTE Global",
+  "size": "553.5 MB",
+  "version": "V6.2.2.0.KHJMIBK",
+  "actual_size": 553465316,
+  "received": 343085,
+  "partitions": 0,
+  "files": []
+}

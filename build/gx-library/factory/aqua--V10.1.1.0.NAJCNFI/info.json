@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "aqua",
+  "date": "2018-11-08",
+  "link": "https://cdnorg.d.miui.com/V10.1.1.0.NAJCNFI/miui_MI4s_V10.1.1.0.NAJCNFI_a6d5e5489a_7.0.zip",
+  "md5": "a6d5e5489a592905e64092207dec641b",
+  "method": "Recovery",
+  "name": "Mi 4S China",
+  "size": "1.2 GB",
+  "version": "V10.1.1.0.NAJCNFI",
+  "actual_size": 1075698423,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

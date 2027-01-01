@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "zeus_tw_global",
+  "date": "2026-06-09",
+  "link": "https://cdnorg.d.miui.com/OS3.0.3.0.VLBTWXM/zeus_tw_global-ota_full-OS3.0.3.0.VLBTWXM-user-15.0-8f67c243c0.zip",
+  "md5": "8f67c243c0ad0a5e317baf8acf3b2af1",
+  "method": "Recovery",
+  "name": "Xiaomi 12 Pro Taiwan",
+  "size": "5.6 GB",
+  "version": "OS3.0.3.0.VLBTWXM",
+  "actual_size": 5549285152,
+  "received": 362863,
+  "partitions": 33,
+  "files": []
+}

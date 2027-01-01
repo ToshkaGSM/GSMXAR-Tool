@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "rock_eea_global",
+  "date": "2024-08-30",
+  "link": "https://cdnorg.d.miui.com/OS1.0.5.0.ULUEUXM/miui_ROCKEEAGlobal_OS1.0.5.0.ULUEUXM_a356170af3_14.0.zip",
+  "md5": "a356170af3448062216a768bf5afacc0",
+  "method": "Recovery",
+  "name": "POCO M5 EEA",
+  "size": "4.0 GB",
+  "version": "OS1.0.5.0.ULUEUXM",
+  "actual_size": 3924989287,
+  "received": 576009,
+  "partitions": 23,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 385024,
+      "sha256": "d67b0e1b2f733cd6db685bf7b078370a250401fa594132925e1ce6b9e056829f",
+      "kind": "gfh"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "lapis",
+  "date": "2025-12-10",
+  "link": "https://cdnorg.d.miui.com/OS3.0.4.0.WPPCNXM/lapis-ota_full-OS3.0.4.0.WPPCNXM-user-16.0-3fee4ec73e.zip",
+  "md5": "3fee4ec73e4d2af683d190c2705595cf",
+  "method": "Recovery",
+  "name": "Redmi Note 15 Pro China",
+  "size": "7.3 GB",
+  "version": "OS3.0.4.0.WPPCNXM",
+  "actual_size": 7329643193,
+  "received": 744635,
+  "partitions": 36,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 868352,
+      "sha256": "8ec35387f822ada36ad59485d2dfb1219ffd2c21393f28e0d30d1cfe57cd3804",
+      "kind": "no-emi"
+    }
+  ]
+}

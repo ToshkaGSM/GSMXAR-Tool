@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "virgo_global",
+  "date": "2018-09-07",
+  "link": "https://cdnorg.d.miui.com/V9.5.1.0.MXEMIFA/miui_MINoteGlobal_V9.5.1.0.MXEMIFA_60388fa7fb_6.0.zip",
+  "md5": "60388fa7fb9d74822e94b2a577025035",
+  "method": "Recovery",
+  "name": "Mi Note Global",
+  "size": "861.3 MB",
+  "version": "V9.5.1.0.MXEMIFA",
+  "actual_size": 821366816,
+  "received": 344658,
+  "partitions": 0,
+  "files": []
+}

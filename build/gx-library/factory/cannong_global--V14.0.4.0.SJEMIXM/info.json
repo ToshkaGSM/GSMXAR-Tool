@@ -1,0 +1,40 @@
+{
+  "branch": "Stable",
+  "codename": "cannong_global",
+  "date": "2023-11-08",
+  "link": "https://cdnorg.d.miui.com/V14.0.4.0.SJEMIXM/miui_CANNONGGlobal_V14.0.4.0.SJEMIXM_f9f7ae8f01_12.0.zip",
+  "md5": "f9f7ae8f016e4433b26a02032ed70dc2",
+  "method": "Recovery",
+  "name": "Redmi Note 9T Global",
+  "size": "3.3 GB",
+  "version": "V14.0.4.0.SJEMIXM",
+  "actual_size": 3284137538,
+  "received": 841717,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 392680,
+      "sha256": "282a12b3464055e391a2793fe4660a0ae4f1cf8a5a3be8bafe240868889ee39f",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw.img",
+      "origin": "zip-crc",
+      "length": 388584,
+      "sha256": "f951150b5b4a8e9a20a9a3d08547631567b8ac615655f5c59dfa9286fc85f0c9",
+      "kind": "gfh"
+    },
+    {
+      "name": "preloader_ufs.img",
+      "member": "preloader_ufs.img",
+      "origin": "zip-crc",
+      "length": 392680,
+      "sha256": "282a12b3464055e391a2793fe4660a0ae4f1cf8a5a3be8bafe240868889ee39f",
+      "kind": "other"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "taiko_in_global",
+  "date": "2025-12-12",
+  "link": "https://cdnorg.d.miui.com/OS2.0.207.0.VOVINXM/taiko_in_global-ota_full-OS2.0.207.0.VOVINXM-user-15.0-77b8b467c4.zip",
+  "md5": "77b8b467c43a61f92192818ee745bf82",
+  "method": "Recovery",
+  "name": "Redmi Pad 2 India",
+  "size": "4.3 GB",
+  "version": "OS2.0.207.0.VOVINXM",
+  "actual_size": 4288372408,
+  "received": 566054,
+  "partitions": 26,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 376832,
+      "sha256": "24f863299ef8dab8ece866c678265dbe00934385323628f92314a2d303d5c435",
+      "kind": "gfh"
+    }
+  ]
+}

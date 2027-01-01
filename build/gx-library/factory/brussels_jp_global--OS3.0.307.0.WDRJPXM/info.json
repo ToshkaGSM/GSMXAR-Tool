@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "brussels_jp_global",
+  "date": "2026-12-15",
+  "link": "https://cdnorg.d.miui.com/OS3.0.307.0.WDRJPXM/brussels_jp_global-ota_full-OS3.0.307.0.WDRJPXM-user-16.0-c8d5d5e69f.zip",
+  "md5": "c8d5d5e69f860ddd951c8da4bc6da5e2",
+  "method": "Recovery",
+  "name": "Redmi Note 17 Pro Max 5G Japan",
+  "size": "5.9 GB",
+  "version": "OS3.0.307.0.WDRJPXM",
+  "actual_size": 5947391030,
+  "received": 376816,
+  "partitions": 50,
+  "files": []
+}

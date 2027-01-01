@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "xun_tw_global",
+  "date": "2026-07-02",
+  "link": "https://cdnorg.d.miui.com/OS2.0.204.0.VMUTWXM/xun_tw_global-ota_full-OS2.0.204.0.VMUTWXM-user-15.0-ccb66856d0.zip",
+  "md5": "ccb66856d0f326cd702670cfb28e6409",
+  "method": "Recovery",
+  "name": "Redmi Pad SE Taiwan",
+  "size": "4.6 GB",
+  "version": "OS2.0.204.0.VMUTWXM",
+  "actual_size": 4587871860,
+  "received": 321581,
+  "partitions": 30,
+  "files": []
+}

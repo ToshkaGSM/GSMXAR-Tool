@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "mona",
+  "date": "2024-02-22",
+  "link": "https://cdnorg.d.miui.com/OS1.0.2.0.TKVCNXM/miui_MONA_OS1.0.2.0.TKVCNXM_697bd03a16_13.0.zip",
+  "md5": "697bd03a169b37b1c0a3197caf6c7787",
+  "method": "Recovery",
+  "name": "Xiaomi Civi China",
+  "size": "5.5 GB",
+  "version": "OS1.0.2.0.TKVCNXM",
+  "actual_size": 5501911434,
+  "received": 345203,
+  "partitions": 28,
+  "files": []
+}

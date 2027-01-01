@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "spinel_id_global",
+  "date": "2026-10-20",
+  "link": "https://cdnorg.d.miui.com/OS3.0.302.0.WPGIDXM/spinel_id_global-ota_full-OS3.0.302.0.WPGIDXM-user-16.0-1cd7cada14.zip",
+  "md5": "1cd7cada1478415fc08a14d45ce99d84",
+  "method": "Recovery",
+  "name": "Redmi Note 15 4G Indonesia",
+  "size": "5.9 GB",
+  "version": "OS3.0.302.0.WPGIDXM",
+  "actual_size": 5917459852,
+  "received": 563032,
+  "partitions": 27,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 376832,
+      "sha256": "4693762692e1dbfd93d21417b57e01ef5209402651060ae5d7d0fdd3db50459f",
+      "kind": "no-emi"
+    }
+  ]
+}

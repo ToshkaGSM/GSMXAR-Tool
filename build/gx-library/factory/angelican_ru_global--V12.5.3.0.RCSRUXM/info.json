@@ -1,0 +1,40 @@
+{
+  "branch": "Stable",
+  "codename": "angelican_ru_global",
+  "date": "2022-08-30",
+  "link": "https://cdnorg.d.miui.com/V12.5.3.0.RCSRUXM/miui_ANGELICANRUGlobal_V12.5.3.0.RCSRUXM_57e0de1031_11.0.zip",
+  "md5": "57e0de1031409884409c30a630a9b18c",
+  "method": "Recovery",
+  "name": "Redmi 9C NFC Russia",
+  "size": "2.0 GB",
+  "version": "V12.5.3.0.RCSRUXM",
+  "actual_size": 2033506017,
+  "received": 589881,
+  "partitions": 0,
+  "files": [
+    {
+      "name": "preloader_emmc.img",
+      "member": "preloader_emmc.img",
+      "origin": "zip-crc",
+      "length": 237028,
+      "sha256": "279b62ca5309775f8c9bf688c706f9842fcf0a97a01a0c4f93227b9914268786",
+      "kind": "other"
+    },
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw.img",
+      "origin": "zip-crc",
+      "length": 234980,
+      "sha256": "06c07a9e604b97ba597df14f1b14b4ee752332eeae5439396e09472307f8f08c",
+      "kind": "gfh"
+    },
+    {
+      "name": "preloader_ufs.img",
+      "member": "preloader_ufs.img",
+      "origin": "zip-crc",
+      "length": 237028,
+      "sha256": "279b62ca5309775f8c9bf688c706f9842fcf0a97a01a0c4f93227b9914268786",
+      "kind": "other"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "sheng_ru_global",
+  "date": "2026-10-13",
+  "link": "https://cdnorg.d.miui.com/OS3.0.303.0.WNXRUXM/sheng_ru_global-ota_full-OS3.0.303.0.WNXRUXM-user-16.0-e497805814.zip",
+  "md5": "e497805814b6cb5a3227293bea774dbe",
+  "method": "Recovery",
+  "name": "Xiaomi Pad 6S Pro 12.4 Russia",
+  "size": "6.2 GB",
+  "version": "OS3.0.303.0.WNXRUXM",
+  "actual_size": 6243264838,
+  "received": 378282,
+  "partitions": 36,
+  "files": []
+}

@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "mist_tw_global",
+  "date": "2026-09-16",
+  "link": "https://cdnorg.d.miui.com/OS3.0.303.0.WPUTWXM/mist_tw_global-ota_full-OS3.0.303.0.WPUTWXM-user-16.0-e34f632e92.zip",
+  "md5": "e34f632e9220d28ce5d3ca712fd8e839",
+  "method": "Recovery",
+  "name": "Redmi Note 17 5G Taiwan",
+  "size": "4.8 GB",
+  "version": "OS3.0.303.0.WPUTWXM",
+  "actual_size": 4838113447,
+  "received": 332546,
+  "partitions": 38,
+  "files": []
+}

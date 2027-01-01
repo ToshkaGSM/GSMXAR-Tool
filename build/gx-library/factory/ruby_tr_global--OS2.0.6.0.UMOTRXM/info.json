@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "ruby_tr_global",
+  "date": "2025-11-07",
+  "link": "https://cdnorg.d.miui.com/OS2.0.6.0.UMOTRXM/ruby_tr_global-ota_full-OS2.0.6.0.UMOTRXM-user-14.0-932c793d4f.zip",
+  "md5": "932c793d4fc17f058238819bc42e55ac",
+  "method": "Recovery",
+  "name": "Redmi Note 12 Pro / Pro+ 5G Turkey",
+  "size": "5.0 GB",
+  "version": "OS2.0.6.0.UMOTRXM",
+  "actual_size": 5007137433,
+  "received": 568970,
+  "partitions": 26,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 475136,
+      "sha256": "064de9a1dc1d3a98b3dbe519f58be573707db57c423607f0b836ed9fc825c5ec",
+      "kind": "gfh"
+    }
+  ]
+}

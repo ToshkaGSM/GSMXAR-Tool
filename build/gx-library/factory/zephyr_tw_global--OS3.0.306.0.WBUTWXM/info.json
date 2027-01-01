@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "zephyr_tw_global",
+  "date": "2026-12-11",
+  "link": "https://cdnorg.d.miui.com/OS3.0.306.0.WBUTWXM/zephyr_tw_global-ota_full-OS3.0.306.0.WBUTWXM-user-16.0-9c4cef723f.zip",
+  "md5": "9c4cef723f94ab93da44f4687e2792b6",
+  "method": "Recovery",
+  "name": "Redmi Note 17 4G Taiwan",
+  "size": "5.2 GB",
+  "version": "OS3.0.306.0.WBUTWXM",
+  "actual_size": 5166579659,
+  "received": 340655,
+  "partitions": 32,
+  "files": []
+}

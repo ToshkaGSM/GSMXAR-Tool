@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "klimt_eea_global",
+  "date": "2025-12-04",
+  "link": "https://cdnorg.d.miui.com/OS3.0.6.0.WOSEUXM/klimt_eea_global-ota_full-OS3.0.6.0.WOSEUXM-user-16.0-64a02bc4ce.zip",
+  "md5": "64a02bc4ceda1ec49896fb420838a0e9",
+  "method": "Recovery",
+  "name": "Xiaomi 15T Pro EEA",
+  "size": "7.3 GB",
+  "version": "OS3.0.6.0.WOSEUXM",
+  "actual_size": 7258566868,
+  "received": 774769,
+  "partitions": 38,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 1036288,
+      "sha256": "2d87c2137adfc3d9474020ae6393bcd98b41625a12723b6b4159e72d450f6925",
+      "kind": "no-emi"
+    }
+  ]
+}

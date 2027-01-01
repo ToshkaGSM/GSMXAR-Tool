@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "lightcm",
+  "date": "2023-12-05",
+  "link": "https://cdnorg.d.miui.com/V14.0.10.0.TLSCNXM/miui_LIGHTCM_V14.0.10.0.TLSCNXM_1bc7fbd992_13.0.zip",
+  "md5": "1bc7fbd9927fbf53bc73d0f9b2b1f483",
+  "method": "Recovery",
+  "name": "Redmi Note 11R China",
+  "size": "4.2 GB",
+  "version": "V14.0.10.0.TLSCNXM",
+  "actual_size": 4142602859,
+  "received": 562214,
+  "partitions": 22,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 405504,
+      "sha256": "b93e7887696a5b7f77c45932ed08f4a080973f3b95f494bf52dab9e2dc7b611e",
+      "kind": "gfh"
+    }
+  ]
+}

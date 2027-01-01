@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "ysl_ru_global",
+  "date": "2020-12-15",
+  "link": "https://cdnorg.d.miui.com/V12.0.1.0.PEFRUXM/miui_HMS2RUGlobal_V12.0.1.0.PEFRUXM_e9d9a66ed5_9.0.zip",
+  "md5": "e9d9a66ed500d54d143c8e7e19c41a97",
+  "method": "Recovery",
+  "name": "Redmi S2 Russia",
+  "size": "1.7 GB",
+  "version": "V12.0.1.0.PEFRUXM",
+  "actual_size": 1726454910,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

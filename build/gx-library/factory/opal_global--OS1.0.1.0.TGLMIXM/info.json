@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "opal_global",
+  "date": "2024-03-25",
+  "link": "https://cdnorg.d.miui.com/OS1.0.1.0.TGLMIXM/miui_OPALGlobal_OS1.0.1.0.TGLMIXM_49655ebbfa_13.0.zip",
+  "md5": "49655ebbfa9dcbc0c526b22db11fcc94",
+  "method": "Recovery",
+  "name": "Redmi Note 11S 5G Global",
+  "size": "4.0 GB",
+  "version": "OS1.0.1.0.TGLMIXM",
+  "actual_size": 3921084902,
+  "received": 594025,
+  "partitions": 22,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 413696,
+      "sha256": "6c29d22ab87aa6cc5c6ed0976854c423573315312bda15350cbaa4cac7203d6a",
+      "kind": "gfh"
+    }
+  ]
+}

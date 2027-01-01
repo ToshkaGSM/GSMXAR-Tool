@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "sea_ru_global",
+  "date": "2023-10-20",
+  "link": "https://cdnorg.d.miui.com/V14.0.4.0.THZRUXM/miui_SEARUGlobal_V14.0.4.0.THZRUXM_8fd0478b31_13.0.zip",
+  "md5": "8fd0478b31878da778019ac401a94e99",
+  "method": "Recovery",
+  "name": "Redmi Note 12S Russia",
+  "size": "4.0 GB",
+  "version": "V14.0.4.0.THZRUXM",
+  "actual_size": 3991280970,
+  "received": 460137,
+  "partitions": 20,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 331776,
+      "sha256": "3d7067f5cc302fcf66dab8d23478ce6cd3c9525f440062b586d7b46afc9f0a1e",
+      "kind": "gfh"
+    }
+  ]
+}

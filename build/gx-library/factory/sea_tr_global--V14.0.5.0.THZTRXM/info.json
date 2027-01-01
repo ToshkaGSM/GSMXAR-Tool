@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "sea_tr_global",
+  "date": "2023-11-15",
+  "link": "https://cdnorg.d.miui.com/V14.0.5.0.THZTRXM/miui_SEATRGlobal_V14.0.5.0.THZTRXM_317fffc839_13.0.zip",
+  "md5": "317fffc839cb79464af77903b867cda7",
+  "method": "Recovery",
+  "name": "Redmi Note 12S Turkey",
+  "size": "4.0 GB",
+  "version": "V14.0.5.0.THZTRXM",
+  "actual_size": 3977443396,
+  "received": 459681,
+  "partitions": 20,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 331776,
+      "sha256": "df18adfe24568adcc27b673984a096ed5240b044836c3890a74110585d6b5dc4",
+      "kind": "gfh"
+    }
+  ]
+}

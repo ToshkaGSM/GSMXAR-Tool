@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "vela",
+  "date": "2021-11-15",
+  "link": "https://cdnorg.d.miui.com/V12.5.5.0.RFECNXM/miui_VELA_V12.5.5.0.RFECNXM_494c77d7cf_11.0.zip",
+  "md5": "494c77d7cfdd716094e27d83525b2b8c",
+  "method": "Recovery",
+  "name": "Mi CC 9 Meitu Edition China",
+  "size": "2.7 GB",
+  "version": "V12.5.5.0.RFECNXM",
+  "actual_size": 2665453662,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

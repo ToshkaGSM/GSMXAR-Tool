@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "rock_id_global",
+  "date": "2023-09-23",
+  "link": "https://cdnorg.d.miui.com/V14.0.5.0.TLUIDXM/miui_ROCKIDGlobal_V14.0.5.0.TLUIDXM_4be79e2a16_13.0.zip",
+  "md5": "4be79e2a16b73db68cc0085efd187524",
+  "method": "Recovery",
+  "name": "POCO M5 Indonesia",
+  "size": "3.7 GB",
+  "version": "V14.0.5.0.TLUIDXM",
+  "actual_size": 3643515508,
+  "received": 555416,
+  "partitions": 23,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 385024,
+      "sha256": "ac40031b41751a7547dccb4849ca3bdc04f27d438e7dc0cc6903b585eda18a3e",
+      "kind": "gfh"
+    }
+  ]
+}

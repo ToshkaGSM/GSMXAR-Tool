@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "erhu",
+  "date": "2026-12-21",
+  "link": "https://cdnorg.d.miui.com/OS4.0.2.0.XDOCNXM/erhu-ota_full-OS4.0.2.0.XDOCNXM-user-17.0-1492a376e5.zip",
+  "md5": "1492a376e505d238efd86c993b903105",
+  "method": "Recovery",
+  "name": "Redmi Pad 2 SE 4G China",
+  "size": "5.7 GB",
+  "version": "OS4.0.2.0.XDOCNXM",
+  "actual_size": 5742412414,
+  "received": 352876,
+  "partitions": 32,
+  "files": []
+}

@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "houji_id_global",
+  "date": "2026-10-29",
+  "link": "https://cdnorg.d.miui.com/OS3.0.305.0.WNCIDXM/houji_id_global-ota_full-OS3.0.305.0.WNCIDXM-user-16.0-ed4f0e324a.zip",
+  "md5": "ed4f0e324ad9f657361d87cbfc7962fc",
+  "method": "Recovery",
+  "name": "Xiaomi 14 Indonesia",
+  "size": "6.5 GB",
+  "version": "OS3.0.305.0.WNCIDXM",
+  "actual_size": 6568012161,
+  "received": 384896,
+  "partitions": 40,
+  "files": []
+}

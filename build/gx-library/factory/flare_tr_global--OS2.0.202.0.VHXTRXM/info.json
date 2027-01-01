@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "flare_tr_global",
+  "date": "2025-09-25",
+  "link": "https://cdnorg.d.miui.com/OS2.0.202.0.VHXTRXM/flare_tr_global-ota_full-OS2.0.202.0.VHXTRXM-user-15.0-2d15e11899.zip",
+  "md5": "2d15e118999e9b888c9befb5358bca01",
+  "method": "Recovery",
+  "name": "Redmi Pad SE 8.7 5G Turkey",
+  "size": "4.5 GB",
+  "version": "OS2.0.202.0.VHXTRXM",
+  "actual_size": 4475519527,
+  "received": 495832,
+  "partitions": 23,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 335872,
+      "sha256": "b2759e016bfa432c934d51a346995263ea83846a7cf3e9447179f48ef823ee0d",
+      "kind": "other"
+    }
+  ]
+}

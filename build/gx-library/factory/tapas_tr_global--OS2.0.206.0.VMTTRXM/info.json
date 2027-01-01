@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "tapas_tr_global",
+  "date": "2026-11-12",
+  "link": "https://cdnorg.d.miui.com/OS2.0.206.0.VMTTRXM/tapas_tr_global-ota_full-OS2.0.206.0.VMTTRXM-user-15.0-d8b2e28061.zip",
+  "md5": "d8b2e280615f07882a3dbc442fdfadf2",
+  "method": "Recovery",
+  "name": "Redmi Note 12 4G Turkey",
+  "size": "4.8 GB",
+  "version": "OS2.0.206.0.VMTTRXM",
+  "actual_size": 4853409501,
+  "received": 333285,
+  "partitions": 30,
+  "files": []
+}

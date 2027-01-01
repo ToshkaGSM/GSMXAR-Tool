@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "haydn_in_global",
+  "date": "2025-12-23",
+  "link": "https://cdnorg.d.miui.com/OS1.0.16.0.UKKINXM/miui_HAYDNINGlobal_OS1.0.16.0.UKKINXM_dd4d339208_14.0.zip",
+  "md5": "dd4d339208e377da60c54e8a55fbf637",
+  "method": "Recovery",
+  "name": "Mi 11X Pro India",
+  "size": "4.8 GB",
+  "version": "OS1.0.16.0.UKKINXM",
+  "actual_size": 4842243145,
+  "received": 333035,
+  "partitions": 28,
+  "files": []
+}

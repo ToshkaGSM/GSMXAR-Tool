@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "yunluo_in_global",
+  "date": "2023-08-01",
+  "link": "https://cdnorg.d.miui.com/V14.0.2.0.TLYINXM/miui_YUNLUOINGlobal_V14.0.2.0.TLYINXM_0927c7df84_13.0.zip",
+  "md5": "0927c7df84d370f4c423cd365a481905",
+  "method": "Recovery",
+  "name": "Redmi Pad India",
+  "size": "3.9 GB",
+  "version": "V14.0.2.0.TLYINXM",
+  "actual_size": 3847843876,
+  "received": 468975,
+  "partitions": 24,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 360448,
+      "sha256": "adeeb2f3368ada54e47a195423ce3a71b0aabbe66449758ebf50ec0145554e7f",
+      "kind": "gfh"
+    }
+  ]
+}

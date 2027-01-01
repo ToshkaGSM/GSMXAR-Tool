@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "plato_global",
+  "date": "2026-09-30",
+  "link": "https://cdnorg.d.miui.com/OS2.0.219.0.VLQMIXM/plato_global-ota_full-OS2.0.219.0.VLQMIXM-user-15.0-84ed9d82bf.zip",
+  "md5": "84ed9d82bfdb96269ccc783de279a5f6",
+  "method": "Recovery",
+  "name": "Xiaomi 12T Global",
+  "size": "5.9 GB",
+  "version": "OS2.0.219.0.VLQMIXM",
+  "actual_size": 5890966345,
+  "received": 596674,
+  "partitions": 33,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 487424,
+      "sha256": "6e937abd405cce68a66a1f64ad516f581d2e9c14598c50f57773634b929efd52",
+      "kind": "gfh"
+    }
+  ]
+}

@@ -1,0 +1,1236 @@
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" dir="ltr" html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta http-equiv="X-UA-Compatible" content="IE=7" />
+    
+    
+<noscript>
+    <div id="thanksNoScripting" visible="true">
+        <div id="thanksNoScriptingIntro" class="textContentPageBottomSpacer">
+            <span id="ctl00_catalogHead_noscript_textScriptingError" class="contentTextItemSpacerNoBreak"><span class="contentTextInline">To obtain updates from this website, scripting must be enabled.</span></span>
+        </div>
+        <div id="thanksNoScriptingHowTo" class="textContentPageBottomSpacer">
+            <span id="ctl00_catalogHead_noscript_textScriptingIntroError" class="contentTextItemSpacerNoBreak">To use this site to find and download updates, you need to change your security settings to allow ActiveX controls and active scripting. To get updates but allow your security settings to continue blocking potentially harmful ActiveX controls and scripting from other sites, make this site a trusted website:</span>
+            <div id="listNoScriptDiv" class="listOrdered">
+                <span class="listItem">
+                    <span id="ctl00_catalogHead_noscript_textScriptingHowToError" class="contentTextItemSpacerNoBreak">In Internet Explorer, click <span class="contentTextInline">Tools</span>, and then click <span class="contentTextInline">Internet Options</span>.</span>
+                </span><span class="listItem">
+                    <span id="ctl00_catalogHead_noscript_textScriptingHowToError2" class="contentTextItemSpacerNoBreak">On the <span class="contentTextInline">Security</span> tab, click the <span class="contentTextInline">Trusted Sites</span> icon. </span>
+                </span><span class="listItem">
+                    <span id="ctl00_catalogHead_noscript_textScriptingHowToError3" class="contentTextItemSpacerNoBreak">Click <span class="contentTextInline">Sites</span> and then add these website addresses one at a time to the list:
+You can only add one address at a time and you must click <span class="contentTextInline">Add</span> after each one:</span>
+                </span>
+                <div id="listSubNoScriptDiv" class="listUnOrderedSub">
+                    <span class="listItem">
+                        <span id="ctl00_catalogHead_noscript_textScriptingHowToError3a" class="contentTextItemSpacerNoBreak">http://*.update.microsoft.com </span>
+                    </span><span class="listItem">
+                        <span id="ctl00_catalogHead_noscript_textScriptingHowToError3b" class="contentTextItemSpacerNoBreak">https://*.update.microsoft.com </span>
+                    </span><span class="listItem">
+                        <span id="ctl00_catalogHead_noscript_textScriptingHowToError3c" class="contentTextItemSpacerNoBreak">http://download.windowsupdate.com</span>
+                    </span>
+                </div>
+            </div>
+        </div>
+        <div id="thanksNoScriptingNote" class="textContentPageBottomSpacer">
+            <span id="ctl00_catalogHead_noscript_textScriptingNoteError" class="contentTextItemSpacerNoBreak"><span class="contentTextInline">Note:</span> 
+ You might have to uncheck the <span class="contentTextInline"> Require server verification (https:) for all sites in the zone </span> option to enter all the addresses.</span>
+        </div>
+        <div id="errorNoScriptHelpOptions" class="listUnOrdered">
+            <span class="listItem"><a href="Faq.aspx" class="footerLink" >
+                <span id="ctl00_catalogHead_noscript_textSelfHelpOption1" class="contentTextItemSpacerNoBreak">Frequently Asked Questions</span>
+            </a></span><span class="listItem"><a href="Support.aspx" class="footerLink">
+                <span id="ctl00_catalogHead_noscript_textSelfHelpOption2" class="contentTextItemSpacerNoBreak">Help and Support</span>
+            </a></span>
+        </div>
+    </div>
+</noscript>
+  
+    
+
+    <title>Microsoft Update Catalog</title>
+    <link rel="stylesheet" type="text/css" href="Style/catalog.css" />
+    <link rel="search" type="application/opensearchdescription+xml" href="OpenSearch.aspx" 
+        title='Microsoft Update Catalog' />
+    <!-- <script type="text/javascript">
+	function supressError(message, url, line)
+	{
+	  var re = /^function\s*([^(]*)\s*\(([^)]*)\)/;
+	  var matches = null;
+	  if (arguments.caller != null) {
+	    matches = re.exec(arguments.caller.callee);
+	  }
+	  var argArray = new Array();
+	  var fName = 'unknown';
+	  if(matches)
+	  {
+	    if(matches[1] && matches[1].toString().length > 0)
+	       fName = matches[1].toString();
+	    if(matches[2] && matches[2].toString().length > 0)
+	    {
+	       var cleanMatches = new String(matches[2]).replace(/\s*/g,'');
+	       argArray = cleanMatches.split(',');
+	    }
+	  }
+	  var args = (argArray.length>0)?'':'none';
+	  for(var i=0; i<argArray.length; i++)
+	  {
+	    args += ((args=='')?'':', ') + argArray[i] + '(' + typeof(arguments.caller[i]) + '):';
+	    args += arguments.caller[i];
+	  }
+	  if(typeof(logger) != typeof(undefined) && logger != null)
+	    logger.log(logger.logLevelFatal, 'JavaScript Error: MESSAGE='+ message + '. URL=' + url + '. LINE='+ line + '. FUNCTION_NAME=' + fName +'. ARGUMENTS=' + args);
+	  else if(typeof(console) != typeof(undefined) && console != null)
+	    console.log('JavaScript Error: MESSAGE='+ message + '. URL=' + url + '. LINE='+ line + '. FUNCTION_NAME=' + fName +'. ARGUMENTS=' + args);
+	  var location = window.location.href.toLowerCase();
+	  if(location.indexOf('Error.aspx'.toLowerCase()) == -1)
+	    window.location.href = 'Error.aspx'  + '?id=' + Microsoft.UpdateServices.Catalog.Constants.ErrorScriptError;
+	  return true;
+	}
+	window.onerror = supressError;
+</script> -->
+    <script type="text/javascript">
+        var internetExplorer = false;
+        var basket;
+
+        function setBasketCount() {
+            basket.syncCache();
+            var basketCount = basket.get_count();
+            headerBasketCount.innerText = basketCount;
+            if (basketCount > 0) {
+                basketControl.className = "basketControl";
+                basketImageSpan.className = "basketControl";
+            }
+            else {
+                basketControl.className = "basketControlInActive";
+                basketImageSpan.className = "basketControlInActive";
+            }
+        }
+
+        function goToBasket() {
+            var updateIDs = getUpdateIds(basket.getAllUpdates());
+            if (updateIDs.replace(/^\s+|\s+$/g, '') == "") return;
+            basketForm.updateIDs.value = updateIDs;
+            var qs = new Microsoft.UpdateServices.Catalog.QueryString(window.location.search);
+            basketForm.action = Microsoft.UpdateServices.Catalog.Constants.PageViewBasket + qs.appendErrorsQS();
+            basketForm.submit();
+            return false;
+        }
+
+        function getUpdateIds(aUpdateIds) {
+            var basketUpdateIds = "";
+            for (i = 0; i < aUpdateIds.length; i++) {
+                basketUpdateIds += aUpdateIds[i].get_uid() + ",";
+            }
+
+            return basketUpdateIds;
+        }
+
+        function goToDetails(updateID) {
+            var windowName = updateID.replace(/-/g, Microsoft.UpdateServices.Catalog.Constants.EmptyString);
+            var qs = new Microsoft.UpdateServices.Catalog.QueryString(window.location.search);
+            var detailsDialog = window.open(Microsoft.UpdateServices.Catalog.Constants.PageScopedViewInline + qs.appendErrorsQS("?updateid=" + updateID),
+                                            windowName, 'height=560,width=740,status=no,toolbar=no,menubar=no,location=no,scrollbars=yes,resizable=1 ');
+            if (detailsDialog == null) {
+                detailsPopup.style.display = "block";
+            }
+            else {
+                detailsDialog.focus();
+            }
+            return false;
+        }
+
+        function propogateBasketState(url) {
+            var qs = new Microsoft.UpdateServices.Catalog.QueryString(window.location.search);
+            basketForm.action = url + qs.appendErrorsQS();
+            basketForm.submit();
+            event.cancelBubble = true;
+            event.returnValue = false;
+            return false;
+        }
+
+        function createMasterPageComponents(prerequisiteChecksPassed) {
+            var searchLink = $get('searchButtonLink');
+            var basketLink = $get('basketControl');
+            var basketImage = $get('basketImageSpan');
+            var searchBox = $get('ctl00$searchTextBox'.replace('$', '_'));
+            var masterContext = null;
+
+            if (navigator.language == "fr" || navigator.language == "fr-FR") {
+                document.getElementById("supportLinkBoxFrench").style.visibility = "visible";
+            }
+
+            else
+            {
+                document.getElementById("supportLinkBoxFrench").style.visibility = "hidden";
+            }
+
+            //separating out code block which requires all prerequisites checks to pass            
+            if (prerequisiteChecksPassed) {
+                var searchTextBox = new Microsoft.UpdateServices.Catalog.UI.SearchTextBox($get('ctl00$searchTextBox'.replace('$', '_')),
+                    'start your search...',
+                    searchBox.value,
+                    searchLink,
+                    'defaultSearchText'
+                    );
+                searchTextBox.initialize();
+
+                if (internetExplorer) {
+                    $addHandler(basketLink, "click", goToBasket);
+                    $addHandler(basketImage, "click", goToBasket);
+                    $addHandler(window, "focus", setBasketCount);
+                }
+
+                $addHandler(searchLink, "click", function (event) {
+                    event = event || window.event;
+                    event.cancelBubble = true;
+                    event.returnValue = false;
+                    var searchText = searchTextBox.get_searchText();
+                    if (searchText.replace(/^\s+|\s+$/g, '') == "") return false;
+                    var qs = new Microsoft.UpdateServices.Catalog.QueryString(window.location.search);
+                    var searchUrl = 'Search.aspx' + qs.appendErrorsQS('?q=' + encodeURIComponent(searchText));
+                    basketForm.action = searchUrl;
+                    basketForm.submit();
+                    return false;
+                });
+
+                masterContext = new Microsoft.UpdateServices.Catalog.UI.MasterPageContext(basketForm);
+                masterContext.initialize();
+
+                if (internetExplorer) {
+                    basket = Microsoft.UpdateServices.Catalog.DownloadBasket.get_instance();
+                    basket.contentChanged.add(setBasketCount);
+                    setBasketCount();
+                }
+
+                //cancel the enter key click for the mainform so it will not do a postback
+                var mainFormElement = $get('aspnetForm');
+                mainFormElement.onkeydown = function (event) {
+                    event = event || window.event;
+                    if ((event.which || event.keyCode) == Microsoft.UpdateServices.Catalog.Constants.EnterButtonKeyCode && (event.target || event.srcElement).id == 'ctl00$searchTextBox'.replace('$', '_')) {
+                        event.cancelBubble = true;
+                        event.returnValue = false;
+                        return false;
+                    }
+                    return true;
+                }
+
+                if (Microsoft.UpdateServices.Catalog.Constants.DownloadInformation != 'search') {
+                    window.focus();
+                    (searchTextBox.get_element()).focus();
+                }
+            }
+
+            return masterContext;
+        }
+    </script>
+
+</head>
+
+<body id="ltr"><div class="noDisplay" id="outerDivID">   
+    <form id="basketForm" method ="post" action="">
+        <input type="hidden" id="updateIDs" name="updateIDs" />
+        <input type="hidden" id="updateIDsBlockedForImport" name="updateIDsBlockedForImport" />        
+        <input type="hidden" id="contentImport" name="contentImport" value=""/>
+        <input type="hidden" id="sku" name="sku" value="" />
+        <input type="hidden" id="serverName" name="serverName" value=""/>
+        <input type="hidden" id="ssl" name="ssl" value=""/>
+        <input type="hidden" id="portNumber" name="portNumber" value=""/>
+        <input type="hidden" id="version" name="version" value=""/>    
+        <input type="hidden" id="protocol" name="protocol" value=""/>                
+    </form>
+   <form method="post" action="./Search.aspx?q=MediaTek+USB+Port" id="aspnetForm">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+
+
+<script src="/ScriptResource.axd?d=NJmAwtEo3Ipnlaxl6CMhvhjykNc2eS8mUcQrdsqIPrIVjkkWUNFISZvDQ0zKL9mk7wUhn6QC-mw3X56cOct_pLGLyaK2jchvtJFNwYqpD_4g5rQ_zQsjf5heugGokBAiluTRbumEPw9BCJIpFdEBhlQGGhMUp5pgQBLapwPjBlY1&amp;t=1aa034c7" type="text/javascript"></script>
+<script src="SiteConstants.aspx?7" type="text/javascript"></script>
+<script src="Script/CommonTypes.js?7" type="text/javascript"></script>
+<script src="Script/DownloadBasket.js?7" type="text/javascript"></script>
+<script src="Script/MasterComponents.js?7" type="text/javascript"></script>
+<script src="Script/Search.js?7" type="text/javascript"></script>
+<script src="Script/CommonScroll.js?7" type="text/javascript"></script>
+<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="BBBC20B8" />
+<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="1wjFINzNFxctkOzsCeiPet3qaR2Yh9QkdvIvOMPZX75l5LVok59lHopLDLvTm1hYluV7RxXB1hN6wZUuc0D6bke2rZpn21aaygtfKMBBq8qklUKW8OWtA8PQP3mCHn4EqPw6lhlaxckuvNF2Qah17Xltak8reCi8j3A8e21iD0r2K4izq8vCim17z9M8Y269/Ac1XRLTCmOAM6Vt+uE0xf7cM+sLcS5vhfpByFAmOxi9CUWwQMGnk3z3dcG7s9Vx" />
+   <div id="mainBoxMaster" >
+        <table id="layoutTable" cellpadding="0" cellspacing="0" border="0" style="height:100%" role="presentation">
+            <tr style="height:90%" valign="top">
+                <td>
+                    <div id="mainBox">
+                        <table id="headerBox" cellpadding="0" cellspacing="0" border="0" role="presentation">
+                            <tr>
+                                <td id="headerLinkBox" rowspan="2" role="banner">
+                                    <a class="masterHomeLink" href="home.aspx" onclick="propogateBasketState('home.aspx')"><div id="masterFormTitle" class="masterBodyTitle headerNavLink"><span id="ctl00_textTitleMaster">Microsoft<span class="titleTrademark">&reg;</span>Update Catalog</span></div></a>
+                                    <a href="Faq.aspx" id="faqNavLink" onclick="propogateBasketState('Faq.aspx')" class="headerNavLink"><span id="ctl00_faqResource">FAQ</span></a>|<a href="Support.aspx" id="helpNavLink" onclick="propogateBasketState('Support.aspx')" class="headerNavLink"><span id="ctl00_helpResource">help</span></a>
+                                </td>
+                                <td align="right" valign="bottom" id="rightTopHeaderBox" role="search">
+                                    <table align="right" cellpadding="0" cellspacing="0" border="0" id="searchBox" role="presentation">
+                                        <tr>
+                                            <td id="searchGlowTopBox" colspan="4"><img id="searchGlowPart1" src="Images/bg_SearchGlow_part1.gif" alt="" /><img id="searchGlowPart3" src="Images/bg_SearchGlow_part3.gif" alt="" /></td>
+                                        </tr>
+                                        <tr>
+                                            <td id="searchGlowPart8bBox"><img src="Images/bg_SearchGlow_part8b.gif" id="ctl00_searchGlowPart8b" alt="" /></td>
+                                            <td rowspan="2" id="searchTextboxBox"><input name="ctl00$searchTextBox" type="text" id="ctl00_searchTextBox" aria-labelledby="searchBox" class="searchTextBox" maxlength="100" value="MediaTek USB Port" /></td>
+                                            <td rowspan="2" id="searchButtonBox">
+                                                <input id="searchButtonLink" class="transparentButtonWithNoBorder" type="button" value='Search' />
+                                            </td>
+                                            <td id="searchGlowPart4aBox"><img src="Images/bg_SearchGlow_part4a.gif" id="ctl00_searchGlowPart4a" alt="" /></td>
+                                        </tr>
+                                        <tr>
+                                            <td id="searchGlowPart8aBox"><img src="Images/bg_SearchGlow_part8a.gif" id="ctl00_searchGlowPart8a" alt="" /></td>
+                                            <td id="searchGlowPart4bBox"><img src="Images/bg_SearchGlow_part4b.gif" id="ctl00_searchGlowPart4b" alt="" /></td>
+                                        </tr>
+                                        <tr>
+                                            <td id="searchGlowBottomBox" colspan="4"><img id="searchGlowPart7" src="Images/bg_SearchGlow_part7.gif" alt="" /><img id="searchGlowPart5" src="Images/bg_SearchGlow_part5.gif" alt="" /></td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td align="right" valign="bottom" id="rightBottomHeaderBox">
+                                    <table align="right" cellpadding="0" cellspacing="0" border="0" id="headerStatusBox" role="presentation">
+                                        
+                                            <tr style="display: none">
+                                        
+                                            <td id="basketBox"><a id="basketControl" href="javascript:void(0);" class="basketControlInActive">view basket (<span id="headerBasketCount">0</span>)</a></td>
+                                            <td id="basketImage"><a id="basketImageSpan" href="javascript:void(0);" class="basketControlInActive" ><img src="Images/decor_Basket.jpg" border="0" alt="" /></a></td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                        <div id="contentBox" role="main">
+                            
+    <script type="text/javascript">
+	function checkOSVersion()
+	{
+	    return true;
+	}
+	function checkValidBrowserOnWin10Plus()
+	{
+	    return true;
+	}
+	function getRedirectURLAfterControlInstallation(currentURL)
+	{
+	    var redirectURL=null;
+	    var location = window.location.href.toLowerCase();
+	    if (location.indexOf(Microsoft.UpdateServices.Catalog.Constants.PageSearch.toLowerCase()) != -1 ||
+	        location.indexOf(Microsoft.UpdateServices.Catalog.Constants.PageScopedView.toLowerCase()) != -1 ||
+	        location.indexOf(Microsoft.UpdateServices.Catalog.Constants.PageScopedViewRedirect.toLowerCase()) != -1 ||
+	        location.indexOf(Microsoft.UpdateServices.Catalog.Constants.PageHome.toLowerCase()) != -1 ||
+	        location.indexOf(Microsoft.UpdateServices.Catalog.Constants.PageViewBasket.toLowerCase()) != -1 ||
+	        location.indexOf(Microsoft.UpdateServices.Catalog.Constants.PageDownloadInformation.toLowerCase()) != -1)
+	    {
+	         redirectURL = Microsoft.UpdateServices.Catalog.Constants.PageInstall;
+	         if (location.indexOf(Microsoft.UpdateServices.Catalog.Constants.PageViewBasket.toLowerCase())==-1 &&
+	             location.indexOf(Microsoft.UpdateServices.Catalog.Constants.PageDownloadInformation.toLowerCase())== -1) {
+	             if (window.location.search) {
+	                  redirectURL +=  window.location.search;
+	                  redirectURL += '&' + Microsoft.UpdateServices.Catalog.Constants.QueryStringReferringPage + '=' + 'Search.aspx';
+	             } else {
+	                  redirectURL+= '?' + Microsoft.UpdateServices.Catalog.Constants.QueryStringReferringPage + '=' + 'Search.aspx';
+	             }
+	         }
+	    } else {
+	         redirectURL = Microsoft.UpdateServices.Catalog.Constants.PageThanks +'?id='+Microsoft.UpdateServices.Catalog.Constants.ThanksControlNotInstalled;
+	    }
+	    return(redirectURL);
+	}
+	function checkActiveX()
+	{
+	    var activeXEnabled=true;
+	    try
+	    {
+	        var xmlDOM = new ActiveXObject('Msxml2.XMLHTTP');
+	    }
+	    catch(e)
+	    {
+	        activeXEnabled=false;
+	    }
+	    return activeXEnabled;
+	}
+	function checkCPU()
+	{
+	    var validCPU=false;
+	    var cpuClass = navigator.cpuClass.toLowerCase();
+	    if(Microsoft.UpdateServices.Catalog.Constants.x86 == cpuClass || Microsoft.UpdateServices.Catalog.Constants.x64 ==cpuClass)
+	    {
+	        validCPU=true;
+	    }
+	    return validCPU;
+	}
+	function checkControlInstalled()
+	{
+	    return true;
+	}
+	function checkUserDataAccess()
+	{
+	    var checkPassed=true;
+	    try
+	    {
+	        var storageElement = document.createElement("input");
+	        storageElement.type = "hidden";
+	        storageElement.style.behavior = "url(#default#userData)";
+	        storageElement.setAttribute('name','1');
+	        document.body.appendChild(storageElement);
+	        storageElement.save('StorageKey');
+	    }
+	    catch(e)
+	    {
+	        checkPassed=false;
+	    }
+	    return checkPassed;
+	}
+	function detectRedirectionCycle()
+	{
+	    var redirectionCycle=true;
+	    if(window.location.href.indexOf('Thanks.aspx') == -1)
+	    {
+	        redirectionCycle=false;
+	    }
+	    return(redirectionCycle);
+	}
+	function makePageVisible(){
+	   var elt = document.getElementById("outerDivID");
+	   if (elt)
+	   {
+	       elt.style.display = "block";
+	   }
+	   var bodyElt=document.getElementsByTagName("body")[0];
+	   if(bodyElt)
+	   {
+	       bodyElt.className="mainBody";
+	   }
+	}
+	function clientPrereqChecks()
+	{
+	    var osVersionCheckPassed=false;
+	    var validBrowserOnWin10PlusCheckPassed=false;
+	    var cpuCheckPassed=false;
+	    var userDataCheckPassed=false;
+	    var activeXCheckPassed=false;
+	    var controlInstalledCheckPassed=false;
+	    osVersionCheckPassed=checkOSVersion();
+	    if(osVersionCheckPassed) {
+	        validBrowserOnWin10PlusCheckPassed=checkValidBrowserOnWin10Plus();
+	    }
+	    if(validBrowserOnWin10PlusCheckPassed)
+	    {
+	        cpuCheckPassed=checkCPU();
+	    }
+	    if(cpuCheckPassed)
+	    {
+	        userDataCheckPassed=checkUserDataAccess();
+	    }
+	    if(userDataCheckPassed)
+	    {
+	        activeXCheckPassed=checkActiveX();
+	    }
+	    if(activeXCheckPassed)
+	    {
+	        controlInstalledCheckPassed=checkControlInstalled();
+	    }
+	    var checksPassed=osVersionCheckPassed && validBrowserOnWin10PlusCheckPassed && userDataCheckPassed && cpuCheckPassed && controlInstalledCheckPassed && activeXCheckPassed;
+	    var canRedirect=!checksPassed && !detectRedirectionCycle();
+	if(canRedirect)
+	{
+	    if(!osVersionCheckPassed)
+	    {
+	         window.location.href = 'Thanks.aspx' + '?id=' + Microsoft.UpdateServices.Catalog.Constants.ThanksUnsupportedOs;
+	    }
+	    else if(!validBrowserOnWin10PlusCheckPassed)
+	    {
+	         window.location.href = 'Thanks.aspx' + '?id=' + Microsoft.UpdateServices.Catalog.Constants.ThanksUnsupportedBrowser;
+	    }
+	    else if(!cpuCheckPassed)
+	    {
+	         window.location.href = 'Thanks.aspx' + '?id=' + Microsoft.UpdateServices.Catalog.Constants.ThanksUnsupportedCPU;
+	    }
+	    else if(!userDataCheckPassed)
+	    {
+	        window.location.href = 'Thanks.aspx' + '?id=' + Microsoft.UpdateServices.Catalog.Constants.ThanksUserDataDisabled;
+	    }
+	    else if(!activeXCheckPassed)
+	    {
+	          window.location.href = 'Thanks.aspx' + '?id=' + Microsoft.UpdateServices.Catalog.Constants.ThanksNoActiveX;
+	    }
+	    else if(!controlInstalledCheckPassed)
+	    {
+	          window.location.href = getRedirectURLAfterControlInstallation(window.location.href);
+	    }
+	}
+	else
+	{
+	    makePageVisible();
+	}
+	return checksPassed;
+	}
+
+</script>
+    
+
+    <link rel="stylesheet" type="text/css" href="Style/Search.css" />
+    <link rel="stylesheet" type="text/css" href="Style/CommonStyle.css" />
+
+    <script type="text/javascript" language="javascript">
+        var internetExplorer = false;
+        var searchComponent;
+
+        ///<summary>
+        ///     This function is called automatically by ASP.NET AJAX framework when the page finishes loading
+        ///</summary>
+        function pageLoad() {
+            var clientChecksPassed = false;
+            if (internetExplorer) {
+                clientChecksPassed = clientPrereqChecks();
+            } else {
+                makePageVisible();
+                clientChecksPassed = true;
+            }
+
+            if (clientChecksPassed == false) {
+                return;
+            }
+
+            if (internetExplorer) {
+                var clientValidator = new Microsoft.UpdateServices.Catalog.UI.ClientValidator($get('MuCatWebCtl'));
+                if ($get('MuCatWebCtl').object != null) {
+                    if (!clientValidator.checkWsusAPI($get('sku').value))
+                        return;
+                }
+            }
+
+            // Get the MasterPageContext object
+            var masterPageContext = createMasterPageComponents(true);
+            if (masterPageContext == null) {
+                return;
+            }
+
+            var updateDiv = $get('tableContainer');
+                        
+            // Attach onclick events to all the buttons in the data grid.
+            // The event handler for add all/remove all is different from the 
+            // remaining buttons.
+            var inputElments = updateDiv.getElementsByTagName("input"); 
+            var addRemoveButtons = new Array();
+            var sizeElements = new Array();
+            var elemtCount = 0;
+
+            for (i = 0; i < inputElments.length; i++) {
+                if (inputElments[i].id == "allButton" || inputElments[i].type != "button") {
+                    continue;
+                }
+
+                addRemoveButtons.push(inputElments[i]);
+                sizeElements[elemtCount] = new Object();
+                sizeElements[elemtCount].pageElement = $get(inputElments[i].id + "_Size");
+                sizeElements[elemtCount++].originalSize = $get(inputElments[i].id + "_originalSize").innerText;
+                attachEventToInput(inputElments[i], masterPageContext);
+            }
+            var headerButtons = updateDiv.querySelectorAll("th a");
+
+            for (headerButton of headerButtons) {
+                attachSortEvent(headerButton);
+            }
+            
+            var allButton = null;
+            if (internetExplorer) {
+                allButton = $get('allButton');
+                if (typeof (allButton) != typeof (Microsoft.UpdateServices.Catalog.Constants.UndefinedValue) && allButton != null) {
+                    allButton.attachEvent('onclick', function () { searchComponent.allBasket(); });
+                }
+            }
+
+            $addHandler(window, "focus", function () { searchComponent.initialize(); });
+
+            searchComponent = new Microsoft.UpdateServices.Catalog.UI.Search(updateDiv,
+                addRemoveButtons,
+                allButton,
+                addButtonText.innerText,
+                addAllButtonText.innerText,
+                removeButtonText.innerText,
+                removeAllButtonText.innerText,
+                sizeElements,
+                internetExplorer);
+
+            function updateSortOrderImage() {
+                var updateDiv = $get('tableContainer');
+                if (updateDiv) {
+                    let url = new URL(window.location.href);
+                    let sortCol = url.searchParams.get(SORT_COLUMN);
+                    if (sortCol) {
+                        let sortDir = url.searchParams.get(SORT_DIR) || "";
+                        let headerButtons = updateDiv.querySelectorAll("th a");
+                        if (headerButtons && headerButtons.length > 0) {
+                            let currentSortCol = headerButtons.entries().find(function (item) {
+                                return item[1].dataset.commandname.toLowerCase() === sortCol.toLowerCase();
+                            });
+                            currentSortCol[1].lastElementChild.src = `Images/button_Sort${sortDir.toLowerCase() === "asc" ? "Ascending" : "Descending"}Arrow.gif`;
+                        }
+                    }
+                }
+            }
+            updateSortOrderImage();
+        }
+        
+        ///<summary>
+        ///     Attaches an event handler to an input element
+        ///</summary>
+        function attachEventToInput(inputElement, masterContext) {
+            // If in IE, then the update will be added to the basket, otherwise the download dialog will be opened.
+            if (internetExplorer) {
+                inputElement.attachEvent('onclick', function () {
+                    var sizeElement = $get(inputElement.id + "_size");
+                    var originalSize = $get(inputElement.id + "_originalSize").innerText;
+                    searchComponent.manageBasket(inputElement, inputElement.id, "true", sizeElement, originalSize);
+                });
+            } else {
+                $addHandler(inputElement, "click", function () {
+                    var updates = inputElement.id;
+                    var serializedUpdatesList = Sys.Serialization.JavaScriptSerializer.serialize([new Microsoft.UpdateServices.Catalog.Update(updates)]);
+
+                    masterContext.get_basketForm().updateIDs.value = serializedUpdatesList;
+                    masterContext.get_basketForm().sku.value = Microsoft.UpdateServices.Catalog.Constants.EmptyString;
+
+                    var qs = new Microsoft.UpdateServices.Catalog.QueryString(window.location.search);
+                    var downloadDialog = window.open(Microsoft.UpdateServices.Catalog.Constants.PageDownloadDialog + qs.appendErrorsQS(), Microsoft.UpdateServices.Catalog.Constants.EmptyString, 'height=460,width=640,status=no,toolbar=no,menubar=no,location=no,scrollbars=yes,resizable=1 ');
+                });
+            }
+        }
+        
+        var titleHeaderButton = $get('titleHeaderLink');
+        function changeSortDir(currentDir) {
+            if (currentDir === "asc") {
+                return "desc";
+            }
+            return "asc";
+        }
+
+        const SORT_COLUMN = Microsoft.UpdateServices.Catalog.Constants.QueryStringSortColumn;
+        const SORT_DIR = Microsoft.UpdateServices.Catalog.Constants.QueryStringSortDirection;
+        const PAGE_INDEX = Microsoft.UpdateServices.Catalog.Constants.QueryStringPageIndex;
+        ///<summary>
+        ///Attaches sort event to target column header. Make sure the header has data-columnName attribute.
+        ///</summary>
+        function attachSortEvent(target) {
+            if (target) {
+                $addHandler(target, "click", function (e) {
+                    e.preventDefault();
+                    var url = new URL(window.location.href);
+                    var alreadySorted = url.searchParams.get(SORT_COLUMN);
+                    var currentSortDir = url.searchParams.get(SORT_DIR);
+                    var sortDir = alreadySorted ? changeSortDir(currentSortDir) : "asc";
+                    var sortColumn = target.dataset.commandname;
+                    url.searchParams.set(SORT_COLUMN, sortColumn);
+                    url.searchParams.set(SORT_DIR, sortDir);
+                    location.assign(url.search);
+                    return false;
+                });
+            }
+        }
+
+        function detailsHandler(updateID)
+        {
+            var inputElement = $get(updateID);
+            if(inputElement != null)
+            {
+                var sizeElement = $get(updateID + "_size");
+                var originalSize = $get(updateID + "_originalSize").innerText;
+                searchComponent.manageBasket(inputElement, updateID, "false",sizeElement,originalSize);
+            }
+            setBasketCount();
+        }
+
+        /**
+            * Below function are related to page change events handling
+         */
+        function getTotalPages() {
+            let div = document.getElementById('numberOfUpdates');
+            if (div) {
+                let labels = div.getElementsByTagName('span');
+                if (labels && labels.length > 1) {
+                    let updatesText = labels[1].innerText;
+                    if (updatesText && updatesText.length > 0) {
+                        let spaceLastIndex = updatesText.lastIndexOf(" ");
+                        let pageCountStr = updatesText.substring(spaceLastIndex + 1, updatesText.length - 1);
+                        pageCountStr = pageCountStr || "0";
+                        return parseInt(pageCountStr);
+                    }
+                }
+            }
+            return 0;
+        }
+        
+        let pageCount = getTotalPages();
+
+        function handlePageChange(e) {
+            
+            let target = e.target || e;
+            if (target) {
+                let pageChangeType = target.dataset.commandname;
+                if (pageChangeType) {
+                    pageChangeType = pageChangeType.toLowerCase();
+                    var url = new URL(window.location.href);
+                    var currentPageIndexString = url.searchParams.get(PAGE_INDEX);
+                    var pageIndex = 0;
+                    if (currentPageIndexString && !isNaN(currentPageIndexString)) {
+                        var currentPageIndex = parseInt(currentPageIndexString);
+                        if (currentPageIndex >= 0)
+                            pageIndex = currentPageIndex;
+                    }
+
+                    if (pageCount == 0) {
+                        pageCount = getTotalPages();
+                    }
+
+                    if (pageChangeType === "next" && pageIndex < pageCount) {
+                        pageIndex++;
+                    }
+                    if (pageChangeType === "prev" && pageIndex > 0) {
+                        pageIndex--;
+                    }
+
+                    url.searchParams.set(PAGE_INDEX, pageIndex);
+                    location.assign(url.search);
+                    return false;
+                } else {
+                    throw Error("No data-commandName attribute found for paging button.");
+                }
+            }
+        }
+        function bindPageChangeEvents() {
+            var contentSection = $get('contentSection');
+            var navLinksTd = contentSection.querySelector('table.resultsNavigation td.textAlignRight');
+            var links = navLinksTd.querySelectorAll('a');
+            var pagingButtons = navLinksTd.querySelectorAll('a, input[type="image"]');
+            for (var btn of pagingButtons) {
+                $addHandler(btn, "click", handlePageChange);
+            }
+        }
+
+    </script>
+
+    <div id="contentSection">
+        <div class="textSubHeadingColor textBold" id="searchSubHeading">
+            <table id="ctl00_catalogBody_ResultsHeaderTable" role="presentation">
+	<tr>
+		<td>
+                        
+                        
+                        <span id="ctl00_catalogBody_searchString">"MediaTek USB Port"</span>
+                    </td>
+	</tr>
+</table>
+
+        </div>
+        
+        
+        <table id="ctl00_catalogBody_navigationLinks" cellpadding="0" cellspacing="0" border="0" class="resultsNavigation">
+	<tr>
+		<td>
+                    <div id="numberOfUpdates" role="status">
+                        <span id="ctl00_catalogBody_labelUpdates_Separator">Updates:</span>
+                        <span id="ctl00_catalogBody_searchDuration">1 - 19 of 19 (page 1 of 1)</span><br />
+                    </div>
+                </td>
+		<td valign="middle" class="textAlignRight" role="presentation">
+                    <span id="ctl00_catalogBody_prevPage">
+                        <img src="Images/button_PreviousArrow_disabled.gif" id="ctl00_catalogBody_prevImage" alt="" align="middle" />
+                        <span>Previous</span>
+                    </span><span>|</span> <span id="ctl00_catalogBody_nextPage">
+                        <span class="contentTextItemSpacerNoBreakLink">Next</span>
+                        <img src="Images/button_NextArrow_disabled.gif" id="ctl00_catalogBody_nextImage" alt="" align="middle" /></span>
+                </td>
+	</tr>
+</table>
+
+    </div>
+    
+    <div id="tableContainer" class="resultsBackGround">
+        <table class="resultsBorder resultsBackGround" cellspacing="0" cellpadding="0" rules="all" bordercolor="Gray" id="ctl00_catalogBody_updateMatches">
+	<tr class="dataGridFixedHeader1" id="headerRow">
+		<th class="headerText ResultsHeaderTD resultsNOBorder" scope="col" id="header_C0" role="columnheader">
+                        &nbsp;
+                    </th><th class="headerText resultsHeaderpadding ResultsHeaderTD resultsBorderRight" scope="col" id="header_C1" role="columnheader" aria-label="Title Column. Activate to sort column ascending">
+                        <a onclick="return false;" id="ctl00_catalogBody_updateMatches_ctl02_titleHeaderLink" data-commandName="Title" href="javascript:__doPostBack(&#39;ctl00$catalogBody$updateMatches$ctl02$titleHeaderLink&#39;,&#39;&#39;)"><span>Title</span><img id="ctl00_catalogBody_updateMatches_ctl02_TitleSortArrow" class="hideSortArrow sortImagePadding" src="Images/button_SortAscendingArrow.gif" align="right" /></a>
+                    </th><th class="headerText resultsHeaderpadding ResultsHeaderTD resultsBorderRight" scope="col" id="header_C2" role="columnheader" aria-label="Products Column. Activate to sort column ascending">
+                        <a onclick="return false;" id="ctl00_catalogBody_updateMatches_ctl02_productsHeaderLink" data-commandName="Products" href="javascript:__doPostBack(&#39;ctl00$catalogBody$updateMatches$ctl02$productsHeaderLink&#39;,&#39;&#39;)"><span>Products</span><img id="ctl00_catalogBody_updateMatches_ctl02_ProductsSortArrow" class="hideSortArrow sortImagePadding" src="Images/button_SortAscendingArrow.gif" align="middle" /></a>
+                    </th><th class="headerText resultsHeaderpadding ResultsHeaderTD resultsBorderRight" scope="col" id="header_C3" role="columnheader" aria-label="Classification Column. Activate to sort column ascending">
+                        <a onclick="return false;" id="ctl00_catalogBody_updateMatches_ctl02_classificationComputedHeaderLink" data-commandName="ClassificationComputed" href="javascript:__doPostBack(&#39;ctl00$catalogBody$updateMatches$ctl02$classificationComputedHeaderLink&#39;,&#39;&#39;)"><span>Classification</span><img id="ctl00_catalogBody_updateMatches_ctl02_ClassificationComputedSortArrow" class="hideSortArrow sortImagePadding" src="Images/button_SortAscendingArrow.gif" align="right" /></a>
+                    </th><th class="headerText resultsHeaderpadding ResultsHeaderTD resultsBorderRight resultsDateWidth" scope="col" id="header_C4" role="columnheader" aria-label="Last Updated Column. Activate to sort column ascending">
+                        <a onclick="return false;" id="ctl00_catalogBody_updateMatches_ctl02_dateComputedHeaderLink" data-commandName="DateComputed" href="javascript:__doPostBack(&#39;ctl00$catalogBody$updateMatches$ctl02$dateComputedHeaderLink&#39;,&#39;&#39;)"><span>Last Updated</span><img id="ctl00_catalogBody_updateMatches_ctl02_DateComputedSortArrow" class="hideSortArrow sortImagePadding" src="Images/button_SortAscendingArrow.gif" align="right" /></a>
+                    </th><th class="headerText resultsHeaderpadding ResultsHeaderTD resultsBorderRight" scope="col" id="header_C5" role="columnheader" aria-label="Version Column. Activate to sort column ascending">
+                        <a onclick="return false;" id="ctl00_catalogBody_updateMatches_ctl02_driverVerVersionHeaderLink" data-commandName="DriverVerVersion" href="javascript:__doPostBack(&#39;ctl00$catalogBody$updateMatches$ctl02$driverVerVersionHeaderLink&#39;,&#39;&#39;)"><span>Version</span><img id="ctl00_catalogBody_updateMatches_ctl02_DriverVerVersionSortArrow" class="hideSortArrow sortImagePadding" src="Images/button_SortAscendingArrow.gif" align="right" /></a>
+                    </th><th class="headerText resultsHeaderpadding ResultsHeaderTD  resultsBorderRight" scope="col" id="header_C6" role="columnheader" aria-label="Size Column. Activate to sort column ascending">
+                        <a onclick="return false;" id="ctl00_catalogBody_updateMatches_ctl02_sizeInBytesHeaderLink" data-commandName="SizeInBytes" href="javascript:__doPostBack(&#39;ctl00$catalogBody$updateMatches$ctl02$sizeInBytesHeaderLink&#39;,&#39;&#39;)"><span>Size</span><img id="ctl00_catalogBody_updateMatches_ctl02_SizeInBytesSortArrow" class="hideSortArrow sortImagePadding" src="Images/button_SortAscendingArrow.gif" align="right" /></a>
+                    </th><th class="headerText ResultsHeaderTD resultsButtonWidth" scope="col" id="header_C7" role="columnheader" aria-label="Download Column">
+                    <HeaderTemplate>
+                        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    </HeaderTemplate>
+                        <span>Download</span>
+                        </th>
+	</tr><tr id="31b06f0b-ad83-46e8-b137-a62be69c7829_R0">
+		<td class="resultsbottomBorder resultspadding resultsIconWidth " id="31b06f0b-ad83-46e8-b137-a62be69c7829_C0_R0">
+                    </td><td class="resultsbottomBorder resultspadding" id="31b06f0b-ad83-46e8-b137-a62be69c7829_C1_R0">
+                        <a id='31b06f0b-ad83-46e8-b137-a62be69c7829_link' href= "javascript:void(0);" onclick='goToDetails("31b06f0b-ad83-46e8-b137-a62be69c7829");' class="contentTextItemSpacerNoBreakLink">
+                            MediaTek Inc. - Other hardware - MediaTek USB Port
+                        </a>
+                    </td><td class="resultsbottomBorder resultspadding" id="31b06f0b-ad83-46e8-b137-a62be69c7829_C2_R0">
+                        Windows 7, Windows 8.1 Drivers
+                    </td><td class="resultsbottomBorder resultspadding" id="31b06f0b-ad83-46e8-b137-a62be69c7829_C3_R0">
+                        Drivers (Other Hardware)
+                    </td><td class="resultsbottomBorder resultspadding " id="31b06f0b-ad83-46e8-b137-a62be69c7829_C4_R0">
+                        1/21/2016
+                    </td><td class="resultsbottomBorder resultspadding" id="31b06f0b-ad83-46e8-b137-a62be69c7829_C5_R0">
+                        n/a
+                    </td><td class="resultsbottomBorder resultspadding resultsSizeWidth" id="31b06f0b-ad83-46e8-b137-a62be69c7829_C6_R0">
+                       <span id="31b06f0b-ad83-46e8-b137-a62be69c7829_size">8.5 MB</span> 
+                       <span class="noDisplay" id="31b06f0b-ad83-46e8-b137-a62be69c7829_originalSize">8907178</span>
+                    </td><td class="resultsbottomBorder resultsButtonWidth" id="31b06f0b-ad83-46e8-b137-a62be69c7829_C7_R0">
+                        
+                            <input id="31b06f0b-ad83-46e8-b137-a62be69c7829" class="flatBlueButtonDownload focus-only" type="button" value='Download' />
+                        </td>
+	</tr><tr id="ef4e9915-9433-4cb8-ad98-cd5697f3d5f1_R1">
+		<td class="resultsbottomBorder resultspadding resultsIconWidth " id="ef4e9915-9433-4cb8-ad98-cd5697f3d5f1_C0_R1">
+                    </td><td class="resultsbottomBorder resultspadding" id="ef4e9915-9433-4cb8-ad98-cd5697f3d5f1_C1_R1">
+                        <a id='ef4e9915-9433-4cb8-ad98-cd5697f3d5f1_link' href= "javascript:void(0);" onclick='goToDetails("ef4e9915-9433-4cb8-ad98-cd5697f3d5f1");' class="contentTextItemSpacerNoBreakLink">
+                            MediaTek Inc. - Other hardware - MediaTek AT Port
+                        </a>
+                    </td><td class="resultsbottomBorder resultspadding" id="ef4e9915-9433-4cb8-ad98-cd5697f3d5f1_C2_R1">
+                        Windows 7, Windows 8.1 Drivers
+                    </td><td class="resultsbottomBorder resultspadding" id="ef4e9915-9433-4cb8-ad98-cd5697f3d5f1_C3_R1">
+                        Drivers (Other Hardware)
+                    </td><td class="resultsbottomBorder resultspadding " id="ef4e9915-9433-4cb8-ad98-cd5697f3d5f1_C4_R1">
+                        1/21/2016
+                    </td><td class="resultsbottomBorder resultspadding" id="ef4e9915-9433-4cb8-ad98-cd5697f3d5f1_C5_R1">
+                        n/a
+                    </td><td class="resultsbottomBorder resultspadding resultsSizeWidth" id="ef4e9915-9433-4cb8-ad98-cd5697f3d5f1_C6_R1">
+                       <span id="ef4e9915-9433-4cb8-ad98-cd5697f3d5f1_size">8.5 MB</span> 
+                       <span class="noDisplay" id="ef4e9915-9433-4cb8-ad98-cd5697f3d5f1_originalSize">8907178</span>
+                    </td><td class="resultsbottomBorder resultsButtonWidth" id="ef4e9915-9433-4cb8-ad98-cd5697f3d5f1_C7_R1">
+                        
+                            <input id="ef4e9915-9433-4cb8-ad98-cd5697f3d5f1" class="flatBlueButtonDownload focus-only" type="button" value='Download' />
+                        </td>
+	</tr><tr id="4a8667ed-cc56-4d22-b339-ed0501091cd4_R2">
+		<td class="resultsbottomBorder resultspadding resultsIconWidth " id="4a8667ed-cc56-4d22-b339-ed0501091cd4_C0_R2">
+                    </td><td class="resultsbottomBorder resultspadding" id="4a8667ed-cc56-4d22-b339-ed0501091cd4_C1_R2">
+                        <a id='4a8667ed-cc56-4d22-b339-ed0501091cd4_link' href= "javascript:void(0);" onclick='goToDetails("4a8667ed-cc56-4d22-b339-ed0501091cd4");' class="contentTextItemSpacerNoBreakLink">
+                            MediaTek Inc. - Other hardware - MediaTek Modem Port
+                        </a>
+                    </td><td class="resultsbottomBorder resultspadding" id="4a8667ed-cc56-4d22-b339-ed0501091cd4_C2_R2">
+                        Windows 7, Windows 8.1 Drivers
+                    </td><td class="resultsbottomBorder resultspadding" id="4a8667ed-cc56-4d22-b339-ed0501091cd4_C3_R2">
+                        Drivers (Other Hardware)
+                    </td><td class="resultsbottomBorder resultspadding " id="4a8667ed-cc56-4d22-b339-ed0501091cd4_C4_R2">
+                        1/21/2016
+                    </td><td class="resultsbottomBorder resultspadding" id="4a8667ed-cc56-4d22-b339-ed0501091cd4_C5_R2">
+                        n/a
+                    </td><td class="resultsbottomBorder resultspadding resultsSizeWidth" id="4a8667ed-cc56-4d22-b339-ed0501091cd4_C6_R2">
+                       <span id="4a8667ed-cc56-4d22-b339-ed0501091cd4_size">8.5 MB</span> 
+                       <span class="noDisplay" id="4a8667ed-cc56-4d22-b339-ed0501091cd4_originalSize">8907178</span>
+                    </td><td class="resultsbottomBorder resultsButtonWidth" id="4a8667ed-cc56-4d22-b339-ed0501091cd4_C7_R2">
+                        
+                            <input id="4a8667ed-cc56-4d22-b339-ed0501091cd4" class="flatBlueButtonDownload focus-only" type="button" value='Download' />
+                        </td>
+	</tr><tr id="b8f33a4c-a982-419f-9c4c-68badebf6437_R3">
+		<td class="resultsbottomBorder resultspadding resultsIconWidth " id="b8f33a4c-a982-419f-9c4c-68badebf6437_C0_R3">
+                    </td><td class="resultsbottomBorder resultspadding" id="b8f33a4c-a982-419f-9c4c-68badebf6437_C1_R3">
+                        <a id='b8f33a4c-a982-419f-9c4c-68badebf6437_link' href= "javascript:void(0);" onclick='goToDetails("b8f33a4c-a982-419f-9c4c-68badebf6437");' class="contentTextItemSpacerNoBreakLink">
+                            MediaTek Inc. - Other hardware - MediaTek ETS Port
+                        </a>
+                    </td><td class="resultsbottomBorder resultspadding" id="b8f33a4c-a982-419f-9c4c-68badebf6437_C2_R3">
+                        Windows 7, Windows 8.1 Drivers
+                    </td><td class="resultsbottomBorder resultspadding" id="b8f33a4c-a982-419f-9c4c-68badebf6437_C3_R3">
+                        Drivers (Other Hardware)
+                    </td><td class="resultsbottomBorder resultspadding " id="b8f33a4c-a982-419f-9c4c-68badebf6437_C4_R3">
+                        1/21/2016
+                    </td><td class="resultsbottomBorder resultspadding" id="b8f33a4c-a982-419f-9c4c-68badebf6437_C5_R3">
+                        n/a
+                    </td><td class="resultsbottomBorder resultspadding resultsSizeWidth" id="b8f33a4c-a982-419f-9c4c-68badebf6437_C6_R3">
+                       <span id="b8f33a4c-a982-419f-9c4c-68badebf6437_size">8.5 MB</span> 
+                       <span class="noDisplay" id="b8f33a4c-a982-419f-9c4c-68badebf6437_originalSize">8907178</span>
+                    </td><td class="resultsbottomBorder resultsButtonWidth" id="b8f33a4c-a982-419f-9c4c-68badebf6437_C7_R3">
+                        
+                            <input id="b8f33a4c-a982-419f-9c4c-68badebf6437" class="flatBlueButtonDownload focus-only" type="button" value='Download' />
+                        </td>
+	</tr><tr id="2c042635-48fb-4e55-b1d2-0a9f4463dde5_R4">
+		<td class="resultsbottomBorder resultspadding resultsIconWidth " id="2c042635-48fb-4e55-b1d2-0a9f4463dde5_C0_R4">
+                    </td><td class="resultsbottomBorder resultspadding" id="2c042635-48fb-4e55-b1d2-0a9f4463dde5_C1_R4">
+                        <a id='2c042635-48fb-4e55-b1d2-0a9f4463dde5_link' href= "javascript:void(0);" onclick='goToDetails("2c042635-48fb-4e55-b1d2-0a9f4463dde5");' class="contentTextItemSpacerNoBreakLink">
+                            MediaTek Inc. - Other hardware - MediaTek ELT Port
+                        </a>
+                    </td><td class="resultsbottomBorder resultspadding" id="2c042635-48fb-4e55-b1d2-0a9f4463dde5_C2_R4">
+                        Windows 7, Windows 8.1 Drivers
+                    </td><td class="resultsbottomBorder resultspadding" id="2c042635-48fb-4e55-b1d2-0a9f4463dde5_C3_R4">
+                        Drivers (Other Hardware)
+                    </td><td class="resultsbottomBorder resultspadding " id="2c042635-48fb-4e55-b1d2-0a9f4463dde5_C4_R4">
+                        1/21/2016
+                    </td><td class="resultsbottomBorder resultspadding" id="2c042635-48fb-4e55-b1d2-0a9f4463dde5_C5_R4">
+                        n/a
+                    </td><td class="resultsbottomBorder resultspadding resultsSizeWidth" id="2c042635-48fb-4e55-b1d2-0a9f4463dde5_C6_R4">
+                       <span id="2c042635-48fb-4e55-b1d2-0a9f4463dde5_size">8.5 MB</span> 
+                       <span class="noDisplay" id="2c042635-48fb-4e55-b1d2-0a9f4463dde5_originalSize">8907178</span>
+                    </td><td class="resultsbottomBorder resultsButtonWidth" id="2c042635-48fb-4e55-b1d2-0a9f4463dde5_C7_R4">
+                        
+                            <input id="2c042635-48fb-4e55-b1d2-0a9f4463dde5" class="flatBlueButtonDownload focus-only" type="button" value='Download' />
+                        </td>
+	</tr><tr id="a8ad4484-f192-4ea7-9b50-777734349a00_R5">
+		<td class="resultsbottomBorder resultspadding resultsIconWidth " id="a8ad4484-f192-4ea7-9b50-777734349a00_C0_R5">
+                    </td><td class="resultsbottomBorder resultspadding" id="a8ad4484-f192-4ea7-9b50-777734349a00_C1_R5">
+                        <a id='a8ad4484-f192-4ea7-9b50-777734349a00_link' href= "javascript:void(0);" onclick='goToDetails("a8ad4484-f192-4ea7-9b50-777734349a00");' class="contentTextItemSpacerNoBreakLink">
+                            MediaTek Inc. - Other hardware - MediaTek USB Port
+                        </a>
+                    </td><td class="resultsbottomBorder resultspadding" id="a8ad4484-f192-4ea7-9b50-777734349a00_C2_R5">
+                        Windows 10 and later drivers
+                    </td><td class="resultsbottomBorder resultspadding" id="a8ad4484-f192-4ea7-9b50-777734349a00_C3_R5">
+                        Drivers (Other Hardware)
+                    </td><td class="resultsbottomBorder resultspadding " id="a8ad4484-f192-4ea7-9b50-777734349a00_C4_R5">
+                        1/21/2015
+                    </td><td class="resultsbottomBorder resultspadding" id="a8ad4484-f192-4ea7-9b50-777734349a00_C5_R5">
+                        n/a
+                    </td><td class="resultsbottomBorder resultspadding resultsSizeWidth" id="a8ad4484-f192-4ea7-9b50-777734349a00_C6_R5">
+                       <span id="a8ad4484-f192-4ea7-9b50-777734349a00_size">126 KB</span> 
+                       <span class="noDisplay" id="a8ad4484-f192-4ea7-9b50-777734349a00_originalSize">129336</span>
+                    </td><td class="resultsbottomBorder resultsButtonWidth" id="a8ad4484-f192-4ea7-9b50-777734349a00_C7_R5">
+                        
+                            <input id="a8ad4484-f192-4ea7-9b50-777734349a00" class="flatBlueButtonDownload focus-only" type="button" value='Download' />
+                        </td>
+	</tr><tr id="39c1a658-5862-4893-bb54-acbf80e77981_R6">
+		<td class="resultsbottomBorder resultspadding resultsIconWidth " id="39c1a658-5862-4893-bb54-acbf80e77981_C0_R6">
+                    </td><td class="resultsbottomBorder resultspadding" id="39c1a658-5862-4893-bb54-acbf80e77981_C1_R6">
+                        <a id='39c1a658-5862-4893-bb54-acbf80e77981_link' href= "javascript:void(0);" onclick='goToDetails("39c1a658-5862-4893-bb54-acbf80e77981");' class="contentTextItemSpacerNoBreakLink">
+                            MediaTek Inc. - Other hardware - MediaTek USB Port
+                        </a>
+                    </td><td class="resultsbottomBorder resultspadding" id="39c1a658-5862-4893-bb54-acbf80e77981_C2_R6">
+                        Windows 7
+                    </td><td class="resultsbottomBorder resultspadding" id="39c1a658-5862-4893-bb54-acbf80e77981_C3_R6">
+                        Drivers (Other Hardware)
+                    </td><td class="resultsbottomBorder resultspadding " id="39c1a658-5862-4893-bb54-acbf80e77981_C4_R6">
+                        1/21/2015
+                    </td><td class="resultsbottomBorder resultspadding" id="39c1a658-5862-4893-bb54-acbf80e77981_C5_R6">
+                        n/a
+                    </td><td class="resultsbottomBorder resultspadding resultsSizeWidth" id="39c1a658-5862-4893-bb54-acbf80e77981_C6_R6">
+                       <span id="39c1a658-5862-4893-bb54-acbf80e77981_size">126 KB</span> 
+                       <span class="noDisplay" id="39c1a658-5862-4893-bb54-acbf80e77981_originalSize">129336</span>
+                    </td><td class="resultsbottomBorder resultsButtonWidth" id="39c1a658-5862-4893-bb54-acbf80e77981_C7_R6">
+                        
+                            <input id="39c1a658-5862-4893-bb54-acbf80e77981" class="flatBlueButtonDownload focus-only" type="button" value='Download' />
+                        </td>
+	</tr><tr id="1eb92292-2cff-4853-8059-2797d6297736_R7">
+		<td class="resultsbottomBorder resultspadding resultsIconWidth " id="1eb92292-2cff-4853-8059-2797d6297736_C0_R7">
+                    </td><td class="resultsbottomBorder resultspadding" id="1eb92292-2cff-4853-8059-2797d6297736_C1_R7">
+                        <a id='1eb92292-2cff-4853-8059-2797d6297736_link' href= "javascript:void(0);" onclick='goToDetails("1eb92292-2cff-4853-8059-2797d6297736");' class="contentTextItemSpacerNoBreakLink">
+                            MediaTek Inc. - Other hardware - MediaTek Modem Port
+                        </a>
+                    </td><td class="resultsbottomBorder resultspadding" id="1eb92292-2cff-4853-8059-2797d6297736_C2_R7">
+                        Windows 7
+                    </td><td class="resultsbottomBorder resultspadding" id="1eb92292-2cff-4853-8059-2797d6297736_C3_R7">
+                        Drivers (Other Hardware)
+                    </td><td class="resultsbottomBorder resultspadding " id="1eb92292-2cff-4853-8059-2797d6297736_C4_R7">
+                        1/21/2015
+                    </td><td class="resultsbottomBorder resultspadding" id="1eb92292-2cff-4853-8059-2797d6297736_C5_R7">
+                        n/a
+                    </td><td class="resultsbottomBorder resultspadding resultsSizeWidth" id="1eb92292-2cff-4853-8059-2797d6297736_C6_R7">
+                       <span id="1eb92292-2cff-4853-8059-2797d6297736_size">126 KB</span> 
+                       <span class="noDisplay" id="1eb92292-2cff-4853-8059-2797d6297736_originalSize">129336</span>
+                    </td><td class="resultsbottomBorder resultsButtonWidth" id="1eb92292-2cff-4853-8059-2797d6297736_C7_R7">
+                        
+                            <input id="1eb92292-2cff-4853-8059-2797d6297736" class="flatBlueButtonDownload focus-only" type="button" value='Download' />
+                        </td>
+	</tr><tr id="24e0fa3f-573a-4b30-9488-01e1ec6f2076_R8">
+		<td class="resultsbottomBorder resultspadding resultsIconWidth " id="24e0fa3f-573a-4b30-9488-01e1ec6f2076_C0_R8">
+                    </td><td class="resultsbottomBorder resultspadding" id="24e0fa3f-573a-4b30-9488-01e1ec6f2076_C1_R8">
+                        <a id='24e0fa3f-573a-4b30-9488-01e1ec6f2076_link' href= "javascript:void(0);" onclick='goToDetails("24e0fa3f-573a-4b30-9488-01e1ec6f2076");' class="contentTextItemSpacerNoBreakLink">
+                            MediaTek Inc. - Other hardware - MediaTek Modem Port
+                        </a>
+                    </td><td class="resultsbottomBorder resultspadding" id="24e0fa3f-573a-4b30-9488-01e1ec6f2076_C2_R8">
+                        Windows 7
+                    </td><td class="resultsbottomBorder resultspadding" id="24e0fa3f-573a-4b30-9488-01e1ec6f2076_C3_R8">
+                        Drivers (Other Hardware)
+                    </td><td class="resultsbottomBorder resultspadding " id="24e0fa3f-573a-4b30-9488-01e1ec6f2076_C4_R8">
+                        1/21/2015
+                    </td><td class="resultsbottomBorder resultspadding" id="24e0fa3f-573a-4b30-9488-01e1ec6f2076_C5_R8">
+                        n/a
+                    </td><td class="resultsbottomBorder resultspadding resultsSizeWidth" id="24e0fa3f-573a-4b30-9488-01e1ec6f2076_C6_R8">
+                       <span id="24e0fa3f-573a-4b30-9488-01e1ec6f2076_size">126 KB</span> 
+                       <span class="noDisplay" id="24e0fa3f-573a-4b30-9488-01e1ec6f2076_originalSize">129342</span>
+                    </td><td class="resultsbottomBorder resultsButtonWidth" id="24e0fa3f-573a-4b30-9488-01e1ec6f2076_C7_R8">
+                        
+                            <input id="24e0fa3f-573a-4b30-9488-01e1ec6f2076" class="flatBlueButtonDownload focus-only" type="button" value='Download' />
+                        </td>
+	</tr><tr id="ea793270-349b-4825-89d0-91ffa0ccb5fb_R9">
+		<td class="resultsbottomBorder resultspadding resultsIconWidth " id="ea793270-349b-4825-89d0-91ffa0ccb5fb_C0_R9">
+                    </td><td class="resultsbottomBorder resultspadding" id="ea793270-349b-4825-89d0-91ffa0ccb5fb_C1_R9">
+                        <a id='ea793270-349b-4825-89d0-91ffa0ccb5fb_link' href= "javascript:void(0);" onclick='goToDetails("ea793270-349b-4825-89d0-91ffa0ccb5fb");' class="contentTextItemSpacerNoBreakLink">
+                            MediaTek Inc. - Other hardware - MediaTek AT Port
+                        </a>
+                    </td><td class="resultsbottomBorder resultspadding" id="ea793270-349b-4825-89d0-91ffa0ccb5fb_C2_R9">
+                        Windows 10 and later drivers
+                    </td><td class="resultsbottomBorder resultspadding" id="ea793270-349b-4825-89d0-91ffa0ccb5fb_C3_R9">
+                        Drivers (Other Hardware)
+                    </td><td class="resultsbottomBorder resultspadding " id="ea793270-349b-4825-89d0-91ffa0ccb5fb_C4_R9">
+                        1/21/2015
+                    </td><td class="resultsbottomBorder resultspadding" id="ea793270-349b-4825-89d0-91ffa0ccb5fb_C5_R9">
+                        n/a
+                    </td><td class="resultsbottomBorder resultspadding resultsSizeWidth" id="ea793270-349b-4825-89d0-91ffa0ccb5fb_C6_R9">
+                       <span id="ea793270-349b-4825-89d0-91ffa0ccb5fb_size">126 KB</span> 
+                       <span class="noDisplay" id="ea793270-349b-4825-89d0-91ffa0ccb5fb_originalSize">129336</span>
+                    </td><td class="resultsbottomBorder resultsButtonWidth" id="ea793270-349b-4825-89d0-91ffa0ccb5fb_C7_R9">
+                        
+                            <input id="ea793270-349b-4825-89d0-91ffa0ccb5fb" class="flatBlueButtonDownload focus-only" type="button" value='Download' />
+                        </td>
+	</tr><tr id="02f34fb1-4d5f-485e-bbda-f443f15079c6_R10">
+		<td class="resultsbottomBorder resultspadding resultsIconWidth " id="02f34fb1-4d5f-485e-bbda-f443f15079c6_C0_R10">
+                    </td><td class="resultsbottomBorder resultspadding" id="02f34fb1-4d5f-485e-bbda-f443f15079c6_C1_R10">
+                        <a id='02f34fb1-4d5f-485e-bbda-f443f15079c6_link' href= "javascript:void(0);" onclick='goToDetails("02f34fb1-4d5f-485e-bbda-f443f15079c6");' class="contentTextItemSpacerNoBreakLink">
+                            MediaTek Inc. - Other hardware - MediaTek AT Port
+                        </a>
+                    </td><td class="resultsbottomBorder resultspadding" id="02f34fb1-4d5f-485e-bbda-f443f15079c6_C2_R10">
+                        Windows 7
+                    </td><td class="resultsbottomBorder resultspadding" id="02f34fb1-4d5f-485e-bbda-f443f15079c6_C3_R10">
+                        Drivers (Other Hardware)
+                    </td><td class="resultsbottomBorder resultspadding " id="02f34fb1-4d5f-485e-bbda-f443f15079c6_C4_R10">
+                        1/21/2015
+                    </td><td class="resultsbottomBorder resultspadding" id="02f34fb1-4d5f-485e-bbda-f443f15079c6_C5_R10">
+                        n/a
+                    </td><td class="resultsbottomBorder resultspadding resultsSizeWidth" id="02f34fb1-4d5f-485e-bbda-f443f15079c6_C6_R10">
+                       <span id="02f34fb1-4d5f-485e-bbda-f443f15079c6_size">126 KB</span> 
+                       <span class="noDisplay" id="02f34fb1-4d5f-485e-bbda-f443f15079c6_originalSize">129342</span>
+                    </td><td class="resultsbottomBorder resultsButtonWidth" id="02f34fb1-4d5f-485e-bbda-f443f15079c6_C7_R10">
+                        
+                            <input id="02f34fb1-4d5f-485e-bbda-f443f15079c6" class="flatBlueButtonDownload focus-only" type="button" value='Download' />
+                        </td>
+	</tr><tr id="32cf9d2c-acd2-43c4-a958-dcf20619f13d_R11">
+		<td class="resultsbottomBorder resultspadding resultsIconWidth " id="32cf9d2c-acd2-43c4-a958-dcf20619f13d_C0_R11">
+                    </td><td class="resultsbottomBorder resultspadding" id="32cf9d2c-acd2-43c4-a958-dcf20619f13d_C1_R11">
+                        <a id='32cf9d2c-acd2-43c4-a958-dcf20619f13d_link' href= "javascript:void(0);" onclick='goToDetails("32cf9d2c-acd2-43c4-a958-dcf20619f13d");' class="contentTextItemSpacerNoBreakLink">
+                            MediaTek Inc. - Other hardware - MediaTek AT Port
+                        </a>
+                    </td><td class="resultsbottomBorder resultspadding" id="32cf9d2c-acd2-43c4-a958-dcf20619f13d_C2_R11">
+                        Windows 7
+                    </td><td class="resultsbottomBorder resultspadding" id="32cf9d2c-acd2-43c4-a958-dcf20619f13d_C3_R11">
+                        Drivers (Other Hardware)
+                    </td><td class="resultsbottomBorder resultspadding " id="32cf9d2c-acd2-43c4-a958-dcf20619f13d_C4_R11">
+                        1/21/2015
+                    </td><td class="resultsbottomBorder resultspadding" id="32cf9d2c-acd2-43c4-a958-dcf20619f13d_C5_R11">
+                        n/a
+                    </td><td class="resultsbottomBorder resultspadding resultsSizeWidth" id="32cf9d2c-acd2-43c4-a958-dcf20619f13d_C6_R11">
+                       <span id="32cf9d2c-acd2-43c4-a958-dcf20619f13d_size">126 KB</span> 
+                       <span class="noDisplay" id="32cf9d2c-acd2-43c4-a958-dcf20619f13d_originalSize">129336</span>
+                    </td><td class="resultsbottomBorder resultsButtonWidth" id="32cf9d2c-acd2-43c4-a958-dcf20619f13d_C7_R11">
+                        
+                            <input id="32cf9d2c-acd2-43c4-a958-dcf20619f13d" class="flatBlueButtonDownload focus-only" type="button" value='Download' />
+                        </td>
+	</tr><tr id="7806bd3c-a8b9-497f-9b43-8a02167bce19_R12">
+		<td class="resultsbottomBorder resultspadding resultsIconWidth " id="7806bd3c-a8b9-497f-9b43-8a02167bce19_C0_R12">
+                    </td><td class="resultsbottomBorder resultspadding" id="7806bd3c-a8b9-497f-9b43-8a02167bce19_C1_R12">
+                        <a id='7806bd3c-a8b9-497f-9b43-8a02167bce19_link' href= "javascript:void(0);" onclick='goToDetails("7806bd3c-a8b9-497f-9b43-8a02167bce19");' class="contentTextItemSpacerNoBreakLink">
+                            MediaTek Inc. - Other hardware - MediaTek Modem Port
+                        </a>
+                    </td><td class="resultsbottomBorder resultspadding" id="7806bd3c-a8b9-497f-9b43-8a02167bce19_C2_R12">
+                        Windows 10 and later drivers, Windows 10 Creators Update and Later Servicing Drivers
+                    </td><td class="resultsbottomBorder resultspadding" id="7806bd3c-a8b9-497f-9b43-8a02167bce19_C3_R12">
+                        Drivers (Other Hardware)
+                    </td><td class="resultsbottomBorder resultspadding " id="7806bd3c-a8b9-497f-9b43-8a02167bce19_C4_R12">
+                        1/21/2015
+                    </td><td class="resultsbottomBorder resultspadding" id="7806bd3c-a8b9-497f-9b43-8a02167bce19_C5_R12">
+                        n/a
+                    </td><td class="resultsbottomBorder resultspadding resultsSizeWidth" id="7806bd3c-a8b9-497f-9b43-8a02167bce19_C6_R12">
+                       <span id="7806bd3c-a8b9-497f-9b43-8a02167bce19_size">126 KB</span> 
+                       <span class="noDisplay" id="7806bd3c-a8b9-497f-9b43-8a02167bce19_originalSize">129336</span>
+                    </td><td class="resultsbottomBorder resultsButtonWidth" id="7806bd3c-a8b9-497f-9b43-8a02167bce19_C7_R12">
+                        
+                            <input id="7806bd3c-a8b9-497f-9b43-8a02167bce19" class="flatBlueButtonDownload focus-only" type="button" value='Download' />
+                        </td>
+	</tr><tr id="efb11e05-08ad-4dae-99bf-b6ebdefb7017_R13">
+		<td class="resultsbottomBorder resultspadding resultsIconWidth " id="efb11e05-08ad-4dae-99bf-b6ebdefb7017_C0_R13">
+                    </td><td class="resultsbottomBorder resultspadding" id="efb11e05-08ad-4dae-99bf-b6ebdefb7017_C1_R13">
+                        <a id='efb11e05-08ad-4dae-99bf-b6ebdefb7017_link' href= "javascript:void(0);" onclick='goToDetails("efb11e05-08ad-4dae-99bf-b6ebdefb7017");' class="contentTextItemSpacerNoBreakLink">
+                            MediaTek Inc. - Other hardware - MediaTek ETS Port
+                        </a>
+                    </td><td class="resultsbottomBorder resultspadding" id="efb11e05-08ad-4dae-99bf-b6ebdefb7017_C2_R13">
+                        Windows 7
+                    </td><td class="resultsbottomBorder resultspadding" id="efb11e05-08ad-4dae-99bf-b6ebdefb7017_C3_R13">
+                        Drivers (Other Hardware)
+                    </td><td class="resultsbottomBorder resultspadding " id="efb11e05-08ad-4dae-99bf-b6ebdefb7017_C4_R13">
+                        1/21/2015
+                    </td><td class="resultsbottomBorder resultspadding" id="efb11e05-08ad-4dae-99bf-b6ebdefb7017_C5_R13">
+                        n/a
+                    </td><td class="resultsbottomBorder resultspadding resultsSizeWidth" id="efb11e05-08ad-4dae-99bf-b6ebdefb7017_C6_R13">
+                       <span id="efb11e05-08ad-4dae-99bf-b6ebdefb7017_size">126 KB</span> 
+                       <span class="noDisplay" id="efb11e05-08ad-4dae-99bf-b6ebdefb7017_originalSize">129342</span>
+                    </td><td class="resultsbottomBorder resultsButtonWidth" id="efb11e05-08ad-4dae-99bf-b6ebdefb7017_C7_R13">
+                        
+                            <input id="efb11e05-08ad-4dae-99bf-b6ebdefb7017" class="flatBlueButtonDownload focus-only" type="button" value='Download' />
+                        </td>
+	</tr><tr id="39efa8dd-c89c-4605-aa55-608d948807a2_R14">
+		<td class="resultsbottomBorder resultspadding resultsIconWidth " id="39efa8dd-c89c-4605-aa55-608d948807a2_C0_R14">
+                    </td><td class="resultsbottomBorder resultspadding" id="39efa8dd-c89c-4605-aa55-608d948807a2_C1_R14">
+                        <a id='39efa8dd-c89c-4605-aa55-608d948807a2_link' href= "javascript:void(0);" onclick='goToDetails("39efa8dd-c89c-4605-aa55-608d948807a2");' class="contentTextItemSpacerNoBreakLink">
+                            MediaTek Inc. - Other hardware - MediaTek ETS Port
+                        </a>
+                    </td><td class="resultsbottomBorder resultspadding" id="39efa8dd-c89c-4605-aa55-608d948807a2_C2_R14">
+                        Windows 10 and later drivers, Windows 10 Creators Update and Later Servicing Drivers
+                    </td><td class="resultsbottomBorder resultspadding" id="39efa8dd-c89c-4605-aa55-608d948807a2_C3_R14">
+                        Drivers (Other Hardware)
+                    </td><td class="resultsbottomBorder resultspadding " id="39efa8dd-c89c-4605-aa55-608d948807a2_C4_R14">
+                        1/21/2015
+                    </td><td class="resultsbottomBorder resultspadding" id="39efa8dd-c89c-4605-aa55-608d948807a2_C5_R14">
+                        n/a
+                    </td><td class="resultsbottomBorder resultspadding resultsSizeWidth" id="39efa8dd-c89c-4605-aa55-608d948807a2_C6_R14">
+                       <span id="39efa8dd-c89c-4605-aa55-608d948807a2_size">126 KB</span> 
+                       <span class="noDisplay" id="39efa8dd-c89c-4605-aa55-608d948807a2_originalSize">129336</span>
+                    </td><td class="resultsbottomBorder resultsButtonWidth" id="39efa8dd-c89c-4605-aa55-608d948807a2_C7_R14">
+                        
+                            <input id="39efa8dd-c89c-4605-aa55-608d948807a2" class="flatBlueButtonDownload focus-only" type="button" value='Download' />
+                        </td>
+	</tr><tr id="a306b768-bb04-4b6d-b78d-6a29a3b53200_R15">
+		<td class="resultsbottomBorder resultspadding resultsIconWidth " id="a306b768-bb04-4b6d-b78d-6a29a3b53200_C0_R15">
+                    </td><td class="resultsbottomBorder resultspadding" id="a306b768-bb04-4b6d-b78d-6a29a3b53200_C1_R15">
+                        <a id='a306b768-bb04-4b6d-b78d-6a29a3b53200_link' href= "javascript:void(0);" onclick='goToDetails("a306b768-bb04-4b6d-b78d-6a29a3b53200");' class="contentTextItemSpacerNoBreakLink">
+                            MediaTek Inc. - Other hardware - MediaTek ETS Port
+                        </a>
+                    </td><td class="resultsbottomBorder resultspadding" id="a306b768-bb04-4b6d-b78d-6a29a3b53200_C2_R15">
+                        Windows 7
+                    </td><td class="resultsbottomBorder resultspadding" id="a306b768-bb04-4b6d-b78d-6a29a3b53200_C3_R15">
+                        Drivers (Other Hardware)
+                    </td><td class="resultsbottomBorder resultspadding " id="a306b768-bb04-4b6d-b78d-6a29a3b53200_C4_R15">
+                        1/21/2015
+                    </td><td class="resultsbottomBorder resultspadding" id="a306b768-bb04-4b6d-b78d-6a29a3b53200_C5_R15">
+                        n/a
+                    </td><td class="resultsbottomBorder resultspadding resultsSizeWidth" id="a306b768-bb04-4b6d-b78d-6a29a3b53200_C6_R15">
+                       <span id="a306b768-bb04-4b6d-b78d-6a29a3b53200_size">126 KB</span> 
+                       <span class="noDisplay" id="a306b768-bb04-4b6d-b78d-6a29a3b53200_originalSize">129336</span>
+                    </td><td class="resultsbottomBorder resultsButtonWidth" id="a306b768-bb04-4b6d-b78d-6a29a3b53200_C7_R15">
+                        
+                            <input id="a306b768-bb04-4b6d-b78d-6a29a3b53200" class="flatBlueButtonDownload focus-only" type="button" value='Download' />
+                        </td>
+	</tr><tr id="91d9f66b-196a-48ba-a35f-1c95de43097d_R16">
+		<td class="resultsbottomBorder resultspadding resultsIconWidth " id="91d9f66b-196a-48ba-a35f-1c95de43097d_C0_R16">
+                    </td><td class="resultsbottomBorder resultspadding" id="91d9f66b-196a-48ba-a35f-1c95de43097d_C1_R16">
+                        <a id='91d9f66b-196a-48ba-a35f-1c95de43097d_link' href= "javascript:void(0);" onclick='goToDetails("91d9f66b-196a-48ba-a35f-1c95de43097d");' class="contentTextItemSpacerNoBreakLink">
+                            MediaTek Inc. - Other hardware - MediaTek ELT Port
+                        </a>
+                    </td><td class="resultsbottomBorder resultspadding" id="91d9f66b-196a-48ba-a35f-1c95de43097d_C2_R16">
+                        Windows 7
+                    </td><td class="resultsbottomBorder resultspadding" id="91d9f66b-196a-48ba-a35f-1c95de43097d_C3_R16">
+                        Drivers (Other Hardware)
+                    </td><td class="resultsbottomBorder resultspadding " id="91d9f66b-196a-48ba-a35f-1c95de43097d_C4_R16">
+                        1/21/2015
+                    </td><td class="resultsbottomBorder resultspadding" id="91d9f66b-196a-48ba-a35f-1c95de43097d_C5_R16">
+                        n/a
+                    </td><td class="resultsbottomBorder resultspadding resultsSizeWidth" id="91d9f66b-196a-48ba-a35f-1c95de43097d_C6_R16">
+                       <span id="91d9f66b-196a-48ba-a35f-1c95de43097d_size">126 KB</span> 
+                       <span class="noDisplay" id="91d9f66b-196a-48ba-a35f-1c95de43097d_originalSize">129336</span>
+                    </td><td class="resultsbottomBorder resultsButtonWidth" id="91d9f66b-196a-48ba-a35f-1c95de43097d_C7_R16">
+                        
+                            <input id="91d9f66b-196a-48ba-a35f-1c95de43097d" class="flatBlueButtonDownload focus-only" type="button" value='Download' />
+                        </td>
+	</tr><tr id="2df18dc2-4dd7-4dd6-8893-53b24807fd30_R17">
+		<td class="resultsbottomBorder resultspadding resultsIconWidth " id="2df18dc2-4dd7-4dd6-8893-53b24807fd30_C0_R17">
+                    </td><td class="resultsbottomBorder resultspadding" id="2df18dc2-4dd7-4dd6-8893-53b24807fd30_C1_R17">
+                        <a id='2df18dc2-4dd7-4dd6-8893-53b24807fd30_link' href= "javascript:void(0);" onclick='goToDetails("2df18dc2-4dd7-4dd6-8893-53b24807fd30");' class="contentTextItemSpacerNoBreakLink">
+                            MediaTek Inc. - Other hardware - MediaTek ELT Port
+                        </a>
+                    </td><td class="resultsbottomBorder resultspadding" id="2df18dc2-4dd7-4dd6-8893-53b24807fd30_C2_R17">
+                        Windows 7
+                    </td><td class="resultsbottomBorder resultspadding" id="2df18dc2-4dd7-4dd6-8893-53b24807fd30_C3_R17">
+                        Drivers (Other Hardware)
+                    </td><td class="resultsbottomBorder resultspadding " id="2df18dc2-4dd7-4dd6-8893-53b24807fd30_C4_R17">
+                        1/21/2015
+                    </td><td class="resultsbottomBorder resultspadding" id="2df18dc2-4dd7-4dd6-8893-53b24807fd30_C5_R17">
+                        n/a
+                    </td><td class="resultsbottomBorder resultspadding resultsSizeWidth" id="2df18dc2-4dd7-4dd6-8893-53b24807fd30_C6_R17">
+                       <span id="2df18dc2-4dd7-4dd6-8893-53b24807fd30_size">126 KB</span> 
+                       <span class="noDisplay" id="2df18dc2-4dd7-4dd6-8893-53b24807fd30_originalSize">129342</span>
+                    </td><td class="resultsbottomBorder resultsButtonWidth" id="2df18dc2-4dd7-4dd6-8893-53b24807fd30_C7_R17">
+                        
+                            <input id="2df18dc2-4dd7-4dd6-8893-53b24807fd30" class="flatBlueButtonDownload focus-only" type="button" value='Download' />
+                        </td>
+	</tr><tr id="da3aace5-9be9-4abc-b554-f1c1e112d322_R18">
+		<td class="resultsbottomBorder resultspadding resultsIconWidth " id="da3aace5-9be9-4abc-b554-f1c1e112d322_C0_R18">
+                    </td><td class="resultsbottomBorder resultspadding" id="da3aace5-9be9-4abc-b554-f1c1e112d322_C1_R18">
+                        <a id='da3aace5-9be9-4abc-b554-f1c1e112d322_link' href= "javascript:void(0);" onclick='goToDetails("da3aace5-9be9-4abc-b554-f1c1e112d322");' class="contentTextItemSpacerNoBreakLink">
+                            MediaTek Inc. - Other hardware - MediaTek ELT Port
+                        </a>
+                    </td><td class="resultsbottomBorder resultspadding" id="da3aace5-9be9-4abc-b554-f1c1e112d322_C2_R18">
+                        Windows 10 and later drivers, Windows 10 Creators Update and Later Servicing Drivers
+                    </td><td class="resultsbottomBorder resultspadding" id="da3aace5-9be9-4abc-b554-f1c1e112d322_C3_R18">
+                        Drivers (Other Hardware)
+                    </td><td class="resultsbottomBorder resultspadding " id="da3aace5-9be9-4abc-b554-f1c1e112d322_C4_R18">
+                        1/21/2015
+                    </td><td class="resultsbottomBorder resultspadding" id="da3aace5-9be9-4abc-b554-f1c1e112d322_C5_R18">
+                        n/a
+                    </td><td class="resultsbottomBorder resultspadding resultsSizeWidth" id="da3aace5-9be9-4abc-b554-f1c1e112d322_C6_R18">
+                       <span id="da3aace5-9be9-4abc-b554-f1c1e112d322_size">126 KB</span> 
+                       <span class="noDisplay" id="da3aace5-9be9-4abc-b554-f1c1e112d322_originalSize">129336</span>
+                    </td><td class="resultsbottomBorder resultsButtonWidth" id="da3aace5-9be9-4abc-b554-f1c1e112d322_C7_R18">
+                        
+                            <input id="da3aace5-9be9-4abc-b554-f1c1e112d322" class="flatBlueButtonDownload focus-only" type="button" value='Download' />
+                        </td>
+	</tr>
+</table>
+    </div>
+    <div id="detailsPopup" class="poupInfoDiv">
+        <table cellpadding="0" cellspacing="0" border="0">
+            <tr>
+                <td valign="top">
+                    <img src="Images/decor_BigInformation.gif" />
+                </td>
+                <td class="poupInfoText">
+                    <span id="ctl00_catalogBody_textDetailsPopupBlocked">If you have a pop-up blocker enabled, the Update Details window might not open. To open the Update Details window, configure your pop-blocker to allow pop-ups for this Web site.</span>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2" valign="bottom" class="textAlignRight">
+                    <input type="button" onclick="detailsPopup.style.display='none';" class="flatBlueButton cancelButton "
+                        id="closeButton" value='Close' />
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <span id="addButtonText" class="notVisible">Add</span>
+    <span id="addAllButtonText" class="notVisible">Add All</span>
+    <span id="removeButtonText" class="notVisible">Remove</span>
+    <span id="removeAllButtonText" class="notVisible">Remove All</span>
+
+                        </div>
+                    </div>
+                </td>
+            </tr>
+            <tr>
+                <td id="minWidthCell">
+                    <img src="Images/spacer.gif" alt="" class="browserWidthSpacer" />
+                </td>
+            </tr>
+            <tr> 
+                <td>           
+                    <div id="footerBox" role="contentinfo">
+                        <div id="innerFooterBox">
+                            <span id="copyrightText">&copy;
+                                2027
+                                <span id="ctl00_textCopyrightFooter">Microsoft Corporation. All Rights Reserved.</span><span class="footerDivider">|</span><a href="https://go.microsoft.com/fwlink/?LinkId=521839" id="privacyLinkBox" class="footerLink" ><span id="ctl00_privacyResource">privacy</span></a><span class="footerDivider">|</span><a href="https://go.microsoft.com/fwlink/?linkid=2259814" id="He" class="footerLink" target="health"><span id="ctl00_ConsumerHealthPrivacyResource">Consumer Health Privacy</span> </a><span class="footerDivider">|</span><a href="https://go.microsoft.com/fwlink/?linkid=9482" id="legalLinkBox" class="footerLink" target="legal"><span id="ctl00_legalResource">terms of use</span></a><span class="footerDivider">|</span><a href="Support.aspx" id="supportLinkBox" onclick="propogateBasketState('Support.aspx')" class="footerLink"><span id="ctl00_supportResource">help</span></a>
+                                <span class="footerDivider">|</span><a href="https://www.microsoft.com/fr-fr/accessibility/accessibility-statement" id="supportLinkBoxFrench" 
+                                    class="footerLink"><span id="ctl00_Resource1">Accessibilité</span>
+                                </a>
+                        </div>
+                    </div>
+                </td>
+            </tr>
+        </table>
+        </div>
+        <input type="hidden" id="updateIDs" name="updateIDs" />
+        <input type="hidden" id="contentImport" name="contentImport" value=""/>
+        <input type="hidden" id="sku" name="sku" value="" />
+        <input type="hidden" id="serverName" name="serverName" value=""/>
+        <input type="hidden" id="ssl" name="ssl" value=""/>
+        <input type="hidden" id="portNumber" name="portNumber" value=""/>
+        <input type="hidden" id="version" name="version" value=""/>
+        <input type="hidden" id="protocol" name="protocol" value=""/>                         
+        </form>
+    </div>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "mido",
+  "date": "2019-11-15",
+  "link": "https://cdnorg.d.miui.com/V11.0.2.0.NCFCNXM/miui_HMNote4X_V11.0.2.0.NCFCNXM_8e61b3fb88_7.0.zip",
+  "md5": "8e61b3fb88fb851516c1e93c94a336f6",
+  "method": "Recovery",
+  "name": "Redmi Note 4 China",
+  "size": "1.6 GB",
+  "version": "V11.0.2.0.NCFCNXM",
+  "actual_size": 1587314223,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "tiffany",
+  "date": "2019-11-27",
+  "link": "https://cdnorg.d.miui.com/V11.0.3.0.ODBCNXM/miui_MI5X_V11.0.3.0.ODBCNXM_704b2e39b0_8.1.zip",
+  "md5": "704b2e39b0ec0e3de4efc2fd83ceb6ce",
+  "method": "Recovery",
+  "name": "Mi 5X China",
+  "size": "1.7 GB",
+  "version": "V11.0.3.0.ODBCNXM",
+  "actual_size": 1616990173,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

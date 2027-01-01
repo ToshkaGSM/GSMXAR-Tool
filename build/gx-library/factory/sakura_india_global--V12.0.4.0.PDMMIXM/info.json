@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "sakura_india_global",
+  "date": "2020-11-12",
+  "link": "https://cdnorg.d.miui.com/V12.0.4.0.PDMMIXM/miui_HM6ProINGlobal_V12.0.4.0.PDMMIXM_ad48898cf1_9.0.zip",
+  "md5": "ad48898cf18f96318eb98fc360278d95",
+  "method": "Recovery",
+  "name": "Redmi 6 Pro India",
+  "size": "1.9 GB",
+  "version": "V12.0.4.0.PDMMIXM",
+  "actual_size": 1957965602,
+  "received": 131156,
+  "partitions": 0,
+  "files": []
+}

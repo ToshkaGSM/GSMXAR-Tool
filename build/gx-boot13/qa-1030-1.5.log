@@ -1,0 +1,17 @@
+testing C:\mtkclient-2.1.4.1\build\gx-boot13\qa-1030x640-1.5 windows 1.5
+size 1030 640 content 1030 640
+rec layout 1030 640 PyQt6.QtCore.QSize(378, 454) PyQt6.QtCore.QSize(543, 454) PyQt6.QtCore.QSize(354, 169) PyQt6.QtCore.QSize(354, 36) PyQt6.QtCore.QSize(519, 304)
+screens 95 controls 2639 checks 0
+('FitLabel', 'muted') ('Manrope', 13, 500, 2176, 2)
+('QLabel', 'key') ('JetBrains Mono', 11, 600, 2176, 2)
+('QLabel', 'muted') ('Manrope', 13, 500, 2176, 2)
+('QLabel', 'section') ('Manrope', 16, 700, 2176, 2)
+('Button', '') ('Manrope', 13, 800, 2176, 2)
+('QLabel', 'strong') ('Manrope', 14, 700, 2176, 2)
+('QLabel', 'overline') ('JetBrains Mono', 11, 600, 2176, 2)
+('QLabel', 'note') ('Manrope', 13, 500, 2176, 2)
+('FitLabel', 'strong') ('Manrope', 14, 700, 2176, 2)
+('FitLabel', 'note') ('Manrope', 13, 500, 2176, 2)
+('FitLabel', 'section') ('Manrope', 16, 700, 2176, 2)
+('QLabel', 'micro') ('JetBrains Mono', 11, 500, 2176, 2)
+('QLabel', 'brand') ('Manrope', 17, 800, 2176, 2)

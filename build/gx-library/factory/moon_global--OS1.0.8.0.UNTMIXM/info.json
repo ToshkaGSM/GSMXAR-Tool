@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "moon_global",
+  "date": "2024-11-11",
+  "link": "https://cdnorg.d.miui.com/OS1.0.8.0.UNTMIXM/miui_MOONGlobal_OS1.0.8.0.UNTMIXM_33874dce35_14.0.zip",
+  "md5": "33874dce35908c9eeabf16d7384e204d",
+  "method": "Recovery",
+  "name": "Redmi 13 / POCO M6 Global",
+  "size": "4.4 GB",
+  "version": "OS1.0.8.0.UNTMIXM",
+  "actual_size": 4388212705,
+  "received": 476303,
+  "partitions": 20,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 331776,
+      "sha256": "6e81eeec86a12dad2efcc9f04eb033f711b60e2d4a445ac69d1d6b082c1fe5e2",
+      "kind": "other"
+    }
+  ]
+}

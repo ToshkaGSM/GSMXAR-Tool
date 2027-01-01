@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "plato_ru_global",
+  "date": "2026-10-15",
+  "link": "https://cdnorg.d.miui.com/OS2.0.212.0.VLQRUXM/plato_ru_global-ota_full-OS2.0.212.0.VLQRUXM-user-15.0-02c5efc1a3.zip",
+  "md5": "02c5efc1a3edbe1d2ca51911e6bfc3f9",
+  "method": "Recovery",
+  "name": "Xiaomi 12T Russia",
+  "size": "5.9 GB",
+  "version": "OS2.0.212.0.VLQRUXM",
+  "actual_size": 5855838073,
+  "received": 595664,
+  "partitions": 33,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 487424,
+      "sha256": "d497d5d3df5e967191c2b14fca2d55c88b68a16be22a9dec9f386e338b6742b8",
+      "kind": "gfh"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "brussels_tw_global",
+  "date": "2026-11-30",
+  "link": "https://cdnorg.d.miui.com/OS3.0.307.0.WDRTWXM/brussels_tw_global-ota_full-OS3.0.307.0.WDRTWXM-user-16.0-5682225e26.zip",
+  "md5": "5682225e26e3ee1f6b564efad842625c",
+  "method": "Recovery",
+  "name": "Redmi Note 17 Pro Max 5G Taiwan",
+  "size": "5.8 GB",
+  "version": "OS3.0.307.0.WDRTWXM",
+  "actual_size": 5818442861,
+  "received": 371743,
+  "partitions": 50,
+  "files": []
+}

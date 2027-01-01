@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "earth_global",
+  "date": "2026-03-13",
+  "link": "https://cdnorg.d.miui.com/OS1.0.16.0.UCVMIXM/miui_EARTHGlobal_OS1.0.16.0.UCVMIXM_f0607f35d8_14.0.zip",
+  "md5": "f0607f35d80b1396ab2c7a8c6e9b2db3",
+  "method": "Recovery",
+  "name": "Redmi 12C / POCO C55 Global",
+  "size": "4.2 GB",
+  "version": "OS1.0.16.0.UCVMIXM",
+  "actual_size": 4212791745,
+  "received": 457085,
+  "partitions": 19,
+  "files": [
+    {
+      "name": "preloader.img",
+      "member": "preloader",
+      "origin": "payload-sha256",
+      "length": 315392,
+      "sha256": "2d181473c04be3f776796f7ce1c89fa93bf3be561c71204057a90871535c2b34",
+      "kind": "other"
+    }
+  ]
+}

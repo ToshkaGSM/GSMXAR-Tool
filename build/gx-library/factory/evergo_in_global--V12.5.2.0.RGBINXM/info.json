@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "evergo_in_global",
+  "date": "2021-12-13",
+  "link": "https://cdnorg.d.miui.com/V12.5.2.0.RGBINXM/miui_EVERGOINGlobal_V12.5.2.0.RGBINXM_cd4432a27f_11.0.zip",
+  "md5": "cd4432a27f1112568d43f4b15627af78",
+  "method": "Recovery",
+  "name": "Redmi Note 11T 5G India",
+  "size": "2.5 GB",
+  "version": "V12.5.2.0.RGBINXM",
+  "actual_size": 2505641762,
+  "received": 493211,
+  "partitions": 20,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 397312,
+      "sha256": "5070462ab052c5ad19b4df5f373622dbee52107bbe9326726588330bf368331f",
+      "kind": "gfh"
+    }
+  ]
+}

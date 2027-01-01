@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "organ_global",
+  "date": "2026-10-09",
+  "link": "https://cdnorg.d.miui.com/OS3.0.304.0.WPXMIXM/organ_global-ota_full-OS3.0.304.0.WPXMIXM-user-16.0-da600832b1.zip",
+  "md5": "da600832b123128722aed3a434465825",
+  "method": "Recovery",
+  "name": "Redmi Pad 2 Pro 5G Global",
+  "size": "5.2 GB",
+  "version": "OS3.0.304.0.WPXMIXM",
+  "actual_size": 5161848108,
+  "received": 343037,
+  "partitions": 37,
+  "files": []
+}

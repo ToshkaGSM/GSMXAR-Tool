@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "emerald_r_eea_global",
+  "date": "2025-11-28",
+  "link": "https://cdnorg.d.miui.com/OS2.0.207.0.VFOEUXM/emerald_r_eea_global-ota_full-OS2.0.207.0.VFOEUXM-user-15.0-cc24b613e9.zip",
+  "md5": "cc24b613e939efb0de1ceb9cb4ca0c3c",
+  "method": "Recovery",
+  "name": "Redmi Note 14S EEA",
+  "size": "4.9 GB",
+  "version": "OS2.0.207.0.VFOEUXM",
+  "actual_size": 4918615866,
+  "received": 504813,
+  "partitions": 25,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 360448,
+      "sha256": "1670a59b2b3ca3d316c3dcde09c16374f3280bc2ec88275b658410efd241d886",
+      "kind": "gfh"
+    }
+  ]
+}

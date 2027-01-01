@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "rubens",
+  "date": "2025-12-16",
+  "link": "https://cdnorg.d.miui.com/OS2.0.10.0.ULNCNXM/rubens-ota_full-OS2.0.10.0.ULNCNXM-user-14.0-7234ada1a1.zip",
+  "md5": "null",
+  "method": "Recovery",
+  "name": "Redmi K50 China",
+  "size": "6.3 GB",
+  "version": "OS2.0.10.0.ULNCNXM",
+  "actual_size": 6343368062,
+  "received": 601242,
+  "partitions": 33,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 487424,
+      "sha256": "17035e06a06cf7657c9bacca45bf91ff3b3c7d8405314950f369c172fc1d5e10",
+      "kind": "gfh"
+    }
+  ]
+}

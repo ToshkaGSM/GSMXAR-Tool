@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "ziyi_global",
+  "date": "2026-11-02",
+  "link": "https://cdnorg.d.miui.com/OS3.0.6.0.VLLMIXM/ziyi_global-ota_full-OS3.0.6.0.VLLMIXM-user-15.0-3274a78540.zip",
+  "md5": "3274a78540701c6d3ebf665bf5c40d20",
+  "method": "Recovery",
+  "name": "Xiaomi Civi 2 / 13 Lite Global",
+  "size": "5.8 GB",
+  "version": "OS3.0.6.0.VLLMIXM",
+  "actual_size": 5781349348,
+  "received": 372500,
+  "partitions": 33,
+  "files": []
+}

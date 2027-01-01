@@ -1,0 +1,15 @@
+{
+  "branch": "Stable",
+  "codename": "aurora_tr_global",
+  "date": "2026-12-30",
+  "link": "https://cdnorg.d.miui.com/OS4.0.1.0.XNATRXM/aurora_tr_global-ota_full-OS4.0.1.0.XNATRXM-user-17.0-48eafa3c26.zip",
+  "md5": "48eafa3c2608cb3b68f1dc28adaa8288",
+  "method": "Recovery",
+  "name": "Xiaomi 14 Ultra Turkey",
+  "size": "7.6 GB",
+  "version": "OS4.0.1.0.XNATRXM",
+  "actual_size": 7593579395,
+  "received": 418476,
+  "partitions": 42,
+  "files": []
+}

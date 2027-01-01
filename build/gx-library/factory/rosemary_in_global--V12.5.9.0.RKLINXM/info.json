@@ -1,0 +1,24 @@
+{
+  "branch": "Stable",
+  "codename": "rosemary_in_global",
+  "date": "2021-11-01",
+  "link": "https://cdnorg.d.miui.com/V12.5.9.0.RKLINXM/miui_ROSEMARYINGlobal_V12.5.9.0.RKLINXM_9f4b7673a2_11.0.zip",
+  "md5": "9f4b7673a2223dae036f52713fc660cd",
+  "method": "Recovery",
+  "name": "Redmi Note 10S India",
+  "size": "2.6 GB",
+  "version": "V12.5.9.0.RKLINXM",
+  "actual_size": 2611737892,
+  "received": 472315,
+  "partitions": 20,
+  "files": [
+    {
+      "name": "preloader_raw.img",
+      "member": "preloader_raw",
+      "origin": "payload-sha256",
+      "length": 327680,
+      "sha256": "2f1ca978726e97e9c85691eaf327a4ead6bc235881fd8fd6a172e6cea5c27233",
+      "kind": "gfh"
+    }
+  ]
+}
